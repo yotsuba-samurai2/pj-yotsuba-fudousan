@@ -28,12 +28,12 @@ export const rentalImportSchema = z.object({
      * 現在の判定で旧報酬閾値・賃料×手数料の推計を選ぶことはできない。
      */
     policy: z.enum(["publication-evidence-only-v2", "company-total-tax-included-200k-v1", "bunkyo-income800k", "eslife-new-income400k", "bunkyo-p033-income300k", "bunkyo-rent200k-ad30-or-rent250k"]),
-    updateEvidence: listingEvidenceSchema,
+    updateEvidence: listingEvidenceSchema.optional(),
   }).optional(),
   supportingDocuments: z.array(evidenceSchema).max(10).optional(),
   companyIncome: companyIncomeEvidenceSchema.optional(),
   email: z.object({
-    messageId: z.string().min(1), receivedAt: z.iso.datetime({ offset: true }), adQuote: z.string().min(1),
+    messageId: z.string().min(1), receivedAt: z.iso.datetime({ offset: true }), adQuote: z.string().default(""),
     senderDomain: z.string().trim().toLowerCase().optional(),
     advertising: z.object({
       status: z.enum(["allowed", "denied", "unknown"]),
@@ -53,7 +53,7 @@ export const rentalImportSchema = z.object({
     checkedAt: z.iso.datetime({ offset: true }),
     listingEvidence: listingEvidenceSchema,
     rent: rentEvidenceSchema,
-    adQuote: z.string().min(1),
+    adQuote: z.string().default(""),
     /** A single affirmative ITANJI advertising observation is sufficient. */
     advertising: z.object({ status: z.enum(["allowed", "denied", "unknown"]), evidence: evidenceSchema }).optional(),
     adValidUntil: z.iso.datetime({ offset: true }).optional(),
@@ -131,8 +131,8 @@ export function validateRentalImport(input: unknown, now: Date, mode: "draft" | 
     if (!maintenance && !incomePolicy) reasons.push("新規の直接検索は「仲介手数料＋AD 80万円以上」の方針で登録してください");
     if (subtrackPolicy && provider !== "eslife") reasons.push("サブトラック（40万円超）はいい生活の物件だけです");
     // Relative hours are copied from the search UI, not fabricated timestamps.
-    const hours = [...evidence.quote.normalize("NFKC").matchAll(/募集条件更新\s*(\d+)\s*時間前/g)].map(m => Number(m[1]));
-    if (!maintenance && !incomePolicy && (!(provider === "itandi" || provider === "eslife") || !validListingEvidence(evidence, provider, now)
+    const hours = [...(evidence?.quote ?? "").normalize("NFKC").matchAll(/募集条件更新\s*(\d+)\s*時間前/g)].map(m => Number(m[1]));
+    if (!maintenance && !incomePolicy && (!(provider === "itandi" || provider === "eslife") || !evidence || !validListingEvidence(evidence, provider, now)
       || hours.length !== 1 || hours[0] >= 24 || hours[0] * 3600_000 + now.getTime() - Date.parse(evidence.checkedAt) >= 24 * 3600_000)) reasons.push("取得元で24時間以内の募集条件更新を確認してください");
     if (!isBunkyoAddress) reasons.push("直接検索の対象エリアは文京区です");
     if (!incomePolicy && v.source.rent.yen < 200000) reasons.push("直接検索の賃料は20万円以上です");
