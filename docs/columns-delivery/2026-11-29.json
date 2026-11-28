@@ -1,0 +1,93 @@
+{
+  "todayJst": "2026-11-29",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46182940998",
+  "generationStatus": "validated",
+  "generatedCount": 6,
+  "reviewResult": "success",
+  "reviewReportAvailable": true,
+  "reviewPass": true,
+  "findings": {
+    "blocker": 0,
+    "major": 0,
+    "minor": 0
+  },
+  "reviewFindings": [],
+  "registeredCount": 5,
+  "qualityEligibleCount": 5,
+  "heldCount": 1,
+  "scheduledCount": 0,
+  "unverifiedSourceCount": 1,
+  "publishedCount": null,
+  "articles": [
+    {
+      "key": "realestate:koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai",
+      "fingerprint": "23851e589dc7ff2f2a7dbf10d1cba539db52b6242bf88ec2c88255fc1d7ab9c4",
+      "title": "工場跡地の売買で土壌汚染対策法の調査が要るのはどんなときか",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu",
+      "fingerprint": "b4eb25d5f2b1783403213d09373d2a026023e68858e7fb8c36315133b8f0aefa",
+      "title": "相続した実家が土砂災害特別警戒区域（レッドゾーン）にあるとき、売却で何を説明するのか",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd",
+      "fingerprint": "03a4e89e6144f0a2f370d9819468028e07958964d80074970af8375245b7595e",
+      "title": "【中国語・専門家向け】日本の登記事項証明書（登記簿）の読み方 — 表題部・甲区・乙区・抵当権・差押",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
+      "fingerprint": "35eaf2c55972d084010d74ba4a718fa9fb3c6cfb769dc4001d1a2b808d2af104",
+      "title": "認定日本語教育機関の認定申請（2024年施行の新制度）は何を満たせば通るのか",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
+      "fingerprint": "e5550edb54d6c507cb88b18d83ed69d96fd74f9efcfb3d6fd69bc86bdee540dd",
+      "title": "建設リサイクル法の分別解体等の届出はいつ・誰が出すのか（対象となる解体の規模）",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:shogaisha-koyo-goriteki-hairyo-teikyo-gimu-sokushinho",
+      "fingerprint": "ee499989fa2fbe1a65a35a21c7bdc184c0e57da2b16577b1cd721c1736dcbdf6",
+      "title": "障害者を雇うときの「合理的配慮」の提供義務は何をどこまで行うのか",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://www.mhlw.go.jp/",
+          "checkedAt": "2026-11-28",
+          "relevantClaim": "合理的配慮指針(平成27年厚生労働省告示第117号)の過重な負担6要素(事業活動への影響・実現困難度・費用負担・企業規模・財務状況・公的支援)、合理的配慮規定は平成25年法律第46号改正で平成28年4月1日施行。制度枠組みを確認(告示本文は厚労省所管)",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+---
+title: "When an inherited family home is in a sediment-disaster special alert zone (the 'red zone'): what to explain when selling"
+excerpt: "When a hillside or sloped family home you inherited is in a sediment-disaster special alert zone (the 'red zone'), you must tell the buyer in the important-matters explanation under Article 35 of the Real Estate Transaction Business Act that it is in that zone (and the restrictions within). There are two levels: the alert zone (yellow) is a 'zone where an evacuation system should be developed,' designated by the prefectural governor under Article 7 of the Sediment Disaster Prevention Act; the special alert zone (red) is a 'zone where buildings may be damaged and there is a serious risk to life and limb,' designated by the governor under Article 9. In a red zone, development that plans buildings of certain uses (a specified development act) needs the governor's permission (Art. 10), and buildings with habitable rooms face structural regulation—affecting rebuilding and the terms of a sale. This article is general information only. Brokerage and the important-matters explanation are real estate (our) work; design and permit applications within the zone an architect's; inheritance registration a judicial scrivener's; disputes over estate division among heirs a lawyer's; capital gains a tax accountant's—each engaged separately as an independent entity."
+category: Inheritance
+faqHeading: Frequently asked questions
+---
+**In short:** When a hillside or sloped family home you inherited is in a sediment-disaster special alert zone (the "red zone"), you must tell the buyer in the important-matters explanation under Article 35 of the Real Estate Transaction Business Act that it is in that zone (and the restrictions within). There are two levels: the alert zone (yellow) is a "zone where an evacuation system should be developed," designated by the prefectural governor under Article 7 of the Sediment Disaster Prevention Act; the special alert zone (red) is a "zone where buildings may be damaged and there is a serious risk to life and limb," designated by the governor under Article 9. In a red zone, development that plans buildings of certain uses (a specified development act) needs the governor's permission (Art. 10), and buildings with habitable rooms face structural regulation—affecting rebuilding and the terms of a sale. This article is general information only. Brokerage and the important-matters explanation are real estate (our) work; design and permit applications within the zone an architect's; inheritance registration a judicial scrivener's; disputes over estate division among heirs a lawyer's; capital gains a tax accountant's—each engaged separately as an independent entity. We receive no referral or lead-transfer fees.
+
+You inherit a hillside or sloped family home and, on going to sell, find it "coloured red on the hazard map"—"a red zone, so maybe you can't rebuild"—a common scene with inherited real estate. The Sediment Disaster Prevention Act divides zones into two levels by degree of danger and sets what must be explained at a sale and when permission is needed to rebuild. Because treatment changes with the colour (yellow / red), the starting point is to pin down accurately which zone it is. This article organises, from the real estate side and along the statutory text, the sale of an inherited family home in a special alert zone, as general information. Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社), based in Kohinata, Bunkyo-ku, Tokyo, handles the survey and brokerage of inherited real estate. For whether to demolish an inherited vacant house or sell it with the old building, see [demolish an inherited vacant house or sell it with the old building](https://luck428.com/en/column/souzoku-akiya-kaitai-koyatsuki-dochira); for the special measure on a designated "specified vacant house," see [an inherited specified vacant house and the residential-land special measure](https://luck428.com/en/column/souzoku-tokutei-akiya-kankoku-jutakuyochi-tokurei-baikyaku). For inherited real estate, see [consultations on inherited real estate](https://luck428.com/en/souzoku).
+
+## How do the alert zone (yellow) and the special alert zone (red) differ in treatment at a sale?
+
+The Act divides zones into two levels by degree of danger. The first is the "sediment-disaster alert zone" (the yellow zone). Where a slope collapse and the like could endanger the life or limb of residents, and an evacuation system should especially be developed, the prefectural governor designates it (Art. 7(1)). A yellow zone focuses on developing an evacuation system; being in one does not itself restrict building. In a sale, however, the important-matters explanation tells the buyer "it is in the zone," as discussed below.
+
+The second is the "sediment-disaster special alert zone" (the red zone). Of the alert zones, the governor designates land where a slope collapse etc. may damage buildings and cause a serious risk to residents' life and limb (Art. 9(1)). In a red zone, certain development is restricted and buildings with habitable rooms face structural regulation. In other words, yellow is a zone of "alert and evacuation," red a zone reaching "restrictions on building and development." Which one the inherited home is in changes both the freedom to rebuild and the explanation at a sale. We confirm the zone from the prefecture's and municipality's designation status and the hazard map and reflect it in preparing the sale.
+
+| Zone | Basis | Who designates | Restriction on building/development |
+| --- | --- | --- | --- |
+| Sediment-disaster alert zone (yellow) | Art. 7(1) | Prefectural governor | In principle none (focus on an evacuation system) |
+| Sediment-disaster special alert zone (red) | Art. 9(1) | Prefectural governor | Permission system for specified development; structural regulation of buildings |
+
+## When selling a red-zone property, what do you tell the buyer in the important-matters explanation?
+
+A zone designation bears on the important-matters explanation at a sale (Article 35 of the Real Estate Transaction Business Act). First, where the target land or building is within a sediment-disaster alert zone designated under Article 7(1) of the Sediment Disaster Prevention Act, you explain that fact. Article 16-4-3 item 2 of the Enforcement Regulation of the Real Estate Transaction Business Act expressly lists this as a matter prescribed by Ministry ordinance under Article 35(1). Whether yellow or red, "being within an alert zone" is a matter to explain.
+
+Further, for a property within a red zone (special alert zone), you also tell the buyer the outline of the "restrictions under laws and regulations"—the permission system for specified development and the structural regulation of buildings. Because these restrictions are the premise when a buyer considers rebuilding, extension or development after purchase, buying without knowing them leads to unexpected burdens. We investigate the designation status and the outline of the restrictions and accurately reflect them in the important-matters explanation document. The scope and method of disclosure differ by transaction, and the final legal evaluation of each restriction is a lawyer's and architect's field, so this article remains general information.
+
+| What to tell as an important matter | Basis |
+| --- | --- |
+| That it is within a sediment-disaster alert zone (yellow) | Enforcement Regulation Art. 16-4-3 item 2 (Act Art. 35(1)) |
+| The outline of restrictions within a special alert zone (red) | Act Art. 35(1) item 2 (restrictions under laws) + Sediment Disaster Prevention Act Art. 10 etc. |
+| The state of retaining walls and slopes, the history of grading, etc. | Explanation based on the property survey |
+
+## Who decides whether permission is needed to rebuild or develop within a special alert zone?
+
+When you consider rebuilding or developing within a red zone, the key is the restriction on specified development acts. Article 10(1) of the Sediment Disaster Prevention Act makes a "specified development act"—a development act under the City Planning Act within a special alert zone where the use of the buildings planned within falls under a "restricted use"—require the prefectural governor's permission in advance. The permitting authority is the prefectural governor. A "restricted use" here means, among the planned buildings, residences other than one's own dwelling, and social-welfare facilities, schools and medical facilities (as prescribed by cabinet order) used by those needing disaster-prevention consideration such as the elderly, persons with disabilities and infants.
+
+In addition, within a special alert zone, buildings with habitable rooms face structural regulation against the impact of sediment (structural standards under the Building Standards Act). So when rebuilding, extending or renovating an inherited family home, installing retaining walls or adapting the building's structure may be needed, which can raise cost and design difficulty. Which acts need permission and what structure is required are individual judgments that vary with the designation content and the land's condition; involvement in design and permit applications is an architect's, and preparing the development-permit paperwork an administrative scrivener's, field. This article does not assert any individual outcome and leaves it as unverified; we handle the property-side fact-checking and the sale arrangement.
+
+| Act | Whose permission / judgment | Basis |
+| --- | --- | --- |
+| Development planning a restricted-use building (specified development act) | Prefectural governor's permission | Art. 10(1) |
+| Structure of buildings with habitable rooms | Review at building confirmation (design by an architect) | Structural regulation under the Building Standards Act |
+| Design of development/building, permit-application paperwork | Architect / administrative scrivener | The respective professionals' work |
+
+## To whom do you refer the inheritance registration, estate-division disputes and capital gains?
+
+Selling an inherited family home is not complete with real estate alone. We organise by dividing the roles. Brokerage and the important-matters explanation are real estate (real estate transaction business) and are handled by us. The inheritance registration (ownership-transfer registration) that moves the inherited property into the heirs' names is a judicial scrivener's work. Where there are several heirs and the estate division does not settle, or there is a dispute over its content, that is a lawyer's field. The capital gains and the added-acquisition-cost calculation and special measures on the sale are a tax accountant's. Involvement in design and permit applications for development/building within a special alert zone is an architect's, and preparing paperwork such as a development permit an administrative scrivener's.
+
+These professionals are **each an independent entity** and engaged **separately by contract**. We handle the property side and the sale arrangement, referring the inheritance registration to a judicial scrivener, estate-division disputes to a lawyer, capital gains to a tax accountant, and design and permits within the zone to an architect and administrative scrivener. We receive no referral or lead-transfer fees. Which zone applies, what rebuilding requires, and how to handle tax and division vary with the land's condition and each party's circumstances, so this article remains general information, and the final judgment requires confirmation by the competent authorities and qualified professionals.
+
+| Role | Who handles it |
+| --- | --- |
+| Brokerage, important-matters explanation, investigating the designation status | Real estate brokerage (us) |
+| Inheritance registration (ownership-transfer registration) | Judicial scrivener |
+| Estate-division disputes, conflicts among heirs | Lawyer |
+| Capital gains, added-acquisition-cost, special-measure calculation | Tax accountant |
+| Design and permit applications for development/building within the zone | Architect / administrative scrivener |
+
+## How can you consult Yotsuba Real Estate when an inherited family home is in a red zone?
+
+**An heir who wants to sell a hillside or sloped family home can ask Yotsuba Real Estate directly for the property survey and brokerage.** Please first let us know:
+
+- The land's address and the zone colour (yellow / red) on the hazard map or the prefecture's designation
+- Whether a building exists, its age, and records showing the state of retaining walls and slopes
+- Whether the inheritance registration is done, and the progress of the estate-division consultation
+- Whether you wish to sell as cleared land or with the old building
+
+Yotsuba Real Estate confirms the zone from the prefecture's and municipality's designation status and the hazard map, and handles the disclosure in the important-matters explanation and the sale arrangement. Whether you can rebuild or develop within a special alert zone, and the design, are an architect's field; the development-permit paperwork an administrative scrivener's; the inheritance registration a judicial scrivener's; estate-division disputes a lawyer's; and capital gains a tax accountant's, and this article is only general information. We proceed by separate engagement, each as an independent entity, and receive no referral or lead-transfer fees.
+
+**[Consult Yotsuba Real Estate about selling an inherited family home (free consultation)](https://luck428.com/en/souzoku)**
+
+## Frequently asked questions
+
+**Q. Can a red-zone (special alert zone) family home not be sold?**
+A. The sale itself is possible. But the important-matters explanation at a sale must tell the buyer it is in the zone and the outline of the restrictions within. In a red zone a specified development act needs the prefectural governor's permission (Art. 10), and buildings with habitable rooms face structural regulation, which affects the terms of rebuilding and extension. We investigate the designation status and reflect it in the important-matters explanation. Whether a particular building is possible is a judgment for an architect and the competent authorities.
+
+**Q. Does the explanation at a sale differ between a yellow zone and a red zone?**
+A. In both, you explain that it is within a sediment-disaster alert zone (Enforcement Regulation Art. 16-4-3 item 2). The difference is the restriction on building and development. Yellow (Art. 7) focuses on an evacuation system and in principle does not restrict building, but red (Art. 9) has a permission system for specified development and structural regulation of buildings, so you also explain the outline of those restrictions as important matters.
+
+**Q. Does rebuilding in a special alert zone need permission?**
+A. Within a special alert zone, a development act planning a restricted-use building (residences other than one's own dwelling; social-welfare facilities, schools and medical facilities used by the elderly, persons with disabilities, infants and the like, as prescribed by cabinet order) needs the prefectural governor's permission in advance (Art. 10(1)). Buildings with habitable rooms also face structural regulation against the impact of sediment. Whether permission is needed and the structure are individual judgments, a field for an architect and administrative scrivener.
+
+**Q. Who do I consult about the inheritance registration and capital-gains tax?**
+A. The inheritance registration (ownership-transfer registration) is a judicial scrivener's field, the capital gains and added-acquisition-cost calculation a tax accountant's, and a dispute where the estate division is contested a lawyer's. We handle brokerage, the important-matters explanation and investigating the designation status, each engaged separately as an independent entity. No referral or lead-transfer fees are exchanged.
+
+## Primary sources
+
+The following are published materials that serve as a starting point for confirmation. Laws are amended, so check the text, enforcement date and last amendment on e-Gov Law Search, and the designation status on the latest information of each prefecture and municipality.
+
+- e-Gov Law Search, "[Act on Promotion of Sediment Disaster Countermeasures for Sediment Disaster Alert Zones and the like](https://laws.e-gov.go.jp/law/412AC0000000057)" Art. 7(1) (designation of a sediment-disaster alert zone = yellow, by the prefectural governor), Art. 9(1) (designation of a sediment-disaster special alert zone = red; risk of serious harm from building damage), Art. 10(1) (restriction on specified development acts within a special alert zone = the prefectural governor's permission; restricted use). **Accessed 28 November 2026**
+- e-Gov Law Search, "[Enforcement Regulation of the Real Estate Transaction Business Act](https://laws.e-gov.go.jp/law/332M50004000012)" Art. 16-4-3 item 2 (as an important matter under Art. 35(1) of the Act, explaining that the property is within an alert zone designated under Art. 7(1) of the Sediment Disaster Prevention Act). Together with Art. 35(1) item 2 of the Act (restrictions under laws), the outline of restrictions within a special alert zone is also explained. **Accessed 28 November 2026**
+- Ministry of Land, Infrastructure, Transport and Tourism, "Hazard Map Portal Site," and the designation status of sediment-disaster alert zones and the like of each prefecture (confirming the zone colour and whether a designation exists). **Accessed 28 November 2026**
+
+This article is general information and does not guarantee, for any particular land, the applicability of a zone designation, the possibility of rebuilding, or the structure or costs required. Which zone applies and how the permission for a specified development act or the structural regulation attaches vary with the designation content and the land's condition, so this article does not assert them and leaves them as unverified. Brokerage and the important-matters explanation are handled by real estate (us), design and permit applications for development/building within the zone by an architect, development-permit and similar paperwork by an administrative scrivener, the inheritance registration by a judicial scrivener, estate-division disputes by a lawyer, and capital gains by a tax accountant. Confirmation by the competent authorities and qualified professionals is required. Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社), 四葉行政書士事務所, 四葉社会保険労務士事務所 and other specialists (lawyer, judicial scrivener, tax accountant, architect) are independent entities, engaged separately for each service. We proceed by direct contract, direct invoice and direct payment; no referral or lead-transfer fees are exchanged.
+
+## Author
+
+Joji Uramatsu (浦松 丈二), real estate transaction specialist (Tokyo Governor registration No. 293544) and administrative scrivener (registration No. 25087022); representative director of Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社; Real Estate Brokerage, Tokyo Governor (1) No. 113304) and representative of 四葉行政書士事務所. In Kohinata, Bunkyo-ku, Tokyo, about five minutes' walk from Myogadani Station. For an inherited hillside or sloped family home, where the designation of a sediment-disaster special alert zone (red zone) affects the important-matters explanation and the terms of rebuilding, he handles the property-side practice of investigating the designation status, the important-matters explanation and the sale arrangement, referring design and permits within the zone to an architect and administrative scrivener, the inheritance registration to a judicial scrivener, estate-division disputes to a lawyer, and capital gains to a tax accountant. [Author profile](https://luck428.com/en/about/uramatsu).

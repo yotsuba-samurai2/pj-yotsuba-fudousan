@@ -1,6 +1,6 @@
 {
-  "todayJst": "2026-11-28",
-  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46066984944",
+  "todayJst": "2026-11-29",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46182940998",
   "generationStatus": "validated",
   "generatedCount": 6,
   "reviewResult": "success",
@@ -12,30 +12,17 @@
     "minor": 0
   },
   "reviewFindings": [],
-  "registeredCount": 3,
-  "qualityEligibleCount": 3,
-  "heldCount": 3,
+  "registeredCount": 5,
+  "qualityEligibleCount": 5,
+  "heldCount": 1,
   "scheduledCount": 0,
-  "unverifiedSourceCount": 0,
+  "unverifiedSourceCount": 1,
   "publishedCount": null,
   "articles": [
     {
-      "key": "realestate:byoji-byogoji-hoiku-bukken-youken-anseishitsu",
-      "fingerprint": "2a4f69e54ba8de85f6066663f1ca7502ae61baf320dcee17e94895811781fb83",
-      "title": "病児・病後児保育室はどんな物件なら開ける？──安静室・医療連携・用途の確認ポイント",
-      "registered": false,
-      "state": "held",
-      "reasons": [
-        "公開レビュー記録が未登録です",
-        "確認済みの公的な一次根拠が不足しています"
-      ],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "realestate:souzoku-kubun-mansion-tainou-kanrihi-shokei-baikyaku",
-      "fingerprint": "f0c6a14f7410dcece6fbfe25fccd15f6e0feebe1cb08dd120220dd5f2987931a",
-      "title": "相続した分譲マンションに管理費・修繕積立金の滞納があるとき──買主に承継される仕組みと売り方",
+      "key": "realestate:koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai",
+      "fingerprint": "23851e589dc7ff2f2a7dbf10d1cba539db52b6242bf88ec2c88255fc1d7ab9c4",
+      "title": "工場跡地の売買で土壌汚染対策法の調査が要るのはどんなときか",
       "registered": true,
       "state": "quality-eligible",
       "reasons": [],
@@ -43,22 +30,9 @@
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "legal:shuro-sentaku-shien-shitei-shinsei-2025-youken",
-      "fingerprint": "099d764ee18fedfac345926d051f420e0651313286a0f2f543f58bbdef936295",
-      "title": "就労選択支援事業（2025年10月創設）の指定申請──新サービスの人員・設備・申請の流れ",
-      "registered": false,
-      "state": "held",
-      "reasons": [
-        "公開レビュー記録が未登録です",
-        "確認済みの公的な一次根拠が不足しています"
-      ],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "legal:souzoku-shakuchiken-jinushi-taio-meigi-koukan-fuyou",
-      "fingerprint": "f873c42c331be7fc0ece8df1640a7eb1e904cc38df9e43d8cf13150568297570",
-      "title": "借地上の建物を相続したら地主に何をすべき？──名義書換料は不要・更新料・建替承諾の整理",
+      "key": "realestate:souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu",
+      "fingerprint": "b4eb25d5f2b1783403213d09373d2a026023e68858e7fb8c36315133b8f0aefa",
+      "title": "相続した実家が土砂災害特別警戒区域（レッドゾーン）にあるとき、売却で何を説明するのか",
       "registered": true,
       "state": "quality-eligible",
       "reasons": [],
@@ -66,9 +40,9 @@
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "labor:zoen-gaikou-koji-tenko-kisetsu-hitorioyakata-roumu",
-      "fingerprint": "c2106cbdf50b80b9791d6ebcdc8af8633854e3ff92b9737ec60eddf368d4f6f5",
-      "title": "造園・外構工事の労務管理──天候休・季節変動の労働時間と一人親方の労災特別加入",
+      "key": "realestate:chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd",
+      "fingerprint": "03a4e89e6144f0a2f370d9819468028e07958964d80074970af8375245b7595e",
+      "title": "【中国語・専門家向け】日本の登記事項証明書（登記簿）の読み方 — 表題部・甲区・乙区・抵当権・差押",
       "registered": true,
       "state": "quality-eligible",
       "reasons": [],
@@ -76,16 +50,43 @@
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "labor:josanjo-josanshi-oncall-shukuchoku-kyoka-hitori-kaigyo-roumu",
-      "fingerprint": "7a5aad21daadc8a9494993a4678d2bdc5df4fbe242021c960e20efa23a14402b",
-      "title": "助産所を開業する助産師の労務管理──オンコール手当・宿直許可・一人開業の労働保険",
+      "key": "legal:nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
+      "fingerprint": "35eaf2c55972d084010d74ba4a718fa9fb3c6cfb769dc4001d1a2b808d2af104",
+      "title": "認定日本語教育機関の認定申請（2024年施行の新制度）は何を満たせば通るのか",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
+      "fingerprint": "e5550edb54d6c507cb88b18d83ed69d96fd74f9efcfb3d6fd69bc86bdee540dd",
+      "title": "建設リサイクル法の分別解体等の届出はいつ・誰が出すのか（対象となる解体の規模）",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:shogaisha-koyo-goriteki-hairyo-teikyo-gimu-sokushinho",
+      "fingerprint": "ee499989fa2fbe1a65a35a21c7bdc184c0e57da2b16577b1cd721c1736dcbdf6",
+      "title": "障害者を雇うときの「合理的配慮」の提供義務は何をどこまで行うのか",
       "registered": false,
       "state": "held",
       "reasons": [
         "公開レビュー記録が未登録です",
         "確認済みの公的な一次根拠が不足しています"
       ],
-      "sourceFailures": [],
+      "sourceFailures": [
+        {
+          "url": "https://www.mhlw.go.jp/",
+          "checkedAt": "2026-11-28",
+          "relevantClaim": "合理的配慮指針(平成27年厚生労働省告示第117号)の過重な負担6要素(事業活動への影響・実現困難度・費用負担・企業規模・財務状況・公的支援)、合理的配慮規定は平成25年法律第46号改正で平成28年4月1日施行。制度枠組みを確認(告示本文は厚労省所管)",
+          "verified": false
+        }
+      ],
       "sourceEvidenceAvailable": true
     }
   ]

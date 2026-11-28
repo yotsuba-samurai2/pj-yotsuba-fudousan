@@ -3202,5 +3202,170 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-11-28",
     "validThrough": "2026-11-30"
+  },
+  {
+    "key": "realestate:koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai",
+    "fingerprint": "23851e589dc7ff2f2a7dbf10d1cba539db52b6242bf88ec2c88255fc1d7ab9c4",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/414AC0000000053",
+        "checkedAt": "2026-11-28",
+        "relevantClaim": "土対法第4条第1項=形質変更は着手30日前までに知事へ届出、第12条第1項=形質変更時要届出区域は14日前、第3条(施設廃止契機)・第6条(要措置区域)・第9条(形質変更原則禁止)・第11条(形質変更時要届出区域)。XML本文で全条文一致を確認",
+        "verified": true
+      },
+      {
+        "url": "https://www.pref.osaka.lg.jp/menkyo/o120080/0000820/0013362.html",
+        "checkedAt": "2026-11-28",
+        "relevantClaim": "法第4条の対象規模=3,000㎡以上(有害物質使用特定施設の敷地は900㎡以上)・着手30日前。環境省令の数値を大阪府が同一に案内",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46182940998"
+    },
+    "reviewedAt": "2026-11-29",
+    "validThrough": "2026-12-01"
+  },
+  {
+    "key": "realestate:souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu",
+    "fingerprint": "b4eb25d5f2b1783403213d09373d2a026023e68858e7fb8c36315133b8f0aefa",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/412AC0000000057",
+        "checkedAt": "2026-11-28",
+        "relevantClaim": "土砂災害防止法第7条第1項=警戒区域(イエロー)を知事指定、第9条第1項=特別警戒区域(レッド/建築物損壊で著しい危害)、第10条第1項=特定開発行為に知事許可・制限用途(自己居住用を除く住宅、社会福祉施設・学校・医療施設)。XML本文で一致を確認",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/332M50004000012",
+        "checkedAt": "2026-11-28",
+        "relevantClaim": "宅建業法施行規則第16条の4の3第2号=土砂災害防止法第7条第1項の警戒区域内にある旨を重要事項として説明。号番号(第2号=土砂災害、第3号=津波)までXML本文で確認",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46182940998"
+    },
+    "reviewedAt": "2026-11-29",
+    "validThrough": "2026-12-01"
+  },
+  {
+    "key": "realestate:chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd",
+    "fingerprint": "03a4e89e6144f0a2f370d9819468028e07958964d80074970af8375245b7595e",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/416AC0000000123",
+        "checkedAt": "2026-11-28",
+        "relevantClaim": "不動産登記法第2条第5号(登記記録=土地一筆・建物一個の電磁的記録)・第7号(表題部)・第8号(権利部)、第59条(権利登記の登記事項)、第83条(抵当権=債権額・債務者・共同担保目録)、第88条第2項(根抵当権=債権の範囲・極度額・確定期日)、第105条(仮登記第1号・第2号)。XML本文で一致を確認",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/417M60000010018",
+        "checkedAt": "2026-11-28",
+        "relevantClaim": "不動産登記規則第4条第4項=権利部を甲区(所有権に関する登記)・乙区(所有権以外の権利)に区分。本文構成と一致(条文はe-Gov掲載)",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46182940998"
+    },
+    "reviewedAt": "2026-11-29",
+    "validThrough": "2026-12-01"
+  },
+  {
+    "key": "legal:nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
+    "fingerprint": "35eaf2c55972d084010d74ba4a718fa9fb3c6cfb769dc4001d1a2b808d2af104",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/505M60000080040",
+        "checkedAt": "2026-11-28",
+        "relevantClaim": "認定日本語教育機関認定基準(令和5年文部科学省令第40号)第5条第2項(主任教員=本務等教員で日本語教育3年以上)、第6条第1項(収容定員20人につき教員1人以上・3人を下回らない)・第2項(40人につき1人以上本務等教員)、第12条(校地は自己所有原則)、第13条第2項(校舎115㎡以上・生徒1人2.3㎡以上)、第14条第3項(教室1人1.5㎡以上)、第24条第6項(1科目同時20人以下)。XML本文で全数値一致を確認",
+        "verified": true
+      },
+      {
+        "url": "https://www.mext.go.jp/content/20250528-mxt_nihongo01-000039537_1.pdf",
+        "checkedAt": "2026-11-28",
+        "relevantClaim": "日本語教育機関認定法(令和5年法律第41号)に基づく機関認定・留学/就労/生活の課程区分、令和6年4月1日施行、告示校は令和11年3月31日までに認定必要。文科省手引き(令和7年5月28日公開版)で制度枠組みを確認",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46182940998"
+    },
+    "reviewedAt": "2026-11-29",
+    "validThrough": "2026-12-01"
+  },
+  {
+    "key": "legal:kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
+    "fingerprint": "e5550edb54d6c507cb88b18d83ed69d96fd74f9efcfb3d6fd69bc86bdee540dd",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.meti.go.jp/policy/recycle/main/admin_info/law/07/index.html",
+        "checkedAt": "2026-11-28",
+        "relevantClaim": "建設リサイクル法施行令第2条の規模基準=建築物解体80㎡以上・新築増築500㎡以上・その他新築工事等は請負代金1億円以上・工作物500万円以上。経済産業省・自治体案内で一致",
+        "verified": true
+      },
+      {
+        "url": "https://www.pref.osaka.lg.jp/menkyo/o130180/0000491.html",
+        "checkedAt": "2026-11-28",
+        "relevantClaim": "分別解体等の届出は発注者(自主施工者)が着手7日前までに都道府県知事へ(法第10条第1項)、政令で規模基準を定める。大阪府案内で一致",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46182940998"
+    },
+    "reviewedAt": "2026-11-29",
+    "validThrough": "2026-12-01"
   }
 ];

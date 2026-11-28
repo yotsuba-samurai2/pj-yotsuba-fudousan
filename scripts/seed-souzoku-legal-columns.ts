@@ -82,6 +82,20 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/services/visa",
+    "/legal/column/zairyu-shikaku-nintei-shomeisho-fukoufu-saishinsei-chuka-taiwan",
+  ],
+  "kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/asbestos-jizen-chosa-houkoku-kaitai-todokede",
+    "/legal/column/kensetsugyo-kyoka-yoken-keikan-sengi-zaisan",
+  ],
   "shuro-sentaku-shien-shitei-shinsei-2025-youken": [
     "/legal/services",
     "/legal/nagare",
@@ -1686,6 +1700,28 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken": [
+    "認定日本語教育機関",
+    "令和5年文部科学省令第40号",
+    "第2条第3項第2号",
+    "登録日本語教員",
+    "令和11年3月31日",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo": [
+    "建設リサイクル法",
+    "第10条第1項",
+    "80平方メートル",
+    "500平方メートル",
+    "7日前",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "shuro-sentaku-shien-shitei-shinsei-2025-youken": [
     "就労選択支援",
     "第5条第13項",
@@ -4848,6 +4884,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken": [],
+  "kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo": [],
   "shuro-sentaku-shien-shitei-shinsei-2025-youken": [],
   "souzoku-shakuchiken-jinushi-taio-meigi-koukan-fuyou": [],
   "matsuge-ext-nail-salon-biyoujo-todokede-youhi": [],
@@ -5106,6 +5144,60 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "196-nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken.md",
+    slug: "nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
+    date: "2026-11-28",
+    title:
+      "認定日本語教育機関の認定申請（2024年施行の新制度）は何を満たせば通るのか",
+    category: "外国人関連の手続き（行政書士の実務から）",
+    excerpt:
+      "認定日本語教育機関は、日本語教育機関認定法（令和5年法律第41号。令和5年6月2日公布、一部を除き令和6年4月1日施行）第2条に基づき、文部科学大臣が一定の基準に適合すると認めた日本語教育機関です。認定は、その機関が実施する日本語教育課程について「留学」「就労」「生活」の課程の目的ごとの基準に適合するかを審査して受けます（認定日本語教育機関認定基準＝令和5年文部科学省令第40号第2条）。要件は法第2条第3項第2号が認定基準（文部科学省令）に委ね、教員・職員の体制、施設・設備、課程の編成・実施、学習支援体制の4本柱です。認定基準は教員数（収容定員20人につき1人以上・3人を下回らない。第6条）、校舎面積（115平方メートル以上・生徒1人あたり2.3平方メートル以上。第13条第2項）等の具体的な数値を置きます。日本語の指導は原則として登録日本語教員（法第17条第1項の登録を受けた国家資格）が担い、令和6年4月1日から令和11年3月31日までの経過措置があります。従来の法務省告示機関（告示校）は令和11年3月31日までに認定を受ける必要があります。認定申請書類の作成・手続は行政書士、校舎物件・用途地域の確認は宅地建物取引業者、建築確認は建築士、学校法人・会社の設立登記は司法書士、教員の労務は社会保険労務士、税務は税理士が、それぞれ独立した事業体として別々にご契約のうえ対応する分離受任の枠組みを整理しました。",
+    keywords: [
+      "認定日本語教育機関 認定申請 2024年 日本語教育機関認定法 令和5年法律41号",
+      "認定日本語教育機関 留学 就労 生活 課程 機関認定 課程認定 認定基準第2条",
+      "認定日本語教育機関 認定基準 令和5年文部科学省令第40号 教員数 校舎面積 要件",
+      "認定日本語教育機関 登録日本語教員 国家資格 法第17条 経過措置 令和11年3月31日",
+      "告示校 法務省告示 認定 移行 期限 令和11年3月31日 文部科学大臣",
+      "日本語学校 開校 校舎 物件 建築確認 法人設立 労務 業際 行政書士",
+    ],
+    tags: [
+      "日本語教育機関認定法",
+      "認定日本語教育機関",
+      "登録日本語教員",
+      "認定基準",
+      "在留資格",
+      "業際",
+      "行政書士",
+    ],
+  },
+  {
+    file: "197-kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo.md",
+    slug: "kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
+    date: "2026-11-28",
+    title:
+      "建設リサイクル法の分別解体等の届出はいつ・誰が出すのか（対象となる解体の規模）",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "相続した空き家や古い建物を解体して土地を売るとき、一定規模以上の工事は、建設リサイクル法（平成12年法律第104号。最終改正 令和4年法律第68号）に基づく「分別解体等」と工事着手前の届出が必要です。対象規模は政令（同法第9条第3項、施行令第2条第1項）で定められ、建築物の解体は床面積の合計80平方メートル以上、建築物の新築・増築は床面積500平方メートル以上、それ以外の新築工事等（修繕・模様替え等）は請負代金1億円以上、建築物以外（工作物）の工事は請負代金500万円以上です。届出は発注者（または自主施工者）が、工事着手日の7日前までに都道府県知事（政令市等はその長）へ行います（同法第10条第1項）。国・地方公共団体は届出に代えて通知です（同法第11条）。届出書類の作成・手続、解体工事業の登録・建設業許可は行政書士、実際の解体は登録解体工事業者、石綿（アスベスト）の事前調査・報告は有資格の調査者、建物の滅失登記は土地家屋調査士、譲渡所得の税務は税理士が、それぞれ独立した事業体として別々にご契約のうえ対応する分離受任の枠組みを整理しました。",
+    keywords: [
+      "建設リサイクル法 分別解体等 届出 規模 対象建設工事 第9条 第10条",
+      "建設リサイクル法 届出 発注者 自主施工者 7日前 都道府県知事 第10条第1項",
+      "建設リサイクル法 施行令 第2条 80平方メートル 500平方メートル 1億円 500万円",
+      "分別解体 計画 届出事項 工程 建設資材 石綿 事前調査 整合",
+      "解体工事業 登録 建設リサイクル法第21条 建設業許可 滅失登記 土地家屋調査士",
+      "相続 空き家 実家 解体 土地 売却 業際 行政書士 税理士 不動産",
+    ],
+    tags: [
+      "建設リサイクル法",
+      "分別解体等",
+      "対象建設工事の届出",
+      "解体工事業の登録",
+      "空き家",
+      "業際",
+      "行政書士",
+    ],
+  },
   {
     file: "194-shuro-sentaku-shien-shitei-shinsei-2025-youken.md",
     slug: "shuro-sentaku-shien-shitei-shinsei-2025-youken",
