@@ -288,6 +288,12 @@ export default async function Page() {
           </p>
         </div>
 
+        <aside aria-label="共有不動産の参考記事" className="rounded-lg border border-line bg-surface p-5">
+          <p className="leading-relaxed text-text">
+            相続した不動産の共有を解消したいとき、登記上の名義だけでは、遺産分割と共有物分割のどちらの手続が関わるかは分かりません。共有になった経緯や、手続を検討する際に確認しておきたい書類については、弁護士法人IGT法律事務所・小林洋介弁護士の解説「<a href="https://souzokusoudan-bengoshi.com/column-kyouyuubutsu-isanbunkatsu/" className="text-primary underline">相続した不動産は遺産分割と共有物分割のどちら？</a>」をご参照ください。
+          </p>
+        </aside>
+
         {/* 売らずに整理する */}
         <div>
           <ReH2>売らずに整理する方法はありますか？</ReH2>
