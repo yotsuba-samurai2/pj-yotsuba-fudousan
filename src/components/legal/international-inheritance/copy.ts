@@ -10,7 +10,7 @@ type GuideCopy = {
   toc: readonly [string, string, string, string, string];
   start: { heading: string; lead: string; alt: string; steps: Steps };
   assets: { heading: string; lead: string; alt: string; items: Record<"deposits" | "securities" | "property" | "insurance", Item> };
-  documents: { heading: string; lead: string; alt: string; items: Steps; sources: readonly [string, string, string, string]; callout: string };
+  documents: { heading: string; lead: string; alt: string; items: Steps; sources: readonly string[]; callout: string };
   deadlines: { heading: string; lead: string; items: Record<"renunciation" | "finalTax" | "inheritanceTax", Deadline> };
   consultation: { heading: string; alt: string; steps: Steps; roles: Steps; separateEngagements: string };
   sale: { heading: string; text: string; sources: readonly [string, string] };
@@ -19,26 +19,26 @@ type GuideCopy = {
   checked: string;
 };
 
-// Approved international-inheritance guide; preserve the same facts and sources in each locale.
+// Japanese inheritance information is shared across locales. Keep region-specific documents and sources separate.
 export const INTERNATIONAL_INHERITANCE_COPY: Record<LangCode, GuideCopy> = {
   ja: {
     hero: {
-      eyebrow: "台湾・海外からの日本の相続相談",
+      eyebrow: "外国籍・海外在住のご家族のための日本の相続",
       heading: [
         "日本に残された家や預金。",
         "相続は、何から始める？"
       ],
-      lead: "ご家族が日本に財産を残したかもしれないと分かったとき、最初から書類がすべてそろっている必要はありません。台湾や海外から、分かる範囲でご相談ください。家を売るかどうかも、今すぐ決めなくて大丈夫です。",
+      lead: "日本に不動産や預貯金が残っているかもしれないときは、どの国・地域にお住まいでも、分かる範囲でご相談ください。すべての書類をそろえたり、家を売るかどうか決めたりする必要はありません。",
       contact: "相続の書類について相談する",
       checklist: "初回相談のチェックリスト",
-      language: "中国語でのご相談も可能です。",
-      alt: "海辺の住宅地と対岸の風景を描いた淡い水彩画"
+      language: "日本語・英語・中国語でご相談いただけます。",
+      alt: "家族が書類を一緒に確認している水彩画"
     },
     tocLabel: "この案内の目次",
     toc: [
       "まず確認すること",
       "財産の調べ方",
-      "台湾の証明書",
+      "海外で準備する書類",
       "期限",
       "相談からの流れ"
     ],
@@ -82,7 +82,7 @@ export const INTERNATIONAL_INHERITANCE_COPY: Record<LangCode, GuideCopy> = {
           tag: "不動産",
           title: "法務局",
           text: "所有不動産記録証明制度で、故人名義の不動産を調べられます。登記上の氏名・住所等と検索条件が合わないと、結果に載らないことがあります。",
-          source: "所有不動産記録証明制度の案内（大阪市掲載PDF・5ページ）"
+          source: "所有不動産記録証明制度の案内（大阪市掲載PDF）"
         },
         insurance: {
           tag: "生命保険",
@@ -93,26 +93,15 @@ export const INTERNATIONAL_INHERITANCE_COPY: Record<LangCode, GuideCopy> = {
       }
     },
     documents: {
-      heading: "台湾の印鑑証明は「申請目的」から",
-      lead: "台湾の印鑑證明は、必要に応じて戸政事務所の書式で「申請目的」を指定できます。「相続用」と書けば日本のすべての手続きに使える、とは限りません。",
-      alt: "用途を確認する書類と印章の水彩画",
+      heading: "海外の書類は、発行国と提出先を確認",
+      lead: "必要な証明書や受理される形式は、どこで発行され、どこへ何のために提出するかで変わります。",
+      alt: "証明書などの書類を整理する様子",
       items: [
-        [
-          "日本の銀行に出す",
-          "台湾の戸政事務所の書式には、預金相続を示す用途（「金融機構存戶死亡，繼承人辦理存款繼承」）があります。必要な記載・原本部数・日本語訳の要否は、日本の銀行ごとに確認します。"
-        ],
-        [
-          "日本の不動産登記に使う",
-          "台湾の書式には別の用途「不動產登記」があります。銀行用の証明書と同じもので受理されるとは限りません。必要な記載や、署名証明等で代替できるかは、管轄の登記所や司法書士に確認します。"
-        ]
+        ["まず、手元の資料を一覧にする", "どの国・地域の機関が発行した書類か、誰との関係を示すものかを控えます。初回の連絡では、本人確認書類の画像や口座番号は送らないでください。"],
+        ["新しく取り寄せる前に、提出先を確認する", "預金の手続きは各金融機関へ、不動産の名義変更は担当の司法書士等へ、受理形式・翻訳・原本部数を個別に確認します。"]
       ],
-      sources: [
-        "台湾・内政部戸政司｜申請目的の記載について",
-        "台湾・内政部戸政司｜委任書にある用途の選択例（PDF・40ページ）",
-        "印鑑・署名証明の詳しい解説",
-        "台湾の除戸謄本の取り方"
-      ],
-      callout: "まず提出先ごとに要件を確認してから、証明書を準備すると手戻りを減らせます。ご家族全員が来日する前提ではありません。郵送や委任で進められるか、署名・来店が必要かは日本側の提出先ごとに確認します。"
+      sources: ["海外在住・外国籍の相続人の必要書類を読む"],
+      callout: "個別の書類がそのまま使えるかは、提出先の回答を待って判断します。"
     },
     deadlines: {
       heading: "3・4・10か月：別々の手続き",
@@ -257,7 +246,7 @@ export const INTERNATIONAL_INHERITANCE_COPY: Record<LangCode, GuideCopy> = {
           tag: "不動產",
           title: "日本法務局",
           text: "繼承人可申請不動產持有紀錄證明，查找登記在家人名下的不動產。若查詢的姓名、地址等與登記資料不符，結果可能漏列。",
-          source: "不動產持有紀錄證明制度（大阪市網站，PDF 第 5 頁）（日文）"
+          source: "不動產持有紀錄證明制度（大阪市網站，日文 PDF）"
         },
         insurance: {
           tag: "人壽保險",
@@ -373,22 +362,22 @@ export const INTERNATIONAL_INHERITANCE_COPY: Record<LangCode, GuideCopy> = {
   },
   zh: {
     hero: {
-      eyebrow: "从台湾或其他地区办理日本继承手续",
+      eyebrow: "外籍人士和境外继承人在日本办理继承",
       heading: [
         "家人在日本留下了房产或存款，",
         "从哪里开始办理继承？"
       ],
-      lead: "如果家人可能在日本留下了财产，不必等材料齐全才联系我们。无论您在台湾还是其他地区，都可以先说说目前了解的情况，也不必现在就决定是否卖房。",
+      lead: "如果家人可能在日本留下了房产或存款，无论您目前住在哪里，都可以先告诉我们您了解的情况。不必等材料齐全，也不必先决定是否卖房。",
       contact: "咨询日本继承所需的文件",
       checklist: "初次咨询准备清单",
-      language: "也可以用中文咨询。",
-      alt: "海边住宅与对岸风景的淡彩画"
+      language: "可用中文、日语或英语咨询。",
+      alt: "家人一起整理资料的水彩画"
     },
     tocLabel: "本指南目录",
     toc: [
       "先确认什么？",
       "如何查找遗产？",
-      "台湾的印鉴证明",
+      "在境外准备材料",
       "办理期限",
       "咨询流程"
     ],
@@ -432,7 +421,7 @@ export const INTERNATIONAL_INHERITANCE_COPY: Record<LangCode, GuideCopy> = {
           tag: "不动产",
           title: "日本法务局",
           text: "继承人可申请不动产持有记录证明，查找登记在家人名下的不动产。查询使用的姓名、地址等与登记信息不符时，结果可能有遗漏。",
-          source: "不动产持有记录证明制度（大阪市网站，PDF 第 5 页）（日文）"
+          source: "不动产持有记录证明制度（大阪市网站，日文 PDF）"
         },
         insurance: {
           tag: "人寿保险",
@@ -443,26 +432,15 @@ export const INTERNATIONAL_INHERITANCE_COPY: Record<LangCode, GuideCopy> = {
       }
     },
     documents: {
-      heading: "申请台湾印鉴证明前，先问清用途",
-      lead: "在台湾申请印鉴证明时，可以根据需要请户政事务所注明用途（原文为“申請目的”），并非一律必填。只写“继承用”，并不意味着日本所有受理机构都会接受。",
-      alt: "文件与印章的水彩画",
+      heading: "先确认材料由哪里出具、交给谁",
+      lead: "不同国家或地区出具的证明，即使用于同一继承事项，接收机构的要求也可能不同。",
+      alt: "整理证明材料的水彩画",
       items: [
-        [
-          "提交给日本的银行",
-          "台湾户政部门的表格中列有办理存款继承的选项（原文为“金融機構存戶死亡，繼承人辦理存款繼承”）。具体写法、所需原件份数及是否要附日文译本，请分别向日本各经办银行确认。"
-        ],
-        [
-          "办理日本的不动产继承登记",
-          "表格另列不动产登记用途（原文为“不動產登記”）。仅限存款继承的证明，未必能用于日本的不动产登记。用途如何填写、能否以签名证明替代，请向日本主管登记机构或司法书士确认。"
-        ]
+        ["列出已有材料", "记下每份材料的出具机构、涉及的人和用途。首次联系时，请勿发送身份证件图片或银行账号。"],
+        ["取得新材料前先核对要求", "办理存款手续时，先向有关银行确认。办理日本房产继承登记时，请与负责登记的日本司法书士等核对原件份数、翻译和受理形式。"]
       ],
-      sources: [
-        "台湾户政部门：如何在印鉴证明上注明用途（繁体中文）",
-        "台湾户政部门：委托书列出的用途选项（PDF 第 40 页）（繁体中文）",
-        "印鉴证明与签名证明详解",
-        "如何在台湾申请除户证明"
-      ],
-      callout: "先问清各机构的要求再申请证明，可以避免重新办理。不必预设全家人都要赴日。能否邮寄、委托他人办理，谁需要签字、是否须本人到场，都要分别向日本各受理机构确认。"
+      sources: ["阅读中国大陆亲属关系证明材料的说明"],
+      callout: "先按出具地和接收机构分别核对，再决定是否需要补办、翻译或认证。"
     },
     deadlines: {
       heading: "3、4、10 个月：三种不同的手续",
@@ -548,22 +526,22 @@ export const INTERNATIONAL_INHERITANCE_COPY: Record<LangCode, GuideCopy> = {
   },
   en: {
     hero: {
-      eyebrow: "Japanese inheritance procedures for families abroad",
+      eyebrow: "Japanese inheritance for families across borders",
       heading: [
         "A home or savings in Japan?",
         "Where to start with an inheritance"
       ],
-      lead: "If a family member may have left assets in Japan, you can contact us from Taiwan or elsewhere before you have all the paperwork. Start with what you know. You do not need to decide now whether to sell the home.",
+      lead: "If a family member may have left property or savings in Japan, you can contact us wherever you live. Start with what you know. You do not need to collect every document or decide whether to sell a home before asking.",
       contact: "Ask about inheritance paperwork",
       checklist: "First consultation checklist",
-      language: "Chinese-language consultations are also available.",
-      alt: "Watercolor of homes on the coast, with land visible across the water"
+      language: "Consultations are available in Japanese, English and Chinese.",
+      alt: "Watercolor of a family reviewing papers together"
     },
     tocLabel: "In this guide",
     toc: [
       "Where to start",
       "Finding assets",
-      "Taiwanese seal certificates",
+      "Documents from abroad",
       "Deadlines",
       "What to expect"
     ],
@@ -607,7 +585,7 @@ export const INTERNATIONAL_INHERITANCE_COPY: Record<LangCode, GuideCopy> = {
           tag: "Real estate",
           title: "Japan’s Legal Affairs Bureaus",
           text: "Heirs can request an ownership records certificate to look for real estate registered in the deceased’s name. A property can be missed if, for example, the name or address used in the search does not match the register.",
-          source: "Government guide to property ownership records (City of Osaka, PDF, p. 5) (Japanese)"
+          source: "Guide to property ownership records (City of Osaka, Japanese PDF)"
         },
         insurance: {
           tag: "Life insurance",
@@ -618,26 +596,15 @@ export const INTERNATIONAL_INHERITANCE_COPY: Record<LangCode, GuideCopy> = {
       }
     },
     documents: {
-      heading: "What purpose should a Taiwanese seal certificate state?",
-      lead: "In Taiwan, you can ask the household registration office to state a purpose on your seal certificate, but it is not required in every case. Writing “for inheritance” does not mean that every institution in Japan will accept it.",
-      alt: "Watercolor of paperwork and a personal seal",
+      heading: "Before requesting a document from abroad",
+      lead: "What a Japanese institution accepts depends on where the document was issued, what it proves and who will receive it.",
+      alt: "Watercolor of papers being organized",
       items: [
-        [
-          "For a Japanese bank",
-          "Taiwan’s forms list a purpose for inheriting bank deposits: “金融機構存戶死亡，繼承人辦理存款繼承”. Before applying, ask each Japanese bank what wording it accepts, how many originals it needs and whether it requires a Japanese translation."
-        ],
-        [
-          "For Japanese property registration",
-          "“不動產登記” (property registration) is a separate purpose on the Taiwanese form. A certificate limited to bank deposits may not be accepted for registration in Japan. Ask the relevant Japanese registry or a Japanese judicial scrivener what wording is needed and whether a signature certificate is an acceptable alternative."
-        ]
+        ["List what you already have", "Note the issuing country or region, the authority and the family relationship each record shows. Please do not send ID scans or bank account numbers in your first message."],
+        ["Check before ordering originals", "Ask each bank what it accepts for its own procedure. For Japanese property registration, ask the judicial scrivener handling the registration about originals, translations and the required format."]
       ],
-      sources: [
-        "Taiwan’s Department of Household Registration: stating the purpose on a seal certificate (Traditional Chinese)",
-        "Taiwan’s Department of Household Registration: purpose options on the authorization form (PDF, p. 40) (Traditional Chinese)",
-        "Guide to seal and signature certificates",
-        "How to obtain a Taiwanese household record for a deceased person"
-      ],
-      callout: "Check each recipient’s requirements before ordering certificates to avoid having to apply again. Do not assume that everyone must travel to Japan. Ask each Japanese institution what can be done by post or by an authorized representative, whose signature is needed and who must attend in person."
+      sources: ["Read about documentation for heirs who live abroad"],
+      callout: "Check with the recipient before paying for translations, certifications or additional originals."
     },
     deadlines: {
       heading: "3, 4 and 10 months: three different procedures",

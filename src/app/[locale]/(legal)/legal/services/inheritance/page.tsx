@@ -30,9 +30,12 @@ type InheritanceCopy = {
   jizenJunbiColumnLabel?: string;
   /** 定点#7（外国人 相続 中国語対応 相談できる 行政書士 東京）への直答。全ロケール必須 */
   gaikokujinHeading: string;
-  gaikokujinBody: React.ReactNode;
+  gaikokujinBody: string;
+  internationalIntake: string;
+  internationalContactLabel: string;
   gaikokujinNote: string;
   chineseGuideLabel: string;
+  internationalGuidePath: string;
   independenceNote: string;
   registrationNote: string;
   feesFlowHeading: string;
@@ -69,15 +72,14 @@ const COPY: Record<LangCode, InheritanceCopy> = {
       </>
     ),
     souzokuGuideLabel: "文京区で不動産を相続したら——管理・活用・売却の完全ガイド（四葉不動産）",
-    gaikokujinHeading: "外国人の相続を中国語で相談できますか？",
-    gaikokujinBody: (
-      <>
-        できます。四葉行政書士事務所の代表・浦松丈二は<strong>元毎日新聞中国総局長</strong>で、中国語（繁体字・簡体字）と英語で直接お話しできます。被相続人または相続人が外国籍・海外在住の場合について、<strong>遺産分割協議書の作成</strong>、台湾の戸籍・除戸謄本や中国の公証書といった<strong>本国の身分関係書類の確認と日本語訳の手配</strong>、<strong>相続関係説明図の作成</strong>を行政書士業務として担います。相続した不動産の管理・活用・売却は<strong>四葉不動産株式会社</strong>（宅地建物取引業）が扱い、書類（行政書士）と不動産（宅建業）は<strong>それぞれ別契約で受任します</strong>。
-      </>
-    ),
+    gaikokujinHeading: "外国籍・海外在住の方が関わる日本の相続",
+    gaikokujinBody: "四葉行政書士事務所では、日本語・英語・中国語（繁体字・簡体字）でご相談を承ります。日本に不動産や預貯金などがあり、亡くなった方や相続人が外国籍、または相続人が海外在住の場合に、日本側で必要な書類の確認・収集、翻訳の手配、合意済みの内容の文書化をお手伝いします。",
+    internationalIntake: "最初のご相談では、関係する国・地域、日本にある財産の種類、手続きの進み具合、希望言語をお知らせください。パスポート・戸籍・口座番号は初回フォームに記載しないでください。",
+    internationalContactLabel: "国際相続の書類について相談する",
     gaikokujinNote:
       "※どの国の法律が適用されるか（準拠法）や、相続分・遺留分の具体的な判断は個別の事情によって異なります。判断が必要な場面では、連携する弁護士・司法書士・税理士におつなぎします。在留資格に関する手続きは別のサービスとしてご案内します。",
-    chineseGuideLabel: "中国語で相談できる不動産相続——中国・台湾の書類から売却まで（四葉不動産）",
+    chineseGuideLabel: "海外在住・外国籍の相続人の必要書類の案内",
+    internationalGuidePath: "/legal/column/souzoku-kaigai-gaikokuseki",
     jizenJunbiColumnLabel:
       "相続が起きる前に——帰省中に集めておく書類（売買契約書・建築確認済証）｜四葉不動産のコラム",
     independenceNote:
@@ -123,16 +125,14 @@ const COPY: Record<LangCode, InheritanceCopy> = {
     ),
     souzokuGuideLabel:
       "Inherited real estate in Bunkyo: the complete guide to managing, using, and selling (Yotsuba Real Estate)",
-    gaikokujinHeading: "Can you handle an inheritance involving non-Japanese nationals, in Chinese?",
-    gaikokujinBody: (
-      <>
-        Yes. Uramatsu Joji, the representative of 四葉行政書士事務所 (Yotsuba Gyoseishoshi Office), is a <strong>former China Bureau Chief of the Mainichi Shimbun</strong> and speaks with you directly in Chinese (traditional and simplified) and English. Where the deceased or an heir is a non-Japanese national or lives outside Japan, our gyoseishoshi work covers <strong>preparing the estate-division agreement</strong>, <strong>reviewing identity and family documents issued abroad</strong>—such as Taiwanese family registers and removed-register transcripts, or Chinese notarial certificates—and arranging their Japanese translation, and <strong>preparing the diagram of heirs</strong>. Managing, using, or selling the inherited property is handled by <strong>四葉不動産株式会社 (Yotsuba Real Estate Co., Ltd.)</strong>, a licensed brokerage, and <strong>the paperwork and the property are each engaged under a separate contract</strong>.
-      </>
-    ),
+    gaikokujinHeading: "Inheritance in Japan involving foreign nationals or heirs overseas",
+    gaikokujinBody: "四葉行政書士事務所 (Yotsuba Gyoseishoshi Office) offers consultations in Japanese, English and Chinese (Traditional or Simplified). If the estate includes property or bank deposits in Japan and the deceased or an heir was a foreign national, or an heir lives abroad, we can help identify and collect documents for use in Japan, arrange Japanese translations and put an agreement already reached into writing.",
+    internationalIntake: "For your first inquiry, tell us the countries or regions involved, the types of assets in Japan, how far the process has progressed, and your preferred language. Please do not include passport details, family registers or account numbers in the initial form.",
+    internationalContactLabel: "Ask about cross-border inheritance documents",
     gaikokujinNote:
       "Note: which country's law applies (the governing law), and the specific determination of shares and statutory reserved portions, depend on the individual circumstances. Where such a determination is required, we connect you with our partner attorneys, judicial scriveners, and licensed tax accountants. Residency-status procedures are offered as a separate service.",
-    chineseGuideLabel:
-      "Inherited real estate with Chinese-language support: from documents in China and Taiwan through to sale (Yotsuba Real Estate)",
+    chineseGuideLabel: "Documents for heirs who live abroad",
+    internationalGuidePath: "/legal/column/souzoku-kaigai-gaikokuseki",
     independenceNote:
       "Note: 四葉不動産株式会社 and 四葉行政書士事務所 are separate businesses, and each accepts engagements independently (no referral fees are exchanged).",
     registrationNote:
@@ -173,15 +173,14 @@ const COPY: Record<LangCode, InheritanceCopy> = {
       </>
     ),
     souzokuGuideLabel: "在文京區繼承了不動產之後——管理・活用・出售完全指南（四葉不動產）",
-    gaikokujinHeading: "外國人的繼承可以用中文諮詢嗎？",
-    gaikokujinBody: (
-      <>
-        可以。四葉行政書士事務所的代表浦松丈二曾任<strong>每日新聞中國總局長</strong>，可以用中文（繁體・簡體）與英文直接溝通。當被繼承人或繼承人為外國籍、或居住在日本以外時，行政書士業務的範圍包括：<strong>遺產分割協議書的製作</strong>、<strong>本國身分關係文件的確認與日文翻譯的安排</strong>（例如台灣的戶籍・除戶謄本、中國的公證書），以及<strong>繼承關係說明圖的製作</strong>。繼承不動產的管理・活用・出售由<strong>四葉不動産株式会社</strong>（宅地建物取引業）負責，<strong>文件（行政書士）與不動產（宅建業）各自另行簽訂契約承辦</strong>。
-      </>
-    ),
+    gaikokujinHeading: "有外國籍人士或海外繼承人涉及的日本繼承",
+    gaikokujinBody: "四葉行政書士事務所提供日文、英文及中文（繁體、簡體）諮詢。如果遺產包含日本的不動產或銀行存款，且被繼承人或繼承人具有外國國籍，或有繼承人居住在海外，歡迎聯絡我們。我們可協助確認及蒐集日本方面所需的文件、安排日文翻譯，並將已達成的協議整理成書面。",
+    internationalIntake: "首次諮詢時，請告知涉及的國家或地區、在日本的遺產類型、目前辦理進度及希望使用的語言。請勿在首次聯絡表單填寫護照資料、戶籍文件或帳號。",
+    internationalContactLabel: "諮詢跨境繼承文件",
     gaikokujinNote:
       "※適用哪一國的法律（準據法），以及應繼分・特留分的具體判斷，會因個別情況而不同。需要判斷時，將為您轉介合作的律師・司法書士・稅理士。在留資格相關手續為另一項服務。",
-    chineseGuideLabel: "可以用中文諮詢的不動產繼承——從中國・台灣的文件到出售（四葉不動產）",
+    chineseGuideLabel: "有繼承人在台灣時的日本不動產繼承指南",
+    internationalGuidePath: "/souzoku/taiwan",
     independenceNote:
       "※四葉不動産株式会社與四葉行政書士事務所為各自獨立的事業體，分別獨立受理委託（不收受介紹費等）。",
     registrationNote:
@@ -222,15 +221,14 @@ const COPY: Record<LangCode, InheritanceCopy> = {
       </>
     ),
     souzokuGuideLabel: "在文京区继承了不动产之后——管理・活用・出售完全指南（四葉不動産）",
-    gaikokujinHeading: "外国人的继承可以用中文咨询吗？",
-    gaikokujinBody: (
-      <>
-        可以。四葉行政書士事務所的代表浦松丈二曾任<strong>每日新闻中国总局长</strong>，可以用中文（繁体・简体）与英文直接沟通。当被继承人或继承人为外国籍、或居住在日本以外时，行政书士业务的范围包括：<strong>遗产分割协议书的制作</strong>、<strong>本国身份关系文件的确认与日文翻译的安排</strong>（例如台湾的户籍・除户誊本、中国的公证书），以及<strong>继承关系说明图的制作</strong>。继承不动产的管理・活用・出售由<strong>四葉不動産株式会社</strong>（宅地建物取引業）负责，<strong>文件（行政书士）与不动产（宅建业）各自另行签订合同承办</strong>。
-      </>
-    ),
+    gaikokujinHeading: "涉及外籍人士或海外继承人的日本继承",
+    gaikokujinBody: "四葉行政書士事務所提供日语、英语和中文咨询。如果遗产包括日本的房产或银行存款，且被继承人或继承人为外国籍，或继承人居住在海外，欢迎联系我们。我们可协助确认并收集日本方面所需的文件、安排日语翻译，并将已达成的协议整理成书面文件。",
+    internationalIntake: "首次咨询时，请说明涉及的国家或地区、在日本的遗产类型、手续进度和希望使用的语言。请勿在首次联系表单中填写护照资料、户籍文件或银行账号。",
+    internationalContactLabel: "咨询跨境继承文件",
     gaikokujinNote:
       "※适用哪一国的法律（准据法），以及应继份・特留份的具体判断，会因个别情况而不同。需要判断时，将为您对接合作的律师・司法书士・税理士。在留资格相关手续为另一项服务。",
-    chineseGuideLabel: "可以用中文咨询的不动产继承——从中国・台湾的文件到出售（四葉不動産）",
+    chineseGuideLabel: "中国大陆的亲属关系公证书与认证",
+    internationalGuidePath: "/legal/column/chugoku-tairiku-souzokunin-shinzoku-koshosho-ryoji-ninsho",
     independenceNote:
       "※四葉不動産株式会社与四葉行政書士事務所为各自独立的事业体，分别独立受理委托（不收受介绍费等）。",
     registrationNote:
@@ -267,6 +265,7 @@ export default async function Page() {
       slug="inheritance"
       crumbLabel={c.crumbLabel}
       ctaIntent={INHERITANCE_CONTACT_INTENT}
+      hideCta={locale === "zh"}
       serviceName="相続関係書類の作成・収集の支援"
       heroAlt={c.heroAlt}
       h1={c.h1}
@@ -311,9 +310,16 @@ export default async function Page() {
         <H2>{c.gaikokujinHeading}</H2>
         <p className="mt-3 leading-relaxed text-text">{c.gaikokujinBody}</p>
         <p className="mt-2 text-sm">
-          → <Link href={addLocalePrefix("/souzoku/chinese", locale)} className="text-primary underline">{c.chineseGuideLabel}</Link>
+          → <Link href={addLocalePrefix(c.internationalGuidePath, locale)} className="text-primary underline">{c.chineseGuideLabel}</Link>
         </p>
         <p className="mt-2 text-xs text-text-muted">{c.gaikokujinNote}</p>
+        <p className="mt-3 text-sm leading-relaxed text-text">{c.internationalIntake}</p>
+        <Link
+          href={addLocalePrefix("/legal/contact?intent=souzoku-legal", locale)}
+          className="mt-3 inline-block rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-white"
+        >
+          {c.internationalContactLabel}
+        </Link>
       </div>
 
       <InternationalInheritanceGuide locale={locale} />

@@ -12,7 +12,7 @@ export const INHERITANCE_DOCUMENT_SERVICES_ID = "inheritance-document-services";
 const ASSET_SOURCES = {
   deposits: "https://www.digital.go.jp/policies/mynumber_faq_09",
   securities: "https://www.jasdec.com/procedure/shareholders/disclosure/direct/index.html",
-  property: "https://www.city.osaka.lg.jp/higashiyodogawa/cmsfiles/contents/0000565/565507/pannfu202404.pdf#page=5",
+  property: "https://www.city.osaka.lg.jp/higashiyodogawa/cmsfiles/contents/0000565/565507/PA2-2.pdf",
   insurance: "https://www.seiho.or.jp/contact/inquiry/index.html",
 } as const;
 
@@ -58,8 +58,7 @@ const TOC_SECTIONS = [
 type ImageName = "taiwan-coast" | "family-records" | "asset-search" | "document-purpose" | "consultation";
 type DetailImageName = Exclude<ImageName, "taiwan-coast">;
 
-function GuideImage({ name, alt }: { name: ImageName; alt: string }) {
-  const isHero = name === "taiwan-coast";
+function GuideImage({ name, alt, isHero = false }: { name: ImageName; alt: string; isHero?: boolean }) {
   return (
     <Image
       src={`/illustrations/international-inheritance/${name}.webp`}
@@ -118,6 +117,10 @@ function WithTaiwanFormText({ text, locale }: { text: string; locale: LangCode }
 
 export function InternationalInheritanceGuide({ locale }: { locale: LangCode }) {
   const c = INTERNATIONAL_INHERITANCE_COPY[locale];
+  const taiwanGuide = locale === "zh-tw";
+  const generalDocuments = locale === "zh"
+    ? "/legal/column/chugoku-tairiku-souzokunin-shinzoku-koshosho-ryoji-ninsho"
+    : "/legal/column/souzoku-kaigai-gaikokuseki";
   const contactHref = addLocalePrefix(`/legal/contact?intent=${INHERITANCE_CONTACT_INTENT}`, locale);
 
   return (
@@ -135,7 +138,7 @@ export function InternationalInheritanceGuide({ locale }: { locale: LangCode }) 
           </div>
           <p className={styles.small}>{c.hero.language}</p>
         </div>
-        <GuideImage name="taiwan-coast" alt={c.hero.alt} />
+        <GuideImage name={taiwanGuide ? "taiwan-coast" : "family-records"} alt={c.hero.alt} isHero />
       </header>
 
       <nav className={styles.navigation} aria-label={c.tocLabel}>
@@ -147,7 +150,7 @@ export function InternationalInheritanceGuide({ locale }: { locale: LangCode }) 
       </nav>
 
       <section id={SECTIONS.start} aria-labelledby={`${SECTIONS.start}-heading`} className={styles.section}>
-        <SectionHeading id={`${SECTIONS.start}-heading`} title={c.start.heading} lead={c.start.lead} art={{ name: "family-records", alt: c.start.alt }} />
+        <SectionHeading id={`${SECTIONS.start}-heading`} title={c.start.heading} lead={c.start.lead} art={taiwanGuide ? { name: "family-records", alt: c.start.alt } : undefined} />
         <Steps items={c.start.steps} />
       </section>
 
@@ -179,12 +182,13 @@ export function InternationalInheritanceGuide({ locale }: { locale: LangCode }) 
           ))}
         </ul>
         <ul role="list" className={styles.sources}>
-          {TAIWAN_SOURCES.map((url, i) => (
+          {taiwanGuide && TAIWAN_SOURCES.map((url, i) => (
             <li key={url}><a href={url} hrefLang="zh-Hant-TW">{c.documents.sources[i]}</a></li>
           ))}
-          {TAIWAN_ARTICLES.map((path, i) => (
+          {taiwanGuide && TAIWAN_ARTICLES.map((path, i) => (
             <li key={path}><Link href={addLocalePrefix(path, locale)}>{c.documents.sources[i + 2]}</Link></li>
           ))}
+          {!taiwanGuide && <li><Link href={addLocalePrefix(generalDocuments, locale)}>{c.documents.sources[0]}</Link></li>}
         </ul>
         <div className={styles.callout}><p>{c.documents.callout}</p></div>
       </section>
