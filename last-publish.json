@@ -1,52 +1,25 @@
 {
   "dryRun": false,
-  "runAt": "2026-11-29T11:22:37.614Z",
-  "todayJst": "2026-11-29",
+  "runAt": "2026-11-29T15:45:18.948Z",
+  "todayJst": "2026-11-30",
   "targets": [
     {
-      "key": "legal:kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
-      "business": "legal",
-      "slug": "kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
-      "title": "建設リサイクル法の分別解体等の届出はいつ・誰が出すのか（対象となる解体の規模）",
-      "date": "2026-11-28",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo"
-    },
-    {
-      "key": "legal:nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
-      "business": "legal",
-      "slug": "nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
-      "title": "認定日本語教育機関の認定申請（2024年施行の新制度）は何を満たせば通るのか",
-      "date": "2026-11-28",
-      "category": "外国人関連の手続き（行政書士の実務から）",
-      "path": "/legal/column/nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken"
-    },
-    {
-      "key": "realestate:chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd",
+      "key": "realestate:akiya-chintai-aircon-shomei-setsubihyo",
       "business": "realestate",
-      "slug": "chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd",
-      "title": "【中国語・専門家向け】日本の登記事項証明書（登記簿）の読み方 — 表題部・甲区・乙区・抵当権・差押",
-      "date": "2026-11-28",
-      "category": "投資・事業用不動産",
-      "path": "/column/chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd"
-    },
-    {
-      "key": "realestate:koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai",
-      "business": "realestate",
-      "slug": "koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai",
-      "title": "工場跡地の売買で土壌汚染対策法の調査が要るのはどんなときか",
-      "date": "2026-11-28",
-      "category": "投資・事業用不動産",
-      "path": "/column/koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai"
-    },
-    {
-      "key": "realestate:souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu",
-      "business": "realestate",
-      "slug": "souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu",
-      "title": "相続した実家が土砂災害特別警戒区域（レッドゾーン）にあるとき、売却で何を説明するのか",
-      "date": "2026-11-28",
+      "slug": "akiya-chintai-aircon-shomei-setsubihyo",
+      "title": "空き家のエアコンや照明は残せる？ 募集前に作る設備表",
+      "date": "2026-11-30",
       "category": "相続",
-      "path": "/column/souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu"
+      "path": "/column/akiya-chintai-aircon-shomei-setsubihyo"
+    },
+    {
+      "key": "realestate:bunkyo-akiya-kazai-mitsumori-hikaku",
+      "business": "realestate",
+      "slug": "bunkyo-akiya-kazai-mitsumori-hikaku",
+      "title": "文京区で実家の片付けを頼む前に。「一式」の見積りを比べる5項目",
+      "date": "2026-11-30",
+      "category": "相続",
+      "path": "/column/bunkyo-akiya-kazai-mitsumori-hikaku"
     }
   ],
   "held": [
@@ -777,49 +750,22 @@
   "ok": false,
   "published": [
     {
-      "key": "legal:kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
-      "business": "legal",
-      "slug": "kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
-      "title": "建設リサイクル法の分別解体等の届出はいつ・誰が出すのか（対象となる解体の規模）",
-      "date": "2026-11-28",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo"
-    },
-    {
-      "key": "legal:nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
-      "business": "legal",
-      "slug": "nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
-      "title": "認定日本語教育機関の認定申請（2024年施行の新制度）は何を満たせば通るのか",
-      "date": "2026-11-28",
-      "category": "外国人関連の手続き（行政書士の実務から）",
-      "path": "/legal/column/nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken"
-    },
-    {
-      "key": "realestate:chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd",
+      "key": "realestate:akiya-chintai-aircon-shomei-setsubihyo",
       "business": "realestate",
-      "slug": "chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd",
-      "title": "【中国語・専門家向け】日本の登記事項証明書（登記簿）の読み方 — 表題部・甲区・乙区・抵当権・差押",
-      "date": "2026-11-28",
-      "category": "投資・事業用不動産",
-      "path": "/column/chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd"
-    },
-    {
-      "key": "realestate:koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai",
-      "business": "realestate",
-      "slug": "koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai",
-      "title": "工場跡地の売買で土壌汚染対策法の調査が要るのはどんなときか",
-      "date": "2026-11-28",
-      "category": "投資・事業用不動産",
-      "path": "/column/koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai"
-    },
-    {
-      "key": "realestate:souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu",
-      "business": "realestate",
-      "slug": "souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu",
-      "title": "相続した実家が土砂災害特別警戒区域（レッドゾーン）にあるとき、売却で何を説明するのか",
-      "date": "2026-11-28",
+      "slug": "akiya-chintai-aircon-shomei-setsubihyo",
+      "title": "空き家のエアコンや照明は残せる？ 募集前に作る設備表",
+      "date": "2026-11-30",
       "category": "相続",
-      "path": "/column/souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu"
+      "path": "/column/akiya-chintai-aircon-shomei-setsubihyo"
+    },
+    {
+      "key": "realestate:bunkyo-akiya-kazai-mitsumori-hikaku",
+      "business": "realestate",
+      "slug": "bunkyo-akiya-kazai-mitsumori-hikaku",
+      "title": "文京区で実家の片付けを頼む前に。「一式」の見積りを比べる5項目",
+      "date": "2026-11-30",
+      "category": "相続",
+      "path": "/column/bunkyo-akiya-kazai-mitsumori-hikaku"
     }
   ],
   "skipped": [],
