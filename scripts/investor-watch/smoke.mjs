@@ -43,8 +43,14 @@ const roster=[issued("guest-0001","a","a@example.invalid"),issued("guest-0002","
   issued("owner-0003","g","owner3@example.invalid"),issued("guest-ui01","f","ui-fixture@example.invalid"),issued("guest-expired","e","e@example.invalid","2001-01-01T00:00:00Z")];
 const items=Array.from({length:5},(_,i)=>({id:"item-000"+i,title:label("SYNTHETIC_ITEM_"+i),summary:label("FIXTURE_SUMMARY"),
   audience:["guest-0001","owner-0001","owner-0002","owner-0003"],kind:"building",priceYen:12345,approvedForQr:true,
-  thumbnail:{storageKey:"member-thumbnails/test.png",approved:true,redactionChecked:true},
-  photos:[{id:"photo-0001",storageKey:"member-gallery/test.png",approved:true,redactionChecked:true}]}));
+  requiresNameUp:i===0,requiresNda:i===0,...(i===0?{grossYield:{percent:5.79,basis:"projected"}}:{}),
+  thumbnail:{kind:"photo",storageKey:"member-thumbnails/test.png",approved:true,redactionChecked:true},
+  photos:[
+    {id:"photo-0001",kind:"photo",storageKey:"member-gallery/test.png",approved:true,redactionChecked:true},
+    {id:"map-0001",kind:"map",storageKey:"member-gallery/map.png",approved:true,redactionChecked:true},
+    {id:"site-0001",kind:"siteplan",storageKey:"member-gallery/site.png",approved:true,redactionChecked:true},
+    {id:"rent-0001",kind:"rentRoll",storageKey:"member-gallery/rent.png",approved:true,redactionChecked:false},
+  ]}));
 const envOnly = {...items[0],id:"legacy-fixture",title:label("LEGACY_ENV_ONLY"),audience:undefined};
 const verifiedOwner=/export const INQUIRY_OWNER_EMAIL\s*=\s*"([^"]+)"/.exec(fs.readFileSync("src/lib/api-auth.ts","utf8"))?.[1];
 assert.ok(verifiedOwner); // Existing guard constant, not a real login or provider request.
@@ -121,6 +127,10 @@ try {
   db("INSERT INTO investor_access_log(member_id,event,occurred_at) SELECT 'archive-fixture','page_view', NOW()-INTERVAL '20 days' FROM generate_series(1,512); INSERT INTO investor_access_log(member_id,event,occurred_at) VALUES ('archive-fixture','page_view', NOW()-INTERVAL '95 days')");
   mock=http.createServer(mockAuth);await new Promise(r=>mock.listen(0,"127.0.0.1",r));
   await startApp("prepare");
+  const entrance=await page("","");
+  const order=["私たちのモットーは利他です。","会員ログイン","不正利用防止のため","property-search-title","folia-discretion"].map(v=>entrance.indexOf(v));
+  assert.ok(order.every((idx,i)=>idx>=0 && (!i || idx>order[i-1])));
+  assert.doesNotMatch(entrance,/SYNTHETIC_ITEM_0|\/thumb\/item-0000/);
   let r=await req("/admin/investor-access");assert.match(r.headers.get("x-robots-tag"),/noindex/);assert.ok(!(await r.text()).includes("archive-fixture"));
   assert.equal((await req("/api/admin/investor-access")).status,401);
   assert.equal((await req("/api/admin/investor-access",{headers:{Authorization:"Bearer "+otherToken}})).status,403);
@@ -142,12 +152,21 @@ try {
   const cards=await page(a.cookie,"?view=private");
   assert.match(cards,/SYNTHETIC_ITEM_0/);assert.doesNotMatch(cards,/LEGACY_ENV_ONLY/);
   assert.match(cards,/id="property-search-title"/);assert.match(cards,/YOTSUBA-REQUEST/);
+  assert.match(cards,/表面利回り（満室想定）/);assert.match(cards,/5\.79%/);
+  assert.match(cards,/ネームアップ必須/);
+  const material=await page(a.cookie,"?view=private&item=item-0000");
+  assert.match(material,/表面利回り（満室想定）/);assert.match(material,/5\.79%/);
+  assert.match(material,/区画図・測量図/);assert.match(material,/material-map/);assert.match(material,/photo=map-0001/);
+  assert.match(material,/ネームアップと秘密保持契約の締結後/);assert.doesNotMatch(material,/photo=rent-0001/);
   for (let i=0;i<5;i++) {const html=await page(a.cookie,"?view=private&item=item-000"+i);assert.ok(html.includes("SYNTHETIC_ITEM_"+i));assert.ok(!html.includes("/admin/investor-access"));}
   assert.ok(!(await page(b.cookie,"?view=private&item=item-0000")).includes("SYNTHETIC_ITEM_0"));
   assert.ok((await page(a.cookie,"?view=private&folder=folder-001")).includes("SYNTHETIC_PRIVATE_PDF"));
   assert.equal((await file(a.cookie,"/doc/file-0001")).status,200);
   assert.equal((await file(a.cookie,"/thumb/item-0000")).status,200);
-  assert.equal((await file(a.cookie,"/thumb/item-0000?photo=photo-0001")).status,200);
+  for(const asset of ["photo-0001","map-0001","site-0001"]) assert.equal((await file(a.cookie,"/thumb/item-0000?photo="+asset)).status,200);
+  for(const [cookie,asset] of [[a.cookie,"rent-0001"],[b.cookie,"map-0001"],["","site-0001"]]) {
+    assert.equal((await file(cookie,"/thumb/item-0000?photo="+asset)).status,404);
+  }
   assert.equal((await file(b.cookie,"/thumb/item-0000")).status,404);
   const ownerCookies=[];
   const comboHtml=await page(a.cookie,"?view=private&folder=folder-001&item=item-0000");
@@ -188,7 +207,7 @@ try {
   assert.match((await login("a","a@example.invalid")).location,/status=retry/);
   const after=fileCalls;
   for(const q of ["?view=private","?view=private&item=item-0000","?view=private&folder=folder-001"]) assert.ok(!(await page(a.cookie,q)).includes("SYNTHETIC_FOLDER"));
-  for(const f of ["/doc/file-0001","/thumb/item-0000","/thumb/item-0000?photo=photo-0001"]) assert.equal((await file(a.cookie,f)).status,404);
+  for(const f of ["/doc/file-0001","/thumb/item-0000","/thumb/item-0000?photo=photo-0001","/thumb/item-0000?photo=map-0001","/thumb/item-0000?photo=site-0001"]) assert.equal((await file(a.cookie,f)).status,404);
   assert.equal(fileCalls,after);assert.equal((await file(b.cookie,"/doc/file-0001")).status,200);
   for (let i=0;i<4;i++) assert.match((await login("c","owner1@example.invalid")).location,/view=private/);
   assert.match((await login("c","owner1@example.invalid")).location,/status=retry/); // owner still rate limited
@@ -199,7 +218,7 @@ try {
   assert.equal((await file(b.cookie,"/doc/file-0001")).status,200); // DB catalog outage must not erase existing authorized assigned PDFs
   db("ALTER TABLE investor_invite_controls RENAME TO synthetic_controls_offline");
   assert.equal((await file(b.cookie,"/doc/file-0001")).status,404);assert.equal((await admin("investor-access")).status,503);
-  console.log("PASS: owner-only HTTP/noindex, DB catalog/CTA retained, staged authorisation, 3 owner omissions/legacy privacy + third member-only admin denial, 5 event types, burst review, 512-row keyed history, filters, stop on existing sessions/media/doc, rate limit, fail-closed database outage.");
+  console.log("PASS: owner-only HTTP/noindex, DB catalog/motto/CTA/materials/current yield behavior retained, staged authorisation, 3 owner omissions/legacy privacy + third member-only admin denial, 5 event types, burst review, 512-row keyed history, filters, stop on existing sessions/media/doc, rate limit, fail-closed database outage.");
 } catch (error) {
   console.error("Synthetic run failed before cleanup:", error?.message ?? String(error));
   if (fs.existsSync(path.join(tmp,"next.log"))) console.error(fs.readFileSync(path.join(tmp,"next.log"),"utf8").split("\n").slice(-10).join("\n"));

@@ -1,15 +1,19 @@
+import Image from "next/image";
 import type { InvestorLocale } from "@/lib/investor-locales";
-import type { getDocument, InvestorKind } from "@/lib/investor-lounge";
+import type { getDocument, InvestorCatalogItem, InvestorKind } from "@/lib/investor-lounge";
 import { investorCopy } from "./copy";
 import s from "./portal.module.css";
 
 const materials = ["drawing","rentRoll","map"] as const;
 
-export default function PropertyMaterials({locale, kind, demo, path, documents}: {
+export default function PropertyMaterials({locale, kind, demo, path, documents, images, itemId, requiresNameUp, requiresNda}: {
   locale: InvestorLocale; kind: InvestorKind; demo: boolean; path: string;
+  itemId: string; requiresNameUp?: boolean; requiresNda?: boolean;
+  images: Record<(typeof materials)[number], NonNullable<InvestorCatalogItem["photos"]>>;
   documents: Record<(typeof materials)[number], ReturnType<typeof getDocument>>;
 }) {
   const t = (key: Parameters<typeof investorCopy>[1]) => investorCopy(locale,key);
+  const required = requiresNameUp && requiresNda ? "materialAfterBoth" : requiresNameUp ? "materialAfterNameUp" : requiresNda ? "materialAfterNda" : null;
   return <div className={s.detailMaterials}>
     {materials.map(key => {
       const doc=documents[key];
@@ -30,9 +34,20 @@ export default function PropertyMaterials({locale, kind, demo, path, documents}:
             </>}
           </svg>}
           <p className={s.materialNote}>{t("fictionalMaterial")}</p>
-        </> : doc ?
-          <a href={path + "/doc/" + doc.id} target="_blank" rel="noopener noreferrer">{t("openDoc")} ↗</a> :
-          <p className={s.materialNote}>{t("gatedMaterial")}</p>}
+        </> : <>
+          {images[key].map(asset => {
+            const src = path + "/thumb/" + itemId + "?photo=" + encodeURIComponent(asset.id);
+            const label = asset.caption?.[locale] ?? t(key);
+            return <figure className={s.materialFigure} key={asset.id}>
+              <a href={src} target="_blank" rel="noopener noreferrer" aria-label={label + " · " + t("openImage")}>
+                <Image unoptimized src={src} alt={label} width={800} height={533} loading="lazy"/>
+              </a>
+              <figcaption>{label}</figcaption>
+            </figure>;
+          })}
+          {doc && <a href={path + "/doc/" + doc.id} target="_blank" rel="noopener noreferrer">{t("openDoc")} ↗</a>}
+          {!doc && !images[key].length && <p className={s.materialNote}>{t(key === "rentRoll" && (kind === "land" || kind === "residence") ? "rentRollNotListed" : required ?? "materialNotListed")}</p>}
+        </>}
       </section>;
     })}
   </div>;

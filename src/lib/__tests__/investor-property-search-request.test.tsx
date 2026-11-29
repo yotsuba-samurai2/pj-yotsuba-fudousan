@@ -106,3 +106,11 @@ it("leaves local demo requests as readable examples instead of opening an addres
   expect(block).not.toContain("mailto:");
   expect(block).toContain("[YOTSUBA-REQUEST]");
 });
+
+it("orders the entrance as motto, login, property request and information handling",async()=>{
+ const html=await visit({});
+ const parts=["私たちのモットーは利他です。","club-login-heading",investorCopy("ja","auditNotice"),"property-search-title","folia-discretion"];
+ const positions=parts.map(part=>html.indexOf(part));
+ expect(positions.every((x,i)=>x>=0 && (!i || x>positions[i-1]))).toBe(true);
+ expect(html).not.toContain("いつもお世話になっております。四葉不動産の浦松です。");
+});

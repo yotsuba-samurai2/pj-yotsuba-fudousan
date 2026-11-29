@@ -5,7 +5,7 @@ import { investorCopy } from "./copy";
 import { notFound } from "next/navigation";
 import { investorMaterialsPath, isInvestorPortal } from "@/lib/investor-path";
 import { cookies } from "next/headers";
-import { activeFolders, COOKIE, OVERVIEW_COOKIE, getDocument, isInvestorId, investorBudget, investorBudgets, investorKind, investorKindFilters, investorKindGroup, investorPriceBand, investorGallery, investorCover, investorRegion, investorRegions, type InvestorBudget, type InvestorCatalogItem, type InvestorKindFilter, type InvestorRegion } from "@/lib/investor-lounge";
+import { activeFolders, COOKIE, OVERVIEW_COOKIE, getDocument, isInvestorId, investorBudget, investorBudgets, investorKind, investorKindFilters, investorKindGroup, investorPriceBand, investorGallery, investorGrossYield, investorCover, investorRegion, investorRegions, type InvestorBudget, type InvestorCatalogItem, type InvestorKindFilter, type InvestorRegion } from "@/lib/investor-lounge";
 import { loadInvestorCatalog } from "@/lib/investor-catalog";
 import { authorizeInvestorMember } from "@/lib/investor-invite-control";
 import { auditInvestorView, authorizeInvestorOverviewActor } from "@/lib/investor-audit";
@@ -29,7 +29,7 @@ const listingPolicy = {
 const guides = [
   { tag: "01", ja: ["一棟収益物件を見るとき", "満室想定の数字だけでなく、現在の賃料、空室、契約更新の時期を確認します。維持管理費と今後の修繕費も見比べると、購入後の収支を考えやすくなります。"], zh: ["筛选整栋收益型房产", "除了满租假设下的数字，也要核对当前租金、空置情况及租约续签时间。把日常运营费用和未来维修费用纳入比较，更容易判断买入后的收支。"], en: ["Buying a whole income-producing building", "Check actual rent, vacancies and lease renewals, not just projected full occupancy. Compare operating and future repair costs before estimating cash flow."], "zh-tw": ["評估整棟收益型不動產", "不要只看滿租預估，也要核對目前租金、空置情況及租約續約時間，並將日常維運及未來修繕費用納入評估。"] },
   { tag: "02", ja: ["土地から計画するとき", "土地代だけで判断せず、接道、建てられる規模、工事費、完成から賃貸開始までの期間も見ます。必要に応じて、一級建築士と計画の前提を確認します。"], zh: ["从购地开始规划", "不要只看地价，还要核对临路条件、可建规模、工程预算及从完工到开始出租所需的时间。需要时可与一级建筑师一起核对规划的前提。"], en: ["Planning a development on land", "Look beyond land cost: check road access, buildable size, construction costs and time to first rental. A licensed architect can help check the assumptions."], "zh-tw": ["從購地開始規劃", "除了地價，也要確認臨路條件、可建規模、工程費用及從完工到出租所需的時間。必要時可與一級建築士確認計畫的前提。"] },
-  { tag: "03", ja: ["非公開物件の資料を希望するとき", "物件番号またはご希望の条件を浦松までお知らせください。案件ごとの開示条件を確認し、ご了承を得たうえで、詳細資料を個別にメールでご案内します。"], zh: ["索取非公开房源资料", "请告知浦松房源编号或您的意向条件。我们会先核对项目的披露条件，并在征得您的同意后，通过电子邮件单独提供详细资料。"], en: ["Requesting off-market materials", "Tell Uramatsu the property reference or your search criteria. We will check the disclosure rules and, with your consent, provide the details individually by email."], "zh-tw": ["索取未公開物件資料", "請將物件編號或您的需求告知浦松。我們會確認個案的揭露條件，取得您的同意後，以電子郵件個別提供詳細資料。"] },
+  { tag: "03", ja: ["非公開物件の資料を希望するとき", "掲載されていない資料が必要なときは、物件番号を添えて浦松までお知らせください。ネームアップや秘密保持契約が必要な場合は、物件ごとに明記しています。"], zh: ["索取非公开房源资料", "如需页面上未刊登的资料，请将房源编号告知浦松。需要提供买方身份信息或签署保密协议的项目会单独标明。"], en: ["Requesting off-market materials", "If you need a document that is not shown, contact Uramatsu with the property reference. Listings state any buyer identification or NDA requirements."], "zh-tw": ["索取未公開物件資料", "如需頁面未刊登的資料，請將物件編號告知浦松。需要提供買方身分資料或簽署保密協議的案件會另外標明。"] },
 ] as const;
 
 function wechatLink() {
@@ -76,7 +76,8 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
   }
   const itemUrl = (value: string) => base() + "&item=" + encodeURIComponent(value);
   const entries = item ? (selectedItem ? [selectedItem] : []) : listings.filter((x) => (!budget || (x.priceYen !== null && investorPriceBand(x.priceYen) === budget)) && (!kind || investorKindGroup(x.kind) === kind) && (!region || x.region === region));
-  const gallery = selectedItem ? investorGallery(selectedItem) : [];
+  const media = selectedItem ? investorGallery(selectedItem) : [];
+  const gallery = media.filter(asset => asset.kind !== "map" && asset.kind !== "rentRoll");
   const cover = selectedItem ? investorCover(selectedItem) : null;
   const comment = selectedItem?.editorComment?.[locale];
   const wechat = showOverview ? wechatLink() : null;
@@ -85,7 +86,7 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
   const cardAction = (entry: Listing, preview: ReturnType<typeof investorCover>) => {
     const kinds = new Set([preview, ...investorGallery(entry)].filter(image => image != null).map(image => image.kind));
     if (kinds.has("photo") && kinds.has("floorplan")) return t("viewPhotosPlans");
-    if (kinds.has("floorplan")) return t("viewPlans");
+    if (kinds.has("floorplan") || kinds.has("siteplan")) return t("viewPlans");
     if (kinds.has("photo")) return t("viewPhotos");
     if (kinds.has("cg")) return t("viewRenderings");
     return t(kinds.size ? "viewImages" : "viewListing");
@@ -97,6 +98,12 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
     if (locale === "en") return new Intl.NumberFormat("en", {style:"currency",currency:"JPY",maximumFractionDigits:0}).format(listing.priceYen);
     if (listing.priceYen % 100_000_000 !== 0 && listing.priceYen < 100_000_000) return number(listing.priceYen / 10_000) + (locale === "zh" ? "万日元" : locale === "zh-tw" ? "萬日圓" : "万円");
     return number(listing.priceYen / 100_000_000) + (locale === "zh" ? "亿日元" : locale === "zh-tw" ? "億日圓" : "億円");
+  };
+  const grossYield = (listing: Listing) => {
+    const y = investorGrossYield(listing);
+    if (!y) return null;
+    const label = t(y.basis === "current" ? "grossYieldCurrent" : y.basis === "projected" ? "grossYieldProjected" : "grossYieldSource");
+    return <p className={s.cardYield}><span>{label}</span> <b>{number(y.percent)}%</b></p>;
   };
   const facts = (listing: Listing) => <dl className={s.facts}>
     {listing.landM2 != null && <div><dt>{t("landM2")}</dt><dd>{number(listing.landM2)} m²</dd></div>}
@@ -179,7 +186,7 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
                 </a> : <PropertyIllustration kind={selectedItem.kind} label={t("illustration")} artNo={selectedItem.illustrationNo}/>}
               </div>
               <p className={s.itemMeta}>{cover ? t(cover.kind ?? "materialImage") : t("illustrationNote")}</p>
-              {tags(selectedItem)}<p className={s.cardBudget}>{price(selectedItem)}</p>{facts(selectedItem)}
+              {tags(selectedItem)}<p className={s.cardBudget}>{price(selectedItem)}</p>{grossYield(selectedItem)}{facts(selectedItem)}
               <dl className={s.facts}>
                 {selectedItem.area && <div><dt>{t("area")}</dt><dd>{selectedItem.area[locale]}</dd></div>}
                 {selectedItem.occupancy && <div><dt>{t("occupancy")}</dt><dd>{selectedItem.occupancy[locale]}</dd></div>}
@@ -201,6 +208,8 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
               </section>}
               {selectedItem.videoUrl && <p className={s.detailActions}><a className={s.propertyRequest} href={selectedItem.videoUrl} target="_blank" rel="noopener noreferrer">{t("viewVideo")} ↗</a></p>}
               <PropertyMaterials locale={locale} kind={selectedItem.kind} demo={demo} path={path}
+                images={{drawing:media.filter(a=>a.kind==="floorplan" || a.kind==="siteplan"),rentRoll:media.filter(a=>a.kind==="rentRoll"),map:media.filter(a=>a.kind==="map")}}
+                itemId={selectedItem.id} requiresNameUp={selectedItem.requiresNameUp} requiresNda={selectedItem.requiresNda}
                 documents={{drawing:getDocument(member,selectedItem.materials?.drawing ?? ""),rentRoll:getDocument(member,selectedItem.materials?.rentRoll ?? ""),map:getDocument(member,selectedItem.materials?.map ?? "")}}/>
               <p className={s.detailActions}><a className={s.returnToList} href={backToList}>{t("backOverview")}</a><a className={s.propertyRequest} href="#request-heading">{t("ctaTitle")} →</a></p>
             </article> : <ul className={s.propertyGrid}>
@@ -216,7 +225,7 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
                   <p className={s.itemMeta}>{entry.id} · {t(investorKindGroup(entry.kind))}</p>
                   <h3>{entry.title[locale]}</h3>
                   {entry.area && <p>{entry.area[locale]}</p>}
-                  {tags(entry)}<p className={s.cardBudget}>{price(entry)}</p>{cardArea(entry)}
+                  {tags(entry)}<p className={s.cardBudget}>{price(entry)}</p>{grossYield(entry)}{cardArea(entry)}
                   <span className={s.cardMore}>{cardAction(entry, preview)} <span aria-hidden="true">→</span></span>
                 </div>
               </a></li>;
