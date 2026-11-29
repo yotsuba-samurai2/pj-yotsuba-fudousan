@@ -5,7 +5,7 @@ import { investorCopy } from "./copy";
 import { notFound } from "next/navigation";
 import { investorMaterialsPath, isInvestorPortal } from "@/lib/investor-path";
 import { cookies } from "next/headers";
-import { activeFolders, COOKIE, OVERVIEW_COOKIE, getMember, getDocument, isInvestorId, investorBudget, investorBudgets, investorKind, investorKindFilters, investorKindGroup, investorPriceBand, investorGallery, investorThumbnail, investorRegion, investorRegions, type InvestorBudget, type InvestorKindFilter, type InvestorRegion, investorListingsForAudience } from "@/lib/investor-lounge";
+import { activeFolders, COOKIE, OVERVIEW_COOKIE, getMember, getDocument, isInvestorId, investorBudget, investorBudgets, investorKind, investorKindFilters, investorKindGroup, investorPriceBand, investorGallery, investorCover, investorRegion, investorRegions, type InvestorBudget, type InvestorKindFilter, type InvestorRegion, investorListingsForAudience } from "@/lib/investor-lounge";
 import { auditInvestor, authorizeInvestorOverview } from "@/lib/investor-audit";
 import LanguageNav from "./language-nav";
 import ClubWordmark from "./club-wordmark";
@@ -47,7 +47,7 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
   if (!commonMember && !member) return <InvestorLogin path={path} locale={locale}
     item={isInvestorId(item) ? item : undefined} budget={budget} kind={kind} region={region} status={status}/>;
   const folders = activeFolders(member);
-  const selected = folder ? folders.find(entry => entry.id === folder) : undefined;
+  const selected = !item && folder ? folders.find(entry => entry.id === folder) : undefined;
   const ready = member && await auditInvestor(member.id, selected ? "folder_open" : "page_view", selected?.id);
   const privateUrl = (folderId?: string) => path + "?" + new URLSearchParams({
     view: "private", ...(locale !== "ja" ? {lang: locale} : {}), ...(folderId ? {folder: folderId} : {}),
@@ -61,9 +61,19 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
   const itemUrl = (value: string) => base() + "&item=" + encodeURIComponent(value);
   const entries = item ? (selectedItem ? [selectedItem] : []) : listings.filter((x) => (!budget || (x.priceYen !== null && investorPriceBand(x.priceYen) === budget)) && (!kind || investorKindGroup(x.kind) === kind) && (!region || x.region === region));
   const gallery = selectedItem ? investorGallery(selectedItem) : [];
+  const cover = selectedItem ? investorCover(selectedItem) : null;
+  const comment = selectedItem?.editorComment?.[locale];
   const wechat = showOverview ? wechatLink() : null;
   const demo = process.env.NODE_ENV === "development" && process.env.INVESTOR_LOCAL_DEMO === "1";
   type Listing = ReturnType<typeof investorListingsForAudience>[number];
+  const cardAction = (entry: Listing, preview: ReturnType<typeof investorCover>) => {
+    const kinds = new Set([preview, ...investorGallery(entry)].filter(image => image != null).map(image => image.kind));
+    if (kinds.has("photo") && kinds.has("floorplan")) return t("viewPhotosPlans");
+    if (kinds.has("floorplan")) return t("viewPlans");
+    if (kinds.has("photo")) return t("viewPhotos");
+    if (kinds.has("cg")) return t("viewRenderings");
+    return t(kinds.size ? "viewImages" : "viewListing");
+  };
   const number = (n: number) => n.toLocaleString(investorLanguage[locale]);
   const price = (listing: Listing) => {
     if (listing.priceYen === null) return t("priceOnRequest");
@@ -103,14 +113,14 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
     <header className={s.header}><a className={s.clubBrand} href={investorHome[locale]}><span className={s.clubSeal} aria-hidden="true"/><ClubWordmark locale={locale}/></a><LanguageNav path={path} locale={locale} view={member ? "private" : commonMember ? "members" : undefined} item={isInvestorId(item) ? item : undefined} folder={selected?.id} budget={budget} kind={kind} region={region}/></header>
     <main id="main" className={s.main}>
       {demo && <p className={s.notice}>{t("demo")}</p>}
-      {!commonMember && <section className={s.hero}>
+      {!commonMember && !selectedItem && <section className={s.hero}>
         <p className={s.eyebrow}>YOTSUBA REAL ESTATE</p>
         <h1>{t(ready ? "privateTitle" : commonMember ? "memberTitle" : "title")}</h1>
         <p>{t("intro")}</p>
         <a href={investorContact[locale]} className={s.contact}>{t("contact")} →</a>
       </section>}
-      <div className={s.content + (commonMember ? " " + s.catalogContent : "")}>
-        {member ? <section className={s.panel} aria-labelledby="private-title">
+      <div className={s.content + (commonMember || selectedItem ? " " + s.catalogContent : "")}>
+        {member && !selectedItem ? <section className={s.panel} aria-labelledby="private-title">
           <div className={s.row}><div><p className={s.eyebrow}>PRIVATE ACCESS</p><h2 id="private-title">{t("assignments")}</h2></div>
           </div>
           {!ready ? <p role="alert">{t("unavailableDocs")}</p> : folder && !selected ? <p>{t("folderMissing")} <a href={privateUrl()}>{t("back")}</a></p> : folders.length === 0
@@ -123,8 +133,8 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
             </li>)}</ul>}
           <p className={s.note}>{t("auditNotice")}</p>
         </section> : null}
-        {showOverview && <section className={s.panel + (item ? " " + s.detailPanel : "")} aria-labelledby="overview-title">
-          <h2 id="overview-title">{t("overview")}</h2>
+        {showOverview && <section className={s.panel} aria-labelledby="overview-title">
+          {selectedItem ? <p id="overview-title" className={s.eyebrow}>{t("detail")}</p> : <h2 id="overview-title">{t("overview")}</h2>}
           {item ? <p><a className={s.returnToList} href={backToList}>{t("backOverview")}</a></p> :           <div className={s.filterGroups}><fieldset><legend>{t("budget")}</legend><div className={s.filters}>
             <a href={base({kind, region})} aria-current={!budget ? "page" : undefined}>{t("all")}</a>
             {investorBudgets.map(band => <a key={band} href={base({budget: band, kind, region})} aria-current={budget === band ? "page" : undefined}>{t(band)}</a>)}
@@ -140,33 +150,48 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
 
           {!entries.length ? <p>{item ? t("listingGone") : t("empty")}</p> :
             selectedItem ? <article className={s.propertyDetail} aria-label={selectedItem.title[locale]}>
-              <div className={s.propertyDetailArt}>
-                {investorThumbnail([selectedItem], selectedItem.id) ? <Image fill unoptimized src={path + "/thumb/" + selectedItem.id} alt="" sizes="100vw"/> :
-                  <PropertyIllustration kind={selectedItem.kind} label={t("illustration")} artNo={selectedItem.illustrationNo}/>}
-              </div>
-              {!investorThumbnail([selectedItem], selectedItem.id) && <p className={s.itemMeta}>{t("illustrationNote")}</p>}
               <p className={s.itemMeta}>{selectedItem.id} · {t(investorKindGroup(selectedItem.kind))}</p>
-              <h3>{selectedItem.title[locale]}</h3><p>{selectedItem.summary[locale]}</p>
+              <h1>{selectedItem.title[locale]}</h1><p>{selectedItem.summary[locale]}</p>
+              {comment && <section className={s.editorNote} aria-labelledby="editor-note">
+                <h2 id="editor-note">{t("editorComment")}</h2><p>{comment}</p>
+              </section>}
+              <div className={s.propertyDetailArt} data-media-kind={cover?.kind}>
+                {cover ? <a className={s.coverImage} href={path + "/thumb/" + selectedItem.id} target="_blank" rel="noopener noreferrer" aria-label={t(cover.kind ?? "materialImage") + " · " + t("openImage")}>
+                  <Image fill unoptimized src={path + "/thumb/" + selectedItem.id} alt={t(cover.kind ?? "materialImage")} sizes="100vw"/>
+                </a> : <PropertyIllustration kind={selectedItem.kind} label={t("illustration")} artNo={selectedItem.illustrationNo}/>}
+              </div>
+              <p className={s.itemMeta}>{cover ? t(cover.kind ?? "materialImage") : t("illustrationNote")}</p>
               {tags(selectedItem)}<p className={s.cardBudget}>{price(selectedItem)}</p>{facts(selectedItem)}
               <dl className={s.facts}>
                 {selectedItem.area && <div><dt>{t("area")}</dt><dd>{selectedItem.area[locale]}</dd></div>}
                 {selectedItem.occupancy && <div><dt>{t("occupancy")}</dt><dd>{selectedItem.occupancy[locale]}</dd></div>}
               </dl>
-              {gallery.length > 0 && <section className={s.gallery} aria-label={t("photoGallery")}>
-                <h4>{t("photoGallery")}</h4>
-                <div className={s.photoGallery}>{gallery.map(photo=><figure key={photo.id}>
-                  <Image unoptimized width={800} height={533} loading="lazy" src={path+"/thumb/"+selectedItem.id+"?photo="+encodeURIComponent(photo.id)} alt={photo.caption?.[locale] ?? t("photoGallery")}/>
-                  {photo.caption && <figcaption>{photo.caption[locale]}</figcaption>}
-                </figure>)}</div>
+              {gallery.length > 0 && <section className={s.gallery} aria-labelledby="gallery-title">
+                <h2 id="gallery-title">{t("gallery")}</h2>
+                <div className={s.photoGallery}>{gallery.map((photo,index) => {
+                  const url = path + "/thumb/" + selectedItem.id + "?photo=" + encodeURIComponent(photo.id);
+                  const label = t(photo.kind ?? "materialImage");
+                  const description = photo.caption?.[locale] ?? (label + " " + (index + 1));
+                  return <figure key={photo.id}>
+                    <a className={s.galleryLink} href={url} target="_blank" rel="noopener noreferrer" aria-label={description + " · " + t("openImage")}>
+                      <Image unoptimized width={800} height={533} loading="lazy" src={url} alt={description}/>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                    <figcaption><b>{label}</b>{photo.caption && " · " + photo.caption[locale]}</figcaption>
+                  </figure>;
+                })}</div>
               </section>}
               {selectedItem.videoUrl && <p className={s.detailActions}><a className={s.propertyRequest} href={selectedItem.videoUrl} target="_blank" rel="noopener noreferrer">{t("viewVideo")} ↗</a></p>}
               <PropertyMaterials locale={locale} kind={selectedItem.kind} demo={demo} path={path}
                 documents={{drawing:getDocument(member,selectedItem.materials?.drawing ?? ""),rentRoll:getDocument(member,selectedItem.materials?.rentRoll ?? ""),map:getDocument(member,selectedItem.materials?.map ?? "")}}/>
               <p className={s.detailActions}><a className={s.returnToList} href={backToList}>{t("backOverview")}</a><a className={s.propertyRequest} href="#request-heading">{t("ctaTitle")} →</a></p>
             </article> : <ul className={s.propertyGrid}>
-              {entries.map(entry=><li key={entry.id} id={"listing-" + entry.id}><a className={s.propertyCard} href={itemUrl(entry.id)}>
-                <div className={s.photoMount}><div className={s.propertyArt}>
-                  {investorThumbnail([entry], entry.id) ? <Image fill unoptimized src={path + "/thumb/" + entry.id} alt="" sizes="(max-width: 640px) 100vw, 33vw"/> :
+              {entries.map(entry => {
+                const preview = investorCover(entry);
+                return <li key={entry.id} id={"listing-" + entry.id}><a className={s.propertyCard} href={itemUrl(entry.id)}>
+                <div className={s.photoMount}><div className={s.propertyArt} data-media-kind={preview?.kind}>
+                  {preview ? <><Image fill unoptimized src={path + "/thumb/" + entry.id} alt="" sizes="(max-width: 640px) 100vw, 33vw"/>
+                    <span className={s.coverBadge}>{t(preview.kind ?? "materialImage")}</span></> :
                     <PropertyIllustration kind={entry.kind} label={t("illustration")} artNo={entry.illustrationNo}/>}
                 </div></div>
                 <div className={s.cardText}>
@@ -174,9 +199,10 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
                   <h3>{entry.title[locale]}</h3>
                   {entry.area && <p>{entry.area[locale]}</p>}
                   {tags(entry)}<p className={s.cardBudget}>{price(entry)}</p>{cardArea(entry)}
-                  <span className={s.cardMore}>{t("viewListing")} →</span>
+                  <span className={s.cardMore}>{cardAction(entry, preview)} <span aria-hidden="true">→</span></span>
                 </div>
-              </a></li>)}
+              </a></li>;
+              })}
             </ul>}
 
         </section>}

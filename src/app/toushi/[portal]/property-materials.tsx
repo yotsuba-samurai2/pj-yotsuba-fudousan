@@ -14,7 +14,7 @@ export default function PropertyMaterials({locale, kind, demo, path, documents}:
     {materials.map(key => {
       const doc=documents[key];
       return <section key={key} className={s.materialSection} aria-labelledby={"material-"+key}>
-        <h4 id={"material-"+key}>{t(key)}</h4>
+        <h2 id={"material-"+key}>{t(key)}</h2>
         {demo ? <>
           {key === "rentRoll" ? kind === "land" || kind === "residence" ? <p>{t("noRentRoll")}</p> :
             <table className={s.rentRoll}><thead><tr><th scope="col">{t("unit")}</th><th scope="col">{t("monthlyRent")}</th><th scope="col">{t("occupancyStatus")}</th></tr></thead>
