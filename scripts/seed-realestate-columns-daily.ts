@@ -4168,6 +4168,8 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/toushi"],
   },
+  {"file": "205-bunkyo-akiya-kazai-mitsumori-hikaku.md", "slug": "bunkyo-akiya-kazai-mitsumori-hikaku", "title": "文京区で実家の片付けを頼む前に。「一式」の見積りを比べる5項目", "publishedAt": "2026-11-30", "category": "相続", "excerpt": "空き家の片付け費用は、同じ部屋数でも残す品、階段の有無、当日の追加作業で変わります。安い方に決める前に、同じ部屋・同じ品を指定して比べましょう。相談のために、家じゅうを空にする見積りを先に取る必要はありません。", "keywords": ["文京区 空き家 片付け 見積り 比較", "空き家 片付け前 相談", "片付け 空き家"], "tags": ["空き家", "片付け"], "locales": ["ja", "en", "zh-tw", "zh"], "hubLinks": ["/souzoku/akiya"], "localesWithTranslations": ["en", "zh-tw", "zh"]},
+  {"file": "206-akiya-chintai-aircon-shomei-setsubihyo.md", "slug": "akiya-chintai-aircon-shomei-setsubihyo", "title": "空き家のエアコンや照明は残せる？ 募集前に作る設備表", "publishedAt": "2026-11-30", "category": "相続", "excerpt": "以前使っていた家電が室内にあっても、すべてが借主に提供する設備になるわけではありません。部屋ごとに「貸す設備」「搬出するもの」「まだ未定」を分け、動作・故障時の連絡先・費用の扱いを広告に載せる前にそろえましょう。", "keywords": ["空き家 貸す エアコン 残置物 照明", "空き家 片付け前 相談", "貸す 空き家"], "tags": ["空き家", "貸す"], "locales": ["ja", "en", "zh-tw", "zh"], "hubLinks": ["/souzoku/akiya"], "localesWithTranslations": ["en", "zh-tw", "zh"]},
 ];
 
 function toPlainText(md: string): string {
