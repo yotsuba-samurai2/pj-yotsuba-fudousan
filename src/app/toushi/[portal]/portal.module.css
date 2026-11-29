@@ -305,3 +305,9 @@
 .clubFooter{align-items:center;row-gap:14px;margin-top:36px;padding-block:23px 32px;border-top:1px solid #dfcfb5}
 .clubFooter form{margin-inline-start:auto}
 @media(max-width:520px){.clubFooter{margin-top:22px;padding-block:16px 28px}}
+
+.materialFigure{margin:6px 0 12px;min-width:0}
+.materialFigure img{display:block;width:100%;height:auto;max-height:250px;object-fit:contain;background:#fbf5e9;border-radius:5px}
+.materialFigure figcaption{font-size:.8rem;margin-top:5px;overflow-wrap:anywhere}
+
+.cardYield{font-size:.9rem;line-height:1.35;margin:4px 0;color:#662538;overflow-wrap:anywhere}.cardYield b{font-variant-numeric:tabular-nums;padding-inline-start:3px}
