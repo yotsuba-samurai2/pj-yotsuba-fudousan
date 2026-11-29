@@ -1,4 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
+import { investorLocale } from "@/lib/investor-locales";
+import { INVESTOR_INTERNAL_PATH, INVESTOR_ROBOTS, investorMaterialsPath } from "@/lib/investor-path";
 
 /**
  * Proxy（旧 middleware）: ロケール検出 → app/[locale]/ 内部ルートへのリライト
@@ -149,6 +151,24 @@ export function proxy(request: NextRequest) {
   // 恒久廃止URL（旧WordPress）は 410 Gone（ロケール/テナント判定より前に確定させる）
   if (isGone(pathname)) {
     return new NextResponse("Gone", { status: 410 });
+  }
+
+  const materials = investorMaterialsPath();
+  if (pathname === INVESTOR_INTERNAL_PATH || pathname.startsWith(INVESTOR_INTERNAL_PATH + "/") || pathname.startsWith("/toushi/folia-aurea-")) {
+    return new NextResponse(null, {status:404});
+  }
+  if (pathname.startsWith("/folia-aurea-")) {
+    if (!materials || (pathname !== materials && !pathname.startsWith(materials + "/"))) {
+      return new NextResponse(null, {status:404});
+    }
+    const headers = new Headers(request.headers);
+    headers.set("x-investor-language",investorLocale(request.nextUrl.searchParams.get("lang")));
+    return NextResponse.next({request:{headers},headers:{
+      "Cache-Control": "private, no-store, max-age=0",
+      "X-Robots-Tag": INVESTOR_ROBOTS,
+      "Referrer-Policy": "same-origin",
+      "X-DNS-Prefetch-Control": "off",
+    }});
   }
 
   // スキップ（静的ファイル、API、管理画面、[locale]外ルート）

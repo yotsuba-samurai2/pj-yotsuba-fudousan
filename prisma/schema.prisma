@@ -232,3 +232,31 @@ model Inquiry {
   @@index([createdAt])
   @@map("inquiries")
 }
+
+model InvestorAccessLog {
+  id          BigInt   @id @default(autoincrement())
+  memberId    String   @map("member_id")
+  event       String
+  documentId  String?  @map("document_id")
+  occurredAt  DateTime @default(now()) @map("occurred_at") @db.Timestamptz(6)
+
+  @@index([occurredAt(sort: Desc)], map: "investor_access_recent_idx")
+  @@index([memberId, occurredAt(sort: Desc)], map: "investor_access_member_idx")
+  @@map("investor_access_log")
+}
+
+model InvestorSigninLimit {
+  memberId    String   @id @map("member_id")
+  windowStart DateTime @map("window_start") @db.Timestamptz(6)
+  attempts    Int
+
+  @@map("investor_signin_limit")
+}
+
+model InvestorOverviewMember {
+  emailDigest String   @id @map("email_digest")
+  enabled     Boolean  @default(true)
+  updatedAt   DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+
+  @@map("investor_overview_members")
+}
