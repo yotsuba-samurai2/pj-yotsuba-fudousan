@@ -1,27 +1,15 @@
-# コラムの自動公開とSearch Consoleの確認（2026/11/30 1:29:10）
+# コラムの自動公開とSearch Consoleの確認（2026/11/30 8:42:10）
 
 ## 正午の自動公開
 
-- 公開結果：部分成功
-- 公開した記事：18本
-  - https://luck428.com/column/akiya-amajimi-shuri-rireki-memo　実家の天井に古い雨染み。見積りや査定で役立つ修繕履歴の残し方
-  - https://luck428.com/column/akiya-baikyaku-sateisho-zentei-hikaku　片付け前の空き家、2社の売却査定が違ったら？ 先にそろえる4つの前提
-  - https://luck428.com/column/akiya-diy-chintai-nuru-mae-shodaku　空き家をDIY可で貸したい。借主が壁を塗る前に決めること
-  - https://luck428.com/column/akiya-hitoma-nimotsu-kashihan-i　実家の一部屋だけ荷物を残して貸したい。図面で先に確かめること
-  - https://luck428.com/column/akiya-jibun-de-tsukau-hi-kashikata　数年後に家族が使う空き家、いつまで貸せる？ 入居予定日から逆算する方法
-  - https://luck428.com/column/akiya-junkai-chintai-kanri-kirikae　空き家の見回り契約は、貸した後もそのまま？ 募集・入居時の引継ぎ表
-  - https://luck428.com/column/akiya-jutakuloan-chintai-ginko-sodan　住宅ローン返済中の自宅を貸したい。募集の前に金融機関に聞くこと
-  - https://luck428.com/column/akiya-kagi-azukari-hokan-henkyaku　空き家の合鍵を預ける前に。遠方の家主が受取票に残したいこと
-  - https://luck428.com/column/akiya-kagu-tatemono-chosa-mienai　家具が残った実家でも建物状況調査はできる？ 見えない場所の伝え方
-  - https://luck428.com/column/akiya-kaigo-bed-rental-kaishu　実家に介護ベッドが残ったら。家財整理の前に「返すもの」を見分ける方法
-  - https://luck428.com/column/akiya-kasaihoken-mukyoju-tsutaekata　実家が空き家になったら火災保険はどう伝える？ 解約する前の確認メモ
-  - https://luck428.com/column/akiya-mansion-kagu-hanshutsu-kanri　空き家マンションから家具を出す日、管理室に先に聞くこと
-  - https://luck428.com/column/akiya-pet-chintai-oya-boshu-joken　実家を「ペット可」で貸す前に。床を張り替えるより先に決める飼育条件
-  - https://luck428.com/column/akiya-reform-yachin-kaishu-hikaku　空き家を貸す前のリフォーム、家賃差で何年かかる？ 2案を比べる計算例
-  - https://luck428.com/column/akiya-shashin-sodan-kokoku-tsukaiwake　実家の売却・賃貸で室内写真を頼まれたら？ 相談用と広告用の分け方
-  - https://luck428.com/column/akiya-shisetsu-nyukyo-oya-no-kibo-memo　親が施設に入ったら、実家をどうする？ 最初の面会で聞きたい3つのこと
-  - https://luck428.com/column/bunkyo-akiya-ame-naisui-genchi-zen　文京区の空き家を見に行く前に。大雨時の内水・洪水マップはどう使い分ける？
-  - https://luck428.com/column/bunkyo-akiya-zumen-gaiyosho-daicho　文京区の実家の図面が見つからない。建築計画概要書と台帳証明で分かること
+- 公開結果：dry-run
+- dry-run（公開していません）：公開予定 5本
+  - https://luck428.com/labor/column/chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu　中国・台湾の親会社から日本子会社へ出向する外国人──給与較差補填の労務と社会保険の算定
+  - https://luck428.com/legal/column/shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer　酒類製造免許のとり方——酒税法の最低製造数量基準と、クラフトビール・果実酒（ワイナリー）の申請実務
+  - https://luck428.com/column/chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd　中古住宅を買う中国語の買主へ：既存住宅状況調査（インスペクション）と瑕疵保険をデューデリに組み込む
+  - https://luck428.com/column/jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede　時間貸駐車場（コインパーキング）の用地を探す：駐車場法の路外駐車場届出と都市計画法で見る物件の可否
+  - https://luck428.com/column/souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku　相続した土地が地図混乱地域で公図と現況が合わない：売る前にやること、頼む先の順番
+- 公開した記事：0本
 - 公開保留：60本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。
 - 保留中（自動公開していない）：60本
   - 印刷会社の開業・労務——有機溶剤や深夜勤務の安全衛生と労働時間管理
@@ -149,8 +137,8 @@
 
 ## Search Console
 
-- サイトマップを送り直しました（https://luck428.com/sitemap.xml）
-- 確認の対象：直近45日の日本語コラム 227本（今回確かめたのは117本）
+- dry-run のため、Search Console への接続・サイトマップ送信・URL検査を行っていません
+- 確認の対象：直近45日の日本語コラム 227本（今回確かめたのは0本）
 - 登録済み（PASS）110本・除外（NEUTRAL）117本・エラー（FAIL）0本・未確認 0本
 
 ## 手でリクエストする候補（公開から3日以上たって未登録）
