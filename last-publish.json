@@ -1,34 +1,52 @@
 {
   "dryRun": false,
-  "runAt": "2026-11-28T11:15:23.845Z",
-  "todayJst": "2026-11-28",
+  "runAt": "2026-11-29T11:22:37.614Z",
+  "todayJst": "2026-11-29",
   "targets": [
     {
-      "key": "labor:zoen-gaikou-koji-tenko-kisetsu-hitorioyakata-roumu",
-      "business": "labor",
-      "slug": "zoen-gaikou-koji-tenko-kisetsu-hitorioyakata-roumu",
-      "title": "造園・外構工事の労務管理──天候休・季節変動の労働時間と一人親方の労災特別加入",
-      "date": "2026-11-27",
-      "category": "労働時間",
-      "path": "/labor/column/zoen-gaikou-koji-tenko-kisetsu-hitorioyakata-roumu"
-    },
-    {
-      "key": "legal:souzoku-shakuchiken-jinushi-taio-meigi-koukan-fuyou",
+      "key": "legal:kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
       "business": "legal",
-      "slug": "souzoku-shakuchiken-jinushi-taio-meigi-koukan-fuyou",
-      "title": "借地上の建物を相続したら地主に何をすべき？──名義書換料は不要・更新料・建替承諾の整理",
-      "date": "2026-11-27",
-      "category": "相続の手続き（行政書士の実務から）",
-      "path": "/legal/column/souzoku-shakuchiken-jinushi-taio-meigi-koukan-fuyou"
+      "slug": "kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
+      "title": "建設リサイクル法の分別解体等の届出はいつ・誰が出すのか（対象となる解体の規模）",
+      "date": "2026-11-28",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo"
     },
     {
-      "key": "realestate:souzoku-kubun-mansion-tainou-kanrihi-shokei-baikyaku",
+      "key": "legal:nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
+      "business": "legal",
+      "slug": "nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
+      "title": "認定日本語教育機関の認定申請（2024年施行の新制度）は何を満たせば通るのか",
+      "date": "2026-11-28",
+      "category": "外国人関連の手続き（行政書士の実務から）",
+      "path": "/legal/column/nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken"
+    },
+    {
+      "key": "realestate:chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd",
       "business": "realestate",
-      "slug": "souzoku-kubun-mansion-tainou-kanrihi-shokei-baikyaku",
-      "title": "相続した分譲マンションに管理費・修繕積立金の滞納があるとき──買主に承継される仕組みと売り方",
-      "date": "2026-11-27",
+      "slug": "chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd",
+      "title": "【中国語・専門家向け】日本の登記事項証明書（登記簿）の読み方 — 表題部・甲区・乙区・抵当権・差押",
+      "date": "2026-11-28",
+      "category": "投資・事業用不動産",
+      "path": "/column/chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd"
+    },
+    {
+      "key": "realestate:koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai",
+      "business": "realestate",
+      "slug": "koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai",
+      "title": "工場跡地の売買で土壌汚染対策法の調査が要るのはどんなときか",
+      "date": "2026-11-28",
+      "category": "投資・事業用不動産",
+      "path": "/column/koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai"
+    },
+    {
+      "key": "realestate:souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu",
+      "business": "realestate",
+      "slug": "souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu",
+      "title": "相続した実家が土砂災害特別警戒区域（レッドゾーン）にあるとき、売却で何を説明するのか",
+      "date": "2026-11-28",
       "category": "相続",
-      "path": "/column/souzoku-kubun-mansion-tainou-kanrihi-shokei-baikyaku"
+      "path": "/column/souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu"
     }
   ],
   "held": [
@@ -741,37 +759,67 @@
       "qualityHoldReasons": [
         "公開レビュー記録が未登録です"
       ]
+    },
+    {
+      "key": "labor:shogaisha-koyo-goriteki-hairyo-teikyo-gimu-sokushinho",
+      "business": "labor",
+      "slug": "shogaisha-koyo-goriteki-hairyo-teikyo-gimu-sokushinho",
+      "title": "障害者を雇うときの「合理的配慮」の提供義務は何をどこまで行うのか",
+      "date": "2026-11-28",
+      "category": "障害者雇用",
+      "path": "/labor/column/shogaisha-koyo-goriteki-hairyo-teikyo-gimu-sokushinho",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
     }
   ],
   "scheduled": [],
   "ok": false,
   "published": [
     {
-      "key": "labor:zoen-gaikou-koji-tenko-kisetsu-hitorioyakata-roumu",
-      "business": "labor",
-      "slug": "zoen-gaikou-koji-tenko-kisetsu-hitorioyakata-roumu",
-      "title": "造園・外構工事の労務管理──天候休・季節変動の労働時間と一人親方の労災特別加入",
-      "date": "2026-11-27",
-      "category": "労働時間",
-      "path": "/labor/column/zoen-gaikou-koji-tenko-kisetsu-hitorioyakata-roumu"
-    },
-    {
-      "key": "legal:souzoku-shakuchiken-jinushi-taio-meigi-koukan-fuyou",
+      "key": "legal:kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
       "business": "legal",
-      "slug": "souzoku-shakuchiken-jinushi-taio-meigi-koukan-fuyou",
-      "title": "借地上の建物を相続したら地主に何をすべき？──名義書換料は不要・更新料・建替承諾の整理",
-      "date": "2026-11-27",
-      "category": "相続の手続き（行政書士の実務から）",
-      "path": "/legal/column/souzoku-shakuchiken-jinushi-taio-meigi-koukan-fuyou"
+      "slug": "kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
+      "title": "建設リサイクル法の分別解体等の届出はいつ・誰が出すのか（対象となる解体の規模）",
+      "date": "2026-11-28",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo"
     },
     {
-      "key": "realestate:souzoku-kubun-mansion-tainou-kanrihi-shokei-baikyaku",
+      "key": "legal:nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
+      "business": "legal",
+      "slug": "nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
+      "title": "認定日本語教育機関の認定申請（2024年施行の新制度）は何を満たせば通るのか",
+      "date": "2026-11-28",
+      "category": "外国人関連の手続き（行政書士の実務から）",
+      "path": "/legal/column/nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken"
+    },
+    {
+      "key": "realestate:chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd",
       "business": "realestate",
-      "slug": "souzoku-kubun-mansion-tainou-kanrihi-shokei-baikyaku",
-      "title": "相続した分譲マンションに管理費・修繕積立金の滞納があるとき──買主に承継される仕組みと売り方",
-      "date": "2026-11-27",
+      "slug": "chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd",
+      "title": "【中国語・専門家向け】日本の登記事項証明書（登記簿）の読み方 — 表題部・甲区・乙区・抵当権・差押",
+      "date": "2026-11-28",
+      "category": "投資・事業用不動産",
+      "path": "/column/chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd"
+    },
+    {
+      "key": "realestate:koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai",
+      "business": "realestate",
+      "slug": "koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai",
+      "title": "工場跡地の売買で土壌汚染対策法の調査が要るのはどんなときか",
+      "date": "2026-11-28",
+      "category": "投資・事業用不動産",
+      "path": "/column/koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai"
+    },
+    {
+      "key": "realestate:souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu",
+      "business": "realestate",
+      "slug": "souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu",
+      "title": "相続した実家が土砂災害特別警戒区域（レッドゾーン）にあるとき、売却で何を説明するのか",
+      "date": "2026-11-28",
       "category": "相続",
-      "path": "/column/souzoku-kubun-mansion-tainou-kanrihi-shokei-baikyaku"
+      "path": "/column/souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu"
     }
   ],
   "skipped": [],
@@ -1011,9 +1059,13 @@
     {
       "key": "realestate:byoji-byogoji-hoiku-bukken-youken-anseishitsu",
       "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:shogaisha-koyo-goriteki-hairyo-teikyo-gimu-sokushinho",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
     }
   ],
-  "blocked": "59本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
+  "blocked": "60本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
   "outcome": "partial",
   "httpStatus": "409"
 }
