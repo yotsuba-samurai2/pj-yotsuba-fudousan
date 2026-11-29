@@ -110,12 +110,34 @@ function readList<T>(json: string | undefined, schema: z.ZodType<T>, key: (item:
   } catch { return []; }
 }
 
+export type InvestorCatalogItem = z.infer<typeof publicItem>;
+const catalogSnapshot = z.array(publicItem.strict());
+
+function liveCatalog(items: InvestorCatalogItem[]) {
+  return items.filter(entry => !entry.closed).sort((a, b) => (a.priceYen ?? Infinity) - (b.priceYen ?? Infinity));
+}
 export function publicItems(raw = process.env.INVESTOR_QR_ITEMS) {
-  return readList(raw, publicItem, (entry) => entry.id).filter(entry => !entry.closed).sort((a, b) => (a.priceYen ?? Infinity) - (b.priceYen ?? Infinity));
+  return liveCatalog(readList(raw, publicItem, (entry) => entry.id));
+}
+export function parseInvestorCatalogSnapshot(payload: unknown): InvestorCatalogItem[] | null {
+  // Unlike the legacy env parser, a DB snapshot is all-or-nothing. In particular,
+  // an unknown/misspelled access field must not turn a restricted listing into a shared one.
+  const parsed = catalogSnapshot.safeParse(payload);
+  if (!parsed.success) return null;
+  const ids = new Set<string>();
+  for (const entry of parsed.data) {
+    if (ids.has(entry.id)) return null;
+    ids.add(entry.id);
+    if (entry.photos && new Set(entry.photos.map(photo => photo.id)).size !== entry.photos.length) return null;
+  }
+  return liveCatalog(parsed.data);
+}
+export function scopeInvestorCatalog(items: InvestorCatalogItem[], memberId?: string | null) {
+  return items.filter(item => !item.audience || (!!memberId && item.audience.includes(memberId)));
 }
 // A listing restricted to particular grants is omitted from both HTML and media lookups.
 export function investorListingsForAudience(memberId?: string, raw?: string) {
-  return publicItems(raw).filter(item => !item.audience || (!!memberId && item.audience.includes(memberId)));
+  return scopeInvestorCatalog(publicItems(raw), memberId);
 }
 export function grants(raw = process.env.INVESTOR_GRANTS) {
   const list = readList(raw, grant, (entry) => entry.id);
@@ -216,17 +238,16 @@ export function issueMemberOverview(digest: string, key = process.env.INVESTOR_S
   return payload + "." + createHmac("sha256", key).update("member-overview:" + payload).digest("hex");
 }
 
-type CatalogItem = ReturnType<typeof publicItems>[number];
-export function investorGallery(item: CatalogItem) {
+export function investorGallery(item: InvestorCatalogItem) {
   const photos = item.photos ?? [];
   if (new Set(photos.map(p => p.id)).size !== photos.length) return [];
   return photos.filter(p => p.approved && p.redactionChecked);
 }
-export function investorCover(item: CatalogItem) {
+export function investorCover(item: InvestorCatalogItem) {
   const thumb = item.thumbnail;
   return thumb?.approved && thumb.redactionChecked ? thumb : investorGallery(item)[0] ?? null;
 }
-export function investorThumbnail(items: CatalogItem[], id: string, photoId?: string) {
+export function investorThumbnail(items: InvestorCatalogItem[], id: string, photoId?: string) {
   const item = items.find(entry => entry.id === id);
   if (!item) return null;
   if (photoId !== undefined) return investorGallery(item).find(p => p.id === photoId)?.storageKey ?? null;

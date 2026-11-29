@@ -14,7 +14,7 @@ const copy = {
   discreetReferral: ["ほかの方にご紹介したい場合は、浦松までご一報ください。売主様の開示条件を確認のうえ、浦松から直接ご案内します。", "If you would like to introduce a property to someone, please contact Uramatsu. After confirming the seller’s disclosure terms, he will share the information directly where permitted.", "如希望向他人介绍某套房源，请联系浦松。确认卖方的信息披露条件后，浦松会在获准的范围内直接向对方提供信息。", "如想向他人介紹物件，請與浦松聯絡。確認賣方的資訊揭露條件後，浦松會在獲准的範圍內直接向對方提供資訊。"],
   privateTitle: ["お客様専用ページ", "Your private page", "客户专属页面", "客戶專屬頁面"],
   memberTitle: ["会員向け物件概要", "Property summaries for members", "会员房源简介", "會員物件概要"],
-  intro: ["四葉不動産が集めた非公開の投資物件から、掲載を許可された概要をご覧いただけます。", "Browse approved summaries of off-market investment properties sourced by Yotsuba Real Estate.", "查看四叶不动产搜寻的非公开投资房源简介，仅展示获准提供的内容。", "查看四葉不動產蒐集的未公開投資物件概要，僅提供經同意公開的內容。"],
+  intro: ["四葉不動産が集めた投資物件のうち、掲載を許可された概要をご覧いただけます。", "Browse approved summaries of investment properties sourced by Yotsuba Real Estate.", "查看四叶不动产搜集的投资房源简介，仅展示获准提供的内容。", "查看四葉不動產蒐集的投資物件概要，僅提供獲准刊登的內容。"],
   contact: ["浦松に相談する", "Contact Uramatsu", "联系浦松", "聯絡浦松"],
   assignments: ["ご案内中の資料", "Documents available to you", "您的专属资料", "您的專屬資料"],
   logout: ["ログアウト", "Sign out", "退出登录", "登出"],
