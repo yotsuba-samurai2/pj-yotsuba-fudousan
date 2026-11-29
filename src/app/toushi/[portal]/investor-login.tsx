@@ -6,6 +6,7 @@ import InviteForm from "./invite-form";
 import LanguageNav from "./language-nav";
 import ClubWordmark from "./club-wordmark";
 import CopyEmail from "./copy-email";
+import PropertySearchRequest from "./property-search-request";
 import s from "./portal.module.css";
 
 export default function InvestorLogin({path,locale,item,budget,kind,region,status}:{
@@ -30,6 +31,7 @@ export default function InvestorLogin({path,locale,item,budget,kind,region,statu
         <p className={s.signInEyebrow}>PRIVATE PROPERTY CLUB</p>
         <h1 id="folia-signin-title" className={s.clubHeroLockup}><span className={s.clubSeal} aria-hidden="true"/><ClubWordmark locale={locale}/></h1>
         <div className={s.signInLine} aria-hidden="true"/>
+        <PropertySearchRequest locale={locale}/>
         <div className={s.signInWelcome}>
           <p>{t("welcome")}</p><p>{t("welcomeStory")}</p>
         </div>

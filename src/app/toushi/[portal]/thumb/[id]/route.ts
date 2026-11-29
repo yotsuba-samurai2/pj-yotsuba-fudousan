@@ -1,17 +1,18 @@
 import {NextRequest, NextResponse} from "next/server";
 import {INVESTOR_ROBOTS, isInvestorPortal} from "@/lib/investor-path";
-import {COOKIE, getMember, investorThumbnail, OVERVIEW_COOKIE, investorListingsForAudience} from "@/lib/investor-lounge";
+import {COOKIE, getMember, investorThumbnail, isInvestorId, OVERVIEW_COOKIE} from "@/lib/investor-lounge";
+import {loadInvestorCatalog} from "@/lib/investor-catalog";
 import {fetchInvestorFile} from "@/lib/investor-pdf";
 import {authorizeInvestorOverview} from "@/lib/investor-audit";
 
 export async function GET(request:NextRequest, {params}: {params:Promise<{id:string;portal:string}>}) {
   const {id,portal}=await params;
   const missing = () => new NextResponse(null,{status:404,headers:{"X-Robots-Tag":INVESTOR_ROBOTS,"Cache-Control":"private, no-store"}});
-  if (!isInvestorPortal(portal)) return missing();
+  if (!isInvestorPortal(portal) || !isInvestorId(id)) return missing();
   const member = getMember(request.cookies.get(COOKIE)?.value);
   if (!member && !(await authorizeInvestorOverview(request.cookies.get(OVERVIEW_COOKIE)?.value))) return missing();
   const photo = request.nextUrl.searchParams.get("photo");
-  const key = investorThumbnail(investorListingsForAudience(member?.id),id,photo ?? undefined);
+  const key = investorThumbnail(await loadInvestorCatalog(member?.id ?? null),id,photo ?? undefined);
   if (!key) return missing();
   try {
     const file=await fetchInvestorFile(key);

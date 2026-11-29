@@ -5,7 +5,8 @@ import { investorCopy } from "./copy";
 import { notFound } from "next/navigation";
 import { investorMaterialsPath, isInvestorPortal } from "@/lib/investor-path";
 import { cookies } from "next/headers";
-import { activeFolders, COOKIE, OVERVIEW_COOKIE, getMember, getDocument, isInvestorId, investorBudget, investorBudgets, investorKind, investorKindFilters, investorKindGroup, investorPriceBand, investorGallery, investorCover, investorRegion, investorRegions, type InvestorBudget, type InvestorKindFilter, type InvestorRegion, investorListingsForAudience } from "@/lib/investor-lounge";
+import { activeFolders, COOKIE, OVERVIEW_COOKIE, getMember, getDocument, isInvestorId, investorBudget, investorBudgets, investorKind, investorKindFilters, investorKindGroup, investorPriceBand, investorGallery, investorCover, investorRegion, investorRegions, type InvestorBudget, type InvestorCatalogItem, type InvestorKindFilter, type InvestorRegion } from "@/lib/investor-lounge";
+import { loadInvestorCatalog } from "@/lib/investor-catalog";
 import { auditInvestor, authorizeInvestorOverview } from "@/lib/investor-audit";
 import LanguageNav from "./language-nav";
 import ClubWordmark from "./club-wordmark";
@@ -13,7 +14,16 @@ import CopyEmail from "./copy-email";
 import InvestorLogin from "./investor-login";
 import PropertyIllustration from "./property-illustration";
 import PropertyMaterials from "./property-materials";
+import PropertySearchRequest from "./property-search-request";
 import s from "./portal.module.css";
+
+// This note belongs to the signed-in catalog, not the sign-in page or a listing detail.
+const listingPolicy = {
+  ja: "主に非公開物件をご案内しています。公開されたばかりの物件や、四葉不動産が直接取り扱う物件は、公開物件でも掲載します。",
+  en: "Most listings here are off-market. We also include publicly listed properties that have just come to market or that Yotsuba Real Estate handles directly.",
+  zh: "这里主要介绍非公开房源。对于刚公开上市的房源，或由四叶不动产直接经办的房源，即使已对外公开，我们也会刊登。",
+  "zh-tw": "這裡以未公開物件為主。剛對外公開的物件，以及由四葉不動產直接經手的物件，即使已公開銷售，也會刊登。",
+} as const;
 
 const guides = [
   { tag: "01", ja: ["一棟収益物件を見るとき", "満室想定の数字だけでなく、現在の賃料、空室、契約更新の時期を確認します。維持管理費と今後の修繕費も見比べると、購入後の収支を考えやすくなります。"], zh: ["筛选整栋收益型房产", "除了满租假设下的数字，也要核对当前租金、空置情况及租约续签时间。把日常运营费用和未来维修费用纳入比较，更容易判断买入后的收支。"], en: ["Buying a whole income-producing building", "Check actual rent, vacancies and lease renewals, not just projected full occupancy. Compare operating and future repair costs before estimating cash flow."], "zh-tw": ["評估整棟收益型不動產", "不要只看滿租預估，也要核對目前租金、空置情況及租約續約時間，並將日常維運及未來修繕費用納入評估。"] },
@@ -56,7 +66,7 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
     view: commonMember ? "members" : "private", ...(locale !== "ja" ? {lang: locale} : {}), ...(criteria.budget ? {budget: criteria.budget} : {}), ...(criteria.kind ? {kind: criteria.kind} : {}), ...(criteria.region ? {region: criteria.region} : {}),
   }).toString();
   const showOverview = !!ready || commonMember;
-  const listings = showOverview ? investorListingsForAudience(ready ? member?.id : undefined) : [];
+  const listings = ready && member ? await loadInvestorCatalog(member.id) : commonMember ? await loadInvestorCatalog(null) : [];
   const selectedItem = isInvestorId(item) ? listings.find(listing=>listing.id === item) : undefined;
   const itemUrl = (value: string) => base() + "&item=" + encodeURIComponent(value);
   const entries = item ? (selectedItem ? [selectedItem] : []) : listings.filter((x) => (!budget || (x.priceYen !== null && investorPriceBand(x.priceYen) === budget)) && (!kind || investorKindGroup(x.kind) === kind) && (!region || x.region === region));
@@ -65,7 +75,7 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
   const comment = selectedItem?.editorComment?.[locale];
   const wechat = showOverview ? wechatLink() : null;
   const demo = process.env.NODE_ENV === "development" && process.env.INVESTOR_LOCAL_DEMO === "1";
-  type Listing = ReturnType<typeof investorListingsForAudience>[number];
+  type Listing = InvestorCatalogItem;
   const cardAction = (entry: Listing, preview: ReturnType<typeof investorCover>) => {
     const kinds = new Set([preview, ...investorGallery(entry)].filter(image => image != null).map(image => image.kind));
     if (kinds.has("photo") && kinds.has("floorplan")) return t("viewPhotosPlans");
@@ -119,6 +129,7 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
         <p>{t("intro")}</p>
         <a href={investorContact[locale]} className={s.contact}>{t("contact")} →</a>
       </section>}
+      <PropertySearchRequest locale={locale}/>
       <div className={s.content + (commonMember || selectedItem ? " " + s.catalogContent : "")}>
         {member && !selectedItem ? <section className={s.panel} aria-labelledby="private-title">
           <div className={s.row}><div><p className={s.eyebrow}>PRIVATE ACCESS</p><h2 id="private-title">{t("assignments")}</h2></div>
@@ -135,6 +146,7 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
         </section> : null}
         {showOverview && <section className={s.panel} aria-labelledby="overview-title">
           {selectedItem ? <p id="overview-title" className={s.eyebrow}>{t("detail")}</p> : <h2 id="overview-title">{t("overview")}</h2>}
+          {!item && !folder && <p className={s.note}>{listingPolicy[locale]}</p>}
           {item ? <p><a className={s.returnToList} href={backToList}>{t("backOverview")}</a></p> :           <div className={s.filterGroups}><fieldset><legend>{t("budget")}</legend><div className={s.filters}>
             <a href={base({kind, region})} aria-current={!budget ? "page" : undefined}>{t("all")}</a>
             {investorBudgets.map(band => <a key={band} href={base({budget: band, kind, region})} aria-current={budget === band ? "page" : undefined}>{t(band)}</a>)}

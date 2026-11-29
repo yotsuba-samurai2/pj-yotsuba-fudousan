@@ -1,0 +1,96 @@
+/* A solid gold invitation, visually distinct from listing cards and the fixed document-request dock. */
+.band {
+  container-type: inline-size;
+  min-width: 0;
+  margin-block: 1rem 1.25rem;
+  border: 1px solid #ac7b2c;
+  border-inline-start: 5px solid #97651d;
+  border-radius: 9px;
+  background: #f7d478;
+  color: #352019;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .8rem 1.6rem;
+  align-items: start;
+  padding: clamp(15px, 2.3vw, 25px);
+}
+.copy, .actions { min-width: 0; overflow-wrap: anywhere; }
+.copy p { margin: 0; font-size: .93rem; line-height: 1.65; }
+.copy .label {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  color: #5e311e;
+  font-weight: 760;
+  font-size: .78rem;
+  letter-spacing: .05em;
+}
+.label::before { content: ""; width: 1.5rem; border-block-start: 2px solid currentColor; }
+.copy h2 {
+  margin: .2rem 0 .45rem;
+  font: 650 clamp(1.3rem, 2.5vw, 1.8rem)/1.32 var(--folia-title, Georgia, serif);
+  color: #541a28;
+  text-wrap: balance;
+}
+.actions { display: grid; gap: .1rem; }
+.button {
+  box-sizing: border-box;
+  display: inline-flex;
+  width: 100%;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  padding: .55rem .9rem;
+  border: 1px solid #651d2f;
+  border-radius: 6px;
+  background: #651d2f;
+  color: #fffaf2;
+  font-size: .96rem;
+  font-weight: 740;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.button svg { flex: none; }
+.button:hover { background: #4d1725; }
+.band .button:focus-visible, .band summary:focus-visible { outline: 3px solid #321326; outline-offset: 3px; }
+.manual summary:not(.button) {
+  display: list-item;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding-block: .65rem;
+  color: #532735;
+  font-size: .83rem;
+  font-weight: 600;
+  line-height: 1.6;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  cursor: pointer;
+}
+.manual dl {
+  margin: .4rem 0 0;
+  padding: .65rem .8rem;
+  border: 1px solid #b38946;
+  border-radius: 5px;
+  background: #fff7e1;
+  font-size: .85rem;
+  line-height: 1.55;
+}
+.manual dt { margin-block-start: .5rem; font-weight: 700; }
+.manual dt:first-child { margin: 0; }
+.manual dd { margin: .1em 0 0; white-space: pre-line; user-select: all; }
+@container (min-width: 46rem) {
+  .layout { grid-template-columns: minmax(0, 1fr) minmax(13rem, 16rem); align-items: center; }
+}
+@media (forced-colors: active) {
+  .band { border-color: CanvasText; }
+  .button, .button:hover { background: ButtonFace; color: ButtonText; border-color: ButtonText; }
+  .band .button:focus-visible, .band summary:focus-visible { outline-color: Highlight; }
+}
