@@ -46,6 +46,7 @@ const nextConfig: NextConfig = {
         source: "/(.*)",
         headers: securityHeaders,
       },
+      {source: "/admin/investor-access", headers: [...nonIndex, {key:"Cache-Control",value:"private, no-store, max-age=0"}]},
       {source: INVESTOR_ART, headers: nonIndex},
       {source: "/investor-brand/:asset*", headers: nonIndex},
       {source:"/_next/image", has:[{type:"query",key:"url",value:INVESTOR_ART.replace(".","\\.")}], headers:nonIndex},

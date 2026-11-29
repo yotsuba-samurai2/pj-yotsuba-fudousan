@@ -1,8 +1,9 @@
 import { investorAbout, investorLocale } from "@/lib/investor-locales";
 import { investorMaterialsPath, isInvestorPortal } from "@/lib/investor-path";
 import { NextRequest, NextResponse } from "next/server";
-import { COOKIE, OVERVIEW_COOKIE, SESSION_SECONDS, allowsDemoOverview, commonAttemptScope, findInvite, investorBudget, investorEmailDigest, investorKind, investorRegion, isInvestorId, issueMemberOverview, openMemberOverview, signIn } from "@/lib/investor-lounge";
+import { COOKIE, OVERVIEW_COOKIE, SESSION_SECONDS, allowsDemoOverview, commonAttemptScope, findInvite, investorBudget, investorEmailDigest, investorKind, investorRegion, isInvestorId, issueMemberOverview, signIn } from "@/lib/investor-lounge";
 
+import { inviteCanAccess } from "@/lib/investor-invite-control";
 import { auditInvestor, investorOverviewRegistered, reserveInvestorAttempt } from "@/lib/investor-audit";
 
 export async function POST(request: NextRequest, {params}: {params: Promise<{portal:string}>}) {
@@ -69,7 +70,7 @@ async function submit(request: NextRequest, origin: string, path: string) {
       if (scope && await reserveInvestorAttempt(scope)) {
         const enrolled = await investorOverviewRegistered(address);
         const digest = investorEmailDigest(address);
-        access = enrolled === true && digest ? issueMemberOverview(digest) : enrolled === null ? openMemberOverview(address) : null;
+        access = enrolled && digest ? issueMemberOverview(digest) : null;
         if (access && digest && !(await auditInvestor("overview-"+digest,"sign_in"))) throw new Error();
       }
       if (!access) next.searchParams.set("status", "members-retry");
@@ -89,7 +90,7 @@ async function submit(request: NextRequest, origin: string, path: string) {
   let token = null;
   if (member) {
     try {
-      if (await reserveInvestorAttempt(member.id)) {
+      if (await reserveInvestorAttempt(member.id) && await inviteCanAccess(member)) {
         token = signIn(member, form.get("email") || "");
         if (token && !(await auditInvestor(member.id, "sign_in"))) throw new Error();
       }

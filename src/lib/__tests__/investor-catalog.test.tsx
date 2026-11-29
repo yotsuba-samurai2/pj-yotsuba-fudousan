@@ -7,12 +7,18 @@ import { loadInvestorCatalog } from "../investor-catalog";
 import { COOKIE, OVERVIEW_COOKIE, grants, hashCode, signIn } from "../investor-lounge";
 
 const state = vi.hoisted(() => ({
-  token: "", audit: true, overview: false,
+  token: "", audit: true, overview: false, authorized: true, auditView: vi.fn(),
   query: vi.fn(), image: vi.fn(),
 }));
 vi.mock("@/lib/prisma", () => ({prisma: {$queryRaw: state.query}}));
+// Mock only the additional DB control layer here; preserve real cookie verification.
+vi.mock("@/lib/investor-invite-control", async () => {
+  const { getMember } = await vi.importActual<typeof import("../investor-lounge")>("@/lib/investor-lounge");
+  return { authorizeInvestorMember: async (token?: string) => state.authorized ? getMember(token) : null };
+});
 vi.mock("@/lib/investor-audit", () => ({
-  auditInvestor: async () => state.audit,
+  auditInvestorView: state.auditView,
+  authorizeInvestorOverviewActor: async (token?: string) => state.overview && token === "fixture-overview" ? "overview-fixture" : null,
   authorizeInvestorOverview: async (token?: string) => state.overview && token === "fixture-overview",
 }));
 vi.mock("@/lib/investor-pdf", () => ({fetchInvestorFile: state.image}));
@@ -65,7 +71,8 @@ beforeEach(() => {
   vi.stubEnv("INVESTOR_GRANTS", JSON.stringify([entry("test-member-a"), entry("test-member-b")]));
   vi.stubEnv("INVESTOR_QR_ITEMS", JSON.stringify([legacy]));
   vi.stubEnv(source, "database");
-  state.token = cookie(0); state.audit = true; state.overview = false;
+  state.token = cookie(0); state.audit = true; state.overview = false; state.authorized = true;
+  state.auditView.mockReset().mockImplementation(async () => state.audit);
   state.query.mockReset().mockResolvedValue([snapshotRow([shared, restricted, withdrawn])]);
   state.image.mockReset().mockImplementation(async () => ({
     type: "image/png",
@@ -133,6 +140,19 @@ describe("private catalog integration with page and thumbnail routes", () => {
     expect(state.image).not.toHaveBeenCalled();
   });
 
+  it("does not load catalog, storage or audit if a valid cookie is no longer authorized", async () => {
+    state.authorized = false;
+    expect(await page(path+"?view=private&item="+restricted.id)).not.toContain(restricted.title.ja);
+    expect((await image(restricted.id)).status).toBe(404);
+    expect(state.query).not.toHaveBeenCalled(); expect(state.image).not.toHaveBeenCalled(); expect(state.auditView).not.toHaveBeenCalled();
+  });
+  it("only records an item view after resolving the database item for this member", async () => {
+    expect(await page(path+"?view=private&item="+restricted.id+"&folder=not-a-folder")).toContain(restricted.title.ja);
+    expect(state.auditView).toHaveBeenLastCalledWith("test-member-a",undefined,restricted.id);
+    state.token=cookie(1);
+    expect(await page(path+"?view=private&item="+restricted.id)).not.toContain(restricted.title.ja);
+    expect(state.auditView).toHaveBeenLastCalledWith("test-member-b",undefined,undefined);
+  });
   it("follows a real card href into its detail and protects photo, thumbnail and audience", async () => {
     const cards = await page(path+"?view=private&lang=zh-tw");
     expect(cards).toContain(restricted.title.ja);

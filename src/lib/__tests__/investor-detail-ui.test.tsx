@@ -11,8 +11,13 @@ const session = vi.hoisted(() => ({ token:"", audit:true }));
 vi.mock("next/headers", () => ({cookies: async () => ({
   get: (key:string) => key === COOKIE && session.token ? {value:session.token} : undefined,
 })}));
+// Mock only the additional DB control layer here; preserve real cookie verification.
+vi.mock("@/lib/investor-invite-control", async () => {
+  const { getMember } = await vi.importActual<typeof import("../investor-lounge")>("@/lib/investor-lounge");
+  return { authorizeInvestorMember: async (token?: string) => getMember(token) };
+});
 vi.mock("@/lib/investor-audit", () => ({
-  auditInvestor: async () => session.audit, authorizeInvestorOverview: async () => false,
+  auditInvestorView: async () => session.audit, authorizeInvestorOverviewActor: async () => null,
 }));
 
 const portal = "folia-aurea-123456";
@@ -43,6 +48,7 @@ beforeEach(() => {
   vi.stubEnv("INVESTOR_SESSION_KEY","1".repeat(64));
   vi.stubEnv("INVESTOR_GRANTS",JSON.stringify([member]));
   vi.stubEnv("INVESTOR_QR_ITEMS",JSON.stringify([listing]));
+  vi.stubEnv("INVESTOR_CATALOG_SOURCE","env");
   session.token = signIn(grants()[0],member.email)!; session.audit=true;
 });
 afterEach(() => vi.unstubAllEnvs());
@@ -94,6 +100,7 @@ it("uses only the approved cover and never promotes guessed, withdrawn or inacce
     expect(await render(href)).not.toMatch(/JA_NOTE|fixture-photo|検証項目|editor-note/);
   }
   vi.stubEnv("INVESTOR_QR_ITEMS",JSON.stringify([listing]));
+  vi.stubEnv("INVESTOR_CATALOG_SOURCE","env");
   session.audit=false; expect(await render(href)).not.toMatch(/JA_NOTE|fixture-photo|検証項目|editor-note/);
   session.audit=true;
   session.token=""; expect(await render(href)).not.toMatch(/JA_NOTE|fixture-photo|検証項目|editor-note/);

@@ -1,13 +1,14 @@
 import { INVESTOR_ROBOTS, isInvestorPortal } from "@/lib/investor-path";
 import { NextRequest, NextResponse } from "next/server";
-import { COOKIE, getDocument, getMember } from "@/lib/investor-lounge";
+import { COOKIE, getDocument } from "@/lib/investor-lounge";
+import { authorizeInvestorMember } from "@/lib/investor-invite-control";
 import { auditInvestor } from "@/lib/investor-audit";
 import { fetchInvestorFile } from "@/lib/investor-pdf";
 
 export async function GET(request: NextRequest, { params }: { params: Promise<{ id: string; portal: string }> }) {
   const { id, portal } = await params;
   if (!isInvestorPortal(portal)) return new NextResponse(null,{status:404});
-  const member = getMember(request.cookies.get(COOKIE)?.value);
+  const member = await authorizeInvestorMember(request.cookies.get(COOKIE)?.value);
   const doc = getDocument(member, id);
   if (!member || !doc) return new NextResponse(null, { status: 404 });
   try {

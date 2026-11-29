@@ -34,7 +34,7 @@ const navItems = [
   { href: "/admin/ai-settings", label: "AIモデル管理", icon: Sparkles },
   // 受付（個人情報）。閲覧できるのは受付先メールの所有者だけ（権限の判定は /api/admin/inquiries）。
   { href: "/admin/inquiries", label: "受付", icon: Inbox },
-  { href: "/admin/investor-access", label: "投資家ページ閲覧履歴", icon: FileText },
+  { href: "/admin/investor-access", label: "四葉倶楽部・アクセス管理", icon: FileText },
 ];
 
 export default function AdminLayout({

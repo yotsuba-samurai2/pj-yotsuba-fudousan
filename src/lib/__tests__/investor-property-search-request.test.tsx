@@ -10,9 +10,14 @@ vi.mock("next/headers", () => ({ cookies: async () => ({
   get: (key: string) => key === COOKIE && state.token ? { value: state.token }
     : key === OVERVIEW_COOKIE && state.shared ? { value: "fixture-shared" } : undefined,
 }) }));
+// Mock only the additional DB control layer here; preserve real cookie verification.
+vi.mock("@/lib/investor-invite-control", async () => {
+  const { getMember } = await vi.importActual<typeof import("../investor-lounge")>("@/lib/investor-lounge");
+  return { authorizeInvestorMember: async (token?: string) => getMember(token) };
+});
 vi.mock("@/lib/investor-audit", () => ({
-  authorizeInvestorOverview: async (token?: string) => token === "fixture-shared",
-  auditInvestor: async () => true,
+  authorizeInvestorOverviewActor: async (token?: string) => token === "fixture-shared" ? "overview-fixture" : null,
+  auditInvestorView: async () => true,
 }));
 
 const portal = "folia-aurea-123456";
@@ -104,7 +109,7 @@ it("leaves local demo requests as readable examples instead of opening an addres
 
 it("orders the entrance as motto, login, property request and information handling",async()=>{
  const html=await visit({});
- const parts=["私たちのモットーは利他です。","club-login-heading","property-search-title","folia-discretion"];
+ const parts=["私たちのモットーは利他です。","club-login-heading",investorCopy("ja","auditNotice"),"property-search-title","folia-discretion"];
  const positions=parts.map(part=>html.indexOf(part));
  expect(positions.every((x,i)=>x>=0 && (!i || x>positions[i-1]))).toBe(true);
  expect(html).not.toContain("いつもお世話になっております。四葉不動産の浦松です。");
