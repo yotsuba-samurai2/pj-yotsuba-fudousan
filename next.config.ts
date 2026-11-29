@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { INVESTOR_ART, INVESTOR_ROBOTS, investorMaterialsPath } from "./src/lib/investor-path";
 import { OPTIMIZABLE_REMOTE_PATTERNS } from "./src/lib/shared/image-hosts";
 
 const securityHeaders = [
@@ -13,6 +14,7 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  ...(process.env.INVESTOR_LOCAL_DEMO === "1" ? { devIndicators: false as const } : {}),
   images: {
     // Allow opt-in lighter hero images; other images keep the default 75.
     qualities: [60, 75],
@@ -33,12 +35,20 @@ const nextConfig: NextConfig = {
       ? { cpus: Number(process.env.NEXT_BUILD_WORKERS) }
       : {}),
   },
+  async rewrites() {
+    const path = investorMaterialsPath();
+    return { beforeFiles: path ? [{source: path + "/:tail*", destination: "/toushi" + path + "/:tail*"}] : [], afterFiles: [], fallback: [] };
+  },
   async headers() {
+    const nonIndex = [{key:"X-Robots-Tag",value:INVESTOR_ROBOTS}];
     return [
       {
         source: "/(.*)",
         headers: securityHeaders,
       },
+      {source: INVESTOR_ART, headers: nonIndex},
+      {source: "/investor-brand/:asset*", headers: nonIndex},
+      {source:"/_next/image", has:[{type:"query",key:"url",value:INVESTOR_ART.replace(".","\\.")}], headers:nonIndex},
     ];
   },
   // GSC「見つかりませんでした(404)」対策の 301（Googleが保持する旧URL→現行URL）。

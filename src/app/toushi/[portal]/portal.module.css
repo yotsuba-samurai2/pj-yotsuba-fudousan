@@ -1,0 +1,294 @@
+.site{min-height:100dvh;background:#f6f5ef;color:#183729;font-family:system-ui,"Hiragino Sans","PingFang SC",sans-serif;line-height:1.7}
+.site *{box-sizing:border-box}
+.header{max-width:1170px;margin:auto;padding:21px clamp(16px,4vw,45px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.84rem;font-weight:750;letter-spacing:.05em}
+.header a,.filters a{color:inherit;text-decoration:none}
+.header nav{display:flex;gap:14px}
+.header a[aria-current]{text-decoration:underline;text-underline-offset:5px}
+.main{max-width:1170px;margin:auto;padding:0 clamp(16px,4vw,45px)}
+.hero{padding:clamp(28px,7vw,80px);background:linear-gradient(125deg,#142f24,#285742);color:#fff;border-radius:24px}
+.hero h1{font-size:clamp(2rem,5.3vw,3.8rem);letter-spacing:.015em;line-height:1.23;margin:12px 0}
+.eyebrow{font-size:.72rem;font-weight:780;letter-spacing:.18em;margin:0 0 4px}
+.hero .eyebrow{color:#e0d3ab}
+.contact{display:inline-block;margin-top:9px;color:#fff;text-underline-offset:5px}
+.content{display:grid;grid-template-columns:1.12fr 1fr;gap:20px;align-items:start;margin:20px 0}
+.panel{min-width:0;border:1px solid #dbe2d6;border-radius:20px;background:#fffefa;padding:clamp(19px,3vw,34px)}
+.panel h2{font-size:1.4rem;margin:0;line-height:1.4}
+.panel p{margin-bottom:0}
+.panel .note{font-size:.86rem;color:#475e50;border-top:1px solid #dce3d7;padding-top:12px;margin-top:19px}
+.form{display:grid;gap:13px;margin-top:16px}
+.form label{display:grid;gap:5px;font-weight:650;font-size:.93rem}
+.form input{width:100%;font:inherit;border:1px solid #84998a;border-radius:8px;padding:9px 10px;background:#fff}
+.form button,.outline{background:#1b4332;color:#fff;border:1px solid #1b4332;border-radius:8px;min-height:44px;font:inherit;font-weight:700;padding:6px 13px;cursor:pointer}
+.outline{background:transparent;color:#1b4332}
+.row,.list a{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.list{list-style:none;padding:0;margin:16px 0}
+.list a,.item{border-top:1px solid #dbe2d6;color:inherit;padding:10px 2px;overflow-wrap:anywhere}
+.list a span:last-child{font-size:.84rem}
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}
+.filters a{padding:4px 9px;border-radius:7px;border:1px solid #b7c4b5;font-size:.83rem}
+.filters a[aria-current]{background:#e5eddf;border-color:#476d52}
+.warning{color:#9b2c2c;font-weight:650}
+.site :focus-visible{outline:2px solid #a66e24;outline-offset:3px}
+@media(max-width:720px){.content{grid-template-columns:1fr}}
+.guides{margin:32px 0 12px}
+.guides h2{line-height:1.35;margin:4px 0 15px}
+.guideGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.guideGrid h3{margin:6px 0 0;line-height:1.35}
+.guideGrid p:not(.eyebrow){color:#3e5348;font-size:.93rem}
+.item .itemMeta{margin:0 0 2px;font-size:.78rem;color:#486451}
+@media(max-width:720px){.guideGrid{grid-template-columns:1fr}}
+.list .detailLink{display:inline-block;border-top:0;padding:6px 0;font-size:.84rem;text-underline-offset:3px}
+.process{margin:18px 0 0;padding-inline-start:1.4em}
+.process li{padding-inline-start:.25em;margin:0 0 .7em}
+.header nav{flex-wrap:wrap}
+.facts{display:grid;gap:4px 14px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));font-size:.83rem;margin:12px 0}
+.facts dt{font-weight:700;color:#456052}
+.facts dd{margin:0}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0}
+.actions a{display:inline-flex;align-items:center;min-height:44px;border-radius:8px;border:1px solid #1b4332;padding:7px 13px;font-size:.91rem;font-weight:720;color:#1b4332;text-decoration:none}
+.actions a:first-child{background:#1b4332;color:white}
+.notice{background:#f5efe1;border-left:3px solid #8d7142;border-radius:5px;padding:10px 13px;font-size:.87rem}
+
+/* Folia Aurea entrance. Keep text and form in the DOM and the artwork decorative. */
+.signInShell{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(385px,1fr);min-height:100svh;background:#f8f4eb;color:#192f26;font-family:system-ui,"Hiragino Sans","PingFang SC",sans-serif}
+.signInShell *{box-sizing:border-box}
+.signInArt{min-width:0;position:relative;min-height:100%;background:#19251c}
+.signInArt img{object-fit:cover;object-position:16% center}
+.signInPaper{display:grid;grid-template-rows:auto 1fr auto;min-width:0;padding:clamp(21px,3.6vw,50px);position:relative}
+.signInHeader,.signInFooter{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.75rem;line-height:1.5}
+.signInHeader span{letter-spacing:.14em;font-weight:750}
+.signInHeader nav{display:flex;flex-wrap:wrap;gap:6px 13px}
+.signInHeader a,.signInFooter a{color:#244b3b;text-underline-offset:.28em}
+.signInHeader nav a:not([aria-current]){text-decoration:none}
+.signInContent{align-self:center;width:min(100%,465px);margin:clamp(32px,7vw,88px) auto;padding-bottom:18px}
+.signInEyebrow{font-weight:740;color:#6d5428;font-size:.73rem;letter-spacing:.22em;margin:0 0 9px}
+.signInContent h1{font-family:"Baskerville","Palatino Linotype",Georgia,serif;font-weight:400;font-size:clamp(3.4rem,6.1vw,6.25rem);line-height:.96;letter-spacing:-.035em;margin:0;white-space:normal}
+.signInSubtitle{font-family:"Hiragino Mincho ProN","Songti SC",Georgia,serif;color:#5b4c30;letter-spacing:.11em;margin:12px 0 0;font-size:1.07rem}
+.signInLine{height:1px;width:60px;background:#8c6b37;margin:21px 0}
+.signInIntro{font-size:.97rem;line-height:1.85;margin:0 0 19px}
+.signInContent .form{gap:12px;margin:0}
+.signInContent .form input{min-height:49px;border-color:#7a8577}
+.signInContent .form button{min-height:50px;background:#1b4332}
+.signInNote{font-size:.81rem;line-height:1.7;color:#495950;margin:14px 0 0}
+.signInFooter{padding-top:13px;border-top:1px solid #ddd4c3;color:#495950}
+.signInShell :focus-visible{outline:2px solid #705420;outline-offset:4px}
+@media(max-width:780px){
+  .signInShell{display:flex;flex-direction:column}
+  .signInArt{height:clamp(140px,36vw,245px);min-height:0}
+  .signInArt img{object-position:center 32%}
+  .signInPaper{padding:15px clamp(18px,5vw,34px) 18px}
+  .signInContent{margin:24px auto 14px;padding:0}
+  .signInContent h1{font-size:clamp(3rem,11vw,4.3rem)}
+  .signInLine{margin:13px 0}
+  .signInIntro{margin-bottom:12px}
+}
+.signInContent{margin:clamp(22px,4vw,50px) auto;padding:0}
+.signInWelcome{font-size:.93rem;line-height:1.85;margin:0 0 16px}
+.signInWelcome p{margin:0 0 7px}
+.signInInstruction{font-weight:650;font-size:.86rem;line-height:1.65;margin:0 0 10px}
+.signInDiscreet{padding:12px 14px;margin:16px 0 0;background:#eee7d8;border-left:2px solid #9a7744;color:#39483d}
+.signInDiscreet h2{font-size:.85rem;font-weight:760;margin:0 0 3px;letter-spacing:.02em}
+.signInDiscreet p{font-size:.79rem;margin:0;line-height:1.7}
+@media(max-width:780px){
+  .signInWelcome{font-size:.89rem;line-height:1.7;margin-bottom:12px}
+  .signInContent{margin:23px auto 15px}
+  .signInDiscreet{margin-top:15px}
+}
+@media(min-width:781px){
+  .signInPaper{padding-block:clamp(21px,3.6vh,44px)}
+  .signInContent{margin-block:clamp(23px,3.4vh,40px)}
+}
+.catalogContent{grid-template-columns:minmax(0,1fr)}
+.hero{padding:clamp(20px,3.2vw,43px)}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.7rem)}
+.propertyGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));list-style:none;gap:16px;padding:0;margin:18px 0 0}
+.propertyGrid li{height:100%;min-width:0}
+.propertyCard{height:100%;display:flex;flex-direction:column;border:1px solid #d5dacc;border-radius:14px;overflow:hidden;color:inherit;background:#fffefa;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.propertyCard:hover{border-color:#8a7141;box-shadow:0 6px 16px #193b2514}
+.propertyArt,.propertyDetailArt{position:relative;overflow:hidden;aspect-ratio:16/9;background:#e4e6d8}
+.propertyArt img,.propertyDetailArt img{object-fit:cover}
+.propertyFallback{width:100%;height:100%;display:grid;place-items:center;background:repeating-linear-gradient(128deg,transparent 0 34px,#d4e0c848 35px 36px),linear-gradient(140deg,#203e30,#3b6652);color:#ece1bc}
+.propertyFallback span{font-size:.79rem;letter-spacing:.17em;border:1px solid #e0d1a677;padding:7px 10px}
+.cardText{padding:14px 15px 11px;display:flex;flex-direction:column;flex:1;gap:2px}
+.cardText h3,.propertyDetail h3{margin:2px 0;line-height:1.4}
+.cardText p,.propertyDetail p{margin-top:0}
+.cardText .itemMeta,.propertyDetail .itemMeta{color:#456052;font-size:.78rem}
+.cardBudget{font-weight:700}
+.cardMore{display:block;color:#3d513e;font-size:.82rem;margin-top:auto;padding-top:8px}
+.propertyDetailArt{border-radius:12px;margin:19px 0 12px;max-height:330px}
+.propertyRequest{display:inline-flex;align-items:center;min-height:44px;padding:7px 13px;border-radius:7px;background:#1b4332;color:#fff;text-decoration:none;font-weight:700}
+
+/* Folia uses region-appropriate glyphs without a request to an external font service. */
+.site,.signInShell{
+  --folia-ink:#2d211e;
+  --folia-wine:#651d2f;
+  --folia-gold:#c19e60;
+  --folia-paper:#fbf7ed;
+  --folia-latin:"Baskerville","Palatino Linotype","Book Antiqua",Georgia,serif;
+  --folia-title:var(--folia-latin);
+  --folia-body:system-ui,sans-serif;
+  color:var(--folia-ink);
+  background:var(--folia-paper);
+  font-family:var(--folia-body);
+}
+.site:lang(ja),.signInShell:lang(ja){
+  --folia-title:"Hiragino Mincho ProN","Yu Mincho","游明朝","Noto Serif CJK JP",serif;
+  --folia-body:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP",sans-serif;
+}
+.site:lang(zh-Hans),.signInShell:lang(zh-Hans){
+  --folia-title:"Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --folia-body:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+.site:lang(zh-Hant),.signInShell:lang(zh-Hant){
+  --folia-title:"Songti TC","Noto Serif CJK TC","PMingLiU",serif;
+  --folia-body:"PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;
+}
+.site h1,.site h2,.site h3,.signInSubtitle{font-family:var(--folia-title);font-weight:600}
+.signInContent h1{font-family:var(--folia-latin)}
+.signInSubtitle{letter-spacing:.045em}
+.cardBudget{font-family:var(--folia-latin);font-size:clamp(1.55rem,2.55vw,2.15rem);line-height:1.2;letter-spacing:0;color:var(--folia-wine)}
+.cardBudget:lang(ja),.cardBudget:lang(zh){font-family:"Baskerville","Palatino Linotype",Georgia,var(--folia-title)}
+.facts,.cardBudget{font-variant-numeric:lining-nums tabular-nums}
+.hero{background:linear-gradient(125deg,#421622,var(--folia-wine))}
+.panel,.list a,.item,.panel .note{border-color:#e5dac6}
+.filters a{border-color:#d4c5ad}
+.filters a[aria-current],.form button,.signInContent .form button,.actions a:first-child,.propertyRequest{color:#fff;background:var(--folia-wine);border-color:var(--folia-wine)}
+.outline,.actions a,.signInHeader a,.signInFooter a,.cardMore{color:var(--folia-wine);border-color:var(--folia-wine)}
+.signInContent .form input{border-color:#998477}
+.signInNote,.signInFooter,.signInDiscreet,.guideGrid p:not(.eyebrow),.facts dt,.cardText .itemMeta,.propertyDetail .itemMeta{color:#58433c}
+.propertyCard{border:1px solid var(--folia-gold);padding:9px;gap:8px;background:#561e2c;box-shadow:inset 0 0 0 2px #561e2c,inset 0 0 0 3px #b69258}
+.propertyCard:hover{border-color:#c7a46d;box-shadow:inset 0 0 0 2px #561e2c,inset 0 0 0 3px #c7a46d,0 5px 16px #45231f24}
+.propertyArt,.propertyDetailArt{border-radius:4px;background:#f1e6d4}
+.propertyFallback{background:repeating-linear-gradient(128deg,transparent 0 34px,#dfbd8126 35px 36px),linear-gradient(140deg,#411923,#6c303b)}
+.cardText{background:#fffcf5;border-radius:4px;overflow-wrap:anywhere}
+.cardMore{border-top:1px solid #e7dac3}
+
+/* Deliberately stylized placeholders, not photorealistic renderings. */
+.propertyFallback{position:relative;display:block;background:#f3e9d6;color:#4b322a}
+.illustrationArt{display:block;width:100%;height:100%;object-fit:contain}
+.propertyFallback span{position:absolute;right:8px;bottom:8px;background:#fffaf0;color:#4b322a;border:1px solid #aa8858;font-size:.75rem;font-weight:700;letter-spacing:0;line-height:1.3;padding:4px 7px;border-radius:3px}
+
+/* Matte gilt photographic mounts, with wine red reserved for accents. */
+.propertyGrid{gap:clamp(14px,2vw,24px)}
+.propertyCard{padding:0;gap:0;background:#fffcf5;border-color:#decba7;border-radius:6px;box-shadow:none}
+.propertyCard:hover{border-color:#ad8143;box-shadow:0 5px 16px #593e2524}
+.photoMount{padding:10px 10px 10px clamp(16px,2vw,25px);background:repeating-linear-gradient(0deg,#6141190d 0 1px,transparent 1px 3px),linear-gradient(105deg,#b18242,#e3c68c 27%,#d1ad6b 68%,#e8cd97)}
+.photoMount .propertyArt,.cardText{border-radius:0}
+.signInContent h1{font-family:var(--folia-title);font-size:clamp(2.35rem,4.4vw,4.55rem);font-weight:600;line-height:1.15}
+.signInShell:lang(en) .signInContent h1{font-weight:400}
+
+/* Only recolor the original company's exact logo alpha; add no new emblem geometry. */
+.clubBrand{display:inline-flex;align-items:center;gap:12px;min-width:0;text-decoration:none}
+.clubSeal{display:inline-block;flex:none;width:34px;height:34px;position:relative;filter:drop-shadow(0 1px 0 #71432170) drop-shadow(0 2px 2px #50291429)}
+.clubWordmark{font-family:var(--folia-title);font-size:clamp(1rem,2.2vw,1.27rem);font-weight:600;letter-spacing:.12em;line-height:1.25;color:#581825;text-wrap:balance}
+.site:lang(en) .clubWordmark,.signInShell:lang(en) .clubWordmark{font-weight:500;letter-spacing:.14em;font-variant:small-caps}
+.signInHeader .clubWordmark{font-weight:600;letter-spacing:.12em}
+.signInContent h1{color:#581825;letter-spacing:.09em;text-wrap:balance}
+.signInShell:lang(en) .signInContent h1{letter-spacing:.025em}
+
+/* Mobile-first catalogue: reliable wrapping for localized labels and 44px targets. */
+.header nav a,.signInHeader nav a{display:inline-flex;align-items:center;min-height:44px}
+.filterGroups .filters a{display:inline-flex;align-items:center;min-height:44px;padding:6px 11px;line-height:1.25}
+@media(max-width:620px){
+  .header{padding-block:12px;gap:2px 12px}
+  .header nav,.signInHeader nav{gap:0 10px}
+  .catalogContent{margin-block:12px}
+  .catalogContent>.panel:first-child{padding:13px}
+  .filterGroups{gap:10px;margin-block:12px}
+  .propertyGrid{grid-template-columns:minmax(0,1fr)}
+  .propertyDetailArt{margin-block:12px}
+  .actions a{max-width:100%;overflow-wrap:anywhere}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.disclosureTags{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-block:4px}
+.disclosureTags span{display:inline-block;border:1px solid #b7825a;border-radius:4px;background:#f8ebdc;color:#72402c;padding:2px 6px;font-size:.73rem;font-weight:700;line-height:1.45}
+.disclosureTags span:nth-child(2){border-color:#838092;background:#efedf5;color:#474158}
+.propertyFallback span{z-index:1}
+.cardText .facts{margin-block:2px 9px;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 10px}
+
+/* The original clover and complete localized club name form one mark. */
+.clubWordmark{position:relative;display:inline-block;letter-spacing:.17em;font-weight:600;line-height:1.2;white-space:nowrap}
+.clubHeroLockup{display:flex;align-items:center;gap:clamp(12px,3vw,23px)}
+.clubHeroLockup .clubSeal{width:clamp(44px,7vw,76px);height:auto;aspect-ratio:1}
+.clubHeroLockup .clubWordmark{font-size:inherit;line-height:1.15}
+.signInCompany{color:#674d3b;font-family:var(--folia-title)}
+.clubSeal::after{
+  content:"";position:absolute;inset:0;
+  mask:url("/icon-512.png") center / contain no-repeat;
+  background:
+    linear-gradient(145deg,#fff3cb55 0%,transparent 38%,#63321530 96%),
+    radial-gradient(ellipse 82% 72% at 22% 17%,#731c30 0 40%,#9b4e38 48%,#c49343 59%,#edd08b 79%,#ad7932 100%);
+}
+@media(max-width:520px){.clubSeal{filter:drop-shadow(0 1px 1px #66431c42)}}
+
+@media(max-width:520px){.clubHeroLockup .clubWordmark{font-size:clamp(1.72rem,7vw,2.35rem);letter-spacing:.11em}}
+
+.signInEmail,.actions a.requestEmail{display:flex;flex-direction:column;align-items:flex-start;min-width:0;max-width:100%;gap:2px;overflow-wrap:anywhere}
+.signInEmail{padding:5px 0;min-height:44px;font-weight:600}
+.signInEmail bdi,.requestEmail bdi{font-family:system-ui,sans-serif;line-height:1.35;max-width:100%;overflow-wrap:anywhere}
+.signInEmail bdi{font-size:.86rem}
+.emailCopyWrap,.requestEmail{max-width:100%;min-width:0}
+.requestEmail{display:flex;flex-direction:column;gap:4px}
+.emailCopy{max-width:100%;display:inline-flex;align-items:center;gap:7px;min-height:44px;background:transparent;border:1px solid #b59b74;border-radius:5px;padding:5px 8px;font:inherit;color:#651d2f;cursor:pointer;line-height:1.35}
+.emailCopy svg{flex:none}
+.emailCopy bdi{min-width:0;overflow-wrap:anywhere}
+.copyStatus{display:block;color:#651d2f;font-size:.77rem}
+.copyStatus:empty{display:none}
+
+.signInDiscreet p+p{margin-top:.45em}
+
+/* Japanese lettering is the finished relief artwork; the original clover is separate. */
+.clubLettering{display:block;flex:0 1 auto;min-width:0;width:109px;max-width:100%;height:auto}
+.clubHeroLockup .clubLettering{width:clamp(177px,24vw,384px)}
+@media(forced-colors:active){.clubLettering{forced-color-adjust:none}}
+
+.signInMotto{
+  position:absolute;left:0;right:0;bottom:0;
+  display:grid;justify-items:start;
+  gap:12px;padding:clamp(45px,9vw,118px) clamp(28px,6vw,88px) clamp(28px,6vw,78px);
+  background:linear-gradient(to top,#120f0bea,#120f0b6e 56%,transparent);
+  color:#f4e4bf;
+}
+.mottoSignature{display:grid;justify-items:end;gap:5px;max-width:100%}
+.signInMotto span{font-size:clamp(.76rem,1.3vw,1rem);font-weight:600;letter-spacing:.18em;line-height:1.4;text-align:right}
+.signInMotto img.signInMottoArt{width:clamp(120px,15vw,226px);max-width:100%;height:auto;object-fit:contain;object-position:left center}
+@media(max-width:780px){
+  .signInArt img{object-position:65% 51%}
+  .signInMotto{padding:28px 20px 12px}
+  .mottoSignature{gap:3px}
+  .signInMotto img.signInMottoArt{width:clamp(90px,24vw,140px)}
+}
+
+.signInEmail>a{color:#7c1830;background-color:#f4dfb3;text-decoration-color:#a66e35}
+.signInEmail>a:hover,.signInEmail>a:focus-visible{color:#601126;background-color:#efd198}
+@media(forced-colors:active){.signInEmail>a{color:LinkText;background-color:Canvas}}
+
+.withDock{padding-bottom:calc(98px + env(safe-area-inset-bottom,0px))}
+.contactDock{position:fixed;inset:auto 0 0;z-index:20;display:flex;align-items:center;justify-content:center;gap:14px;padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));background:#fbf7edf7;border-top:1px solid #c5a469;box-shadow:0 -4px 22px #4c28211c}
+.contactDockActions{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:8px;width:min(100%,440px)}
+.contactDockActions a{display:flex;min-height:44px;align-items:center;justify-content:center;text-align:center;line-height:1.25;padding:5px 8px;border:1px solid #651d2f;border-radius:6px;background:#651d2f;color:#fff;text-decoration:none;font-weight:650;font-size:.86rem;overflow-wrap:anywhere}
+.contactDockActions a:last-child{background:#f8ecd2;color:#651d2f;border-color:#ac824e}
+.contactRef{font-size:.72rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.returnToList{display:inline-flex;align-items:center;min-height:44px;color:#651d2f;font-size:.9rem;text-underline-offset:3px}
+.detailActions{display:flex;gap:8px 18px;flex-wrap:wrap;margin:15px 0 0}
+.propertyGrid li{scroll-margin-top:12px}
+.cardMeasure{font-size:.8rem;color:#59453d;margin:0 0 8px}
+.detailMaterials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
+.materialSection{min-width:0;border:1px solid #dfd0b7;border-radius:6px;background:#fffcf6;padding:12px}
+.materialSection h4{margin:0 0 8px;color:#651d2f}
+.materialDrawing{display:block;width:100%;height:auto}
+.materialNote{font-size:.79rem;line-height:1.55;color:#644f44;margin:.55em 0 0}
+.rentRoll{width:100%;border-collapse:collapse;font-size:.78rem;overflow-wrap:anywhere}
+.rentRoll th,.rentRoll td{border-bottom:1px solid #e6dac7;text-align:start;padding:5px 3px}
+#request-heading{scroll-margin-top:16px}
+@media(max-width:700px){.detailMaterials{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.contactDock{flex-direction:column;gap:3px;padding-block-start:6px}.contactDockActions a{font-size:.81rem}}
+.gallery h4{margin-bottom:9px;color:#651d2f}
+.photoGallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px}
+.photoGallery figure{margin:0;min-width:0}
+.photoGallery img{display:block;width:100%;height:auto;background:#f6eddc;border-radius:5px}
+.photoGallery figcaption{font-size:.8rem;margin-top:4px}
+
+.clubFooter{align-items:center;row-gap:14px;margin-top:36px;padding-block:23px 32px;border-top:1px solid #dfcfb5}
+.clubFooter form{margin-inline-start:auto}
+@media(max-width:520px){.clubFooter{margin-top:22px;padding-block:16px 28px}}
