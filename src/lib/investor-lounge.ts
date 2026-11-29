@@ -19,7 +19,7 @@ export function investorPriceBand(priceYen: number): InvestorBudget {
 }
 const localized = z.string().trim().min(1).max(500);
 const text = z.object({ ja: localized, en: localized, zh: localized, "zh-tw": localized });
-const mediaKind = z.enum(["photo", "cg", "floorplan"]);
+const mediaKind = z.enum(["photo", "cg", "floorplan", "siteplan", "map", "rentRoll"]);
 export type InvestorMediaKind = z.infer<typeof mediaKind>;
 export const investorKinds = ["building", "business", "land", "residence"] as const;
 export type InvestorKind = (typeof investorKinds)[number];
@@ -48,6 +48,7 @@ const publicItem = z.object({
   floorM2: z.number().positive().finite().optional(),
   landM2: z.number().positive().finite().optional(),
   occupancy: text.optional(),
+  grossYield: z.object({ percent: z.number().positive().max(100), basis: z.enum(["current","projected","source"]) }).strict().optional(),
   showExactPrice: z.boolean().optional(),
   builtYear: z.number().int().min(1800).max(2200).optional(),
   buildingCoverage: z.number().min(0).max(100).optional(),
@@ -238,6 +239,13 @@ export function issueMemberOverview(digest: string, key = process.env.INVESTOR_S
   return payload + "." + createHmac("sha256", key).update("member-overview:" + payload).digest("hex");
 }
 
+/** Use a confirmed number; legacy summaries are eligible only when explicitly labelled gross. */
+export function investorGrossYield(item: InvestorCatalogItem): InvestorCatalogItem["grossYield"] {
+  if (item.grossYield) return item.grossYield;
+  const legacy = item.summary.ja.match(/資料上の(?:月額賃料[0-9.]+万円、)?表面利回り([0-9]+(?:\.[0-9]{1,2})?)%/);
+  const percent = legacy ? Number(legacy[1]) : 0;
+  return percent > 0 && percent <= 100 ? {percent,basis:"source"} : undefined;
+}
 export function investorGallery(item: InvestorCatalogItem) {
   const photos = item.photos ?? [];
   if (new Set(photos.map(p => p.id)).size !== photos.length) return [];
@@ -245,7 +253,7 @@ export function investorGallery(item: InvestorCatalogItem) {
 }
 export function investorCover(item: InvestorCatalogItem) {
   const thumb = item.thumbnail;
-  return thumb?.approved && thumb.redactionChecked ? thumb : investorGallery(item)[0] ?? null;
+  return thumb?.approved && thumb.redactionChecked ? thumb : investorGallery(item).find(p => p.kind !== "map" && p.kind !== "rentRoll") ?? null;
 }
 export function investorThumbnail(items: InvestorCatalogItem[], id: string, photoId?: string) {
   const item = items.find(entry => entry.id === id);
