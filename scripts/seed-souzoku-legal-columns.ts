@@ -315,6 +315,15 @@ const REQUIRED_HUB_LINKS: Record<string, string[]> = {
     "/legal/column/inshokuten-eigyo-kyoka-hokenjo-setsubi-kijun-shokuhin-eisei",
     "/legal/column/shokuhin-seizogyo-kyoka-bukken-setsubi-kijun",
   ],
+  "shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/shurui-seizo-menkyo-craft-beer-happosyu-youken",
+    "/legal/column/shurui-kouri-menkyo-tenpo-bukken-yoken",
+    "/legal/column/inshokuten-eigyo-kyoka-hokenjo-setsubi-kijun-shokuhin-eisei",
+    "/legal/column/shokuhin-seizogyo-kyoka-bukken-setsubi-kijun",
+  ],
   "gaikokuseki-nihon-zaiju-yuigon-houshiki-junkyoho-chuka-taiwan": [
     "/legal/services/inheritance",
     "/legal/nagare",
@@ -2034,6 +2043,11 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
     "酒税法第7条第2項",
     "最低製造数量基準",
     "構造改革特別区域法",
+  ],
+  "shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer": [
+    "酒税法第7条第1項",
+    "最低製造数量基準",
+    "標準処理期間",
   ],
   "gaikokuseki-nihon-zaiju-yuigon-houshiki-junkyoho-chuka-taiwan": [
     "遺言の方式の準拠法に関する法律",
@@ -4915,6 +4929,7 @@ const FORBIDDEN_PHRASES: Record<string, string[]> = {
   "shakai-fukushi-hojin-setsuritsu-ninka-nagare-shisan-youken": [],
   "startup-visa-gaikokujin-kigyo-katsudo-sokushin-tokutei-katsudo": [],
   "shurui-seizo-menkyo-craft-beer-happosyu-youken": [],
+  "shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer": [],
   "gaikokuseki-nihon-zaiju-yuigon-houshiki-junkyoho-chuka-taiwan": [],
   "nochi-shoyu-tekikaku-hojin-setsuritsu-youken-nogyo-sannyu": [],
   "kazoku-taizai-zairyu-shikakugai-katsudo-28jikan-yobiyose": [],
@@ -5144,6 +5159,34 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "198-shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer.md",
+    slug: "shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer",
+    date: "2026-11-29",
+    title:
+      "酒類製造免許のとり方——酒税法の最低製造数量基準と、クラフトビール・果実酒（ワイナリー）の申請実務",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "クラフトビールの醸造所やワイナリー（果実酒）を開くには、品目別・製造場ごとに所轄税務署長の酒類製造免許が必要です（酒税法第7条第1項）。審査では1年間の製造見込数量が最低製造数量基準（第7条第2項）に達する見込みか、場所・設備・経営基礎・需給調整の要件（第10条）を満たすかが見られます。標準処理期間は申請の翌日から原則2か月、登録免許税は免許1件につき15万円。申請の添付書類、審査の流れ（税務署→国税局）、酒税の申告・物件・建築・食品衛生の役割分担を行政書士の視点で整理しました。品目区分・設備・特区の細目は姉妹記事に譲ります。",
+    keywords: [
+      "酒類製造免許 とり方 申請 流れ",
+      "酒税法 最低製造数量基準 果実酒 6キロリットル ビール 60キロリットル",
+      "酒類製造免許 標準処理期間 2か月 登録免許税 15万円",
+      "酒類製造免許 添付書類 事業計画 製造見込数量 税務署",
+      "ワイナリー 果実酒 製造免許 行政書士",
+      "クラフトビール 醸造所 開業 免許 申請",
+    ],
+    tags: [
+      "酒税法",
+      "酒類製造免許",
+      "クラフトビール",
+      "果実酒",
+      "ワイナリー",
+      "最低製造数量基準",
+      "許認可",
+      "行政書士",
+    ],
+  },
   {
     file: "196-nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken.md",
     slug: "nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",

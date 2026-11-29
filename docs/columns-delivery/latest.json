@@ -1,92 +1,114 @@
 {
-  "todayJst": "2026-11-29",
-  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46182940998",
+  "todayJst": "2026-11-30",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46305276290",
   "generationStatus": "validated",
-  "generatedCount": 6,
+  "generatedCount": 5,
   "reviewResult": "success",
   "reviewReportAvailable": true,
-  "reviewPass": true,
+  "reviewPass": false,
   "findings": {
     "blocker": 0,
-    "major": 0,
-    "minor": 0
+    "major": 1,
+    "minor": 2
   },
-  "reviewFindings": [],
-  "registeredCount": 5,
-  "qualityEligibleCount": 5,
-  "heldCount": 1,
+  "reviewFindings": [
+    {
+      "file": "scripts/legal-columns/198-shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer.md",
+      "severity": "major",
+      "issue": "標準処理期間を「申請書を提出した日の翌日から原則4か月」と記載（結論・本文表・FAQ・出典の4か所、および en/zh-tw/zh の全訳）。国税庁の酒類製造免許 申請案内ページでは、製造免許の標準処理期間は『申請書提出日の翌日から2か月』であり、一次資料と不一致。",
+      "fix": "「原則4か月」→「原則2か月（税務署長が処理する製造免許の標準処理期間）」に修正し、4言語すべてに反映する。確認先：国税庁 申請案内 https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/sake/annai/23600069.htm"
+    },
+    {
+      "file": "scripts/realestate-columns/226-souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku.md",
+      "severity": "minor",
+      "issue": "「法務局が標準処理期間を6か月と定めています」が全国一律の印象を与える。実際は各法務局が個別に設定し、横浜地方法務局は令和7年10月受付分から9か月に変更。本文に『管轄で異なる』注記はある。",
+      "fix": "「多くの法務局で6か月程度（例：横浜は9か月など管轄差あり）」と、6か月が代表値である旨を明確化する。"
+    },
+    {
+      "file": "scripts/labor-columns/236-chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu.md",
+      "severity": "minor",
+      "issue": "基発932号の取扱いは、出向先事業主が当該金銭給付を自らの賃金として徴収法11条2項の賃金総額に含め保険料を納付する旨を『申し出た場合』に出向先の賃金とみなす条件付きだが、本文はこの条件を省いてやや断定的に記述。",
+      "fix": "「出向先事業主が賃金総額に含めて納付する旨を申し出た場合」という条件を補記する。"
+    }
+  ],
+  "registeredCount": 0,
+  "qualityEligibleCount": 0,
+  "heldCount": 5,
   "scheduledCount": 0,
   "unverifiedSourceCount": 1,
   "publishedCount": null,
   "articles": [
     {
-      "key": "realestate:koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai",
-      "fingerprint": "23851e589dc7ff2f2a7dbf10d1cba539db52b6242bf88ec2c88255fc1d7ab9c4",
-      "title": "工場跡地の売買で土壌汚染対策法の調査が要るのはどんなときか",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "realestate:souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu",
-      "fingerprint": "b4eb25d5f2b1783403213d09373d2a026023e68858e7fb8c36315133b8f0aefa",
-      "title": "相続した実家が土砂災害特別警戒区域（レッドゾーン）にあるとき、売却で何を説明するのか",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "realestate:chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd",
-      "fingerprint": "03a4e89e6144f0a2f370d9819468028e07958964d80074970af8375245b7595e",
-      "title": "【中国語・専門家向け】日本の登記事項証明書（登記簿）の読み方 — 表題部・甲区・乙区・抵当権・差押",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "legal:nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken",
-      "fingerprint": "35eaf2c55972d084010d74ba4a718fa9fb3c6cfb769dc4001d1a2b808d2af104",
-      "title": "認定日本語教育機関の認定申請（2024年施行の新制度）は何を満たせば通るのか",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "legal:kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo",
-      "fingerprint": "e5550edb54d6c507cb88b18d83ed69d96fd74f9efcfb3d6fd69bc86bdee540dd",
-      "title": "建設リサイクル法の分別解体等の届出はいつ・誰が出すのか（対象となる解体の規模）",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "labor:shogaisha-koyo-goriteki-hairyo-teikyo-gimu-sokushinho",
-      "fingerprint": "ee499989fa2fbe1a65a35a21c7bdc184c0e57da2b16577b1cd721c1736dcbdf6",
-      "title": "障害者を雇うときの「合理的配慮」の提供義務は何をどこまで行うのか",
+      "key": "realestate:jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede",
+      "fingerprint": "6c15bd66c06c29697d349b75456696b05508bdffaaf969fd75fc2e7121a945d9",
+      "title": "時間貸駐車場（コインパーキング）の用地を探す：駐車場法の路外駐車場届出と都市計画法で見る物件の可否",
       "registered": false,
       "state": "held",
       "reasons": [
         "公開レビュー記録が未登録です",
-        "確認済みの公的な一次根拠が不足しています"
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku",
+      "fingerprint": "b097f157cc70e9a7e17b0dca983dad519add366e13b0a22900a93c676400a0c9",
+      "title": "相続した土地が地図混乱地域で公図と現況が合わない：売る前にやること、頼む先の順番",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd",
+      "fingerprint": "83d7269bcb9d4b374ca06dc6c7ff49062c280f2581e9847a0a2dd1a8b0bacd29",
+      "title": "中古住宅を買う中国語の買主へ：既存住宅状況調査（インスペクション）と瑕疵保険をデューデリに組み込む",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer",
+      "fingerprint": "149bff29c830032e1106a4eb2cacdc916ad9d1d61a5d8cd4aa420c1bd66b9dcb",
+      "title": "酒類製造免許のとり方——酒税法の最低製造数量基準と、クラフトビール・果実酒（ワイナリー）の申請実務",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "候補指紋と修正後原稿が一致しません",
+        "独立レビューの証跡不足、重複、またはレビュー後の原稿変更"
       ],
       "sourceFailures": [
         {
-          "url": "https://www.mhlw.go.jp/",
-          "checkedAt": "2026-11-28",
-          "relevantClaim": "合理的配慮指針(平成27年厚生労働省告示第117号)の過重な負担6要素(事業活動への影響・実現困難度・費用負担・企業規模・財務状況・公的支援)、合理的配慮規定は平成25年法律第46号改正で平成28年4月1日施行。制度枠組みを確認(告示本文は厚労省所管)",
+          "url": "https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/sake/annai/23600069.htm",
+          "checkedAt": "2026-11-29",
+          "relevantClaim": "酒類製造免許の標準処理期間は『申請書提出日の翌日から2か月』（税務署長処理分）。本文は結論・表・FAQ・出典で一貫して『原則4か月』と記載しており一次資料と不一致。",
           "verified": false
         }
       ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu",
+      "fingerprint": "6b7182d681a30812929339c44c8a296cc1f7b07c4c8c8731089ee63dbbaabe70",
+      "title": "中国・台湾の親会社から日本子会社へ出向する外国人──給与較差補填の労務と社会保険の算定",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [],
       "sourceEvidenceAvailable": true
     }
   ]

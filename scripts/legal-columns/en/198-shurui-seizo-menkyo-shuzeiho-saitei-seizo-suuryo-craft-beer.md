@@ -1,0 +1,91 @@
+---
+title: "How to get a liquor manufacturing licence: the Liquor Tax Act's minimum production volume and the practice for craft beer and fruit wine"
+excerpt: "To open a brewery or a winery (fruit liquor), you obtain a liquor manufacturing licence from the competent tax office by product category and per manufacturing site (Article 7(1) of the Liquor Tax Act). The review looks at whether your projected one-year production will meet the minimum production volume standard (Article 7(2)) and the site, facility, business-base and supply-demand requirements (Article 10). This article organises the preparation and application flow from an administrative scrivener's view."
+category: "Permits and Licensing (From the Practice of an Administrative Scrivener)"
+---
+**In short:** to open a craft-beer brewery or a winery (fruit liquor), you obtain a "liquor manufacturing licence" from the tax office with jurisdiction over the site, by product category and per manufacturing site (Article 7(1) of the Liquor Tax Act). The review examines whether the projected production volume for the one year after the licence will meet the per-category minimum production volume standard (Article 7(2)), and whether the site, facilities, business base and supply-demand requirements (Article 10) are met. The standard processing period is, in principle, two months from the day after you submit the application, and the registration and licence tax is 150,000 yen per licence. This article organises the preparation and flow from an administrative scrivener's view as general information; the details of product classification, facility requirements and special-zone relaxations are set out in a companion article. The final decision on whether to grant a licence is made by the competent tax office. Liquor-tax filing and payment and tax matters go to a tax accountant, building confirmation and use of manufacturing facilities to an architect, food hygiene where dining is attached to the public health centre, and manufacturing-property requirements to a real estate broker (Yotsuba Real Estate Co., Ltd., a separate business) — each handed off on the premise that you contract separately as an independent business. Our office receives no referral fee.
+
+## How do liquor manufacturing licences split by product category, and which licence do craft beer and fruit wine take?
+
+A liquor manufacturing licence is obtained "by product category" and "per manufacturing site" (Article 7(1) of the Liquor Tax Act). Article 3 of the Liquor Tax Act classifies product categories into sake, continuous-distilled shochu, single-distilled shochu, mirin, beer, fruit liquor, sweetened fruit liquor, whisky, brandy, happoshu, other brewed liquors, spirits, liqueur, raw-material alcohol, powdered liquor, miscellaneous liquor and so on. Thus a beer licence to brew beer fermented from malt, hops and water (Article 3 item 12), and a fruit-liquor licence to make fruit liquor fermented from fruit (Article 3 item 13) — the licence splits by what you make.
+
+Even what is called "craft beer" may, depending on the malt ratio and the use of adjuncts other than hops, count under the Liquor Tax Act as "happoshu" or "other brewed liquor" rather than "beer." Which category it falls under is determined by the ingredients and method, and the final classification is the tax office's judgement. The detailed approach to product classification and the facility and special-zone relaxations are organised in the companion article, [Liquor manufacturing licence for craft beer and happoshu (minimum production volume, facilities, special zones)](https://luck428.com/en/legal/column/shurui-seizo-menkyo-craft-beer-happosyu-youken). If you retail the liquor you make in bottles or cans, consider separately the [Liquor retail business licence and store/property requirements](https://luck428.com/en/legal/column/shurui-kouri-menkyo-tenpo-bukken-yoken).
+
+## How is the minimum production volume standard a hurdle for small-scale brewing, and how do you demonstrate "projected production volume"?
+
+A liquor manufacturing licence cannot be granted if the volume you project to produce in the one year after the licence at a single manufacturing site does not reach the amount set for each product category (Article 7(2) of the Liquor Tax Act). This is the minimum production volume standard. The amounts for the main categories are as follows.
+
+| Category | Minimum production volume standard (per year, per site) |
+|---|---|
+| Sake / synthetic sake / continuous-distilled shochu / beer | 60 kilolitres |
+| Single-distilled shochu / mirin | 10 kilolitres |
+| Fruit liquor / sweetened fruit liquor / whisky / brandy | 6 kilolitres |
+| Happoshu / other brewed liquor / raw-material alcohol | 6 kilolitres |
+| Spirits / liqueur / powdered liquor / miscellaneous liquor | 6 kilolitres |
+
+What tends to be the hurdle for small-scale brewing is how you demonstrate this "projected production volume." Because the review looks not at past results but at whether there is a "prospect" of producing at or above the standard volume in the one year after the licence, you need to explain concretely — within the business plan (the profit-and-loss projection) — the production capacity of your facilities, the number and volume of batches, the state of ingredient procurement, and the projected sales outlets. The gap between beer (60 kilolitres), heavy for a small operation, and fruit liquor, happoshu and other brewed liquor (6 kilolitres each) is one factor in deciding which category to start with. That said, the category is determined by the ingredients and method; the order is not to set a recipe in order to lower the standard. In special zones under the Act on Special Zones for Structural Reform (so-called wine special zones and doburoku special zones), there is a measure that does not apply the minimum production volume standard where a certified-plan specified farmer makes fruit liquor from fruit they themselves grew, and so on (confirm the governing provisions and the scope with the special-zone plan, the competent tax office and the companion article above). Outside the special zones, the ordinary minimum production volume standard applies.
+
+## What attached documents does the application require, and what preparation is expected of the manufacturing site?
+
+In addition to the application form, you are asked for attached documents that show the content of the business, the state of the manufacturing site, and the applicant's eligibility. The application-document list in the National Tax Agency's "Guide to Applying for a Liquor Manufacturing Licence" lists, among others, the following (there may be more or fewer depending on the type of application).
+
+| Group | Main attached documents (from the NTA list) |
+|---|---|
+| State of the site | State of the premises (a copy of the Legal Affairs Bureau map with the site marked), layout of buildings, manufacturing method (process chart and batch formula), state of the site's facilities |
+| Business plan | Overview of the business (production projection, funding plan, ingredient procurement), profit-and-loss projection, amount of required funds and how they are raised |
+| Applicant's eligibility | Licence-requirements written pledge, CV of the applicant (all officers for a company), copy of resident record / for a company the registration certificate and articles of incorporation, prefectural and municipal tax-payment certificates, financial statements for the three business years up to the latest |
+| Site / title | Registration certificates for the land and buildings, copies of lease or construction contracts (where not owned) |
+| Technical | A document showing you have the technical ability needed to manufacture liquor (CV of the production technical supervisor, record of training attendance, etc.) |
+
+The facilities (preparation, fermentation, storage, filtration, filling, measuring, etc.) and a system that can accurately manage production volume are examined as the "technical and facility" perspective (Article 10 item 12 of the Liquor Tax Act). Water supply and drainage, wastewater treatment and the building's use also relate to the Building Standards Act, water-quality regulations and, where dining is attached, food hygiene — so confirm these with an architect, a construction company or the competent counter before you carry out works or sign a lease. The design, building confirmation and judgement of use of manufacturing facilities are the architect's domain, and an administrative scrivener does not guarantee design or legal conformity. Where you place a manufacturing site on farmland, the preparation and filing of documents for farmland conversion permission (Articles 4 and 5 of the Agricultural Land Act) are handled by an administrative scrivener.
+
+## What are the flow, period and cost (registration and licence tax) from application to grant of the licence?
+
+The application goes to the tax office with jurisdiction over the site (the competent district director). Applications are accepted at any time in principle and reviewed in order of receipt. The flow, cost and period are as follows.
+
+| Point | Content (confirm with the tax office and the guide before applying) |
+|---|---|
+| Where to apply | The district director with jurisdiction over the site (consultations via the liquor guidance officer) |
+| Unit of licence | By product category and per manufacturing site |
+| Review flow | Reviewed first at the tax office, then at the Regional Taxation Bureau. You may be asked to attend, have an on-site check, or submit additional documents as needed |
+| Review perspective | The personal, site, business-base, supply-demand and technical/facility requirements (Article 10 of the Liquor Tax Act), and the prospect of reaching the minimum production volume standard (Article 7(2)) |
+| Standard processing period | In principle two months from the day after the application is submitted (days spent awaiting missing or additional documents are not counted) |
+| Registration and licence tax | 150,000 yen per manufacturing licence (paid after the grant notice) |
+
+The standard processing period is not a fixed statutory deadline, and it varies with the content of the application and whether corrections or additional documents are needed. Note that manufacturing liquor without a licence constitutes the offence of unlicensed manufacture, punishable under the Liquor Tax Act by imprisonment of up to 10 years or a fine of up to 1,000,000 yen. The final decision on whether to grant a licence is made by the competent tax office. An administrative scrivener handles the drafting and organising of application documents and support for the progress of the procedure, and does not guarantee the outcome or the product classification. See [the flow of engagement](https://luck428.com/en/legal/nagare), the [fee schedule](https://luck428.com/en/legal/ryokin), and the [permits and licensing services](https://luck428.com/en/legal/services).
+
+## Who handles liquor-tax filing, the property, construction and food hygiene? (dividing the roles)
+
+Opening a brewery or winery spans several fields beyond the licence — tax, property, construction and food hygiene. Each is handed off on the premise that you contract separately as an independent business.
+
+| Who | Main role |
+|---|---|
+| Yotsuba Administrative Scrivener Office | Drafting and filing liquor manufacturing licence documents, drafting farmland conversion permission documents, supporting the progress of the procedure |
+| Tax accountant | Liquor-tax filing and payment, corporate and consumption tax matters |
+| Architect / construction company | Design and construction of manufacturing facilities, building confirmation and judgement of use (per qualification and scope of business) |
+| Public health centre | Restaurant business permit and food-hygiene consultation where dining is attached |
+| Yotsuba Real Estate Co., Ltd. (a separate business) | Introduction of manufacturing property and brokerage of leases |
+
+Liquor-tax filing and payment and tax matters are the tax accountant's domain, building confirmation and use of manufacturing facilities the architect's, food-hygiene permits where dining is attached the public health centre's, and manufacturing-property requirements the real estate broker's. Where you attach a restaurant, also see [Restaurant business permit and the public health centre's facility standards](https://luck428.com/en/legal/column/inshokuten-eigyo-kyoka-hokenjo-setsubi-kijun-shokuhin-eisei), and where you make food, [Food manufacturing business permit and property/facility standards](https://luck428.com/en/legal/column/shokuhin-seizogyo-kyoka-bukken-setsubi-kijun). Yotsuba Administrative Scrivener Office, the tax accountant, the architect and Yotsuba Real Estate Co., Ltd. are separate businesses; each is engaged on the premise that you contract separately as an independent business with each professional or operator, with direct billing and direct payment. Our office receives no referral fee. Consultation on manufacturing property is handled by Yotsuba Real Estate Co., Ltd., a separate business.
+
+## FAQ
+
+**Q. I want to start craft beer small — do I always have to produce 60 kilolitres a year to get the licence?**
+A. If you take the licence under the beer category, you need the prospect of reaching the minimum production volume standard of 60 kilolitres a year at a single site (Article 7(2) of the Liquor Tax Act). However, where the malt ratio or adjuncts place it under "happoshu" or "other brewed liquor," you may be able to consider the licence under the 6-kilolitres-a-year standard. Which category it is depends on the ingredients and method, and the final classification is decided by the competent tax office.
+
+**Q. How long does the review take, and how much does the licence cost?**
+A. The standard processing period is, in principle, two months from the day after the application is submitted (days spent awaiting missing or additional documents are not counted). If the licence is to be granted, a registration and licence tax of 150,000 yen per manufacturing licence applies. The standard processing period is not a fixed deadline and varies with the content and corrections of the application.
+
+**Q. What documents does the application need?**
+A. Besides the liquor manufacturing licence application, documents such as the premises and building layout, a manufacturing method statement, the state of facilities, an overview of the business (production projection and funding plan), the profit-and-loss projection, a licence-requirements written pledge, a CV, a resident record (for a company the registration certificate and articles of incorporation), tax-payment certificates, financial statements, a document showing technical ability, and registration certificates or copies of contracts are listed. For details, check the application-document list in the NTA's "Guide to Applying for a Liquor Manufacturing Licence" and with the competent tax office.
+
+**Q. Can I start a winery (fruit liquor) small as a farmer?**
+A. In special zones under the Act on Special Zones for Structural Reform (wine special zones and doburoku special zones), there is a measure that does not apply the minimum production volume standard where a specified farmer of a certified special-zone plan makes fruit liquor from fruit they themselves grew in order to serve it at their own place of business, and so on. Outside the special zones, the ordinary 6-kilolitres-a-year standard applies. Whether your plan falls within scope is confirmed with the content of the special-zone plan and the competent tax office and local government.
+
+## Sources (Primary Information)
+
+- e-Gov Law Search, "Liquor Tax Act" (Act No. 6 of 1953), Article 7(1) (manufacturing licence by product category and per site), Article 7(2) (per-category minimum production volume amounts: sake / synthetic sake / continuous-distilled shochu / beer 60 kilolitres, single-distilled shochu / mirin 10 kilolitres, fruit liquor and others 6 kilolitres), Article 9 (liquor sales business licence), Article 10 (licence requirements: business base, supply-demand, technical/facility, etc.) (accessed 2026-11-29)
+- e-Gov Law Search, "Liquor Tax Act," Article 3 (definitions of product categories: item 12 beer, item 13 fruit liquor, item 18 happoshu, item 19 other brewed liquor, etc.) (accessed 2026-11-29)
+- National Tax Agency, "Guide to Applying for a Liquor Manufacturing Licence" (where to apply = competent district director; review from tax office to Regional Taxation Bureau; standard processing period = in principle two months from the day after submission; registration and licence tax = 150,000 yen per licence; application-document list; the Act on Special Zones for Structural Reform's measure for fruit-liquor manufacturing licences = non-application of the minimum production volume standard; accessed 2026-11-29)
+
+The full amendment history of the Liquor Tax Act and the Act on Special Zones for Structural Reform, the details of each special zone's scope, requirements and governing article numbers, and the individual operations and consultation counters of each competent tax office are unverified. This article is general information and does not guarantee the outcome, product classification, facility conformity, schedule or fixed cost of a licence. The final decision on whether to grant a licence is made by the competent tax office; liquor-tax filing and payment by a tax accountant, building confirmation and use of manufacturing facilities by an architect, food hygiene where dining is attached by the public health centre, and manufacturing-property requirements by a real estate broker — each on the premise that you contract separately as an independent business. Consultation on manufacturing property is handled by Yotsuba Real Estate Co., Ltd., a separate business, and our office receives no referral fee. Individual judgements are confirmed by a qualified professional with the latest materials at an interview. Written by [Joji Uramatsu](https://luck428.com/en/about/uramatsu) (administrative scrivener and licensed real estate transaction agent).

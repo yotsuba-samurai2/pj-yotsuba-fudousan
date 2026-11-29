@@ -1,27 +1,41 @@
-# コラム生成・レビュー・公開判定（2026-11-29）
+# コラム生成・レビュー・公開判定（2026-11-30）
 
-- 生成・機械検証：成功 6本
-- レビュー処理：success ／ 判定：true
-- レビュー指摘：blocker 0／major 0／minor 0
-- 今回の候補指紋に対応する公開証跡登録：5本
-- 自動公開の品質候補：5本
-- 品質保留：1本 ／ 公開日待ち：0本
+- 生成・機械検証：成功 5本
+- レビュー処理：success ／ 判定：false
+- レビュー指摘：blocker 0／major 1／minor 2
+- 今回の候補指紋に対応する公開証跡登録：0本
+- 自動公開の品質候補：0本
+- 品質保留：5本 ／ 公開日待ち：0本
 - 未確認の一次資料：1件
 - 本番公開：この処理では実行していません。公開済み件数は未照会です。
 
-5本は品質確認済み候補です。手動保留・既存DB・公開日・有効期限を公開実行時に再判定します。公開完了は実行結果で確認してください。
+正午の自動公開に渡せる品質候補は0本です。5本は保留、0本は公開日待ちです。
 未確認記事の品質保留はforceでも解除しません。
 
 ## 記事別の判定
 
-- 工場跡地の売買で土壌汚染対策法の調査が要るのはどんなときか：quality-eligible（realestate:koujo-atochi-dojo-osen-taisakuho-chosa-keishitsu-henko-baibai）
-- 相続した実家が土砂災害特別警戒区域（レッドゾーン）にあるとき、売却で何を説明するのか：quality-eligible（realestate:souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu）
-- 【中国語・専門家向け】日本の登記事項証明書（登記簿）の読み方 — 表題部・甲区・乙区・抵当権・差押：quality-eligible（realestate:chugokugo-pro-touki-jiko-shomeisho-yomikata-kou-otsu-ku-dd）
-- 認定日本語教育機関の認定申請（2024年施行の新制度）は何を満たせば通るのか：quality-eligible（legal:nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken）
-- 建設リサイクル法の分別解体等の届出はいつ・誰が出すのか（対象となる解体の規模）：quality-eligible（legal:kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo）
-- 障害者を雇うときの「合理的配慮」の提供義務は何をどこまで行うのか：held（labor:shogaisha-koyo-goriteki-hairyo-teikyo-gimu-sokushinho）
+- 時間貸駐車場（コインパーキング）の用地を探す：駐車場法の路外駐車場届出と都市計画法で見る物件の可否：held（realestate:jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede）
   - 公開レビュー記録が未登録です
-  - 確認済みの公的な一次根拠が不足しています
-  - 未確認一次資料：https://www.mhlw.go.jp/ — 合理的配慮指針(平成27年厚生労働省告示第117号)の過重な負担6要素(事業活動への影響・実現困難度・費用負担・企業規模・財務状況・公的支援)、合理的配慮規定は平成25年法律第46号改正で平成28年4月1日施行。制度枠組みを確認(告示本文は厚労省所管)
+  - 独立レビューに未解決の重大な指摘があります
+- 相続した土地が地図混乱地域で公図と現況が合わない：売る前にやること、頼む先の順番：held（realestate:souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku）
+  - 公開レビュー記録が未登録です
+  - 独立レビューに未解決の重大な指摘があります
+- 中古住宅を買う中国語の買主へ：既存住宅状況調査（インスペクション）と瑕疵保険をデューデリに組み込む：held（realestate:chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd）
+  - 公開レビュー記録が未登録です
+  - 独立レビューに未解決の重大な指摘があります
+- 酒類製造免許のとり方——酒税法の最低製造数量基準と、クラフトビール・果実酒（ワイナリー）の申請実務：held（legal:shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer）
+  - 公開レビュー記録が未登録です
+  - 候補指紋と修正後原稿が一致しません
+  - 独立レビューの証跡不足、重複、またはレビュー後の原稿変更
+  - 未確認一次資料：https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/sake/annai/23600069.htm — 酒類製造免許の標準処理期間は『申請書提出日の翌日から2か月』（税務署長処理分）。本文は結論・表・FAQ・出典で一貫して『原則4か月』と記載しており一次資料と不一致。
+- 中国・台湾の親会社から日本子会社へ出向する外国人──給与較差補填の労務と社会保険の算定：held（labor:chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu）
+  - 公開レビュー記録が未登録です
+  - 独立レビューに未解決の重大な指摘があります
 
-実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46182940998
+## レビューの指摘
+
+- [major] scripts/legal-columns/198-shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer.md：標準処理期間を「申請書を提出した日の翌日から原則4か月」と記載（結論・本文表・FAQ・出典の4か所、および en/zh-tw/zh の全訳）。国税庁の酒類製造免許 申請案内ページでは、製造免許の標準処理期間は『申請書提出日の翌日から2か月』であり、一次資料と不一致。 ／ 修正案：「原則4か月」→「原則2か月（税務署長が処理する製造免許の標準処理期間）」に修正し、4言語すべてに反映する。確認先：国税庁 申請案内 https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/sake/annai/23600069.htm
+- [minor] scripts/realestate-columns/226-souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku.md：「法務局が標準処理期間を6か月と定めています」が全国一律の印象を与える。実際は各法務局が個別に設定し、横浜地方法務局は令和7年10月受付分から9か月に変更。本文に『管轄で異なる』注記はある。 ／ 修正案：「多くの法務局で6か月程度（例：横浜は9か月など管轄差あり）」と、6か月が代表値である旨を明確化する。
+- [minor] scripts/labor-columns/236-chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu.md：基発932号の取扱いは、出向先事業主が当該金銭給付を自らの賃金として徴収法11条2項の賃金総額に含め保険料を納付する旨を『申し出た場合』に出向先の賃金とみなす条件付きだが、本文はこの条件を省いてやや断定的に記述。 ／ 修正案：「出向先事業主が賃金総額に含めて納付する旨を申し出た場合」という条件を補記する。
+
+実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46305276290

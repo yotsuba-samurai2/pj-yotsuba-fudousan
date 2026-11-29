@@ -4188,6 +4188,66 @@ const ARTICLES: ArticleSpec[] = [
   {"file": "222-akiya-junkai-chintai-kanri-kirikae.md", "slug": "akiya-junkai-chintai-kanri-kirikae", "title": "空き家の見回り契約は、貸した後もそのまま？ 募集・入居時の引継ぎ表", "publishedAt": "2026-11-30", "category": "相続", "excerpt": "留守宅の換気や外観確認を委託していても、入居後の家賃管理・修繕受付まで頼んだことにはなりません。また、入居後は空き家の時と同じようには入れません。募集を始める日と鍵を渡す日の2回、誰が何をするかを見直しましょう。", "keywords": ["空き家管理 賃貸管理 切り替え 鍵 誰", "空き家 片付け前 相談", "管理から賃貸 空き家"], "tags": ["空き家", "管理から賃貸"], "locales": ["ja", "en", "zh-tw", "zh"], "hubLinks": ["/souzoku/akiya"], "localesWithTranslations": ["en", "zh-tw", "zh"]},
   {"file": "223-akiya-kasaihoken-mukyoju-tsutaekata.md", "slug": "akiya-kasaihoken-mukyoju-tsutaekata", "title": "実家が空き家になったら火災保険はどう伝える？ 解約する前の確認メモ", "publishedAt": "2026-11-30", "category": "相続", "excerpt": "親御さんが転居して誰も住んでいないときは、片付けや売却が終わるのを待たず、契約中の保険会社・代理店に現況を伝えてください。家財があるかだけでは分かりません。一時的な不在か、今後どう使う予定かを、分かる範囲で整理します。", "keywords": ["空き家 火災保険 施設入居 伝えること", "空き家 片付け前 相談", "維持 空き家"], "tags": ["空き家", "維持"], "locales": ["ja", "en", "zh-tw", "zh"], "hubLinks": ["/souzoku/akiya"], "localesWithTranslations": ["en", "zh-tw", "zh"]},
   {"file": "224-akiya-jutakuloan-chintai-ginko-sodan.md", "slug": "akiya-jutakuloan-chintai-ginko-sodan", "title": "住宅ローン返済中の自宅を貸したい。募集の前に金融機関に聞くこと", "publishedAt": "2026-11-30", "category": "相続", "excerpt": "住宅ローンが残る家は、空き家になったからすぐ貸せるとは限りません。借入先に「住めなくなった事情」「戻る見込み」「どんな期間、誰に貸したいか」を伝え、契約上の扱いを確認します。金融機関の回答前に入居日を確約しないことが大切です。", "keywords": ["住宅ローン 残る 空き家 貸す 銀行 相談 質問", "空き家 片付け前 相談", "融資と貸出 空き家"], "tags": ["空き家", "融資と貸出"], "locales": ["ja", "en", "zh-tw", "zh"], "hubLinks": ["/souzoku/akiya"], "localesWithTranslations": ["en", "zh-tw", "zh"]},
+  {
+    file: "225-jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede.md",
+    slug: "jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede",
+    title: "時間貸駐車場（コインパーキング）の用地を探す：駐車場法の路外駐車場届出と都市計画法で見る物件の可否",
+    publishedAt: "2026-11-29",
+    category: "投資・事業用不動産",
+    excerpt:
+      "遊休地や相続した土地で時間貸駐車場（コインパーキング）を始めるとき、物件側で最初に効くのは3点です。都市計画区域内で駐車部分500平方メートル以上かつ料金徴収の路外駐車場は、あらかじめ都道府県知事等への届出が要ること（駐車場法第11条・第12条）、平面か機械式・立体かで建築確認等が変わること、出入口が技術的基準に合うこと。東京都文京区の宅地建物取引士兼行政書士が、契約前に確認できることを条文から整理します。",
+    keywords: [
+      "コインパーキング 用地 要件",
+      "路外駐車場 届出 駐車場法 500平方メートル",
+      "時間貸駐車場 都市計画区域 開発許可",
+      "駐車場 出入口 施行令 技術的基準",
+      "機械式 立体駐車場 建築確認",
+    ],
+    tags: ["投資・事業用不動産", "許認可", "駐車場法", "都市計画"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi", "/office"],
+  },
+  {
+    file: "226-souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku.md",
+    slug: "souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku",
+    title: "相続した土地が地図混乱地域で公図と現況が合わない：売る前にやること、頼む先の順番",
+    publishedAt: "2026-11-29",
+    category: "相続",
+    excerpt:
+      "相続した土地の公図（地図）が現況と合わず売却・分筆・境界確定で止まっているときは、筆界（公法上の境界）と所有権界を分けて考えます。地図混乱地域で公図が信頼しにくいときは、民民の境界確定測量だけでなく、法務局の筆界特定制度（不動産登記法第123条以下）で筆界の位置を特定する道があります。申請できるのは所有権登記名義人等で相続人も含まれます。東京都文京区の宅地建物取引士兼行政書士が頼む先の順番を条文から整理します。",
+    keywords: [
+      "地図混乱地域 公図 現況 違う 売却",
+      "筆界特定制度 不動産登記法123条 法務局",
+      "筆界 所有権界 違い",
+      "筆界特定 申請 手数料 期間 標準処理期間",
+      "相続 土地 境界確定 分筆 順番",
+    ],
+    tags: ["相続", "筆界特定", "不動産登記法", "売却"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/souzoku"],
+  },
+  {
+    file: "227-chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd.md",
+    slug: "chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd",
+    title: "中古住宅を買う中国語の買主へ：既存住宅状況調査（インスペクション）と瑕疵保険をデューデリに組み込む",
+    publishedAt: "2026-11-29",
+    category: "投資・事業用不動産",
+    excerpt:
+      "中国語圏の買主が日本の中古戸建て・マンションを買うとき、デューデリに組み込みたいのが既存住宅状況調査（インスペクション）と既存住宅売買瑕疵保険です。宅地建物取引業法は既存建物で調査業者のあっせん（第34条の2）、重要事項説明での調査の有無と結果概要（第35条）を定めます。調査は劣化事象を見るもので瑕疵の不存在は保証しません。東京都文京区の宅地建物取引士兼行政書士が買主側デューデリの観点を条文から整理します。",
+    keywords: [
+      "既存住宅状況調査 インスペクション 中古住宅",
+      "宅地建物取引業法 35条 建物状況調査 重要事項説明",
+      "既存住宅売買瑕疵保険 住宅瑕疵担保責任保険法人",
+      "既存住宅状況調査技術者 建築士",
+      "契約不適合責任 民法566条 中古住宅 買主",
+    ],
+    tags: ["投資・事業用不動産", "インスペクション", "宅地建物取引業法", "中国語"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi"],
+  },
 ];
 
 function toPlainText(md: string): string {
