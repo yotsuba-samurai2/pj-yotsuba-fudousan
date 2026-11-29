@@ -19247,5 +19247,2183 @@ export const REALESTATE_COLUMNS_DAILY_SEED: RealestateSeedColumnDaily[] = [
         ]
       }
     }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-kagu-tatemono-chosa-mienai",
+    "title": "家具が残った実家でも建物状況調査はできる？ 見えない場所の伝え方",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "家具があるだけで、家全体を片付けるまで現地確認ができないわけではありません。ただし、大型家具や荷物で隠れた場所は見られないことがあります。「異常なし」と「確認できなかった」を分けて、必要な場所だけ次の確認を頼みます。",
+    "content": "**結論（先に要点）**：家具があるだけで、家全体を片付けるまで現地確認ができないわけではありません。ただし、大型家具や荷物で隠れた場所は見られないことがあります。「異常なし」と「確認できなかった」を分けて、必要な場所だけ次の確認を頼みます。\n\n## 不動産会社の訪問と「建物状況調査」は同じ？\n\n違います。不動産会社の訪問は、賃貸・売買の条件を検討するためのものです。売買の文脈でいう建物状況調査は、所定の講習を修了した建築士が、建物の構造上主要な部分や雨水の浸入を防止する部分などを対象に、基準に沿って行います。室内を見た不動産会社がその場で耐震性や雨漏りの原因を保証するものではありません。\n\n## 事前にどんな障害物を伝える？\n\n| 例 | 調査を頼む前に伝えること | 所有者がしなくてよいこと |\n|---|---|---|\n| 点検口の上に大きな家具がある | 場所、移動の可否、動かす場合に頼める人 | 当日までに一人で重量物を動かす |\n| 天井の一部が高い棚で見えない | 入口から分かる範囲と、棚の扱いを決められる人 | 脚立で上って裏を撮影する |\n| 誰も鍵を持っていない部屋がある | 入室できない理由、後日確認できるか | 勝手に解錠や入室を手配する |\n\n住宅瑕疵担保責任保険協会のQ&Aは、動かせない家具などで調査できない部分は、その旨を報告書に記すと説明しています。見えない部分は「問題がなかった」ことにはなりません。反対に、「確認できなかった」ことだけで欠陥の存在を示すものでもありません。\n\n## 調査の後は何を判断する？\n\n例えば台所の床下点検口だけを開けられなかったなら、まず報告書で未調査範囲を確かめます。その上で、家具を動かす費用、再訪の可否、結果を知りたい時期を調査者に尋ねます。全室の片付けを先に発注する判断とは別です。異臭や床の沈みがある場合は近づかず、まず専門家に安全に確認する方法を相談してください。\n\n売却を検討する方は、知っている不具合と未確認箇所を書き分けて担当者に伝えてください。「現状のまま」という言葉は、その情報を省略するための言い方ではありません。\n\n最初は町名と、入れない部屋・見えない場所があることだけでもご相談いただけます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 棚の裏が見えないまま調査を頼めますか？**\nA. 事前にその旨を伝え、見られる範囲で調査するか、持ち主の同意のもと日を改めるかを相談できます。調査できなかった範囲を記録に残すことが肝心です。\n\n**Q. 眺めただけで『問題なし』と言えますか？**\nA. 目で確認できた箇所、手の届かなかった箇所、当日動かせなかった物を区別します。報告書の結論だけでなく対象と方法・確認不能箇所も読みましょう。\n\n**Q. 古いタンスは調査員が動かしてくれますか？**\nA. 移動を依頼内容に含むか、別途誰が手配するかを予約前に確認します。転倒しやすい物を家族だけで動かさないことも大切です。\n\n**Q. 再訪を依頼すべきなのはどんな場合？**\nA. 隠れた場所の結果が修理や取引条件に影響しそうなときです。家具を移した後にどの範囲を、どの方法で再確認するか、費用と一緒に相談します。\n\n## この記事の出典（一次情報）\n\n- [国土交通省「既存住宅流通について（建物状況調査）」](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00063.html)\n- [住宅瑕疵担保責任保険協会「既存住宅状況調査」Q11ほか](https://www.kashihoken.or.jp/individuals/kizon/jyokyochosa-qa.php)\n\n資料確認日：2026年11月29日。\n\n建物状況調査の要否、調査可能範囲、追加調査の要否は建物ごとに異なります。診断・安全判定は専門家にご確認ください。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家 インスペクション 家具がある 調査できない",
+      "空き家 片付け前 相談",
+      "査定 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "査定"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "棚の裏が見えないまま調査を頼めますか？",
+        "answer": "事前にその旨を伝え、見られる範囲で調査するか、持ち主の同意のもと日を改めるかを相談できます。調査できなかった範囲を記録に残すことが肝心です。"
+      },
+      {
+        "question": "眺めただけで『問題なし』と言えますか？",
+        "answer": "目で確認できた箇所、手の届かなかった箇所、当日動かせなかった物を区別します。報告書の結論だけでなく対象と方法・確認不能箇所も読みましょう。"
+      },
+      {
+        "question": "古いタンスは調査員が動かしてくれますか？",
+        "answer": "移動を依頼内容に含むか、別途誰が手配するかを予約前に確認します。転倒しやすい物を家族だけで動かさないことも大切です。"
+      },
+      {
+        "question": "再訪を依頼すべきなのはどんな場合？",
+        "answer": "隠れた場所の結果が修理や取引条件に影響しそうなときです。家具を移した後にどの範囲を、どの方法で再確認するか、費用と一緒に相談します。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Can you get a home inspection in Japan with furniture still in place?",
+        "excerpt": "You may not have to empty the house. Tell the inspector what is blocked, record what they could not check, and arrange a return visit only where it matters.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** You don't have to empty the whole family home before someone can take a look. But large furniture or boxes can hide parts of the building. Keep “no issues found” separate from “could not inspect,” and arrange a follow-up only for the areas you need to check.\n\n## Is a real estate agent's visit the same as a building condition inspection?\n\nAn agent's visit helps you think through the terms on which you might rent out or sell the home. For an existing-home sale in Japan, if a formal building condition inspection (建物状況調査) is commissioned, it is carried out by a licensed architect who has completed the required training. The architect follows prescribed standards to inspect parts of the building such as the main load-bearing elements and the parts that keep rainwater out. An agent's walk-through does not certify the home's earthquake resistance or confirm the cause of a leak.\n\n## What might get in the inspector's way?\n\n| Example | What to tell the inspector before booking | What you don't have to do yourself |\n|---|---|---|\n| A heavy piece of furniture covers an access hatch. | Where it is, whether it can be moved, and who could move it if needed. | Move heavy furniture alone before the appointment. |\n| A tall shelving unit hides part of the ceiling. | What you can see from the doorway and who can decide what to do with the shelves. | Climb a stepladder to photograph what's behind the unit. |\n| Nobody has a key to one room. | Why the room can't be entered and whether it could be checked later. | Arrange to have it unlocked or entered without permission. |\n\nThe Housing Defect Liability Insurance Association's FAQ explains that if an immovable piece of furniture prevents access, the report records that the area could not be inspected. An uninspected area should not be described as problem-free. Nor is a lack of inspection evidence of a defect.\n\n## What should you decide after the inspection?\n\nSuppose the inspector couldn't open the kitchen hatch to the space under the floor. Start with the report: check exactly what they couldn't inspect. Then ask the inspector what it would cost to move the furniture, whether a return visit is possible, and whether you can get the results by the date you need them. That's a separate decision from paying to clear every room. If you smell something unusual or notice that the floor is sagging, keep away and ask a specialist how to check it safely.\n\nIf you're considering a sale, tell your agent separately about the defects you know about and the areas that haven't been checked. Describing a sale as “as is” is no reason to leave that information out.\n\nFor a first conversation, you can simply tell us the neighborhood and which rooms or areas you can't enter or see. [Talk to Yotsuba Real Estate before clearing out a vacant home](https://luck428.com/en/souzoku/akiya)\n\n## Frequently Asked Questions\n\n**Q. Can I book an inspection even if I can't see behind a shelving unit?**\nA. Tell the inspector up front. You can discuss inspecting the accessible areas now or returning later with the owner's consent. Make sure the report specifies which areas couldn't be inspected.\n\n**Q. Can someone say “no issues found” after a quick look?**\nA. Separate what was visible from what was out of reach or hidden by items that couldn't be moved that day. Read the scope, method, and inaccessible areas in the report, not just the conclusion.\n\n**Q. Will the inspector move an old chest of drawers?**\nA. Check before you book whether moving it is included and, if not, who should arrange it. If the furniture could topple, don't try to move it without professional help.\n\n**Q. When is it worth asking the inspector to come back?**\nA. Consider a second visit when what is hidden could affect your repair plans or the terms of a sale. Ask which areas the inspector would recheck once the furniture has been moved, how they would check them, and what the visit would cost.\n\n## Primary sources (in Japanese)\n\n- [国土交通省「既存住宅流通について（建物状況調査）」](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00063.html)\n- [住宅瑕疵担保責任保険協会「既存住宅状況調査」Q11ほか](https://www.kashihoken.or.jp/individuals/kizon/jyokyochosa-qa.php)\n\nSources checked on November 29, 2026.\n\nWhether an inspection is useful, what it can cover, and whether further investigation is needed depend on the building. Consult a qualified specialist to diagnose a problem or assess safety.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)",
+        "faq": [
+          {
+            "question": "Can I book an inspection even if I can't see behind a shelving unit?",
+            "answer": "Tell the inspector up front. You can discuss inspecting the accessible areas now or returning later with the owner's consent. Make sure the report specifies which areas couldn't be inspected."
+          },
+          {
+            "question": "Can someone say “no issues found” after a quick look?",
+            "answer": "Separate what was visible from what was out of reach or hidden by items that couldn't be moved that day. Read the scope, method, and inaccessible areas in the report, not just the conclusion."
+          },
+          {
+            "question": "Will the inspector move an old chest of drawers?",
+            "answer": "Check before you book whether moving it is included and, if not, who should arrange it. If the furniture could topple, don't try to move it without professional help."
+          },
+          {
+            "question": "When is it worth asking the inspector to come back?",
+            "answer": "Consider a second visit when what is hidden could affect your repair plans or the terms of a sale. Ask which areas the inspector would recheck once the furniture has been moved, how they would check them, and what the visit would cost."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "老家還有家具，能做建物現況調查嗎？看不到的地方要怎麼說明",
+        "excerpt": "大型家具擋住檢修口或牆面，不一定要整間清空才能勘查。先分清楚「已查、未見異常」和「沒辦法查」，再決定哪些地方需要複查。",
+        "category": "繼承",
+        "content": "**先說重點**：屋裡還有家具，不代表要等整間房子清空才能到現場查看。但大型家具或物品擋住的地方，當天可能看不到。記錄時分開寫「已確認，未見異常」與「無法確認」，再針對有必要的地方安排後續檢查。\n\n## 不動產仲介到現場看屋，和「建物現況調查」一樣嗎？\n\n不一樣。仲介到現場，是為了評估出租或買賣條件。日本中古住宅交易所說的建物現況調查（日文「建物状況調査」），則由完成指定講習的日本建築士，按照規定的標準，調查建物的主要承重部位，以及防止雨水滲入的部位等。仲介進屋看過，不代表能當場保證結構的耐震性，或判定雨水滲漏的原因。\n\n## 預約調查前，哪些遮擋或進出限制要先說？\n\n| 現場情形 | 委託調查前先說明 | 屋主不必自己做的事 |\n|---|---|---|\n| 大型家具擋住檢修口 | 位置、家具能不能搬、需要搬時可以請誰幫忙 | 為了趕在調查前，獨自搬動重物 |\n| 高櫃擋住部分天花板 | 從門口看得到哪裡、誰有權決定怎麼處理高櫃 | 爬上梯子拍櫃子後方 |\n| 有個房間沒人持有鑰匙 | 為什麼進不去、改天能否確認 | 未經同意就找人開鎖或入內 |\n\n日本住宅瑕疵擔保責任保險協會的問答說明，如果家具無法移動而有些部位不能調查，應在報告中註明。看不到，不等於「沒有問題」；反過來說，只因為無法確認，也不能認定一定有缺陷。\n\n## 拿到報告後，怎麼決定下一步？\n\n例如只有廚房的地板下檢修口沒能打開，就先看報告，把未調查的範圍找出來。再告知調查人員希望何時取得結果，並確認能否再訪，以及搬動家具的費用。不必因此先委託業者清理所有房間。如聞到異味或發現地板下陷，先不要靠近，請專業人員說明如何安全確認。\n\n如果考慮出售，請把已知的問題與未確認的部位分開記錄、告知承辦人。「按現況出售」不是省略這些資訊的理由。\n\n第一次諮詢時，先提供房屋所在的町名，說明哪間房進不去、哪些地方看不到，就可以開始。[四葉不動產｜空屋清理前諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 櫃子後面看不到，還能委託調查嗎？**\nA. 可以先說明現況，討論是否先調查看得到的範圍，或取得物品所有人同意後改天再查。重點是留下未能調查的部位紀錄。\n\n**Q. 用眼睛看一看，就能說「沒問題」嗎？**\nA. 請區分實際目視確認的部位、無法觸及的部位，以及當天沒辦法移動的東西。除了結論，也要看報告寫了查哪些部位、怎麼查、哪些地方未能確認。\n\n**Q. 調查人員會幫忙搬舊衣櫃嗎？**\nA. 預約前確認搬移是否包含在委託範圍內，若不包含，要由誰另外安排。容易翻倒的家具，不要由家人自行搬動。\n\n**Q. 什麼時候值得安排複查？**\nA. 當被遮住的部位可能影響修繕計畫或交易條件時。請先和調查人員確認移開家具後要查哪裡、用什麼方法、費用多少。\n\n## 資料來源\n\n以下為日本一手資料，連結為日文原文。\n\n- [日本國土交通省：「中古住宅流通」（建物現況調查）](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00063.html)\n- [日本住宅瑕疵擔保責任保險協會：「既存住宅状況調査」問答第 11 題等](https://www.kashihoken.or.jp/individuals/kizon/jyokyochosa-qa.php)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n是否要做建物現況調查、哪些部位能查、要不要追加調查，因房屋而異。房屋診斷和安全判定請向專業人士確認。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "櫃子後面看不到，還能委託調查嗎？",
+            "answer": "可以先說明現況，討論是否先調查看得到的範圍，或取得物品所有人同意後改天再查。重點是留下未能調查的部位紀錄。"
+          },
+          {
+            "question": "用眼睛看一看，就能說「沒問題」嗎？",
+            "answer": "請區分實際目視確認的部位、無法觸及的部位，以及當天沒辦法移動的東西。除了結論，也要看報告寫了查哪些部位、怎麼查、哪些地方未能確認。"
+          },
+          {
+            "question": "調查人員會幫忙搬舊衣櫃嗎？",
+            "answer": "預約前確認搬移是否包含在委託範圍內，若不包含，要由誰另外安排。容易翻倒的家具，不要由家人自行搬動。"
+          },
+          {
+            "question": "什麼時候值得安排複查？",
+            "answer": "當被遮住的部位可能影響修繕計畫或交易條件時。請先和調查人員確認移開家具後要查哪裡、用什麼方法、費用多少。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "父母家的家具还在，能做房屋现状调查吗？怎样说明看不到的地方",
+        "excerpt": "不必因为屋里还有家具就先清空全屋。大柜子挡住的墙、打不开的检修口，应记为“未能检查”，不等于“未发现异常”。看清哪些地方没查到，再决定是否搬家具、约人复查。",
+        "category": "继承",
+        "content": "**先说结论**：家里还有家具，不等于必须等到全屋清空才能上门查看。不过，大件家具或杂物挡住的地方，检查人员可能看不到。把“未发现异常”和“未能检查”分开记录，再决定哪些地方需要另行检查。\n\n## 房产中介上门看房，和“房屋现状调查”是一回事吗？\n\n不是。房产中介上门，是为了了解房子出租或出售的条件。在日本二手房交易中，“房屋现状调查”（日文「建物状況調査」）由完成规定培训的日本建筑士按标准进行，对象包括房屋的主要承重部位以及防止雨水渗入的部位等。中介进屋看过，不能据此当场保证房屋的抗震性能，也不能断定漏雨的原因。\n\n## 哪些妨碍检查的情况要提前说？\n\n| 现场情况举例 | 委托检查前要说明什么 | 房主不需要做什么 |\n|---|---|---|\n| 大件家具压住了检修口 | 检修口在哪儿、家具能不能移、如果要移可以请谁帮忙 | 为了赶在检查日前完成，独自搬动重物 |\n| 高柜挡住了一部分天花板 | 从门口能看清哪些地方、谁有权决定柜子怎么处理 | 爬上梯子去拍柜子后面 |\n| 有间屋子谁都没有钥匙 | 为什么进不去、以后有没有机会进去检查 | 擅自安排开锁或进屋 |\n\n日本住宅瑕疵担保责任保险协会在问答中说明，对于被无法移动的家具等挡住、没法检查的部位，检查人员会在报告里写明“未能检查”。看不见不等于没有问题；同样，“未能检查”本身也不是存在缺陷的证据。\n\n## 拿到调查报告后，怎样决定下一步？\n\n比如只有厨房地板上的检修口打不开，第一步是从报告里看清哪些部位没有查到。然后再和检查人员谈：搬开家具需要多少费用，能不能再来一次，能否在您希望的时间前拿到结果。没必要因此先委托清理所有房间。如果有异味或地板下陷，不要靠近，先请专业人士说明怎样才能安全查看。\n\n准备卖房时，把已经知道的问题和尚未查清的部位分开写给负责的中介。不能用一句“按现状出售”来省略这些信息。\n\n初次咨询时，即使只能说出房子所在的街区，以及有哪个房间进不去、哪个地方看不到，也可以开始谈。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 还看不到柜子后面，也能请人来检查吗？**\nA. 可以先说明情况，商量是先查能看到的地方，还是征得物主同意后改天再查。关键是把没能检查的范围记下来。\n\n**Q. 只看了一眼，就能说“没问题”吗？**\nA. 应区分亲眼看到的部位、无法接近的部位，以及当天没能挪开的物品。读报告时不要只看结论，还要看查了哪些地方、怎么查的、哪些地方没法查。\n\n**Q. 检查人员会帮忙搬旧衣柜吗？**\nA. 预约前先问清，委托范围包不包括搬动家具；如果不包括，由谁另行安排。容易倾倒的家具不要让家人自行搬动。\n\n**Q. 在什么情况下值得请人再来一次？**\nA. 如果被挡住的部位可能影响维修方案或交易条件，可以商量复查。先谈清家具挪开后查哪里、用什么方法查，以及需要多少费用。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国土交通省：二手房交易与房屋现状调查](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00063.html)\n- [日本住宅瑕疵担保责任保险协会：既有住宅现状调查问答，参见第11问等](https://www.kashihoken.or.jp/individuals/kizon/jyokyochosa-qa.php)\n\n资料核对日期：2026年11月29日。\n\n是否需要做房屋现状调查、能查到哪些部位、是否需要进一步调查，因建筑而异。房屋状况的诊断和安全性判断，请交由相应的专业人士。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "还看不到柜子后面，也能请人来检查吗？",
+            "answer": "可以先说明情况，商量是先查能看到的地方，还是征得物主同意后改天再查。关键是把没能检查的范围记下来。"
+          },
+          {
+            "question": "只看了一眼，就能说“没问题”吗？",
+            "answer": "应区分亲眼看到的部位、无法接近的部位，以及当天没能挪开的物品。读报告时不要只看结论，还要看查了哪些地方、怎么查的、哪些地方没法查。"
+          },
+          {
+            "question": "检查人员会帮忙搬旧衣柜吗？",
+            "answer": "预约前先问清，委托范围包不包括搬动家具；如果不包括，由谁另行安排。容易倾倒的家具不要让家人自行搬动。"
+          },
+          {
+            "question": "在什么情况下值得请人再来一次？",
+            "answer": "如果被挡住的部位可能影响维修方案或交易条件，可以商量复查。先谈清家具挪开后查哪里、用什么方法查，以及需要多少费用。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-diy-chintai-nuru-mae-shodaku",
+    "title": "空き家をDIY可で貸したい。借主が壁を塗る前に決めること",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "「壁を塗ってもいいですよ」だけでは、どの部屋の、どこまで塗ってよいかは伝わりません。空き家をDIY可で貸すなら、着工前に場所・方法・費用・退去時の扱いを工事ごとに書き分けます。既存の不具合の修理は、模様替えとは別の話です。",
+    "content": "**結論（先に要点）**：「壁を塗ってもいいですよ」だけでは、どの部屋の、どこまで塗ってよいかは伝わりません。空き家をDIY可で貸すなら、着工前に場所・方法・費用・退去時の扱いを工事ごとに書き分けます。既存の不具合の修理は、模様替えとは別の話です。\n\n## 同じ「壁1面」でも、何を書き分ける？\n\n例えば借主が「居間の壁を白くしたい」と希望した場面を考えます。壁紙の上から塗るのか、壁紙をはがすのか。建具や巾木まで塗るのか。完成後を思い浮かべるだけでは合意になりません。次のようなメモをたたき台にします。\n\n| 項目 | 記入例（仮の取り決め） |\n|---|---|\n| 工事する面、触らない部分 | 居間南側、写真Aの枠内。天井・建具・コンセントには手を加えない |\n| 方法、施工者、着手時期 | 使用予定の材料と色見本を先に提示。貸主が内容を確認してから着手 |\n| 費用、失敗したときの連絡先 | 材料費・施工費の負担者、変更が必要になった場合の連絡先を記す |\n| 工事を終えたとき、退去するとき | 完成写真の共有方法、仕上げを残すか戻すか、精算する費用の有無を書く |\n\n国土交通省のDIY型賃貸借の書式例は、工事の申請・承諾と、当事者の合意を形にする構成です。最初から家じゅうを一括で承諾することを意味しません。次の部屋も塗りたい場合は、追加箇所をもう一度確認します。\n\n## DIYから外すのはどこ？\n\n雨漏りの跡がある壁は、塗装より原因の確認が先です。電気・ガス・給排水、構造や防火に関わる変更は、借主に自由に任せる項目に混ぜず、専門家に確認します。マンションなら、室内の仕事でも規約・細則の工事申請などを確認します。「借主が直すから貸主は何もしない」という募集の仕方とは異なります。\n\n## 写真を撮るのはいつ？\n\n貸主と借主が範囲を決めた時点で、同じ位置からの作業前・後の写真を残します。古い傷や染みがあるなら別に一枚。家族写真や名前の見えるものを外し、記録の写真を募集広告に流用しないことも決めておくと安心です。\n\n工事を発注していなくても、「貸主が先に直す箇所」と「借主の希望を聞く箇所」を分けて相談できます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 入居者が自分で買った塗料なら自由に塗れますか？**\nA. 材料の購入と施工の承諾は別です。色だけでなく壁の場所、素材、退去時の扱いを確認し、合意前には買い足したり塗り始めたりしないのが無難です。\n\n**Q. 同じ白でも色見本は必要ですか？**\nA. 元の壁と同じ白とは限りません。色番号か試し塗りを合意の資料に残し、試し塗りそのものも場所と面積を決めてからにします。\n\n**Q. 壁の下から雨染みが出てきたら？**\nA. いったん作業を止めて貸主・管理窓口に連絡します。仕上げで覆う前に原因を確認する必要があるため、塗装の承諾だけで続行しないでください。\n\n**Q. 退去時に『そのままでよい』と伝えるには？**\nA. どの面のどの仕上げを対象にするのか、完成後の確認方法とともに記録します。別室の壁や新たな破損の扱いまで同じと決めつけないことが大切です。\n\n## この記事の出典（一次情報）\n\n- [国土交通省「DIY型賃貸借に関する契約書式例とガイドブック」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000046.html)\n- [国土交通省「賃貸住宅標準契約書」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [国土交通省「マンション標準管理規約」](https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html)\n\n資料確認日：2026年11月29日。\n\n本記事は工事条件の整理例です。実際の工事の可否、費用負担や契約条件は、建物と契約ごとに確認が必要です。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家 DIY賃貸 壁 塗装 貸主 承諾",
+      "空き家 片付け前 相談",
+      "貸す 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "貸す"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "入居者が自分で買った塗料なら自由に塗れますか？",
+        "answer": "材料の購入と施工の承諾は別です。色だけでなく壁の場所、素材、退去時の扱いを確認し、合意前には買い足したり塗り始めたりしないのが無難です。"
+      },
+      {
+        "question": "同じ白でも色見本は必要ですか？",
+        "answer": "元の壁と同じ白とは限りません。色番号か試し塗りを合意の資料に残し、試し塗りそのものも場所と面積を決めてからにします。"
+      },
+      {
+        "question": "壁の下から雨染みが出てきたら？",
+        "answer": "いったん作業を止めて貸主・管理窓口に連絡します。仕上げで覆う前に原因を確認する必要があるため、塗装の承諾だけで続行しないでください。"
+      },
+      {
+        "question": "退去時に『そのままでよい』と伝えるには？",
+        "answer": "どの面のどの仕上げを対象にするのか、完成後の確認方法とともに記録します。別室の壁や新たな破損の扱いまで同じと決めつけないことが大切です。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "A DIY-friendly rental: What to agree before a tenant paints the walls",
+        "excerpt": "If you're renting out a vacant home and plan to allow DIY, put the scope, method, costs, and move-out terms in writing before work begins.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** “Yes, you can paint” doesn't tell a tenant which room or which part of a wall they can paint. If you plan to allow DIY in a vacant home you rent out, put the location, method, costs, and move-out terms in writing for each job before it starts. Keep repairs to existing problems separate from decorating.\n\n## What needs to be agreed even for a single wall?\n\nSuppose a tenant would like to paint the living-room wall white. Will they paint over the wallpaper or strip it first? Will they paint the doors and baseboards too? A shared idea of what the room should look like doesn't settle those questions. Start with a note like this one.\n\n| What to agree on | Example of what to write down |\n|---|---|\n| What can be painted and what should be left alone | The south wall of the living room, within the area marked in Photo A. Leave the ceiling, doors and fittings, and electrical outlets untouched. |\n| Method, who will do the work, and when it can start | Show the planned materials and a color sample in advance. Start only after the landlord has reviewed the proposal and given approval. |\n| Costs and who to call if something goes wrong | Record who pays for materials and labor, and who to contact if the plan needs to change. |\n| What happens when the work is done and at move-out | Agree how to share photos of the finished work, whether the finish can stay or must be restored to its previous condition, and whether any costs need to be settled. |\n\nJapan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) publishes model documents for DIY-friendly leases (DIY型賃貸借). They show how to record the proposed work, the landlord's approval, and the terms both sides have agreed to. Approval for one area doesn't cover the whole house. If the tenant wants to paint another room, check and agree on that area separately.\n\n## What should you keep out of the DIY agreement?\n\nIf a wall shows signs of a leak, have the cause checked before painting. Consult a qualified specialist about changes to electrical, gas, water supply or drainage systems, or anything that affects the structure or fire safety. Don't leave those decisions to the tenant. In a condominium building, check the management rules and any application requirements even for work inside the unit. Permitting DIY is not a way for the landlord to leave necessary repairs to the tenant by default.\n\n## When should you take photos?\n\nOnce the landlord and tenant have agreed on the work, take photos from the same spots before and after it. Take a separate photo of any existing scratches or stains. Keep family photos and anything displaying someone's name out of the frame. Agree that photos taken as a record of the work won't be reused in a rental listing.\n\nYou don't need to commission work before you ask for advice. Start by separating what the landlord needs to fix from what the tenant might want to change. [Talk to Yotsuba Real Estate before clearing out a vacant home](https://luck428.com/en/souzoku/akiya)\n\n## Frequently Asked Questions\n\n**Q. If a tenant buys their own paint, can they start painting?**\nA. Buying paint isn't the same as having permission to use it. Agree on the color, the wall, its surface material, and what happens at move-out. Until you've agreed, it's best not to buy more paint or start work.\n\n**Q. Do we need a color sample if we're just painting the wall white?**\nA. The new white may not match the old one. Keep the paint color code or a record of an agreed test patch with the written agreement. Agree where and how large a test patch can be before applying it.\n\n**Q. What if the work uncovers a stain that might be from a leak?**\nA. Stop work and contact the landlord or property manager. The cause needs to be checked before anyone covers the stain. Don't carry on just because the painting was approved.\n\n**Q. How do we record that the tenant can leave the new paint as it is at move-out?**\nA. Record exactly which surfaces and finishes that permission covers, and how the work will be checked when it's finished. Don't assume the permission covers other rooms or changes how any new damage will be handled.\n\n## Primary sources (in Japanese)\n\n- [国土交通省「DIY型賃貸借に関する契約書式例とガイドブック」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000046.html)\n- [国土交通省「賃貸住宅標準契約書」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [国土交通省「マンション標準管理規約」](https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html)\n\nSources checked on November 29, 2026.\n\nThis is an example of how to record the terms of a DIY project. Whether the work is permitted, who pays, and what the lease should say need to be checked for each building and agreement.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)",
+        "faq": [
+          {
+            "question": "If a tenant buys their own paint, can they start painting?",
+            "answer": "Buying paint isn't the same as having permission to use it. Agree on the color, the wall, its surface material, and what happens at move-out. Until you've agreed, it's best not to buy more paint or start work."
+          },
+          {
+            "question": "Do we need a color sample if we're just painting the wall white?",
+            "answer": "The new white may not match the old one. Keep the paint color code or a record of an agreed test patch with the written agreement. Agree where and how large a test patch can be before applying it."
+          },
+          {
+            "question": "What if the work uncovers a stain that might be from a leak?",
+            "answer": "Stop work and contact the landlord or property manager. The cause needs to be checked before anyone covers the stain. Don't carry on just because the painting was approved."
+          },
+          {
+            "question": "How do we record that the tenant can leave the new paint as it is at move-out?",
+            "answer": "Record exactly which surfaces and finishes that permission covers, and how the work will be checked when it's finished. Don't assume the permission covers other rooms or changes how any new damage will be handled."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "想把空屋出租，允許房客 DIY？刷牆前先把這些事說清楚",
+        "excerpt": "可以刷牆，不等於每面牆都能動。從施作位置、方法、費用，到搬走時要不要恢復原狀，每項改裝都在開工前說清楚。",
+        "category": "繼承",
+        "content": "**先說重點**：只說「可以刷牆」，房客不一定知道能刷哪一間、哪一面、刷到哪裡。若出租空屋時要讓房客自行改裝，請在開工前逐項寫明施作位置、做法、費用，以及退租時怎麼處理。房屋原有問題該怎麼修，要和改裝分開談。\n\n## 同樣說「刷一面牆」，要把哪些事寫清楚？\n\n假設房客想把客廳的牆刷成白色。是直接在壁紙上刷，還是先撕掉壁紙？門窗或踢腳板也會刷嗎？光是想像完工後的樣子，還不算達成共識。可以先用這張表討論。\n\n| 要確認的項目 | 示範寫法（僅為假設） |\n|---|---|\n| 施作範圍，以及哪些地方不動 | 客廳南側，照片 A 框起來的範圍。天花板、門窗等構件和插座都不動。 |\n| 施工方式、由誰做、何時開始 | 先提供預計使用的材料和色樣，屋主確認內容後再開工。 |\n| 費用，以及出問題要找誰 | 記下材料費與施工費由誰負擔、需要變更時找誰。 |\n| 完工與退租時怎麼處理 | 說明如何分享完工照片、要保留刷好的牆面還是恢復原狀，以及是否有費用要結算。 |\n\n日本國土交通省的 DIY 型租賃書面範例，讓房客提出施工申請、屋主確認同意，再把雙方的約定留下來。這不代表屋主同意一次改完整間房子。想再刷另一個房間，就重新確認新增的範圍。\n\n## 哪些工程不適合交給房客自行改裝？\n\n牆上若有雨水滲漏的痕跡，先查原因，不要急著刷漆。電力、瓦斯、給排水、建物結構或防火相關的變更，不要列為房客可以自行決定的項目，先請專業人士確認。如果是公寓大樓，即使只在屋內施工，也要查管理規約與使用細則，包括是否須事前申請。開放 DIY 不等於刊登廣告時就能說「全部由房客自己修，屋主不處理」。\n\n## 什麼時候要拍照？\n\n雙方確認施作範圍後，開工前先拍，完工後站在同一位置再拍。原有的刮傷或污漬，另外拍照留存。拍攝時避開家庭照片及看得見姓名的物品，並事先約定紀錄用照片不轉作出租廣告。\n\n即使還沒發包，也能先把「屋主要先修的地方」和「可以聽聽房客想法的地方」分開談。[四葉不動產｜空屋清理前諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 油漆是房客自己買的，就可以直接刷嗎？**\nA. 買材料和取得施工同意是兩件事。除了顏色，也要確認牆的位置、材料及退租時的處理方式。還沒有共識前，先不要繼續買材料或開始刷。\n\n**Q. 都是白色，還需要色樣嗎？**\nA. 不一定和原本牆面的白色相同。可以把色號或試刷結果附在雙方約定的文件中；就連試刷，也先說好位置和面積再做。\n\n**Q. 施工時才發現原本遮住的雨水漬，怎麼辦？**\nA. 先暫停，聯絡屋主或管理窗口。上漆蓋住之前先確認原因，不要只憑原先的刷牆同意就繼續施工。\n\n**Q. 退租時如果不用恢復原狀，要怎麼約定？**\nA. 記下哪一面牆、哪種處理可以保留，以及完工後如何確認。其他房間的牆或後來新增的損壞，不要當成也適用同一個約定。\n\n## 資料來源\n\n以下為日本官方一手資料，連結為日文原文。\n\n- [日本國土交通省：「DIY 型租賃的契約範例與指南」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000046.html)\n- [日本國土交通省：《賃貸住宅標準契約書》（出租住宅標準契約）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [日本國土交通省：《マンション標準管理規約》（公寓大樓標準管理規約）](https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n本文僅示範怎麼整理施工條件。能否施工、費用由誰負擔及契約條件，都要按房屋與契約逐一確認。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "油漆是房客自己買的，就可以直接刷嗎？",
+            "answer": "買材料和取得施工同意是兩件事。除了顏色，也要確認牆的位置、材料及退租時的處理方式。還沒有共識前，先不要繼續買材料或開始刷。"
+          },
+          {
+            "question": "都是白色，還需要色樣嗎？",
+            "answer": "不一定和原本牆面的白色相同。可以把色號或試刷結果附在雙方約定的文件中；就連試刷，也先說好位置和面積再做。"
+          },
+          {
+            "question": "施工時才發現原本遮住的雨水漬，怎麼辦？",
+            "answer": "先暫停，聯絡屋主或管理窗口。上漆蓋住之前先確認原因，不要只憑原先的刷牆同意就繼續施工。"
+          },
+          {
+            "question": "退租時如果不用恢復原狀，要怎麼約定？",
+            "answer": "記下哪一面牆、哪種處理可以保留，以及完工後如何確認。其他房間的牆或後來新增的損壞，不要當成也適用同一個約定。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "出租空置房想允许DIY？租客刷墙前，先把这些事写清楚",
+        "excerpt": "一句“可以刷墙”没说明是哪间房、哪面墙。出租日本的空置房时，最好逐项写清施工位置和做法、谁来付钱，以及退租时要不要恢复原状。原有损坏的维修要另行处理。",
+        "category": "继承",
+        "content": "**先说结论**：一句“可以刷墙”，没说清哪间房可以刷、能刷到哪里。如果出租空置房时想允许租客自己动手改装，应在开工前逐项写清位置、做法、费用以及退租时怎么处理。修理原有的损坏则是另一件事，不能和改变装饰混在一起。\n\n## 同样是刷“一面墙”，哪些细节要单独写明？\n\n假设租客说：“我想把客厅那面墙刷白。”是直接刷在墙纸上，还是先撕掉墙纸？门窗和踢脚线要不要一起刷？双方光是想象完工后的样子，还不能算达成了约定。可以拿下面的例子逐项商量。\n\n| 项目 | 可以怎样写（假设的约定） |\n|---|---|\n| 哪一面要刷，哪些地方不能动 | 只刷客厅南侧墙面照片A框出的部分。天花板、门窗和插座不动。 |\n| 施工方法、施工人和开工时间 | 先提供拟用材料和色样，征得房东明确同意后再动工。 |\n| 谁付费，施工不顺时联系谁 | 写明材料费和施工费分别由谁承担，方案需要变动时找谁。 |\n| 完工后怎么确认，退租时怎么交还 | 写明完工照片怎样分享，新刷的墙面是保留还是恢复原状，有没有需要结算的费用。 |\n\n日本国土交通省的DIY型房屋租赁合同示例，把施工申请、房东同意和双方达成的约定分别记录下来。这并非一次同意就可以改整套房子。如果租客之后还想刷另一个房间，新增的部分要另行确认。\n\n## 哪些不应交给租客自由DIY？\n\n有雨水渗漏痕迹的墙，先查原因，再考虑刷漆。涉及电气、燃气、给排水、房屋结构或消防安全的改动，不要混入租客可以自由施工的清单，应先问专业人士。若是公寓，即便只在自家室内作业，也要查阅该楼的管理规约和实施细则，确认是否要先申请施工。允许租客DIY，不等于可以在招租时说“反正租客会修，房东什么都不用做”。\n\n## 什么时候拍照？\n\n房东和租客商定范围后，先拍施工前的照片，完工时再从同一位置拍一张作对比。原来就有的划痕或污渍可以单独再拍一张。拍摄前移开家庭合影和带姓名的物品，也可以提前约定，记录施工用的照片不拿去做招租广告。\n\n还没找人施工，也可以先区分“房东应先安排维修的地方”和“可以听听租客想法的地方”。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 涂料是租客自己买的，就能随意刷吗？**\nA. 买材料不等于获得施工许可。除了颜色，还要确认是哪面墙、墙面材质和退租时的处理。谈妥之前，先别继续买材料，也别动手刷。\n\n**Q. 都是白色，也需要色样吗？**\nA. 即使都叫白色，新买的漆也未必和原墙是同一色调。可以把双方认可的色号或试刷效果留作记录；即使只试刷一小块，也要先说好位置和面积。\n\n**Q. 刷墙时发现原有涂层下面有雨水渗漏的痕迹，怎么办？**\nA. 先停工，联系房东或房屋管理人员。在新涂层把痕迹盖住以前，要查明原因；不要因为已经同意刷墙就继续施工。\n\n**Q. 房东同意退租时“不用刷回去”，怎样写清楚？**\nA. 写明具体是哪面墙、允许保留哪种完工效果，以及完工后双方怎样核对。不要据此推定其他房间的墙、或者施工后新增的损坏也一概不用处理。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国土交通省：DIY型房屋租赁合同示例及使用指南](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000046.html)\n- [日本国土交通省：《住宅租赁标准合同》示范文本](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [日本国土交通省：《公寓标准管理规约》示范文本](https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html)\n\n资料核对日期：2026年11月29日。\n\n本文举例说明怎样梳理施工条件。实际能不能施工、谁承担费用、如何约定，需要结合具体房屋及租赁合同确认。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "涂料是租客自己买的，就能随意刷吗？",
+            "answer": "买材料不等于获得施工许可。除了颜色，还要确认是哪面墙、墙面材质和退租时的处理。谈妥之前，先别继续买材料，也别动手刷。"
+          },
+          {
+            "question": "都是白色，也需要色样吗？",
+            "answer": "即使都叫白色，新买的漆也未必和原墙是同一色调。可以把双方认可的色号或试刷效果留作记录；即使只试刷一小块，也要先说好位置和面积。"
+          },
+          {
+            "question": "刷墙时发现原有涂层下面有雨水渗漏的痕迹，怎么办？",
+            "answer": "先停工，联系房东或房屋管理人员。在新涂层把痕迹盖住以前，要查明原因；不要因为已经同意刷墙就继续施工。"
+          },
+          {
+            "question": "房东同意退租时“不用刷回去”，怎样写清楚？",
+            "answer": "写明具体是哪面墙、允许保留哪种完工效果，以及完工后双方怎样核对。不要据此推定其他房间的墙、或者施工后新增的损坏也一概不用处理。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-shisetsu-nyukyo-oya-no-kibo-memo",
+    "title": "親が施設に入ったら、実家をどうする？ 最初の面会で聞きたい3つのこと",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "親御さんが施設に移ったら、片付けの手配より先に「戻って過ごしたいか」「手元に置きたい物は何か」「家族が調べてよいことは何か」を聞いてみてください。貸す・売ると今決めず、本人の言葉を残すところから始められます。",
+    "content": "**結論（先に要点）**：親御さんが施設に移ったら、片付けの手配より先に「戻って過ごしたいか」「手元に置きたい物は何か」「家族が調べてよいことは何か」を聞いてみてください。貸す・売ると今決めず、本人の言葉を残すところから始められます。\n\n## 「もう住まないよね」と聞かずに、どう話を始める？\n\n「今度、家から何を持ってこようか」。この聞き方なら、家の処分を決めてもらう必要はありません。例えば「いつもの湯飲みを」「庭の梅は春に見たい」と返ってきたら、湯飲みは次回に持参し、庭は見に行ける状態を保つという、当面の方針ができます。これは会話の例であり、実際のお客様の事例ではありません。\n\n| 家族が聞くこと | 手元のメモに書くこと |\n|---|---|\n| 家でまたしたいことはある？ | 「春に庭を見る」など、ご本人の言葉。戻る時期が未定なら未定のまま |\n| 手元に欲しいもの、今は触らないでほしいものは？ | 品物と置いてある部屋。例：寝室の引き出しはご本人と後日確認 |\n| 家族がどこまで相談してもよい？ | 例：不動産会社に家賃の目安を聞くまで。訪問・撮影・家財処分は別に確認 |\n\n国土交通省などの「住まいのエンディングノート」も、ご本人の希望と家の情報を書き残すための道具です。全部を一度で埋めなくてかまいません。\n\n## 本人の希望を聞くことと、家族が契約することはどう違う？\n\n「家賃を調べてみて」と「貸す契約をして」は違います。家族の連絡担当者は、見積りを受け取ったという理由だけで工事や処分を発注しないでください。共有者がいる場合はその人の意向も別に確認します。施設の緊急連絡先になっていても、それだけで、ご本人に代わって自宅の賃貸・売却を決められるわけではありません。\n\nご本人の意思や代理権を確かめられないときは、希望の聞き取りや維持費の把握と、募集・契約を分けます。法定後見では、成年後見人が本人に代わって居住用の不動産を売ったり貸したりするには、家庭裁判所の許可が必要です。不動産を処分する代理権を与えられた保佐人・補助人も同じです。施設に入る前に住んでいた家も対象になり得ます。家族だけで契約の可否を判断せず、事情に応じて弁護士等に確認してください。\n\n## 次の面会までに何を用意する？\n\nメモを「本人が望むこと」「家族が調べること」「次に本人に聞くこと」の3行にします。売却の意向がないのに査定を迫る必要はありません。維持費が気がかりなら、まず誰が何を支払っているかを確認するだけで、次の話が具体的になります。\n\n文京区のご実家について本人と話し始めた段階でも、貸した場合・売った場合に何を調べるかを整理できます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 親が『任せる』と言ったら、何を確認しますか？**\nA. 家賃を聞くまでか、家財を動かしてよいのか、売買契約まで含むのかでは意味が違います。次の面会で一つずつ確かめ、希望のメモと正式な委任の書類は分けてください。\n\n**Q. 兄弟で希望の聞き取り方が違ったら？**\nA. 決をとって上書きせず、『いつ、誰に、どんな言葉で話したか』を並べます。体調のよい日に、写真など本人が選びやすい材料を使って聞き直せます。\n\n**Q. 片付けた写真がなくても家族で話せますか？**\nA. 家や間取りの簡単な絵でも十分です。私物の写真を家族全員に送る前に、どこまで見せてよいかも本人に聞いておくと安心です。\n\n**Q. メモの最初の一行は何にすればいい？**\nA. 『次の面会に持っていく物』など次にかなえられる希望を一つ。その後に『まだ決めていないこと』を書くと、売る前提で話が進むのを防げます。\n\n## この記事の出典（一次情報）\n\n- [国土交通省「住まいのエンディングノート」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_fr3_000054.html)\n- [裁判所「成年被後見人等の居住用不動産の処分についての許可」](https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_25_04/index.html)\n- [文京区「空家等に関すること」](https://www.city.bunkyo.lg.jp/b032/p007802.html)\n\n資料確認日：2026年11月29日。\n\n本記事は一般的な情報提供です。ご家族それぞれの代理権や裁判所の許可の要否は、個別に資格者にご確認ください。\n\n不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "施設に入った親 実家 片付け 何を聞く",
+      "空き家 片付け前 相談",
+      "施設 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "施設"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "親が『任せる』と言ったら、何を確認しますか？",
+        "answer": "家賃を聞くまでか、家財を動かしてよいのか、売買契約まで含むのかでは意味が違います。次の面会で一つずつ確かめ、希望のメモと正式な委任の書類は分けてください。"
+      },
+      {
+        "question": "兄弟で希望の聞き取り方が違ったら？",
+        "answer": "決をとって上書きせず、『いつ、誰に、どんな言葉で話したか』を並べます。体調のよい日に、写真など本人が選びやすい材料を使って聞き直せます。"
+      },
+      {
+        "question": "片付けた写真がなくても家族で話せますか？",
+        "answer": "家や間取りの簡単な絵でも十分です。私物の写真を家族全員に送る前に、どこまで見せてよいかも本人に聞いておくと安心です。"
+      },
+      {
+        "question": "メモの最初の一行は何にすればいい？",
+        "answer": "『次の面会に持っていく物』など次にかなえられる希望を一つ。その後に『まだ決めていないこと』を書くと、売る前提で話が進むのを防げます。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "After a parent moves into a care facility: Three questions about the family home",
+        "excerpt": "At your first visit, ask what your parent wants to do at home, what they'd like nearby, and what you may look into before deciding whether to rent or sell.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** If your parent has moved into a care facility, ask them a few questions before arranging a house clear-out. Find out whether they would like to spend time at home again, what they want to keep close, and what they're comfortable with the family looking into. You don't have to decide now whether to rent or sell. Start by writing down what they say in their own words.\n\n## How do you start without asking, “You're not going to live there again, are you?”\n\nTry asking, “What would you like me to bring from home next time?” There's no need to make a decision about the house. If your parent says, “The teacup I always use,” or “I want to see the plum tree in spring,” you have a plan for now: bring the teacup next time and keep the garden accessible so your parent can visit. This is a sample conversation, not a client story.\n\n| What to ask | What to write down |\n|---|---|\n| Is there anything you'd like to do at home again? | Use your parent's words, such as “See the garden in spring.” If there's no date in mind, leave it open. |\n| What do you want to have nearby? Is there anything you'd like us to leave alone for now? | Note the item and where it is. For example: leave the bedroom drawers until we can go through them with you. |\n| What are you comfortable with us asking about on your behalf? | For example: ask an agent how much the house might rent for. Check separately before arranging a visit, taking photos, or disposing of belongings. |\n\nJapan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) and its partners publish a home planning workbook (住まいのエンディングノート) for recording what someone wants for their home and the details others may need. You don't need to fill out every page at once.\n\n## How is asking what your parent wants different from signing on their behalf?\n\n“Find out what rent we could get” is different from “Sign a lease.” If you're the family contact, don't commission work or dispose of belongings just because you received an estimate. If the property has co-owners, check what they want separately. Being listed as the care facility's emergency contact doesn't, by itself, give you authority to rent out or sell the home on your parent's behalf.\n\nIf you can't establish what your parent wants or who has authority to act for them, keep gathering their views and checking running costs separate from advertising the property or signing a contract. Under Japan's statutory adult guardianship system, an adult guardian needs Family Court permission to sell or enter into a lease for the person's residential property on their behalf. The same applies to a court-appointed curator or assistant who has been granted authority to dispose of the property. This can include the home the person lived in before moving into a care facility. Rather than deciding as a family that you can go ahead, ask a Japanese lawyer or another qualified professional to check the circumstances.\n\n## What can you prepare before the next visit?\n\nUse three lines: “What my parent wants,” “What the family will look into,” and “What we'll ask next time.” If your parent has expressed no wish to sell, there's no need to push for an appraisal. If running costs are the concern, finding out who pays for what may be enough to make the next conversation more concrete.\n\nEven if you've only started talking about a family home in Bunkyo, you can find out what you'd need to check for renting it out and for selling it. [Talk to Yotsuba Real Estate before clearing out a vacant home](https://luck428.com/en/souzoku/akiya)\n\n## Frequently Asked Questions\n\n**Q. What should I check if my parent says, “I'll leave it to you”?**\nA. Find out whether they mean you can ask about rent, move things in the house, or go as far as signing a sale contract. Check each point separately at the next visit. Keep the note of their wishes separate from any formal document authorizing you to act.\n\n**Q. What if my siblings and I came away with different accounts of what our parent wants?**\nA. Instead of voting on which version to keep, write down when your parent spoke, whom they spoke to, and what they said. Ask again on a day when they're feeling well, using photos or other prompts that make it easier for them to say what they want.\n\n**Q. Can we have a family conversation without photos of the cleared-out house?**\nA. A simple sketch of the house or floor plan is enough. Before sharing photos of personal belongings with the whole family, ask your parent what they're comfortable showing.\n\n**Q. What should I put on the first line of my note?**\nA. Start with one wish you can act on soon, such as something to bring to the next visit. Then write down what's still undecided, so no one assumes the house will be sold.\n\n## Primary sources (in Japanese)\n\n- [国土交通省「住まいのエンディングノート」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_fr3_000054.html)\n- [裁判所「成年被後見人等の居住用不動産の処分についての許可」](https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_25_04/index.html)\n- [文京区「空家等に関すること」](https://www.city.bunkyo.lg.jp/b032/p007802.html)\n\nSources checked on November 29, 2026.\n\nThis article provides general information. Ask a qualified professional in Japan what authority each family member has to act and whether Family Court permission is needed in your situation.\n\nReal estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)",
+        "faq": [
+          {
+            "question": "What should I check if my parent says, “I'll leave it to you”?",
+            "answer": "Find out whether they mean you can ask about rent, move things in the house, or go as far as signing a sale contract. Check each point separately at the next visit. Keep the note of their wishes separate from any formal document authorizing you to act."
+          },
+          {
+            "question": "What if my siblings and I came away with different accounts of what our parent wants?",
+            "answer": "Instead of voting on which version to keep, write down when your parent spoke, whom they spoke to, and what they said. Ask again on a day when they're feeling well, using photos or other prompts that make it easier for them to say what they want."
+          },
+          {
+            "question": "Can we have a family conversation without photos of the cleared-out house?",
+            "answer": "A simple sketch of the house or floor plan is enough. Before sharing photos of personal belongings with the whole family, ask your parent what they're comfortable showing."
+          },
+          {
+            "question": "What should I put on the first line of my note?",
+            "answer": "Start with one wish you can act on soon, such as something to bring to the next visit. Then write down what's still undecided, so no one assumes the house will be sold."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "父母入住照護機構後，老家怎麼辦？第一次探望時可以問的 3 件事",
+        "excerpt": "先別急著安排清理、出租或出售。問父母還想不想回家看看、哪些物品想留在身邊，以及家人可以先查哪些事。",
+        "category": "繼承",
+        "content": "**先說重點**：父母搬進照護機構後，安排清理老家之前，先問「還想回家待一待嗎？」「哪些東西想留在身邊？」「家人可以先幫忙查哪些事？」不用現在就決定出租或出售，先把本人說的話記下來就好。\n\n## 不問「以後不住了吧」，可以怎麼開口？\n\n「下次要從家裡帶什麼給您？」這樣問，不會讓人覺得現在就得決定房子怎麼處理。比方說，對方回答「帶我平常用的茶杯來」或「春天想看看院子裡的梅樹」，家人就知道下次要帶茶杯，也能先把院子維持在方便回去看看的狀態。這只是對話示例，不是實際客戶的經歷。\n\n| 家人可以問 | 備忘錄可以記 |\n|---|---|\n| 還有什麼事想回家做？ | 直接記本人的話，例如「春天想去看看院子」。回去的時間如果還沒定，就寫「未定」。 |\n| 哪些東西想留在身邊？哪些先不要動？ | 記下物品和放在哪個房間，例如「臥室抽屜，改天和本人一起確認」。 |\n| 家人可以先幫忙問到哪一步？ | 例如「可以先問不動產仲介大概的租金」。安排到場、拍照或處理物品，都另外取得同意。 |\n\n日本國土交通省等單位編製的《住まいのエンディングノート》（住宅未來安排備忘錄），也是用來記下本人意願與房屋資訊的工具。不必一次填完。\n\n## 聽到本人的意願，就能由家人代為簽約嗎？\n\n「幫我問問租金」和「幫我簽出租契約」是兩回事。家裡負責聯絡的人，不要因為拿到報價，就直接發包施工或叫人清運物品。若房屋有其他共有人，也要另外確認他們的意願。列為照護機構的緊急聯絡人，不等於有權代本人出租或出售房屋。\n\n無法確認本人意願或代理權時，可以先記下目前聽到的意願、整理房屋的持有費用，但要把這些事和對外招租、簽約分開。依日本的法定成年後見制度，成年後見人要代本人出售或出租其居住用不動產，須事先取得家庭裁判所的許可。獲授權可代理處分不動產的保佐人或補助人也是如此。本人搬進機構前居住的房子，也可能屬於這個範圍。請不要由家人自行判斷能不能簽約，應依個別情況向律師等具備資格的人士確認。\n\n## 下次探望之前，可以準備什麼？\n\n把備忘錄分成三行：「本人想要的事」、「家人要查的事」、「下次要問本人的事」。對方沒有表達出售意願，就不用催著做估價。若擔心維持房屋的開銷，可以先查清楚誰在付哪些費用，下次再一起談。\n\n如果老家在東京都文京區，即使家人才剛開始和本人討論，也能先整理出租和出售各需要查哪些事。[四葉不動產｜空屋清理前諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 父母說「交給你處理」，接下來要確認什麼？**\nA. 是先問租金、可以搬動物品，還是連買賣契約都能代簽？意思不一樣。下次探望時逐項確認，並把記錄意願的備忘錄和正式委任文件分開。\n\n**Q. 兄弟姊妹聽到的意願不一樣，怎麼辦？**\nA. 先不要用投票蓋過本人的說法。把「什麼時候、對誰、用了哪些話」分別記下來。等本人狀況較好時，可以用照片等方便選擇的材料，再聽一次本人的想法。\n\n**Q. 沒有清理後的照片，家人也能討論嗎？**\nA. 可以。房屋或格局的簡單草圖就夠了。把私人物品的照片傳給家人前，可以先問本人哪些內容適合分享。\n\n**Q. 備忘錄第一行寫什麼好？**\nA. 先寫一件下次就能做到的事，例如「下次探望要帶的東西」。接著寫下「還沒決定的事」，就不會不知不覺把討論帶向「一定要賣」。\n\n## 資料來源\n\n以下為日本官方一手資料，連結為日文原文。\n\n- [日本國土交通省：《住まいのエンディングノート》（住宅未來安排備忘錄）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_fr3_000054.html)\n- [日本裁判所：「處分成年受後見人等居住用不動產的許可」](https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_25_04/index.html)\n- [東京都文京區：「空屋等相關資訊」](https://www.city.bunkyo.lg.jp/b032/p007802.html)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n本文僅提供一般資訊。各家人的代理權，以及是否需要法院許可，請就個案向具備相關資格的人士確認。\n\n不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "父母說「交給你處理」，接下來要確認什麼？",
+            "answer": "是先問租金、可以搬動物品，還是連買賣契約都能代簽？意思不一樣。下次探望時逐項確認，並把記錄意願的備忘錄和正式委任文件分開。"
+          },
+          {
+            "question": "兄弟姊妹聽到的意願不一樣，怎麼辦？",
+            "answer": "先不要用投票蓋過本人的說法。把「什麼時候、對誰、用了哪些話」分別記下來。等本人狀況較好時，可以用照片等方便選擇的材料，再聽一次本人的想法。"
+          },
+          {
+            "question": "沒有清理後的照片，家人也能討論嗎？",
+            "answer": "可以。房屋或格局的簡單草圖就夠了。把私人物品的照片傳給家人前，可以先問本人哪些內容適合分享。"
+          },
+          {
+            "question": "備忘錄第一行寫什麼好？",
+            "answer": "先寫一件下次就能做到的事，例如「下次探望要帶的東西」。接著寫下「還沒決定的事」，就不會不知不覺把討論帶向「一定要賣」。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "父母入住养老机构后，原来的家怎么办？第一次探望时可以问的三件事",
+        "excerpt": "先别急着安排清理。探望时可以问问父母：还想不想回家待一待，哪些东西想留在身边，希望家人帮忙打听什么。把父母的原话记下来，不必当场决定出租还是出售。",
+        "category": "继承",
+        "content": "**先说结论**：父母搬进养老或护理机构后，先别急着找人清理房子。不妨先问：“还想不想回家待一待？什么东西想留在身边？哪些事希望我们先帮忙打听？”先把父母自己的话记下来，不必现在就决定把房子租出去还是卖掉。\n\n## 不问“以后就不回去住了吧”，可以怎样开口？\n\n“下次来，想让我从家里带点什么？”这样问，不用父母当场决定房子的去留。比如，听到“把我常喝茶的那个杯子带来”，下次就带上杯子；听到“春天还想回去看看院子里的梅树”，就暂且把院子保持在能回去看看的状态。这只是对话示例，并非真实客户案例。\n\n| 家人可以问 | 随手记下什么 |\n|---|---|\n| 以后还想回家做些什么？ | 记本人的原话，如“春天想看看院子”。什么时候回去还没定，就留着不定。 |\n| 哪些东西想放在身边，哪些暂时不希望别人动？ | 记下物品和所在房间。例如：卧室抽屉里的东西，过些日子和父母一起确认。 |\n| 家人可以先帮忙问到哪一步？ | 例如：只向房产中介打听大概租金。是否同意上门、拍照、处置家中物品，另行确认。 |\n\n日本国土交通省等机构编制的《住宅未来安排记录册》（日文「住まいのエンディングノート」），也是记录本人意愿和房屋信息的工具。不必一次填完。\n\n## 听父母说说想法，和替父母签合同，有什么区别？\n\n“帮我问问能租多少钱”和“替我把房子租出去”是两回事。家里负责联络的人，不要因为收到了报价，就自行委托施工或处置物品。房产如果还有其他共有人，也要另行确认他们的意愿。即使您是养老机构登记的紧急联系人，这个身份本身也不代表您有权代父母决定出租或卖房。\n\n还不能确认父母本人的意思，或不清楚谁有代理权时，可以先听他们的想法、了解养房开支，但要和发布房源、签合同分开。按照日本的法定成年监护制度，成年后见人要代本人出售或出租其居住用房产，须事先取得家庭裁判所的许可。获得相应不动产处分代理权限的保佐人、辅助人也是如此。本人入住机构前居住的房屋，也可能属于这一范围。不要仅凭家人的判断决定能否签约，应根据具体情况向日本律师等专业人士核实。\n\n## 下次探望前，准备什么就够了？\n\n在纸上写三行：“父母想要什么”“家人先去了解什么”“下次再问父母什么”。父母没有卖房意愿，不必催着估价。如果大家担心养房开支，可以先查清有哪些费用、分别是谁在付，这样下次就有具体的事可谈。\n\n即使才刚开始和父母谈起文京区的房子，也可以先理清：考虑出租，要查什么；考虑出售，又该了解什么。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 父母说“你看着办”，还要确认什么？**\nA. 只是同意询问租金，还是允许搬动家里的东西，或是要委托家人签买卖合同？三者含义不同。下次探望时一项一项问清，把记录本人意愿的笔记和正式授权文件分开。\n\n**Q. 兄弟姐妹听到的说法不一样，怎么办？**\nA. 不要以多数表决代替本人的意愿。可以把父母何时、对谁、说过什么原话并排列出。等父母精神好时，再拿照片等方便他们选择的材料问一问。\n\n**Q. 没有收拾好房子后的照片，家人也能先聊吗？**\nA. 可以。画一张简单的房屋或户型示意图就够了。拍有父母私人物品的照片，在发给全家人之前，也先问问父母愿意让别人看到哪些。\n\n**Q. 笔记的第一行写什么好？**\nA. 先记一件下次就能实现的小愿望，比如“下次探望时要带去的东西”。下面再记“还没决定的事”，谈话就不容易在不知不觉中变成“反正要卖房了”。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国土交通省：《住宅未来安排记录册》](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_fr3_000054.html)\n- [日本裁判所：为受成年监护、保佐或辅助的人处置自住房时所需的许可](https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_25_04/index.html)\n- [东京都文京区：关于空置房等事项](https://www.city.bunkyo.lg.jp/b032/p007802.html)\n\n资料核对日期：2026年11月29日。\n\n本文仅提供一般信息。哪位家人具有怎样的代理权、是否需要日本家庭裁判所许可，请就具体情况咨询具备相应日本执业资格的专业人士。\n\n房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "父母说“你看着办”，还要确认什么？",
+            "answer": "只是同意询问租金，还是允许搬动家里的东西，或是要委托家人签买卖合同？三者含义不同。下次探望时一项一项问清，把记录本人意愿的笔记和正式授权文件分开。"
+          },
+          {
+            "question": "兄弟姐妹听到的说法不一样，怎么办？",
+            "answer": "不要以多数表决代替本人的意愿。可以把父母何时、对谁、说过什么原话并排列出。等父母精神好时，再拿照片等方便他们选择的材料问一问。"
+          },
+          {
+            "question": "没有收拾好房子后的照片，家人也能先聊吗？",
+            "answer": "可以。画一张简单的房屋或户型示意图就够了。拍有父母私人物品的照片，在发给全家人之前，也先问问父母愿意让别人看到哪些。"
+          },
+          {
+            "question": "笔记的第一行写什么好？",
+            "answer": "先记一件下次就能实现的小愿望，比如“下次探望时要带去的东西”。下面再记“还没决定的事”，谈话就不容易在不知不觉中变成“反正要卖房了”。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-shashin-sodan-kokoku-tsukaiwake",
+    "title": "実家の売却・賃貸で室内写真を頼まれたら？ 相談用と広告用の分け方",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "家財が残った実家の写真は、不動産会社に状況を伝えるための写真と、一般に公開する募集写真を分けましょう。最初の相談に写真は必須ではありません。写真を渡す場合も、家族の情報を隠し、どこまで使ってよいかを決めてからにします。",
+    "content": "**結論（先に要点）**：家財が残った実家の写真は、不動産会社に状況を伝えるための写真と、一般に公開する募集写真を分けましょう。最初の相談に写真は必須ではありません。写真を渡す場合も、家族の情報を隠し、どこまで使ってよいかを決めてからにします。\n\n## まず誰に見せる写真かを決めた？\n\n「和室の家具が多い」と伝えるための写真なら、不動産会社の担当者までで目的を果たします。すぐ広告ページに載せる必要はありません。送る前に「この写真は相談用です。広告に使うときは別に確認してください」と一文を添えます。\n\n| 写真の用途 | 用意する例 | 避けたいこと |\n|---|---|---|\n| 家族・担当者が現況を知る | 入口から部屋全体を1枚。気になる箇所は安全な距離から別に1枚 | 氏名の読める郵便や薬袋、仏壇の位牌、家族の顔を映す |\n| 物件の状態を記録する | 日付と場所を別のメモに残し、傷・染みを分かるように撮る | 傷を消した画像だけ残す、撮影のために危険な場所へ入る |\n| 募集広告に載せる | 写す範囲と掲載先を確認し、家族の物を外して撮り直す | 相談に送った写真を、そのまま公開用と思い込む |\n\n個人情報保護委員会は、部屋の写真に写る情報や位置情報から個人が特定されることがあると注意を促しています。鏡やテレビに人が写り込むこともあるので、撮影者以外が一度拡大して見るだけでも、不必要な公開に気づきやすくなります。撮影位置を記録する設定で撮った場合は、見た目の確認と別に、公開用のコピーから不要な位置情報が外れているかも確かめましょう。\n\n## きれいに見えるように、家具や傷を消してよい？\n\nプライバシーを守ることと、物件の状態を変えて見せることは別です。写真に書類が写ったなら、まず紙を片付けて撮り直します。壁の染みや、動かせない家具の背後を推測して「きれいな壁」を描き足す方法は取りません。広告写真では、現況より良いと誤解させないことが大切です。写真が出せない部屋は、何が確認できていないかを説明し、現地で確認できる条件を決めればよいのです。\n\n## 写真を撮るために遠方から帰る必要はある？\n\n町名と「どの部屋に荷物があるか」が分かれば、初回相談は始められます。鍵そのものや防犯機器の暗証番号、通帳・身分証の画像を、写真の代わりに送る必要もありません。現地の撮影が必要になった段階で、誰が立ち会い、どの部屋に入るかを別に決めます。\n\n写真が用意できない場合は、「荷物が残っていて、まだ貸すか売るか決まっていません」とお知らせください。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 写真を送る以外にも相談できますか？**\nA. 間取りの手描きメモや、動かせない家財の一覧でも相談を始められます。写真を求められたら、何の判断に必要でどこまで共有するかを先に確かめます。\n\n**Q. 家族写真や書類だけぼかせば十分ですか？**\nA. 鏡の映り込み、窓外の隣家、表札や学校名が読み取れる物も確かめます。公開写真は相談用の原本とは別ファイルにし、可能なら該当物を入れずに撮り直します。\n\n**Q. 明るさを直したり家具を画像から消したりしていい？**\nA. 明るさなどの調整でも現況を誤解させないことが前提です。傷や湿気の跡を消す、実際と違う空室写真を現況として出す、といった使い方は避けます。\n\n**Q. 相談後、広告に掲載しないことにしてもよい？**\nA. 相談用の写真を渡しただけで公開の意思と扱わないよう、利用目的を伝えます。広告に進む段階で、公開する写真と説明、媒体を改めて確認してください。\n\n## この記事の出典（一次情報）\n\n- [個人情報保護委員会「個人情報を考える週間」写真・動画の事例](https://www.ppc.go.jp/news/privacy_awareness_week/PAW2021/)\n- [首都圏不動産公正取引協議会「公取協通信 第363号」不動産広告Q&A](https://www.sfkoutori.or.jp/webkanri/kanri/wp-content/uploads/2025/12/tsushin363.pdf)\n\n資料確認日：2026年11月29日。\n\n写真の使用条件は物件・媒体・権利関係ごとに確認します。写真だけで安全性や取引条件の判断はできません。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "実家 片付け前 写真 相談 広告 個人情報",
+      "空き家 片付け前 相談",
+      "片付け前の相談 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "片付け前の相談"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "写真を送る以外にも相談できますか？",
+        "answer": "間取りの手描きメモや、動かせない家財の一覧でも相談を始められます。写真を求められたら、何の判断に必要でどこまで共有するかを先に確かめます。"
+      },
+      {
+        "question": "家族写真や書類だけぼかせば十分ですか？",
+        "answer": "鏡の映り込み、窓外の隣家、表札や学校名が読み取れる物も確かめます。公開写真は相談用の原本とは別ファイルにし、可能なら該当物を入れずに撮り直します。"
+      },
+      {
+        "question": "明るさを直したり家具を画像から消したりしていい？",
+        "answer": "明るさなどの調整でも現況を誤解させないことが前提です。傷や湿気の跡を消す、実際と違う空室写真を現況として出す、といった使い方は避けます。"
+      },
+      {
+        "question": "相談後、広告に掲載しないことにしてもよい？",
+        "answer": "相談用の写真を渡しただけで公開の意思と扱わないよう、利用目的を伝えます。広告に進む段階で、公開する写真と説明、媒体を改めて確認してください。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Photos of your family's vacant home: What to share privately and what to use in a listing",
+        "excerpt": "A photo that helps an agent understand a room isn't automatically a listing photo. Keep the two uses separate, protect family details, and show the condition of the property accurately.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** You don't need photos for a first conversation about renting or selling a family home. If the contents are still there, decide who may see each image and why. A picture shared privately with an agent to show how full a room is should not be treated as permission to put the picture online.\n\n## Who actually needs to see this photo?\n\nIf you want the agent to understand how much furniture is in a tatami room, there is no need to show that photo to prospective buyers or tenants. When you send it, try a simple note: “This photo is for our consultation only. Please check with me separately before using it in a listing.”\n\n| Purpose | What to photograph | What to avoid |\n|---|---|---|\n| Show the family or agent how the room looks now | Take one wide shot from the doorway. If something concerns you, take a separate picture from a safe distance. | Showing readable names on post or medicine bags, memorial tablets on a family altar, or family members' faces. |\n| Record the property's condition | Note the date and room separately. Make a mark, scratch or stain visible in the photo. | Keeping only a version with the damage edited out, or entering an unsafe place for a photo. |\n| Advertise the property | Agree on what may appear and where the image will be published. Move personal items out of the frame and take a fresh photo. | Assuming pictures already sent for a consultation are cleared for publication. |\n\nJapan's Personal Information Protection Commission notes that details visible in a room or embedded location data can identify a person. A second pair of eyes helps: ask someone to zoom in and check mirrors and TV screens for reflections. If your camera records location, check the file you intend to publish for unnecessary location data as well; it won't necessarily be visible in the image.\n\n## Can I edit out furniture or damage to make the room look better?\n\nProtecting privacy is different from changing how the house appears. If paperwork is visible, move it and retake the picture. Don't erase a damp patch or invent a clean wall behind a cabinet that hasn't been moved. A listing photo shouldn't lead someone to expect a room in better condition than it really is. If you can't show a room, explain what hasn't been checked and discuss how it could be viewed on site.\n\n## Do I need to travel back just to take pictures?\n\nThe neighbourhood and a description of which rooms still contain belongings are enough to start a conversation. Don't send the keys themselves, alarm codes, or photos of bankbooks or ID documents in place of pictures. If an on-site visit becomes useful, agree separately on who will attend and which rooms they may enter.\n\nIf you have no photos yet, you can simply say, “The belongings are still there and we haven't decided whether to rent or sell.” [Talk to Yotsuba before clearing out a vacant home](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. Can I provide something other than photos?**\nA. A sketch of the floor plan or a list of furniture that can't be moved can start the conversation. If someone asks for a photo, first ask what they need it to assess and who will see it.\n\n**Q. Is blurring family photos and documents enough?**\nA. Also check reflections, neighbouring homes visible through the windows, nameplates, and items showing school names. Keep the public copy separate from the private original. If possible, retake the photo without those details in view.\n\n**Q. Can I brighten a photo or remove furniture digitally?**\nA. Even adjusting brightness should not misrepresent a room's condition. Don't erase damage or signs of damp, or show a digitally emptied room as a photo of its current state.\n\n**Q. Can I choose not to publish the photos after the consultation?**\nA. Make the intended use clear when you share them. If you decide to advertise the home, agree again on the specific photos, their captions and the sites or publications that will use them.\n\n## Primary sources (in Japanese)\n\n- [Personal Information Protection Commission: Privacy Awareness Week examples involving photos and videos](https://www.ppc.go.jp/news/privacy_awareness_week/PAW2021/)\n- [Metropolitan Area Real Estate Fair Trade Council: real estate advertising Q&A, bulletin No. 363 (PDF)](https://www.sfkoutori.or.jp/webkanri/kanri/wp-content/uploads/2025/12/tsushin363.pdf)\n\nSources checked on November 29, 2026.\n\nCheck photo-use permissions for the specific property, publication and rights involved. Photos alone cannot establish safety or the terms of a transaction.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "Can I provide something other than photos?",
+            "answer": "A sketch of the floor plan or a list of furniture that can't be moved can start the conversation. If someone asks for a photo, first ask what they need it to assess and who will see it."
+          },
+          {
+            "question": "Is blurring family photos and documents enough?",
+            "answer": "Also check reflections, neighbouring homes visible through the windows, nameplates, and items showing school names. Keep the public copy separate from the private original. If possible, retake the photo without those details in view."
+          },
+          {
+            "question": "Can I brighten a photo or remove furniture digitally?",
+            "answer": "Even adjusting brightness should not misrepresent a room's condition. Don't erase damage or signs of damp, or show a digitally emptied room as a photo of its current state."
+          },
+          {
+            "question": "Can I choose not to publish the photos after the consultation?",
+            "answer": "Make the intended use clear when you share them. If you decide to advertise the home, agree again on the specific photos, their captions and the sites or publications that will use them."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "出租或出售老家，要把室內照傳給房仲嗎？分清楚諮詢用和廣告用",
+        "excerpt": "家具還沒搬走，不必為了第一次諮詢就拍完整套照片。想讓房仲了解現況，和同意刊登招租、售屋廣告是兩回事。傳送前先檢查家人的隱私，說明照片能給誰看。",
+        "category": "繼承",
+        "content": "**先說重點**：老家還留著家具時，給房仲了解現況的室內照，與公開刊登招租或售屋廣告的照片，要分開處理。第一次諮詢不一定要附照片。決定要傳時，先把能辨認家人的資訊移出畫面，並說清楚這些照片可以給誰看、用在哪裡。\n\n## 拍之前，有先決定要給誰看嗎？\n\n如果只是想說明「和室裡放了很多家具」，讓負責諮詢的承辦人看見就已足夠，不必刊登廣告。傳送前可以附一句：「這些照片只供這次諮詢使用；如果要刊登廣告，請再和我確認。」\n\n| 照片用途 | 可以怎麼拍或準備 | 要避免的情況 |\n|---|---|---|\n| 讓家人、承辦人了解現況 | 從門口拍一張房間全景，有疑慮的地方再從安全距離補拍一張 | 拍進看得清姓名的信件、藥袋、佛壇上的祖先牌位或家人的臉 |\n| 留存房屋狀況 | 另記拍攝日期和位置，讓損傷、污漬清楚可見 | 只保留修掉刮痕的照片，或為了拍照走進危險區域 |\n| 用於公開廣告 | 確認拍攝範圍和刊登平台，先移開家人的私人物品再重拍 | 直接把傳給房仲諮詢的照片當成已獲准公開的版本 |\n\n日本個人情報保護委員會提醒，室內照片裡的線索或位置資訊，都可能讓別人認出是誰。鏡子和電視螢幕也可能映出人影，不妨請拍攝者以外的人放大檢查一次。若拍照時開啟了定位，除了檢查畫面，也要確認準備公開的照片副本已移除不必要的位置資訊。\n\n## 為了讓照片好看，可以修掉家具或刮痕嗎？\n\n保護隱私，跟讓房屋看起來比實際狀況好，是兩回事。如果文件入鏡，最好的做法是移開後重拍。不要把牆上污漬修掉，也不要憑想像把搬不動的家具後方補成一面完好的牆。若有房間不適合公開照片，可以說明哪些地方還沒確認，並另約合適的條件讓有興趣的人到場查看。\n\n## 人在外地，需要專程回去拍照嗎？\n\n能說出房子所在的町名，以及哪幾間房還堆著物品，就可以開始第一次諮詢。不必寄鑰匙本身、提供保全密碼，或拿存摺、身分證的影像代替室內照。等到確實需要到場拍攝時，再約定由誰陪同、可以進哪些房間。\n\n目前沒有照片，也可以直接告訴我們：「家具還沒清，家裡也還沒決定要租還是賣。」[四葉不動產｜空屋清理前諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 不傳照片，還能怎麼說明？**\nA. 手繪格局草圖或一份暫時搬不動的家具清單，都可以幫助第一次討論。如果對方希望補照片，先問清楚是為了判斷什麼，以及會分享給誰。\n\n**Q. 把全家福和文件的字打馬賽克就夠了嗎？**\nA. 還要看鏡面反射、窗外鄰居的房子，以及是否拍到門牌姓名或學校名稱。公開版與諮詢用原檔要分開保存；能重拍的話，最好不要讓這些東西入鏡。\n\n**Q. 可以調亮照片，或把家具從畫面中移除嗎？**\nA. 即使只是調整亮度，也不能讓人誤解房屋現況。不要修掉損傷或受潮痕跡，也不要把與現況不符的空房照片當成實景照片刊登。\n\n**Q. 諮詢後，還可以決定不公開照片嗎？**\nA. 可以在傳送時註明用途，避免讓對方以為傳給房仲就等於同意公開。等到要刊登廣告時，再逐一確認使用哪些照片、如何說明，以及刊在哪些平台。\n\n## 資料來源\n\n- [日本個人情報保護委員會：「個人情報を考える週間」，照片與影片案例（日文）](https://www.ppc.go.jp/news/privacy_awareness_week/PAW2021/)\n- [日本首都圈不動產公正取引協議會：《公取協通信》第 363 期，不動產廣告問答（日文 PDF）](https://www.sfkoutori.or.jp/webkanri/kanri/wp-content/uploads/2025/12/tsushin363.pdf)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n照片的使用方式，仍要依物件、刊登平台及權利關係確認。不能只憑照片判斷房屋安全或交易條件。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "不傳照片，還能怎麼說明？",
+            "answer": "手繪格局草圖或一份暫時搬不動的家具清單，都可以幫助第一次討論。如果對方希望補照片，先問清楚是為了判斷什麼，以及會分享給誰。"
+          },
+          {
+            "question": "把全家福和文件的字打馬賽克就夠了嗎？",
+            "answer": "還要看鏡面反射、窗外鄰居的房子，以及是否拍到門牌姓名或學校名稱。公開版與諮詢用原檔要分開保存；能重拍的話，最好不要讓這些東西入鏡。"
+          },
+          {
+            "question": "可以調亮照片，或把家具從畫面中移除嗎？",
+            "answer": "即使只是調整亮度，也不能讓人誤解房屋現況。不要修掉損傷或受潮痕跡，也不要把與現況不符的空房照片當成實景照片刊登。"
+          },
+          {
+            "question": "諮詢後，還可以決定不公開照片嗎？",
+            "answer": "可以在傳送時註明用途，避免讓對方以為傳給房仲就等於同意公開。等到要刊登廣告時，再逐一確認使用哪些照片、如何說明，以及刊在哪些平台。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "卖房或出租时，中介想看室内照片：哪些只用于咨询，哪些可以公开？",
+        "excerpt": "想说明屋里还留着家具，不等于同意把家里的照片挂上网。准备照片前先定用途，留意信件、药袋、镜面倒影和拍摄位置信息；照片不方便拍，也能先咨询。",
+        "category": "继承",
+        "content": "**先说结论**：家里还留着家具，给不动产公司介绍现状的照片，与面向公众招租或售房的照片，应当分开。第一次咨询不一定需要照片。如果决定提供，先避开家人的个人信息，并说明照片可以给谁看、能用在哪里。\n\n## 拍之前，想过这张照片是给谁看的吗？\n\n如果只是想说明“和室里还有不少家具”，给负责咨询的人看就够了，不必直接放进广告。发送时可以附上一句：“这些照片仅用于咨询。如需用于广告，请另行征求我的意见。”\n\n| 用途 | 可以怎么拍 | 应避免什么 |\n|---|---|---|\n| 让家人和中介了解现状 | 从门口拍一张房间全景；有需要说明的部位，再从安全的距离单独拍一张 | 拍到能看清姓名的信件、药袋、佛坛上的牌位或家人的脸 |\n| 记录房屋状况 | 另记日期和位置，让划痕、污渍能被看清 | 只留下修掉损伤后的图片；为了拍照进入不安全的位置 |\n| 用于公开招租、售房 | 确认拍摄范围和发布平台，移开家人的私人物品后重拍 | 把咨询照片自动当成已经同意公开的广告照 |\n\n日本个人信息保护委员会提醒，室内照片中的细节或照片中的定位信息，有时足以让人识别当事人。镜子、电视屏幕也可能映出人影，请拍摄者以外的人把图片放大再看一遍，往往能发现遗漏。手机如开启了记录拍摄地点的功能，还应检查用于公开的副本是否已去除不需要的定位信息。\n\n## 为了让照片好看，能不能把家具和墙上的痕迹修掉？\n\n保护隐私和改变房屋的真实面貌，是两回事。如果桌上的文件入镜，优先把文件收起来重拍，不要把墙上真实的污渍修掉。固定家具背后的墙看不见，也不要凭想象画上一面整洁的墙。广告照不能让人误以为房屋状况比实际更好。如果某个房间暂时不能拍，说明哪些地方还没看清，以及可以在什么条件下到现场确认，就比补出一张“空房照”更有用。\n\n## 为了拍照，必须专程赶回老家吗？\n\n不一定。知道房屋所在的街区，以及哪些房间还放着东西，第一次咨询就可以开始了。不必用钥匙、防盗设备密码、银行存折或身份证件的照片来代替室内照片。需要现场拍摄时，再决定谁到场、哪些房间可以进入。\n\n如果没有照片，可以直接说明：“房子里还有东西，还没决定出租还是出售。”[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 不发照片，还能用什么说明房屋情况？**\nA. 一张手绘户型草图，或一份搬不动的物品清单，都能用来开始咨询。对方如需照片，先问清要用它判断什么、会与谁共享。\n\n**Q. 给全家福和文件打码就够了吗？**\nA. 还要留意镜面倒影、窗外邻居的房子、门牌姓名以及印有学校名称的物品。咨询原件与公开版本应当分开保存。能避开敏感物品重拍时，优先重拍。\n\n**Q. 调亮照片，或者用软件把家具去掉，可以吗？**\nA. 调整亮度也不应使人误判实际情况。不要把划痕、受潮痕迹修掉，也不要把与现状不符的“空房照”当成现场照片发布。\n\n**Q. 我只想让中介了解情况，不希望上广告，可以吗？**\nA. 可以先明确限定使用目的，避免发送咨询照片被误解为同意公开。真的要发布广告时，再确认采用哪些照片、配什么说明、发在哪些平台。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本个人信息保护委员会：“个人信息保护宣传周”照片与视频案例](https://www.ppc.go.jp/news/privacy_awareness_week/PAW2021/)\n- [日本首都圈不动产公平交易协议会：《公取协通信》第363期，房地产广告问答（PDF）](https://www.sfkoutori.or.jp/webkanri/kanri/wp-content/uploads/2025/12/tsushin363.pdf)\n\n资料核对日期：2026年11月29日。\n\n照片的使用条件须结合具体房屋、发布渠道和相关权利分别确认。仅凭照片不能判断房屋是否安全，也不能确定交易条件。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "不发照片，还能用什么说明房屋情况？",
+            "answer": "一张手绘户型草图，或一份搬不动的物品清单，都能用来开始咨询。对方如需照片，先问清要用它判断什么、会与谁共享。"
+          },
+          {
+            "question": "给全家福和文件打码就够了吗？",
+            "answer": "还要留意镜面倒影、窗外邻居的房子、门牌姓名以及印有学校名称的物品。咨询原件与公开版本应当分开保存。能避开敏感物品重拍时，优先重拍。"
+          },
+          {
+            "question": "调亮照片，或者用软件把家具去掉，可以吗？",
+            "answer": "调整亮度也不应使人误判实际情况。不要把划痕、受潮痕迹修掉，也不要把与现状不符的“空房照”当成现场照片发布。"
+          },
+          {
+            "question": "我只想让中介了解情况，不希望上广告，可以吗？",
+            "answer": "可以先明确限定使用目的，避免发送咨询照片被误解为同意公开。真的要发布广告时，再确认采用哪些照片、配什么说明、发在哪些平台。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-baikyaku-sateisho-zentei-hikaku",
+    "title": "片付け前の空き家、2社の売却査定が違ったら？ 先にそろえる4つの前提",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "売却査定の金額に差があるときは、平均を取る前に「家財は誰が片付ける想定か」「何を根拠に、いつまでに売る想定か」を確かめます。空にして引き渡す価格と、荷物を残す条件の価格をそのまま並べても、売主に残る金額は比べられません。",
+    "content": "**結論（先に要点）**：売却査定の金額に差があるときは、平均を取る前に「家財は誰が片付ける想定か」「何を根拠に、いつまでに売る想定か」を確かめます。空にして引き渡す価格と、荷物を残す条件の価格をそのまま並べても、売主に残る金額は比べられません。\n\n## 査定書の価格の横に何を書き足す？\n\n| 同じ条件にする項目 | 担当者に聞く具体的な質問 |\n|---|---|\n| 金額の意味 | 売り出しの提案価格、見込成約価格、業者の買取提示額のどれですか？ |\n| 引渡し条件 | 家具撤去、補修、建物の扱いはどこまで売主負担ですか？ |\n| 比較した例 | 近所の売出中の物件ですか、それとも成約した取引例ですか？ いつの取引ですか？ |\n| 販売期間と見直し | どの程度の期間を想定し、何を見て価格や条件を見直しますか？ |\n\n例えば「A社は空にした状態の仲介査定、B社は荷物を残したままの買取提示」であれば、同じ商品を同じ売り方で比べてはいません。前者は購入希望者の募集を前提とした予測、後者は提示元自身が買う条件の話です。A社には想定する売主負担の明細を、B社には有効期限と現地確認後に変わる条件を聞くと整理しやすくなります。\n\n## 公開の成約データをそのまま当てはめてよい？\n\n国土交通省「不動産情報ライブラリ」で、近い地域・取引時期・物件種類の取引例を確認できます。ライブラリには取引価格情報と成約価格情報が別々にあります。取引価格情報は取引当事者へのアンケートを基にし、個々の物件が特定されないように公開されています。同じ町内でも道路条件、土地の形、建物の傷み、売り手と買い手の事情は異なります。公開データだけでは「荷物を残す分がいくら下がるか」までは分かりません。\n\n## 売主が最後に並べる数字は？\n\n各案について「見込成約額」「自分が払うと見込む費用」「未確定の費用」「希望する引渡し日」を一列に書きます。契約前から確定していない金額は幅のまま残します。もし二つの案の差より未確定費用の方が大きければ、先に見積りを取る対象が見えてきます。\n\n家具が残ったままの査定と、引渡しまでに片付ける想定の査定を分けてご相談いただけます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 査定額が一番高い会社なら高く売れますか？**\nA. その金額で実際に売れると決まったわけではありません。どういう買主を想定し、どの状態で、どのくらいの期間で売る前提かを確認してから比べてください。\n\n**Q. 近所の土地と戸建ての価格はそのまま比べていい？**\nA. 建物や家財を誰がどの状態で引き取るかが違えば比較条件も変わります。土地のみ、古家付き、解体後などの区別をそろえて資料を見ます。\n\n**Q. 同じ査定額なのに手取りが違うのはなぜ？**\nA. 売主が負担する搬出、解体、測量、仲介手数料等の見積りが違うためです。未確定の費用はゼロではなく『未見積』と残してください。\n\n**Q. 値下げの提案を受けたときは？**\nA. 問い合わせ・内覧の状況、比較された物件、条件の変化を尋ねます。最初に置いた売却期限や残置物の扱いと分けて、何を変えるのが有効かを考えられます。\n\n## この記事の出典（一次情報）\n\n- [国土交通省「不動産情報ライブラリ／不動産価格情報」](https://www.reinfolib.mlit.go.jp/realEstatePrices/)\n- [国土交通省「不動産取引価格情報提供制度」](https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000069.html)\n\n資料確認日：2026年11月29日。\n\n査定は売却価格・時期を保証するものではありません。相続した家財を残して売る条件の扱いは[残置物と現況での売却](/column/souzoku-jikka-zanchibutsu-ihin-genkyo-uri)で別に解説しています。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家 売却 査定書 金額違う なぜ",
+      "空き家 片付け前 相談",
+      "査定 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "査定"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "査定額が一番高い会社なら高く売れますか？",
+        "answer": "その金額で実際に売れると決まったわけではありません。どういう買主を想定し、どの状態で、どのくらいの期間で売る前提かを確認してから比べてください。"
+      },
+      {
+        "question": "近所の土地と戸建ての価格はそのまま比べていい？",
+        "answer": "建物や家財を誰がどの状態で引き取るかが違えば比較条件も変わります。土地のみ、古家付き、解体後などの区別をそろえて資料を見ます。"
+      },
+      {
+        "question": "同じ査定額なのに手取りが違うのはなぜ？",
+        "answer": "売主が負担する搬出、解体、測量、仲介手数料等の見積りが違うためです。未確定の費用はゼロではなく『未見積』と残してください。"
+      },
+      {
+        "question": "値下げの提案を受けたときは？",
+        "answer": "問い合わせ・内覧の状況、比較された物件、条件の変化を尋ねます。最初に置いた売却期限や残置物の扱いと分けて、何を変えるのが有効かを考えられます。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Two prices for your vacant home: Four questions to ask before you compare",
+        "excerpt": "One firm may be estimating a sale after the house is cleared, while another is offering to buy it with the furniture in place. Check the type of price, handover terms, comparisons and timing before estimating what you might keep.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** Don't average two sale estimates until you know what each assumes. Who clears the house? What sales support the figure, and how long is the property expected to be on the market? A price for handing over an empty house and a price for leaving the furniture behind do not, by themselves, tell you which would leave you with more money.\n\n## What should you write next to each estimate?\n\n| What to compare | What to ask the agent |\n|---|---|\n| Type of price | Is this a suggested asking price, an estimate of the price a buyer will pay, or an offer from a company buying the house itself? |\n| Handover terms | Which costs would I pay for removing furniture, making repairs or dealing with the building itself? |\n| Comparable properties | Are these nearby asking prices or completed transactions? When did the sales take place? |\n| Time on the market | How long do you expect it to take? What would prompt you to recommend a change in price or terms? |\n\nFor example, Agent A might estimate what a buyer will pay if you clear the house. Company B might offer to buy it directly with the contents still inside. A is predicting the outcome of marketing the home to buyers; B is setting terms for its own purchase. Ask A to itemise the costs it expects you to bear. Ask B when its offer expires and which terms might change after a site visit.\n\n## Can I apply the published price of a nearby sale to my house?\n\nJapan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) publishes a Real Estate Information Library. You can look for similar properties by location, transaction date and property type. The library distinguishes between survey-based transaction prices (取引価格情報) and prices recorded for completed sales (成約価格情報). The survey draws on replies from parties to transactions, and the published data are anonymised.\n\nEven on the same block, road access, the shape of the land and the condition of the building may differ. The buyer's and seller's circumstances may differ too. The public figures will not tell you exactly how much a buyer would deduct for taking the contents.\n\n## Which figures should I put side by side?\n\nFor each option, write down the expected sale price, costs you expect to pay, costs not yet estimated, and your preferred handover date. Keep a range where a figure is still uncertain. If an unknown cost could exceed the difference between the two estimates, that is a good candidate for your next quote.\n\nYou can ask for separate estimates for handing over the house with its furniture and for clearing it before handover. [Talk to Yotsuba before clearing out a vacant home](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. Will the agent with the highest estimate sell my home for the most?**\nA. An estimate is not a commitment from a buyer. Ask who the likely buyers are, what condition they expect the property to be in and how long the agent has allowed for a sale.\n\n**Q. Can I compare my house with the price of a nearby plot?**\nA. Check what the buyer would actually receive. Vacant land, land with an old house still standing, and land that the seller will clear and deliver after demolition involve different terms.\n\n**Q. How can two identical estimates leave me with different amounts?**\nA. They may assume different costs for moving furniture, demolition, a survey or the brokerage fee. If you do not have a quote for an item, write “not yet estimated,” not zero.\n\n**Q. What should I ask if the agent recommends lowering the price?**\nA. Ask about enquiries and viewings, which homes buyers compared with yours, and whether the market or other terms have changed. Consider those answers alongside your sale deadline and the agreement about the contents before deciding what to change.\n\n## Primary sources (in Japanese)\n\n- [MLIT: Real Estate Information Library, property price information](https://www.reinfolib.mlit.go.jp/realEstatePrices/)\n- [MLIT: how transaction price information is collected and published](https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000069.html)\n\nSources checked on November 29, 2026.\n\nAn estimate does not guarantee a sale price or date. For a separate discussion of inherited belongings, see [Selling an inherited home with the contents still in place](https://luck428.com/en/column/souzoku-jikka-zanchibutsu-ihin-genkyo-uri).\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "Will the agent with the highest estimate sell my home for the most?",
+            "answer": "An estimate is not a commitment from a buyer. Ask who the likely buyers are, what condition they expect the property to be in and how long the agent has allowed for a sale."
+          },
+          {
+            "question": "Can I compare my house with the price of a nearby plot?",
+            "answer": "Check what the buyer would actually receive. Vacant land, land with an old house still standing, and land that the seller will clear and deliver after demolition involve different terms."
+          },
+          {
+            "question": "How can two identical estimates leave me with different amounts?",
+            "answer": "They may assume different costs for moving furniture, demolition, a survey or the brokerage fee. If you do not have a quote for an item, write “not yet estimated,” not zero."
+          },
+          {
+            "question": "What should I ask if the agent recommends lowering the price?",
+            "answer": "Ask about enquiries and viewings, which homes buyers compared with yours, and whether the market or other terms have changed. Consider those answers alongside your sale deadline and the agreement about the contents before deciding what to change."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "老家還沒清空，兩家房仲估的售價不同？先核對這 4 個前提",
+        "excerpt": "同一間房子，一家估的是清空後的成交價，另一家開的是連家具一起收購的價格。先弄清楚金額的意思、交屋條件、比較案例和銷售時間，再看屋主實際能留下多少錢。",
+        "category": "繼承",
+        "content": "**先說重點**：兩份售價評估有落差，不必急著取平均。可以先問：「誰負責清走家具？這個數字根據什麼？預估多久能賣掉？」一份報價以清空交屋為前提，另一份允許留下物品，光把兩個金額並列，看不出哪個方案讓屋主留下較多的錢。\n\n## 看售價評估時，最好在金額旁補上哪些條件？\n\n| 要核對的項目 | 可以直接問承辦人的問題 |\n|---|---|\n| 這個金額代表什麼？ | 是建議開價、預估成交價，還是業者自行收購的出價？ |\n| 如何交屋？ | 搬走家具、修繕，以及建物保留或拆除，哪些由賣方負擔？ |\n| 參考的是哪些案例？ | 是附近還在出售的物件，還是已成交的案例？如果已成交，是什麼時候？ |\n| 預計賣多久、何時調整？ | 預估銷售期間多長？會根據哪些情況調整價格或條件？ |\n\n例如 A 公司估的是「清空後委託仲介銷售」的價格，B 公司出的是「家具不搬，由公司直接買下」的價格。前者要另找買方，金額是預估；後者則是業者自己買下的條件。可以請 A 公司列出預期由屋主負擔的項目；向 B 公司確認報價有效期限，以及看過現場後哪些條件可能調整。\n\n## 附近有公開的成交資料，可以直接套用嗎？\n\n日本國土交通省的「不動産情報ライブラリ」可以查到地區、交易時間與房屋類型相近的案例。網站分別提供「取引価格情報」（不動產交易價格資料）與「成約価格情報」（成交價格資料）。其中「取引価格情報」根據交易當事人填寫的問卷整理，公布時不會讓人辨認出是哪一筆物件。\n\n即使在同一個街區，臨路條件、土地形狀、房屋損耗，以及買賣雙方的情況都可能不同。單靠公開數據，無法算出「家具留在裡面，售價就會少多少」。\n\n## 賣方最後要比較哪些數字？\n\n每個方案各列一行，寫下「預估成交價」、「預計由自己支付的費用」、「金額還不確定的費用」與「希望交屋的日期」。還沒定案的費用就保留範圍，不要硬填成一個數字。如果這筆未定費用比兩個售價的差額還大，就值得先針對它取得報價。\n\n家具維持現況出售，或先估價、到交屋前再清空，是兩種不同的前提，可以分開討論。[四葉不動產｜空屋清理前諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 選估價最高的仲介，就能賣得比較高嗎？**\nA. 估價並不代表一定能以該金額售出。先了解業者設定的買方是誰、交屋時房屋應是什麼狀態，以及預估多久能成交，再來比較。\n\n**Q. 鄰近土地的價格，能直接拿來和獨棟住宅比較嗎？**\nA. 誰負責處理建物和家具、最後交付什麼，都會影響比較基礎。請先分清楚案例賣的是純土地、附舊屋的土地，還是拆除後交地。\n\n**Q. 為什麼兩家估價相同，預估實收卻不同？**\nA. 搬運、拆除、測量或仲介費等賣方支出的估算可能不同。還沒拿到報價的項目請註明「尚未估價」，不要當成零元。\n\n**Q. 仲介建議降價時，該問些什麼？**\nA. 可問目前詢問與看屋情況、買方拿哪些物件來比較，以及市場或交易條件有何改變。把這些資訊與原定出售期限、留下家具的安排分開看，較容易判斷真正需要調整的是什麼。\n\n## 資料來源\n\n- [日本國土交通省：「不動産情報ライブラリ」不動產價格資料（日文）](https://www.reinfolib.mlit.go.jp/realEstatePrices/)\n- [日本國土交通省：不動產交易價格資料公開制度（日文）](https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000069.html)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n估價不保證實際成交價格或時間。若考慮連同繼承的家具以現況出售，可另參閱[留下家中物品、以現況出售時要確認什麼](https://luck428.com/zh-tw/column/souzoku-jikka-zanchibutsu-ihin-genkyo-uri)。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "選估價最高的仲介，就能賣得比較高嗎？",
+            "answer": "估價並不代表一定能以該金額售出。先了解業者設定的買方是誰、交屋時房屋應是什麼狀態，以及預估多久能成交，再來比較。"
+          },
+          {
+            "question": "鄰近土地的價格，能直接拿來和獨棟住宅比較嗎？",
+            "answer": "誰負責處理建物和家具、最後交付什麼，都會影響比較基礎。請先分清楚案例賣的是純土地、附舊屋的土地，還是拆除後交地。"
+          },
+          {
+            "question": "為什麼兩家估價相同，預估實收卻不同？",
+            "answer": "搬運、拆除、測量或仲介費等賣方支出的估算可能不同。還沒拿到報價的項目請註明「尚未估價」，不要當成零元。"
+          },
+          {
+            "question": "仲介建議降價時，該問些什麼？",
+            "answer": "可問目前詢問與看屋情況、買方拿哪些物件來比較，以及市場或交易條件有何改變。把這些資訊與原定出售期限、留下家具的安排分開看，較容易判斷真正需要調整的是什麼。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "房子还没清空，两家公司的卖价估算不一样？先对齐这四项条件",
+        "excerpt": "一个按清空后的房子估价，一个提出连家具一起收购，两种数字不能直接比较。问清价格的含义、交房条件、参考案例和预计销售时间，再比较卖家预计能留下多少钱。",
+        "category": "继承",
+        "content": "**先说结论**：两家公司对空置房的卖价估算不同，先别取平均数。先问清楚：“家具按谁来清理？这个数字的依据是什么？预计多久卖掉？”一份按清空后交房计算，另一份允许留下家具，两份报价即使写在同一行，也不能直接比出卖家最后能留下多少钱。\n\n## 在两份估价单的金额旁边，该补上什么？\n\n| 需要对齐的项目 | 可以直接问负责人的问题 |\n|---|---|\n| 这个数字的含义 | 是建议挂牌价、预计成交价，还是贵公司自己收购的出价？ |\n| 交房条件 | 家具搬走、房屋修补由谁承担？建筑物是保留还是拆掉，费用怎么算？ |\n| 拿来比较的案例 | 用的是附近房源的挂牌价，还是已经成交的价格？如果已成交，成交是什么时候？ |\n| 销售期限与调整 | 按多长时间卖出估算？根据哪些反馈来调整价格或条件？ |\n\n例如，A公司估的是“房子清空后，由中介帮忙找买家”的价格；B公司提的是“家具留下，由本公司直接收购”的条件。前者是对尚未出现的买家可能支付多少作出估算，后者是出价方打算自己购买，不能只比较金额。可以请A列出预计由卖家承担的费用，再问B报价有效到哪天、实地查看后哪些条件可能变。\n\n## 能不能直接用附近公开的成交价给自己家定价？\n\n日本国土交通省的“不动产信息库”可按区域、交易时间和房产类型查案例。注意区分库中的“交易价格信息”（不動産取引価格情報）和“成交价格信息”（成約価格情報）。前者来自对交易当事人的问卷调查，公开时会作处理，避免具体房产被识别。\n\n即使在同一个街区，临路条件、地块形状、房屋损耗程度以及买卖双方的情况都可能不同。公开数据可以帮助理解参照范围，但不能据此算出“家具不清理要少卖多少钱”。\n\n## 卖家最后该把哪些数字放在一起？\n\n给每个方案单独列一行：预计成交额、预计由自己承担的费用、尚未报价的费用，以及希望的交房日期。签约前还不能确定的金额，保留区间即可。如果两套方案之间的差价还小于某项未定费用，下一步最有用的事是先给那一项询价，而不是在两个估价之间选一个。\n\n您可以分别按“保留家具交房”和“交房前清理”咨询估价，不必先把房子清空。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 找估价最高的公司，最后就能卖得更高吗？**\nA. 估价不等于成交。先听听对方设想的买家是谁、房子按什么状况交付，以及预计在多长时间内卖掉，再比较这个数字。\n\n**Q. 附近土地的价格可以直接和一栋旧房的价格相比吗？**\nA. 先分清是纯土地、带旧建筑，还是拆除后交地。谁来接收或处理建筑物和家具、以什么状态交付不同，价格依据也就不同。\n\n**Q. 两份估价相同，为什么预计到手的钱仍不一样？**\nA. 卖家要负担的家具搬运、拆除、测量、中介费等支出可能不同。尚无报价的项目写“待报价”，不要先按零计算。\n\n**Q. 中介建议降价时，该先问什么？**\nA. 可以问有多少人询问和看房、他们比较了哪些房源，以及交易条件是否改变。把这些反馈与原先的出售时限、家具处理方式分开看，再决定究竟要调整价格还是其他条件。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国土交通省：不动产信息库，房地产价格信息](https://www.reinfolib.mlit.go.jp/realEstatePrices/)\n- [日本国土交通省：房地产交易价格信息公开制度](https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000069.html)\n\n资料核对日期：2026年11月29日。\n\n估价不保证实际成交价格或售出时间。想了解继承房屋里的物品不清走时如何约定出售条件，请参阅[保留屋内物品，按现状出售房屋](https://luck428.com/zh/column/souzoku-jikka-zanchibutsu-ihin-genkyo-uri)。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "找估价最高的公司，最后就能卖得更高吗？",
+            "answer": "估价不等于成交。先听听对方设想的买家是谁、房子按什么状况交付，以及预计在多长时间内卖掉，再比较这个数字。"
+          },
+          {
+            "question": "附近土地的价格可以直接和一栋旧房的价格相比吗？",
+            "answer": "先分清是纯土地、带旧建筑，还是拆除后交地。谁来接收或处理建筑物和家具、以什么状态交付不同，价格依据也就不同。"
+          },
+          {
+            "question": "两份估价相同，为什么预计到手的钱仍不一样？",
+            "answer": "卖家要负担的家具搬运、拆除、测量、中介费等支出可能不同。尚无报价的项目写“待报价”，不要先按零计算。"
+          },
+          {
+            "question": "中介建议降价时，该先问什么？",
+            "answer": "可以问有多少人询问和看房、他们比较了哪些房源，以及交易条件是否改变。把这些反馈与原先的出售时限、家具处理方式分开看，再决定究竟要调整价格还是其他条件。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-reform-yachin-kaishu-hikaku",
+    "title": "空き家を貸す前のリフォーム、家賃差で何年かかる？ 2案を比べる計算例",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "内装に追加投資するか迷ったら、「上がる家賃」だけでなく、工事中に入らない家賃と、何年間貸すつもりかを一緒に比べます。見積りを取る前なら仮の数字でもかまいません。ただし、安全や暮らしに必要な修繕は、節約の選択肢から外します。",
+    "content": "**結論（先に要点）**：内装に追加投資するか迷ったら、「上がる家賃」だけでなく、工事中に入らない家賃と、何年間貸すつもりかを一緒に比べます。見積りを取る前なら仮の数字でもかまいません。ただし、安全や暮らしに必要な修繕は、節約の選択肢から外します。\n\n## 家賃が月2万円高くても、最初の年に追いつかないのはなぜ？\n\n以下は説明のために作った架空の戸建てです。文京区の賃料相場や四葉の見積りではありません。どちらも安全・使用上必要な工事は含み、Bだけが内装の追加工事をします。入金は暦年ではなく「今日からの12か月」で数えます。\n\n| 計算の前提 | A：必要な修繕だけ | B：内装も追加 |\n|---|---:|---:|\n| 最初に払う工事費（税込想定） | 30万円 | 90万円 |\n| 月の家賃（仮定） | 10万円 | 12万円 |\n| 初年度に家賃が入る月数 | 11か月 | 10か月 |\n| 毎年差し引く維持費（仮定） | 12万円 | 12万円 |\n| 初年度に残る額（家賃収入－工事費－維持費） | 68万円 | 18万円 |\n\n初年度末の時点では、Aの方が50万円多く残ります。「工事の差60万円÷家賃差2万円＝30か月」だけでは、工事・募集にかかる時間が抜けます。見積りを依頼するときは、金額と一緒に「いつから使える状態か」も聞いてください。\n\n## 何年持つかで結論は変わる？\n\n2年目以降はともに年11か月貸せるとすると、毎年の差はBが22万円多くなります。3年分の合計はAが264万円、Bが258万円で、まだAが6万円上です。4年分ではAが362万円、Bが378万円と順番が入れ替わります。\n\n一方で、2年目以降にBが年9か月しか貸せなければ、Bの年間家賃は108万円。Aの110万円を下回るため、追加工事分はこの前提では回収できません。想定家賃を一つに決め打ちせず、募集が長引いた場合をもう一行並べる意味がここにあります。\n\n## 実際の物件では何を足す？\n\n税金・保険・募集や管理の費用・借入返済・突発修繕など、上の例に含めていない費用を家ごとに追加します。ここでいう回収は「追加工事費を賃貸中の収支差で取り戻すこと」で、改装後の売却価値の差は含んでいません。売却案も比較するなら、売却時期、売却費用、貸した後の引渡し条件、考慮すべき税制が違います。賃貸の累計だけで売却との優劣は決まりません。\n\nまず、家を持っておきたい年数を一つだけ決めてみてください。追加工事なし・ありの双方について、具体的な見通しを比べられます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 表の『家賃』は手元に残るお金ですか？**\nA. 違います。例は家賃収入から、仮定した工事費・維持費を差し引いただけです。実際には募集や管理、保険、税金、借入返済等の項目も物件ごとに検討します。\n\n**Q. 工事見積りが『一式』ならどうしますか？**\nA. 安全・機能の回復に必要な工事と、追加で見栄えをよくする工事を分けてもらいます。そのうえで追加部分だけの効果を比べると判断しやすくなります。\n\n**Q. 家賃が上がると業者に言われたら？**\nA. 金額だけでなく根拠となる募集・成約例、物件の違い、入居までの見込みを聞きます。高い募集賃料を、実現が確定した収入として表に入れないでください。\n\n**Q. 何年で回収できれば正解ですか？**\nA. 一律の正解はありません。家族が自宅を使う時期や売却を検討する時期より前に回収できそうかを、空室が長い場合も含めて比べます。\n\n## この記事の出典（一次情報）\n\n- [東京都住宅政策本部「投資用不動産を買う前に」収支とリスクの考え方](https://www.juutakuseisaku.metro.tokyo.lg.jp/fudosan/tousi)\n\n資料確認日：2026年11月29日。\n\n数値はすべて架空の比較例で、税引後の手取額や利回りの予測ではありません。個別の課税は税理士にご確認ください。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家 リフォーム 貸す 回収 比較",
+      "空き家 片付け前 相談",
+      "貸す 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "貸す"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "表の『家賃』は手元に残るお金ですか？",
+        "answer": "違います。例は家賃収入から、仮定した工事費・維持費を差し引いただけです。実際には募集や管理、保険、税金、借入返済等の項目も物件ごとに検討します。"
+      },
+      {
+        "question": "工事見積りが『一式』ならどうしますか？",
+        "answer": "安全・機能の回復に必要な工事と、追加で見栄えをよくする工事を分けてもらいます。そのうえで追加部分だけの効果を比べると判断しやすくなります。"
+      },
+      {
+        "question": "家賃が上がると業者に言われたら？",
+        "answer": "金額だけでなく根拠となる募集・成約例、物件の違い、入居までの見込みを聞きます。高い募集賃料を、実現が確定した収入として表に入れないでください。"
+      },
+      {
+        "question": "何年で回収できれば正解ですか？",
+        "answer": "一律の正解はありません。家族が自宅を使う時期や売却を検討する時期より前に回収できそうかを、空室が長い場合も含めて比べます。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Renovating a vacant home before renting it out: When does the extra rent cover the work?",
+        "excerpt": "A worked example compares essential repairs alone with an interior upgrade. The answer depends on the rent you actually collect, the months the house sits empty and how long you plan to keep it.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** If you're considering an interior upgrade, compare the extra rent with the rent you will miss during the work. Then ask how long you expect to let the house. Rough figures are fine before you get quotes. Repairs needed to make the home safe and usable belong in both options; they are not optional savings.\n\n## Why doesn't an extra ¥20,000 a month put the renovation ahead in year one?\n\nTake a fictional detached house. These are not Bunkyo market rents or quotes from Yotsuba. Both options cover the repairs needed for safe use. Only B includes extra work on the interior. “Year one” means the next 12 months, not the rest of the calendar year.\n\n| Assumption | A: Essential repairs only | B: Repairs plus an interior upgrade |\n|---|---:|---:|\n| Upfront cost of the work, assumed to include tax | ¥300,000 | ¥900,000 |\n| Assumed monthly rent | ¥100,000 | ¥120,000 |\n| Months of rent collected in year one | 11 | 10 |\n| Assumed annual upkeep | ¥120,000 | ¥120,000 |\n| Year one: rent collected minus work and upkeep | ¥680,000 | ¥180,000 |\n\nAt the end of year one, A is ¥500,000 ahead. Dividing the extra ¥600,000 spent on B by the ¥20,000 difference in monthly rent gives 30 months, but that shortcut leaves out the time spent renovating and finding a tenant. When you ask for a quote, ask when the house will be ready to use as well as what the work will cost.\n\n## What changes if you keep the house for four years instead of three?\n\nSuppose both options bring in rent for 11 months in each subsequent year. B then gains ¥220,000 a year on A. After three years, A has brought in ¥2,640,000 after the costs shown; B has brought in ¥2,580,000. A is still ¥60,000 ahead. After four years the order reverses: ¥3,620,000 for A and ¥3,780,000 for B.\n\nNow suppose B brings in only nine months' rent each year from year two. Its annual rent would be ¥1,080,000, less than A's ¥1,100,000. Under those assumptions B would never make up the extra cost. This is why it is worth adding a second line to your own calculations for a longer vacancy.\n\n## What should you add for your own property?\n\nInclude taxes, insurance, letting and management fees, loan repayments and unexpected repairs, as applicable. None of those costs appears in the example. “Payback” here means earning back the extra work through the difference in rental cash flow. The example assumes nothing about the price the renovated house might fetch later.\n\nIf you're also considering a sale, compare the likely timing and cost of selling, the terms on which you could hand over a home after renting it out, and any relevant tax rules. Rental income alone won't tell you whether you're better off selling. A useful starting point is the number of years your family wants to keep the house. [Compare your options with Yotsuba before clearing out a vacant home](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. Is the rent in the table the amount I keep?**\nA. No. The final row deducts only the assumed cost of the work and upkeep from the rent collected. Your property may also have letting and management fees, insurance, taxes and loan repayments.\n\n**Q. What if a contractor quotes one lump sum?**\nA. Ask them to separate work needed for safety or to make things usable again from changes intended mainly to improve the appearance. Then compare the cost and benefit of the optional work on its own.\n\n**Q. What if a contractor says I will be able to charge more rent?**\nA. Ask which listings or agreed rents support that estimate, how those homes differ from yours and how soon tenants are likely to move in. A high asking rent is not guaranteed income.\n\n**Q. Is there a target payback period?**\nA. There is no single right number. Compare the payback period with the date your family may want to use or sell the house, and run the figures again with a longer vacancy.\n\n## Primary sources (in Japanese)\n\n- [Tokyo Metropolitan Government: income, expenses and risks to consider before buying an investment property](https://www.juutakuseisaku.metro.tokyo.lg.jp/fudosan/tousi)\n\nSources checked on November 29, 2026.\n\nAll amounts are illustrative. They are not forecasts of after-tax proceeds or investment yield. Consult a licensed tax accountant about your own tax position.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "Is the rent in the table the amount I keep?",
+            "answer": "No. The final row deducts only the assumed cost of the work and upkeep from the rent collected. Your property may also have letting and management fees, insurance, taxes and loan repayments."
+          },
+          {
+            "question": "What if a contractor quotes one lump sum?",
+            "answer": "Ask them to separate work needed for safety or to make things usable again from changes intended mainly to improve the appearance. Then compare the cost and benefit of the optional work on its own."
+          },
+          {
+            "question": "What if a contractor says I will be able to charge more rent?",
+            "answer": "Ask which listings or agreed rents support that estimate, how those homes differ from yours and how soon tenants are likely to move in. A high asking rent is not guaranteed income."
+          },
+          {
+            "question": "Is there a target payback period?",
+            "answer": "There is no single right number. Compare the payback period with the date your family may want to use or sell the house, and run the figures again with a longer vacancy."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "空屋出租前值得再裝修嗎？算算多收的租金，幾年才補得回來",
+        "excerpt": "每月租金能多收 2 萬日圓，多花的裝修費就划算嗎？用兩個假設方案，把工程費、少收租金的月份，以及家人打算出租幾年一起算進去。",
+        "category": "繼承",
+        "content": "**先說重點**：拿不定主意要不要多花錢裝修，除了看每月能多收多少租金，也要算施工和招租期間少收的租金，以及這棟房子打算出租幾年。還沒拿到報價，可以先用假設金額試算。但攸關安全、維持正常居住所需的修繕，不能當成可省略的選項。\n\n## 每月租金多 2 萬日圓，為什麼第一年還是剩得比較少？\n\n以下用一棟虛構的獨棟住宅示範。這不是文京區的租金行情，也不是四葉不動產的報價。A、B 兩案都已包含安全與正常使用所需的工程，只有 B 案另做室內裝修。第一年是從今天起算的 12 個月，不是算到今年年底。\n\n| 試算項目 | A：只做必要修繕 | B：另做室內裝修 |\n|---|---:|---:|\n| 一開始支付的工程費（假設含稅） | 30 萬日圓 | 90 萬日圓 |\n| 每月租金（假設） | 10 萬日圓 | 12 萬日圓 |\n| 第一年實際收到租金的月數 | 11 個月 | 10 個月 |\n| 每年扣除的維護費（假設） | 12 萬日圓 | 12 萬日圓 |\n| 第一年結餘（租金收入－工程費－維護費） | 68 萬日圓 | 18 萬日圓 |\n\n第一年結束時，A 案多留下 50 萬日圓。只算「多花 60 萬日圓 ÷ 每月多收 2 萬日圓＝30 個月」，會漏掉施工和招租的時間。請廠商報價時，除了問多少錢，也要問：「預計什麼時候能讓房客入住？」\n\n## 打算出租幾年，結果會不同嗎？\n\n假設從第二年起，A、B 兩案每年都能收到 11 個月租金，B 案每年會比 A 案多留下 22 萬日圓。三年累計下來，A 案為 264 萬日圓，B 案為 258 萬日圓，仍是 A 案多 6 萬日圓。到了第四年，A 案累計 362 萬日圓，B 案累計 378 萬日圓，這時才是 B 案較多。\n\n但如果從第二年起，B 案每年只能租出 9 個月，年租金就是 108 萬日圓，反而少於 A 案的 110 萬日圓。在這個假設下，多花的裝修費就無法靠租金差額收回。試算時不妨再加一行「找房客的時間比預期長」，看看結論會不會改變。\n\n## 換成自己的房子，還要算進哪些項目？\n\n請依房屋情況補上稅金、保險、招租與管理費用、貸款還款、臨時修繕等支出，這些都沒有算進上例。這裡說的「回收」，只指靠出租期間多留下的金額補回裝修費，不含裝修後售價可能出現的差異。若也考慮出售，還要分別比較出售時點、出售費用、出租後的交屋條件及可能涉及的稅制；只看累計租金收支，不能判定出租或出售哪個較好。\n\n可以先從一個問題開始：「家人希望這棟房子再留幾年？」有了時間範圍，就能把追加裝修與不追加的兩案放在一起比較。[四葉不動產｜空屋清理前諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 表中的「租金」就是實際可以留下的錢嗎？**\nA. 不是。表中的結餘只從租金收入扣除假設的工程費及維護費。實際還要依個案考慮招租、管理、保險、稅金和貸款還款等項目。\n\n**Q. 廠商只報一個總價，怎麼比較？**\nA. 請廠商把恢復安全和正常使用所需的工程，與單純為了改善外觀的工程分開報價。這樣比較容易看出追加的工程要花多少、能帶來什麼差異。\n\n**Q. 業者說裝修後可以提高租金，還要問什麼？**\nA. 可以問參考了哪些招租或成交案例、那些房子和自己的房子有什麼不同，以及預估要多久才有人入住。不要把較高的招租開價直接當成確定會收到的租金。\n\n**Q. 幾年可以回收才算合適？**\nA. 沒有通用的年限。把家人可能要搬回來住、或打算出售的時間當作比較基準，並試算空置期拉長時，在那之前是否仍有機會回收。\n\n## 資料來源\n\n- [東京都住宅政策本部：〈投資用不動産を買う前に〉，了解收支與風險（日文）](https://www.juutakuseisaku.metro.tokyo.lg.jp/fudosan/tousi)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n以上金額皆為虛構的比較範例，並非對稅後實收金額或收益率的預測。個案稅務請向日本稅理士確認。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "表中的「租金」就是實際可以留下的錢嗎？",
+            "answer": "不是。表中的結餘只從租金收入扣除假設的工程費及維護費。實際還要依個案考慮招租、管理、保險、稅金和貸款還款等項目。"
+          },
+          {
+            "question": "廠商只報一個總價，怎麼比較？",
+            "answer": "請廠商把恢復安全和正常使用所需的工程，與單純為了改善外觀的工程分開報價。這樣比較容易看出追加的工程要花多少、能帶來什麼差異。"
+          },
+          {
+            "question": "業者說裝修後可以提高租金，還要問什麼？",
+            "answer": "可以問參考了哪些招租或成交案例、那些房子和自己的房子有什麼不同，以及預估要多久才有人入住。不要把較高的招租開價直接當成確定會收到的租金。"
+          },
+          {
+            "question": "幾年可以回收才算合適？",
+            "answer": "沒有通用的年限。把家人可能要搬回來住、或打算出售的時間當作比較基準，並試算空置期拉長時，在那之前是否仍有機會回收。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "空置房出租前要不要多花钱装修？用两套方案算算几年能收回差价",
+        "excerpt": "装修后月租能高2万日元，不等于多花的60万日元一定能在30个月内收回。把施工和招租期间收不到的租金算进去，再按自己打算持有房子的年数比较。",
+        "category": "继承",
+        "content": "**先说结论**：考虑要不要多花钱装修，不能只看月租能涨多少。还要看施工、招租期间有几个月收不到租金，以及您打算把房子出租几年。没拿到报价前，可以先用假设数字比较。不过，保障居住安全、恢复正常使用所必需的维修，不属于可以省掉的装修项目。\n\n## 月租多2万日元，为什么第一年反而剩得少？\n\n以下以一栋虚构的独栋住宅为例。数字仅用于演算，既不是东京文京区的租金行情，也不是四叶的报价。两套方案都包含必要维修，只有B额外翻新内装。“第一年”从今天起算12个月，而不是从1月算到12月。\n\n| 比较项目 | A：只做必要维修 | B：另做室内翻新 |\n|---|---:|---:|\n| 一开始支付的工程费（假设含税） | 30万日元 | 90万日元 |\n| 月租（假设） | 10万日元 | 12万日元 |\n| 第一年能收到租金的月数 | 11个月 | 10个月 |\n| 每年扣除的维护费（假设） | 12万日元 | 12万日元 |\n| 第一年简算结余（租金收入－工程费－维护费） | 68万日元 | 18万日元 |\n\n第一年结束时，A比B多留下50万日元。只算“多花的60万日元÷每月租金差2万日元＝30个月”，就漏掉了施工和找租客需要的时间。询价时，除了问工程多少钱，也值得问一句：“什么时候房子能交给租客使用？”\n\n## 打算持有三年还是四年，会影响选择吗？\n\n如果从第二年起，两套方案每年都能收到11个月租金，B每年就比A多留下22万日元。三年累计，A为264万日元，B为258万日元，A还领先6万日元。到第四年结束时，A为362万日元，B为378万日元，这时B才反超。\n\n如果从第二年起，B每年只能租出9个月，年租金收入就是108万日元，比A的110万日元还少。在这个假设下，靠出租就收不回额外装修的钱。因此，除了最看好的租金和出租月数，不妨再列一行“招租时间比预期长”的结果。\n\n## 换成自己的房子，还要把哪些钱算进去？\n\n上例没有计入税费、保险、招租和管理费用、还贷支出或突发维修，实际比较时要逐项补上。这里说的“收回”，只是指靠出租期间两套方案的收支差额补回额外工程费，不包括翻新对将来卖价的影响。如果也在考虑出售，还要另看何时出售、出售费用、出租后能按什么条件交房，以及适用的税务规定。不能只凭累计租金判断出租和出售哪个更合适。\n\n先想一个您希望保留房子的年限，再比较“只做必要维修”和“另做装修”两个方案。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 表里的“月租”就是我到手的钱吗？**\nA. 不是。月租是收入，不是净额。示例里的结余也只扣了假设的工程费和维护费。招租、管理、保险、税费以及还贷等支出，要按实际情况另算。\n\n**Q. 施工报价只有一个总价，怎么比较？**\nA. 可以请施工方把恢复安全和正常使用所必需的项目，与单纯改善外观的翻新项目分开报价。这样才看得出，为了改善外观要多花多少钱。\n\n**Q. 中介说翻新后能提高租金，该问些什么？**\nA. 问清依据是正在招租的标价，还是已经签约的租金，并了解参考房源与您家的不同、预计多久能有租客入住。不要把较高的挂牌租金直接当成确定能收到的钱。\n\n**Q. 几年收回装修费才算划算？**\nA. 没有通用年数。可以拿家庭打算重新自用或出售的时间作参照，再比较正常招租和长期空置两种情况下，能否在那之前收回差价。\n\n## 参考来源（日本原始资料，日文）\n\n- [东京都住宅政策本部：《购买投资性房地产之前》，关于收支与风险](https://www.juutakuseisaku.metro.tokyo.lg.jp/fudosan/tousi)\n\n资料核对日期：2026年11月29日。\n\n数值均为虚构示例，不是对税后所得或收益率的预测。个别税务问题请咨询日本税理士。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "表里的“月租”就是我到手的钱吗？",
+            "answer": "不是。月租是收入，不是净额。示例里的结余也只扣了假设的工程费和维护费。招租、管理、保险、税费以及还贷等支出，要按实际情况另算。"
+          },
+          {
+            "question": "施工报价只有一个总价，怎么比较？",
+            "answer": "可以请施工方把恢复安全和正常使用所必需的项目，与单纯改善外观的翻新项目分开报价。这样才看得出，为了改善外观要多花多少钱。"
+          },
+          {
+            "question": "中介说翻新后能提高租金，该问些什么？",
+            "answer": "问清依据是正在招租的标价，还是已经签约的租金，并了解参考房源与您家的不同、预计多久能有租客入住。不要把较高的挂牌租金直接当成确定能收到的钱。"
+          },
+          {
+            "question": "几年收回装修费才算划算？",
+            "answer": "没有通用年数。可以拿家庭打算重新自用或出售的时间作参照，再比较正常招租和长期空置两种情况下，能否在那之前收回差价。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-kagi-azukari-hokan-henkyaku",
+    "title": "空き家の合鍵を預ける前に。遠方の家主が受取票に残したいこと",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "空き家の鍵を預けるときは、本数だけでなく「何のために・誰が・いつまで使うか」を記録します。見回り、査定、内覧、工事は別の目的です。一度渡した鍵をどの目的にも使ってよいことにせず、依頼が終わったら返却まで照合します。",
+    "content": "**結論（先に要点）**：空き家の鍵を預けるときは、本数だけでなく「何のために・誰が・いつまで使うか」を記録します。見回り、査定、内覧、工事は別の目的です。一度渡した鍵をどの目的にも使ってよいことにせず、依頼が終わったら返却まで照合します。\n\n## 何を頼むための鍵ですか？\n\n例えば、親御さんの家の換気を頼んでいた管理会社に、今度は買主候補の案内も頼む場面を考えてください。見回りを許したからといって、知らない方が室内に入ることまでご本人が了解しているとは限りません。用途を変える前に、決められる方に確認します。\n\n| 受け渡し票の項目 | 記入の考え方 |\n|---|---|\n| 預けた日、受取人、返却の期限 | 個人間の会話だけで終えず、双方が確認できる控えを残す |\n| 種類と本数 | 「玄関1、勝手口1」など。鍵の写真を公開したり広く共有しない |\n| 許可した目的・入室範囲 | 「月1回の見回り。居間・台所のみ」のように限定する |\n| 業者の入室、内覧、緊急時 | 都度連絡が要る場合、時間外の連絡先、緊急対応の範囲を決める |\n| 使用記録、返却確認 | 訪問日・訪問者・施錠確認を記録。契約終了や担当変更時に返却を照合 |\n\n国土交通省の空き家管理受託ガイドラインと管理委託契約書例は、何の業務を、どれくらいの頻度・範囲で委託するかを整理する参考になります。国の参考契約書では、預かった鍵の複製を認めず、再委託先に鍵を管理させる場合は事前に所有者の承諾を得る形です。ご自身の契約でも、再委託・複製・返却の条項を確認してください。鍵があっても、工事や廃棄物処分等の発注権限まで自動的に付くわけではありません。\n\n## 現地に行けないときはどんな受け渡しにする？\n\nまず受取先の担当者を確認します。鍵と住所を誰でも結び付けられる形で放置しない、鍵番号や暗証番号を家族の広いグループに投稿しないことが基本です。現地に置く方法を安易に決めず、本人確認・受領記録・終了時の回収ができる方法を担当者と相談します。\n\n## 最後の内覧や点検の後に何をする？\n\n返却本数を最初の控えと照合し、余分な合鍵の有無、保管場所、返却記録を確認します。募集をやめた場合や会社を変更した場合も同じです。「売れなかったのでそのまま」ではなく、再度預けるなら新しい目的と期限を書き直しましょう。\n\n初回の相談に鍵の預託は不要です。現地確認が必要になってから、所有者の意向に沿った受け渡しを決めます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 鍵の写真を先に送る必要はありますか？**\nA. 鍵番号や形状を不必要に送らない方が安全です。本数、種類、受渡し方法だけを先に確認し、必要な識別情報は公開情報と切り離して管理します。\n\n**Q. キーボックスを玄関に置けば誰でも案内できますか？**\nA. 設置の可否、施錠、案内可能な人、利用記録を決めます。共用部分を使う場合は管理側のルールも確認し、暗証番号を募集資料などに載せません。\n\n**Q. 家族のうち誰が預けてもよいですか？**\nA. 合鍵を持つことと、第三者の立入りを認める権限は別です。所有者や権限のある人の意向を確かめ、許された作業と日程を特定してから預けます。\n\n**Q. 仲介会社を替えたときは何をする？**\nA. 古い預かり先からの返却本数と日付を先に記録します。貸与先や複製の扱いが分からない場合は、今後の安全対策も相談してから引き継ぎます。\n\n## この記事の出典（一次情報）\n\n- [国土交通省「不動産業による空き家対策推進プログラム」掲載・空き家管理受託のガイドラインと契約書例](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html)\n- [国土交通省「空き家管理受託の参考となる契約書例」鍵の預託・管理](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001750012.pdf)\n\n資料確認日：2026年11月29日。\n\n受け渡し票は実務上の記録例です。実際の権限と管理契約に合わせてご確認ください。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家 合鍵 不動産会社 預ける 預かり証",
+      "空き家 片付け前 相談",
+      "遠方管理 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "遠方管理"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "鍵の写真を先に送る必要はありますか？",
+        "answer": "鍵番号や形状を不必要に送らない方が安全です。本数、種類、受渡し方法だけを先に確認し、必要な識別情報は公開情報と切り離して管理します。"
+      },
+      {
+        "question": "キーボックスを玄関に置けば誰でも案内できますか？",
+        "answer": "設置の可否、施錠、案内可能な人、利用記録を決めます。共用部分を使う場合は管理側のルールも確認し、暗証番号を募集資料などに載せません。"
+      },
+      {
+        "question": "家族のうち誰が預けてもよいですか？",
+        "answer": "合鍵を持つことと、第三者の立入りを認める権限は別です。所有者や権限のある人の意向を確かめ、許された作業と日程を特定してから預けます。"
+      },
+      {
+        "question": "仲介会社を替えたときは何をする？",
+        "answer": "古い預かり先からの返却本数と日付を先に記録します。貸与先や複製の扱いが分からない場合は、今後の安全対策も相談してから引き継ぎます。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Handing over the keys to a vacant home: What to put on the receipt",
+        "excerpt": "If you live far from the property, agree on who may enter, for what purpose and until when. Keep a copy of the handover record and use it to check that every key comes back.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** When you entrust someone with the keys to an empty house, record more than the number of keys. A routine visit, a sale estimate, a viewing and a contractor's visit are four different reasons to enter. Write down who may use the keys, which visits you have agreed to, and when the keys must be returned.\n\n## What are you asking the keyholder to do?\n\nSuppose a company already visits your parent's house to air the rooms, and you now want the same company to show it to a prospective buyer. Permission for those routine visits doesn't tell you whether your parent has agreed to let strangers inside. Check with the person who can authorise entry before changing the purpose.\n\n| What to put on the handover record | What to write |\n|---|---|\n| Date, recipient and return deadline | Make sure both sides have a copy rather than relying on a conversation. |\n| Number and type of keys | For example, “one front key, one back-door key.” Avoid publishing photos of keys or sharing them widely. |\n| Agreed purpose and rooms | Be specific: “one check per month; living room and kitchen only.” |\n| Contractors, viewings and emergencies | Note which visits need separate notice, whom to call outside normal hours, and what counts as an agreed emergency response. |\n| Record of visits and return of keys | Log the visitor, date and whether the property was locked afterwards. Check the return when the contract ends or the person responsible changes. |\n\nJapan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) offers guidelines and a model contract for managing vacant homes. They can help you define the work, how often it is done and which parts of the property it covers. Under the ministry's model, the manager may not copy entrusted keys and needs the owner's consent in advance to put the keys in a subcontractor's care. Check the wording of your own contract on subcontracting, copies and returns. Holding a key does not, by itself, give anyone authority to order work or dispose of belongings.\n\n## How can I hand over keys if I can't go there myself?\n\nFirst confirm the identity of the person receiving them. Don't leave keys where anyone can link them to the address, or post key numbers or access codes in a large family chat. Instead of picking a place to leave them, agree on a handover method that lets you verify the recipient, obtain a receipt and recover the keys when the job is done.\n\n## What happens after the last viewing or inspection?\n\nCheck the number returned against your original record. Ask whether any other copies exist and where the keys were kept, and check that the return was recorded. The same check matters if you take the home off the market or change agents. If you're going to hand over the keys again, record the new purpose and return date rather than leaving the old agreement in place because the house hasn't sold.\n\nYou do not need to hand over keys for an initial consultation. If a site visit is needed later, the arrangement can be made in line with the owner's wishes. [Plan a vacant-home consultation with Yotsuba before clearing the house](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. Do I need to send a photo of the keys in advance?**\nA. Avoid sharing the shape or number unnecessarily. Start with the number and types of keys and how they will change hands. Keep any identifying details that are genuinely needed separate from public materials.\n\n**Q. Can anyone show the property if there is a key safe at the door?**\nA. No general permission follows from having a key safe. Agree whether it may be installed, how it will be secured, who may use it and how visits will be logged. Check the building rules if it would be in a shared area, and do not include its access code in listing materials.\n\n**Q. Can any family member hand over a spare?**\nA. Having a spare is not the same as having authority to let another person enter. Check the wishes of the owner or the person authorised to decide, then record the agreed work and dates.\n\n**Q. What should I do when changing real estate agents?**\nA. First record the date and number of keys returned by the former keyholder. If it's unclear who else had them or whether copies were made, discuss security arrangements before handing keys to the new agent.\n\n## Primary sources (in Japanese)\n\n- [MLIT: vacant-home programme, including property management guidelines and a sample contract](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html)\n- [MLIT: sample vacant-home management contract, including custody and management of keys (PDF)](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001750012.pdf)\n\nSources checked on November 29, 2026.\n\nThe handover record is a practical example. Adapt it to the actual scope of the keyholder's authority and to the property management contract.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "Do I need to send a photo of the keys in advance?",
+            "answer": "Avoid sharing the shape or number unnecessarily. Start with the number and types of keys and how they will change hands. Keep any identifying details that are genuinely needed separate from public materials."
+          },
+          {
+            "question": "Can anyone show the property if there is a key safe at the door?",
+            "answer": "No general permission follows from having a key safe. Agree whether it may be installed, how it will be secured, who may use it and how visits will be logged. Check the building rules if it would be in a shared area, and do not include its access code in listing materials."
+          },
+          {
+            "question": "Can any family member hand over a spare?",
+            "answer": "Having a spare is not the same as having authority to let another person enter. Check the wishes of the owner or the person authorised to decide, then record the agreed work and dates."
+          },
+          {
+            "question": "What should I do when changing real estate agents?",
+            "answer": "First record the date and number of keys returned by the former keyholder. If it's unclear who else had them or whether copies were made, discuss security arrangements before handing keys to the new agent."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "人在外地，空屋鑰匙要託人保管？交接單上要寫清楚的事",
+        "excerpt": "交出幾把鑰匙只是第一步。巡屋、估價、帶看與施工是不同用途，先說好誰能進、哪些房間能進、可用到哪一天，委託結束時再核對歸還紀錄。",
+        "category": "繼承",
+        "content": "**先說重點**：空屋鑰匙交給別人時，不只要記把數，也要寫下「交給誰、做什麼、可以用到什麼時候」。巡屋、估價、帶看和施工是不同的委託事項。不要讓一次交鑰匙變成任何用途都可以進門；事情辦完，也要照原本的紀錄清點收回。\n\n## 這次交鑰匙，是請對方做哪件事？\n\n假設過去請管理公司到父母家開窗通風，現在想請同一家公司帶買方看屋。屋主同意管理人員入內巡視，不代表也同意讓不認識的買方進屋。改變用途前，要再向有權決定的人確認。\n\n| 交接單要記什麼 | 可以怎麼寫 |\n|---|---|\n| 交付日期、收件人及歸還期限 | 不只口頭說好，雙方各保留一份可核對的紀錄。 |\n| 鑰匙的種類及把數 | 例如「正門 1 把、後門 1 把」。不要公開鑰匙照片，也不要傳給不相關的人。 |\n| 可使用的目的、可進入的範圍 | 例如「每月巡視 1 次，只進客廳和廚房」，不要只寫「管理用」。 |\n| 業者入內、帶看和緊急狀況 | 哪些情況每次都要先聯絡？非上班時間找誰？遇到緊急情況可處理到什麼程度？ |\n| 使用及歸還紀錄 | 記下到訪日期、人員，以及離開時是否已上鎖。委託結束或更換承辦人時，核對歸還情況。 |\n\n日本國土交通省的空屋管理受託指引及契約範例，可用來梳理委託項目、頻率和範圍。在這份**契約範例**裡，受託人不能複製保管中的鑰匙；如要交由轉委託業者保管，應事先取得所有權人同意。請另外看看自己簽的契約，對於轉委託、配製備用鑰匙及歸還是怎麼寫的。持有鑰匙本身，不等於同時獲准代屋主發包工程或委託清運廢棄物。\n\n## 不能親自到場，怎麼交接比較妥當？\n\n先確認實際收件的承辦人。避免把鑰匙和地址一起留在任何人都能認出是哪一戶的地方，也不要把鑰匙編號或密碼貼到成員很多的家庭群組。不要只圖方便就把鑰匙留在現場；先和承辦人說好如何確認收件人身分、留下簽收紀錄，以及委託結束後如何收回。\n\n## 最後一次帶看或巡屋結束後，還要做什麼？\n\n拿最初的交接單清點收回的把數，並確認有沒有其他備份鑰匙、這些鑰匙存放在哪裡，以及歸還紀錄。停止招租或售屋、更換公司也一樣。不要因為「還沒賣掉」就一直留在原處；若要繼續託管，請重新寫下用途和期限。\n\n第一次諮詢不必交鑰匙。等確定需要現場查看，再依屋主的意願商量交接方式。[四葉不動產｜空屋清理前諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 要不要先把鑰匙拍照傳給房仲？**\nA. 不必為了說明而傳送鑰匙編號或齒形。先確認種類、把數及交接方式即可。確有需要記錄的識別資訊，要與公開的物件資料分開保管。\n\n**Q. 玄關放了鑰匙盒，就可以讓誰都來帶看嗎？**\nA. 要先確認能不能設置、如何上鎖、哪些人可帶看及怎麼留下使用紀錄。若使用大樓公共區域，也要確認管理規定；不要把密碼寫在招租、售屋資料上。\n\n**Q. 家人手上有備用鑰匙，就能交給第三人嗎？**\nA. 持有備用鑰匙，與有權同意第三人進入，是兩回事。先確認所有權人或有適當權限者的意願，約定可以進行的工作與日期，再辦交接。\n\n**Q. 改委託另一家仲介公司，要留意什麼？**\nA. 先記下原公司歸還的把數和日期。如果不清楚有哪些人借用過，或有沒有配過鑰匙，先討論後續安全措施，再辦理交接。\n\n## 資料來源\n\n- [日本國土交通省：不動產業界推動空屋對策計畫，內附空屋委託管理指引及契約範例（日文）](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html)\n- [日本國土交通省：空屋委託管理契約範例，鑰匙的託管與保管（日文 PDF）](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001750012.pdf)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n交接單是實務上的紀錄範例，仍要依實際授權範圍及管理契約確認。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "要不要先把鑰匙拍照傳給房仲？",
+            "answer": "不必為了說明而傳送鑰匙編號或齒形。先確認種類、把數及交接方式即可。確有需要記錄的識別資訊，要與公開的物件資料分開保管。"
+          },
+          {
+            "question": "玄關放了鑰匙盒，就可以讓誰都來帶看嗎？",
+            "answer": "要先確認能不能設置、如何上鎖、哪些人可帶看及怎麼留下使用紀錄。若使用大樓公共區域，也要確認管理規定；不要把密碼寫在招租、售屋資料上。"
+          },
+          {
+            "question": "家人手上有備用鑰匙，就能交給第三人嗎？",
+            "answer": "持有備用鑰匙，與有權同意第三人進入，是兩回事。先確認所有權人或有適當權限者的意願，約定可以進行的工作與日期，再辦交接。"
+          },
+          {
+            "question": "改委託另一家仲介公司，要留意什麼？",
+            "answer": "先記下原公司歸還的把數和日期。如果不清楚有哪些人借用過，或有沒有配過鑰匙，先討論後續安全措施，再辦理交接。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "把空置房的备用钥匙交给别人前，异地房主该在交接单上写什么？",
+        "excerpt": "请人通风巡查、估价、带看和施工，是四件不同的事。交钥匙时写明用途、使用人、可进入的房间和归还期限，结束时按最初记录逐把核对。初次咨询不必先交钥匙。",
+        "category": "继承",
+        "content": "**先说结论**：把空置房的钥匙交给别人保管，不只要记下交了几把，还要写清楚“谁能用、用来做什么、可以用到什么时候”。巡查、估价、带人看房和施工是不同的用途。交过一次钥匙，并不表示此后的用途都已获准；委托结束后，也要核对钥匙是否归还。\n\n## 这次交钥匙，究竟是为了哪一件事？\n\n比如，您曾请管理公司定期到父母家开窗通风，现在准备请他们带有意购买的人去看房。父母同意工作人员巡查，并不一定同意陌生人入内。用途发生变化时，应当先问房主或有权决定的人。\n\n| 交接单上的项目 | 可以这样记录 |\n|---|---|\n| 交付日期、接收人、归还期限 | 不只口头交代，双方各留一份能核对的记录 |\n| 钥匙种类与数量 | 例如“正门1把、后门1把”；不要把钥匙照片公开或发到大群里 |\n| 允许的用途和房间 | 例如“每月巡查1次，只进客厅和厨房” |\n| 施工人员入内、带看和紧急情况 | 哪些情况需逐次联系，非工作时间找谁，紧急时允许做什么 |\n| 使用与归还记录 | 记下到访日期、来访人和离开时是否锁门；委托结束或更换负责人时，核对归还情况 |\n\n日本国土交通省的《空置房受托管理指南》和管理合同示例，可用来梳理委托的工作内容、频率和范围。官方的参考合同不允许复制受托保管的钥匙；如由分包方保管钥匙，应事先取得房主同意。这是参考文本，您仍需查看自己合同中有关转委托、配钥匙和归还的规定。拿到钥匙，本身不等于获得下单安排施工或清运物品的权力。\n\n## 房主不在当地，怎么交接比较妥当？\n\n先确认具体由哪位负责人接收。不要把钥匙连同可识别的地址随意放置，也不要把钥匙编号或密码发到成员众多的家庭群里。与其随手把钥匙藏在现场，不如提前商量一种能核实接收人身份、留下签收记录，并在委托结束时把钥匙收回的交接办法。\n\n## 最后一次带看或检查结束后，该核对什么？\n\n把归还数量和最初的交接单逐项比对，确认是否另有备用钥匙、存放在哪里，并记下归还情况。停止招租、停售或更换中介时也应如此。不要因为“房子没卖掉”就让钥匙一直留在原处；如果还要请对方保管，重新写清用途和期限。\n\n初次咨询不需要先交钥匙。等到确实要实地查看，再按房主的意愿商量交接方式。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 咨询前要先拍钥匙给中介看吗？**\nA. 一般不必发送可看清钥匙编号或齿形的照片。先确认种类、数量及交接方式即可。确有必要记录的识别信息，不要和公开的房源信息放在一起。\n\n**Q. 门口装了密码钥匙盒，任何人都可以带看吗？**\nA. 安装钥匙盒不等于允许任何人入内。先确定能否安装、如何锁好、谁能带看，以及怎样记录使用情况。使用公共区域还需确认楼内规定，招租或售房资料中不要写密码。\n\n**Q. 谁拿着备用钥匙，谁就能代表家里交给中介吗？**\nA. 持有钥匙与有权允许第三人进入是两回事。先确认房主或有权限者的意愿，以及允许的工作和时间，再交钥匙。\n\n**Q. 更换中介时，该怎么交接？**\nA. 先记录从原保管方收回几把、哪天归还。如果曾交给谁用、是否配过钥匙都不清楚，应先商量后续安全措施，再交给新的保管人。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国土交通省：“不动产业推进空置房对策计划”，含空置房受托管理指南及合同示例](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html)\n- [日本国土交通省：空置房受托管理参考合同，第7条“钥匙的交存与管理”（PDF）](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001750012.pdf)\n\n资料核对日期：2026年11月29日。\n\n交接单是日常管理记录的示例，不代表实际授权。具体可做哪些事，请对照当事人的权限和管理合同确认。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "咨询前要先拍钥匙给中介看吗？",
+            "answer": "一般不必发送可看清钥匙编号或齿形的照片。先确认种类、数量及交接方式即可。确有必要记录的识别信息，不要和公开的房源信息放在一起。"
+          },
+          {
+            "question": "门口装了密码钥匙盒，任何人都可以带看吗？",
+            "answer": "安装钥匙盒不等于允许任何人入内。先确定能否安装、如何锁好、谁能带看，以及怎样记录使用情况。使用公共区域还需确认楼内规定，招租或售房资料中不要写密码。"
+          },
+          {
+            "question": "谁拿着备用钥匙，谁就能代表家里交给中介吗？",
+            "answer": "持有钥匙与有权允许第三人进入是两回事。先确认房主或有权限者的意愿，以及允许的工作和时间，再交钥匙。"
+          },
+          {
+            "question": "更换中介时，该怎么交接？",
+            "answer": "先记录从原保管方收回几把、哪天归还。如果曾交给谁用、是否配过钥匙都不清楚，应先商量后续安全措施，再交给新的保管人。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-mansion-kagu-hanshutsu-kanri",
+    "title": "空き家マンションから家具を出す日、管理室に先に聞くこと",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "実家のマンションを片付ける日が決まったら、搬出業者を確定する前に管理室へ。作業時間・搬出経路・エレベーターの使い方は建物ごとに違います。売却や賃貸の相談を先に始め、実際に出す家具が決まってから日程を押さえる方法もあります。",
+    "content": "**結論（先に要点）**：実家のマンションを片付ける日が決まったら、搬出業者を確定する前に管理室へ。作業時間・搬出経路・エレベーターの使い方は建物ごとに違います。売却や賃貸の相談を先に始め、実際に出す家具が決まってから日程を押さえる方法もあります。\n\n## 見積りの前に、どの順で確認する？\n\n最初に家具の寸法と、室内から建物の外までの経路を分けます。たんすが部屋のドアを通っても、共用廊下の曲がり角やエレベーターの扉を通らないことがあります。自分で傾けて試す必要はありません。搬出方法は業者に確認してもらいます。\n\n| 問い合わせ先 | 聞くこと |\n|---|---|\n| 管理室・管理会社 | 作業日時の制限、事前届や予約の要否、指定の搬出経路・車両位置 |\n| 搬出業者 | 玄関・曲がり角・エレベーターの寸法確認、養生をする範囲、追加料金が生じる条件 |\n| 所有者・家族 | 残す品と持ち出す品、作業当日に立ち会う人、作業後に施錠する人 |\n\nマンションの共用廊下やエレベーターの具体的な使い方は、使用細則などに定めていることがあります。国土交通省の標準管理規約はひな形であり、「どの建物でも同じ時間帯なら搬出可」という許可証ではありません。手元の書類が古いときは、管理室に最新版を確かめます。\n\n## 玄関前や共用廊下に一晩置いてもよい？\n\n共用部を仮置き場と決めてしまうと、通行や避難の妨げになります。「朝いちばんに業者が来るから夜に出しておこう」とせず、室内からの搬出時間と回収時刻を合わせます。文京区の家庭の粗大ごみは予約・有料です。集合住宅では、収集日の朝8時までに、建物の1階で収集できる場所に出します。建物の指定置場を管理側とも確認し、玄関・避難経路を塞がないようにします。\n\n## 内覧が先ならどうする？\n\n残す大きな家具が決まっていない場合、先に全部を出す必要はありません。内覧時に安全に歩ける場所、見られない場所を担当者と決め、搬出後に再確認できる日を示します。後から家具の引き取り先が決まって二度動かすより、判断の順番を整える方が助かる家もあります。\n\n管理室の確認や搬出の手配がまだでも、現状に合わせた賃貸・売却の段取りを相談できます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 管理人さんに口頭で伝えれば作業日は決まりですか？**\nA. 予約、申請、立会いを誰が受けるかは建物のルール次第です。管理員が休みの日や繁忙時間もあるため、正式な窓口と受付結果を控えてください。\n\n**Q. 家財を廊下に一晩置けますか？**\nA. 自宅の一部のように使える場所ではありません。避難やほかの方の通行を妨げないよう、許される搬出時間・動線と保管方法を先に管理側へ確認します。\n\n**Q. エレベーターに入らない家具はどうする？**\nA. 家で無理に解体せず、寸法を伝えて搬出会社に方法を確認します。階段や窓を使う案も、建物への影響、作業安全、管理側の承諾を先にそろえます。\n\n**Q. 処分以外に家族が引き取るときも相談が要りますか？**\nA. 通常の手荷物と大型家具では共用部への影響が違います。大型家具を運ぶなら処分・引取りの別にかかわらず、養生や車両の置き場を確認しましょう。\n\n## この記事の出典（一次情報）\n\n- [国土交通省「マンションの管理状況チェックシート」](https://www.mansion-info.mlit.go.jp/manshion_kanri/329/)\n- [国土交通省「マンション標準管理規約」](https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html)\n- [文京区「粗大ごみの出し方」](https://www.city.bunkyo.lg.jp/b039/p000932/index.html)\n\n資料確認日：2026年11月29日。\n\n搬出の可否、作業時間、届出は管理規約・使用細則と当日の状況によります。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家 マンション 家具 搬出 管理組合",
+      "空き家 片付け前 相談",
+      "片付け 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "片付け"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "管理人さんに口頭で伝えれば作業日は決まりですか？",
+        "answer": "予約、申請、立会いを誰が受けるかは建物のルール次第です。管理員が休みの日や繁忙時間もあるため、正式な窓口と受付結果を控えてください。"
+      },
+      {
+        "question": "家財を廊下に一晩置けますか？",
+        "answer": "自宅の一部のように使える場所ではありません。避難やほかの方の通行を妨げないよう、許される搬出時間・動線と保管方法を先に管理側へ確認します。"
+      },
+      {
+        "question": "エレベーターに入らない家具はどうする？",
+        "answer": "家で無理に解体せず、寸法を伝えて搬出会社に方法を確認します。階段や窓を使う案も、建物への影響、作業安全、管理側の承諾を先にそろえます。"
+      },
+      {
+        "question": "処分以外に家族が引き取るときも相談が要りますか？",
+        "answer": "通常の手荷物と大型家具では共用部への影響が違います。大型家具を運ぶなら処分・引取りの別にかかわらず、養生や車両の置き場を確認しましょう。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Moving furniture out of a vacant apartment in Bunkyo: What to ask the building manager",
+        "excerpt": "Before booking movers, check working hours, loading access and elevator rules. If you are still deciding whether to rent or sell, a property consultation can come before the move.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** Before confirming a mover for your family's apartment, speak to the building management office. Permitted hours, routes through shared areas and elevator arrangements vary by building. You can discuss renting or selling first and book the move once you know which pieces of furniture really need to go.\n\n## What should you check before getting a quote?\n\nCheck the dimensions of the furniture separately from the route between the room and the street. A chest of drawers may fit through a bedroom door but not around a corridor corner or through the elevator doors. You don't need to tip it over to find out. Ask the mover to check the route and explain how they would take it out.\n\n| Who to ask | What to ask |\n|---|---|\n| Building management office or property manager | Which days and hours are allowed? Is advance notice or a reservation required? Which route should the movers take, and where can the vehicle stop? |\n| Moving company | Will you check doorway widths, corners and elevator dimensions? Where will protective coverings be needed? What could lead to extra charges? |\n| Owner and family | Which items stay and which go? Who will be present on the day, and who will lock up afterwards? |\n\nA condominium's own rules may specify how corridors and elevators can be used. The model condominium bylaws published by Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) are a template; they are not permission to move items at a particular time in every building. If your copy of the rules is old, ask the management office for the current version.\n\n## Can I leave furniture outside the apartment overnight?\n\nPutting furniture in a common corridor can block people passing through or trying to evacuate. Rather than moving it out the night before, coordinate the time it leaves the apartment with the time of pickup. Bunkyo City's bulky waste collection for households requires a reservation and a fee. In an apartment building, put the item at an accessible collection point on the ground floor by 8 a.m. on your collection day. Confirm the designated spot with building management; do not block the entrance or an escape route.\n\n## What if someone wants to view the apartment before the furniture goes?\n\nIf you haven't decided which large items to keep, you don't need to clear everything out before a viewing. Agree with the agent where visitors can safely walk, what they won't be able to see, and when they can check it after the furniture is gone. It may save the family moving the same item twice while deciding who will take it.\n\nYou can discuss a rental or a sale in the apartment's current condition even if you haven't spoken to management or booked movers yet. [Talk to Yotsuba before clearing out a vacant home](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. Is it enough to mention the moving date to the caretaker?**\nA. It depends on the building's procedure for bookings, applications or arranging for someone to be present. Check who handles the request and keep their confirmation. The caretaker may be off duty or unable to assist at busy times.\n\n**Q. Can I keep furniture in the corridor just for one night?**\nA. The common corridor is not part of your apartment. Ask management about permitted times, routes and where items may be held, so other residents can get past and escape routes remain clear.\n\n**Q. What if the furniture won't fit in the elevator?**\nA. Give the mover the dimensions and ask about possible routes rather than trying to dismantle the piece yourself. Before using stairs or a window, check the impact on the building, how the work can be done safely, and management's permission.\n\n**Q. Do the same checks matter if relatives, rather than a disposal service, are collecting a piece?**\nA. Carrying a large item affects the shared areas differently from taking ordinary personal belongings out by hand. Whoever is collecting it, check what protection is needed for the building and where a vehicle may stop.\n\n## Primary sources (in Japanese)\n\n- [MLIT: checklist for the management of a condominium](https://www.mansion-info.mlit.go.jp/manshion_kanri/329/)\n- [MLIT: model condominium management bylaws](https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html)\n- [Bunkyo City: how to put out bulky household waste](https://www.city.bunkyo.lg.jp/b039/p000932/index.html)\n\nSources checked on November 29, 2026.\n\nWhether a move can go ahead, the permitted hours and any notice required depend on the building's bylaws, its rules for using common areas and conditions on the day.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "Is it enough to mention the moving date to the caretaker?",
+            "answer": "It depends on the building's procedure for bookings, applications or arranging for someone to be present. Check who handles the request and keep their confirmation. The caretaker may be off duty or unable to assist at busy times."
+          },
+          {
+            "question": "Can I keep furniture in the corridor just for one night?",
+            "answer": "The common corridor is not part of your apartment. Ask management about permitted times, routes and where items may be held, so other residents can get past and escape routes remain clear."
+          },
+          {
+            "question": "What if the furniture won't fit in the elevator?",
+            "answer": "Give the mover the dimensions and ask about possible routes rather than trying to dismantle the piece yourself. Before using stairs or a window, check the impact on the building, how the work can be done safely, and management's permission."
+          },
+          {
+            "question": "Do the same checks matter if relatives, rather than a disposal service, are collecting a piece?",
+            "answer": "Carrying a large item affects the shared areas differently from taking ordinary personal belongings out by hand. Whoever is collecting it, check what protection is needed for the building and where a vehicle may stop."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "要把家具搬出空著的公寓，預約搬家公司前先問管理室什麼？",
+        "excerpt": "老家的衣櫃出得了房門，不一定過得了樓梯轉角或電梯門。搬家具前，先和大樓管理室確認時段、路線與停車位置；也可以先談出租、出售，決定要搬哪些家具後再訂日期。",
+        "category": "繼承",
+        "content": "**先說重點**：老家的公寓準備清理，敲定搬家公司前，先問大樓管理室。可搬運的時段、搬運路線和電梯使用方式，各棟大樓都可能不同。若還沒決定哪些家具要搬走，可以先談出租或出售，等清單確定再約搬運，不必先把房子全部清空。\n\n## 詢價以前，要先向誰確認什麼？\n\n先量家具本身，再另外確認從房間到大樓外的整條路線。衣櫃即使出得了房門，也未必過得了公共走廊的轉角或電梯門。不要自行把家具傾倒來試；請搬運業者評估合適的搬法。\n\n| 要找誰 | 具體要問的事 |\n|---|---|\n| 管理室、管理公司 | 哪些日期和時段可以作業？需不需要事先申報或預約？搬運路線及車輛停放地點有沒有指定？ |\n| 搬運業者 | 誰確認大門、轉角與電梯的尺寸？哪些牆面、地板或設備要做防護？什麼情況會加價？ |\n| 屋主、家人 | 哪些家具留下、哪些搬走？作業當天誰在場？結束後誰負責鎖門？ |\n\n大樓可能在使用細則中，另外規定公共走廊、電梯的使用方式。日本國土交通省發布的是公寓大廈管理規約**範本**，不表示所有大樓在同一時段都准許搬家具。手邊若只有舊版規約，請管理室確認最新版。\n\n## 能不能前一晚先把家具放到門口或公共走廊？\n\n公共走廊不是臨時倉庫，擺放家具可能妨礙通行及避難。即使業者隔天一早就來，也不要先在前一晚搬出去；可以讓家具從屋內搬出的時間配合收運時間。如果使用東京都文京區的家庭大型垃圾收運服務，必須先預約並付費。集合住宅住戶應在**收運當天上午 8 點以前**，把物品放到大樓一樓收運人員能取走的位置。先和管理方確認指定放置處，不能擋住出入口或避難動線。\n\n## 如果看屋日期比搬家具還早，怎麼安排？\n\n還沒決定大型家具要不要留下，不必為了帶看就全數搬走。可以先和房仲確認哪些地方能安全通行、哪些角落暫時看不到，並告知搬運後何時能再次查看。如果家具後來有家人要接手，先決定去處再搬，也可免去重複搬動。\n\n就算還沒問管理室、也還沒找搬運業者，仍然可以照屋內現況，討論出租或出售的順序。[四葉不動產｜空屋清理前諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 口頭上跟管理員說過，日期就算訂好了嗎？**\nA. 由誰受理預約、收取申請或安排到場，須看大樓規定。管理員也有休假及忙碌時段，請確認正式聯絡窗口，並保留對方受理的回覆。\n\n**Q. 可以把家具先放公共走廊一晚嗎？**\nA. 公共走廊不是自家室內空間。要避免妨礙其他住戶通行或避難，請先和管理方確認允許搬運的時段、路線，以及暫時保管家具的方式。\n\n**Q. 家具進不了電梯，怎麼辦？**\nA. 不要為了搬出而自行勉強拆解。先提供尺寸，請搬運業者評估；若考慮走樓梯或從窗戶搬出，要先確認對建物的影響、作業安全，並取得管理方同意。\n\n**Q. 不是丟掉，是家人要來載走，也需要詢問嗎？**\nA. 搬大型家具和提一般隨身行李，對公共空間的影響不同。不論是丟棄還是由家人載走，都應先確認搬運時怎麼保護公共區域，以及車輛可以停在哪裡。\n\n## 資料來源\n\n- [日本國土交通省：公寓大廈管理狀況檢核表（日文）](https://www.mansion-info.mlit.go.jp/manshion_kanri/329/)\n- [日本國土交通省：公寓大廈標準管理規約（日文）](https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html)\n- [東京都文京區：家庭大型垃圾的預約及收運方式（日文）](https://www.city.bunkyo.lg.jp/b039/p000932/index.html)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n是否可以搬出、可作業的時段與所需申報，仍要依實際的管理規約、使用細則和當天的現場狀況確認。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "口頭上跟管理員說過，日期就算訂好了嗎？",
+            "answer": "由誰受理預約、收取申請或安排到場，須看大樓規定。管理員也有休假及忙碌時段，請確認正式聯絡窗口，並保留對方受理的回覆。"
+          },
+          {
+            "question": "可以把家具先放公共走廊一晚嗎？",
+            "answer": "公共走廊不是自家室內空間。要避免妨礙其他住戶通行或避難，請先和管理方確認允許搬運的時段、路線，以及暫時保管家具的方式。"
+          },
+          {
+            "question": "家具進不了電梯，怎麼辦？",
+            "answer": "不要為了搬出而自行勉強拆解。先提供尺寸，請搬運業者評估；若考慮走樓梯或從窗戶搬出，要先確認對建物的影響、作業安全，並取得管理方同意。"
+          },
+          {
+            "question": "不是丟掉，是家人要來載走，也需要詢問嗎？",
+            "answer": "搬大型家具和提一般隨身行李，對公共空間的影響不同。不論是丟棄還是由家人載走，都應先確認搬運時怎麼保護公共區域，以及車輛可以停在哪裡。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "从空置的公寓搬出大件家具，约搬运公司前先问物业什么？",
+        "excerpt": "衣柜能出家门，不一定能转过公共走廊或进电梯。约定搬运前，先向物业确认时间、路线、是否要申请以及车辆停在哪里。文京区收大件垃圾也有单独的预约和投放要求。",
+        "category": "继承",
+        "content": "**先说结论**：准备清理父母的公寓时，在和搬运公司敲定日期前，先联系楼里的物业管理处。能在哪个时段作业、走哪条路线、怎么用电梯，每栋楼的要求可能不一样。如果还没确定哪些家具要搬走，也可以先咨询出租或出售，等物品清单定下来再安排。\n\n## 请搬运公司报价前，先后要确认什么？\n\n先量家具本身，再看从房间一直到楼外的整条路线。衣柜能通过房门，不一定能在公共走廊拐过弯，也未必能穿过电梯门。没必要自己把柜子倾斜试搬；把尺寸和路线告诉搬运公司，让专业人员判断怎么搬。\n\n| 找谁确认 | 具体问什么 |\n|---|---|\n| 物业管理处或管理公司 | 允许作业的日期、时间，是否需要提前申请或预约，指定走哪条路线、搬运车辆停在哪里 |\n| 搬运公司 | 会不会查看入户门、转角和电梯的尺寸，哪些公共墙面和地面要做防护，什么时候会产生额外费用 |\n| 房主和家人 | 哪些留下、哪些搬走，谁到场，搬完后由谁锁门 |\n\n公共走廊、电梯如何使用，可能写在本楼的使用细则里。日本国土交通省的《公寓标准管理规约》是示范文本，并不表示所有公寓在同一时间段都允许搬运。手里的规约如果年代较早，请向物业索取或核对现行版本。\n\n## 第二天一早有人来收，能提前一晚把家具放到走廊吗？\n\n不要先把公共区域当成临时堆放点。大件家具可能影响邻居通行，也可能挡住疏散路线。与其提前一晚放到门口，不如把从室内搬出的时间与上门收取的时间协调好。\n\n以东京文京区为例，清运家庭大件垃圾需要提前预约并付费。住集合住宅的居民，应在收集日早上8点前，把物品放到本栋楼一层、便于收取的位置。具体放在哪里，还要和物业核实，不能堵住出入口和疏散路线。\n\n## 如果看房时间排在搬家具之前，怎么办？\n\n大件家具的去向还没决定，不一定要先全部搬走。先与中介确认看房人能安全走到哪里、哪些地方暂时看不见，并说明搬完后何时可以再确认。对一些家庭来说，先等家具接收人确定再搬，比先腾空、过几天又搬一次省事。\n\n即使还没联系物业或安排搬运，也可以按房屋现在的实际情况，先商量出租或出售的步骤。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 口头告诉楼里的管理员，就算约好搬运日期了吗？**\nA. 谁负责受理预约、申请和到场配合，由本楼的规定决定。还要考虑管理员休息日和电梯繁忙时段，最好记下正式受理的窗口及确认结果。\n\n**Q. 家具可以在公共走廊放一晚吗？**\nA. 公共走廊不是自家储物空间。先向物业确认允许的搬运时间、路线和存放方式，不要妨碍他人通行或疏散。\n\n**Q. 家具进不了电梯怎么办？**\nA. 不要自己勉强拆解。把尺寸告诉搬运公司，请他们提出办法。即使考虑走楼梯或从窗户搬出，也要先核实对建筑的影响和作业安全，并取得管理方同意。\n\n**Q. 如果不是丢弃，而是家人来取，也要问物业吗？**\nA. 随手带走一件行李，和搬走一只大衣柜，对公共区域的影响不同。处理大件家具时，不论是清运还是家人接收，都应确认防护措施和车辆停放位置。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国土交通省：公寓管理状况检查表](https://www.mansion-info.mlit.go.jp/manshion_kanri/329/)\n- [日本国土交通省：《公寓标准管理规约》](https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html)\n- [东京都文京区：家庭大件垃圾如何预约和投放](https://www.city.bunkyo.lg.jp/b039/p000932/index.html)\n\n资料核对日期：2026年11月29日。\n\n能否搬运、可作业的时段和需办理的申请，以本楼管理规约、使用细则及当天现场情况为准。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "口头告诉楼里的管理员，就算约好搬运日期了吗？",
+            "answer": "谁负责受理预约、申请和到场配合，由本楼的规定决定。还要考虑管理员休息日和电梯繁忙时段，最好记下正式受理的窗口及确认结果。"
+          },
+          {
+            "question": "家具可以在公共走廊放一晚吗？",
+            "answer": "公共走廊不是自家储物空间。先向物业确认允许的搬运时间、路线和存放方式，不要妨碍他人通行或疏散。"
+          },
+          {
+            "question": "家具进不了电梯怎么办？",
+            "answer": "不要自己勉强拆解。把尺寸告诉搬运公司，请他们提出办法。即使考虑走楼梯或从窗户搬出，也要先核实对建筑的影响和作业安全，并取得管理方同意。"
+          },
+          {
+            "question": "如果不是丢弃，而是家人来取，也要问物业吗？",
+            "answer": "随手带走一件行李，和搬走一只大衣柜，对公共区域的影响不同。处理大件家具时，不论是清运还是家人接收，都应确认防护措施和车辆停放位置。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-amajimi-shuri-rireki-memo",
+    "title": "実家の天井に古い雨染み。見積りや査定で役立つ修繕履歴の残し方",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "天井の染みを見つけたら、塗り直す前に場所と発見日を控えてください。「以前直したと聞いた」「請求書がある」「その後の雨で確認した」は、それぞれ違う情報です。出所を分けて残すと、不動産会社や建築の専門家に正確に伝えられます。",
+    "content": "**結論（先に要点）**：天井の染みを見つけたら、塗り直す前に場所と発見日を控えてください。「以前直したと聞いた」「請求書がある」「その後の雨で確認した」は、それぞれ違う情報です。出所を分けて残すと、不動産会社や建築の専門家に正確に伝えられます。\n\n## 「修理済み」と言えるだけの材料は何ですか？\n\n例えば「2階の和室は前に直したはず」と言われた家を考えます。屋根を直したのか、天井の壁紙だけを替えたのかで意味が違います。工事業者の請求書が見つかっても、その後の雨で再発がなかったかまでは請求書からは分かりません。\n\n| 別々に残す欄 | 書き方の例 |\n|---|---|\n| 見た事実 | 「11月の訪問時、2階和室の窓側に染み。写真あり」 |\n| 人から聞いたこと | 「家族の話では以前にも雨の日に気づいた。発生日は不明」 |\n| 工事の記録 | 「保存している請求書は天井クロス張替え。屋根の施工範囲は未確認」 |\n| その後 | 「補修後に強い雨が降った際の記録なし」など、分からない点をそのまま記す |\n\n国土交通省は、点検結果・修繕内容・図面などを蓄積した「住宅履歴情報」が、原因を調べる際の参考や維持管理・売買に役立つと説明しています。紙の書類をすべて分類する必要はありません。工事箇所の分かる見積書や完了写真を、ひとつの封筒に分けるところから始められます。\n\n## 親が何も覚えていないときは？\n\n聞き取りで穴を埋めないことです。古い書類が見つからなければ「記録なし」、雨との関係が分からなければ「未確認」とします。所有者の了解があれば、過去に依頼した施工会社に時期と工事内容の控えがあるか尋ねる方法もあります。不動産会社が現地を見ることと、建築士や施工業者が原因を診断することは別です。\n\n## 次に雨が降ったら確認しに行く？\n\n荒天時に屋根へ上る・天井裏へ入る必要はありません。天井材のたわみ、滴下、電気設備近くの漏水などがある場合は立ち入らずに安全を確保し、管理担当や専門業者へ状況を伝えます。それをせずに表面を塗り替えて募集するのではなく、貸すための手当てと、売る場合に伝える事実を分けて整理しましょう。\n\n修繕記録や建築時の図面がまだ見つからなくても、分かる範囲から相談を始められます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 原因が分からない天井の染みは、どう記録する？**\nA. 「天井の染み・原因未確認」と書きます。安全な場所から撮れるなら、部屋の位置と、染みの形や広がりが別々に分かる写真を同じ日に残します。撮影のために屋根へ登ったり傷んだ天井の下へ入ったりしないでください。\n\n**Q. 修理した人も日付も分からないときは？**\nA. 『修理済み』と断定せず、分かっている時期、家族から聞いた話、見つかった領収書を分けます。修理範囲と現在の状態は専門家に確認してもらいます。\n\n**Q. 一度も雨漏りを見ていなければ、ないと書けますか？**\nA. 誰もいなかった期間は『見ていない』ことと『起きていない』ことを区別できません。最後に見た日、当時の天候、見ていない期間をそのまま伝えましょう。\n\n**Q. 内覧前にクロスを替えていいですか？**\nA. 安全な範囲で跡と修理履歴を残し、原因の確認を先に相談します。見た目を直す工事だけで、原因が解決した、説明不要になったとは扱いません。\n\n## この記事の出典（一次情報）\n\n- [国土交通省「住宅履歴情報とは」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk4_000001.html)\n- [東京都住宅政策本部「空き家を取得した際にすべきこと」](https://www.juutakuseisaku.metro.tokyo.lg.jp/akiya/learn/syutoku_subeki)\n- [国土交通省「既存住宅流通について（建物状況調査）」](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00063.html)\n\n資料確認日：2026年11月29日。\n\n写真や目視だけで雨漏りの原因、再発の有無や建物の安全性は判断できません。建築・工事の専門家にご確認ください。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家 雨染み 修理歴 記録 売る",
+      "空き家 片付け前 相談",
+      "売却準備 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "売却準備"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "原因が分からない天井の染みは、どう記録する？",
+        "answer": "「天井の染み・原因未確認」と書きます。安全な場所から撮れるなら、部屋の位置と、染みの形や広がりが別々に分かる写真を同じ日に残します。撮影のために屋根へ登ったり傷んだ天井の下へ入ったりしないでください。"
+      },
+      {
+        "question": "修理した人も日付も分からないときは？",
+        "answer": "『修理済み』と断定せず、分かっている時期、家族から聞いた話、見つかった領収書を分けます。修理範囲と現在の状態は専門家に確認してもらいます。"
+      },
+      {
+        "question": "一度も雨漏りを見ていなければ、ないと書けますか？",
+        "answer": "誰もいなかった期間は『見ていない』ことと『起きていない』ことを区別できません。最後に見た日、当時の天候、見ていない期間をそのまま伝えましょう。"
+      },
+      {
+        "question": "内覧前にクロスを替えていいですか？",
+        "answer": "安全な範囲で跡と修理履歴を残し、原因の確認を先に相談します。見た目を直す工事だけで、原因が解決した、説明不要になったとは扱いません。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "An old water stain on the ceiling? What to record before getting a quote or sale estimate",
+        "excerpt": "Before repainting, note where you saw the stain and when. Keep what you saw, what relatives remember and what invoices show separate, so a builder or real estate agent can tell what is still unknown.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** If you find a ceiling stain in a vacant family home, record where and when you saw it before repainting. “I was told it was repaired,” “I found the invoice” and “someone checked after the next heavy rain” are three different facts. Keeping them separate helps a real estate agent or building specialist understand what remains unknown.\n\n## What would show that a leak was repaired?\n\nSuppose a relative says, “The upstairs tatami room was fixed years ago.” Replacing ceiling wallpaper and repairing the roof are not the same job. An invoice can show what work was billed. It doesn't show whether the problem came back the next time it rained.\n\n| Keep separate notes for | Example |\n|---|---|\n| What you saw | “On a visit in November, there was a stain near the window in the upstairs tatami room. Photo saved.” |\n| What someone told you | “A relative recalls noticing it on a rainy day. We don't know the date.” |\n| What paperwork shows | “The invoice we have is for replacing the ceiling wallpaper. We haven't confirmed any work to the roof.” |\n| What happened afterwards | “No record of what happened during heavy rain after the work.” Keep gaps visible rather than guessing. |\n\nJapan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) explains that a home history file (住宅履歴情報) brings together inspection results, repair records and drawings. It can help specialists investigate problems and inform maintenance or a sale. You don't have to sort every document. Start by putting any estimates or completion photos that identify repair locations in one place.\n\n## What if your parent doesn't remember what was done?\n\nDon't turn a guess into a repair record. If you can't find the old paperwork, write “no record found.” If you don't know whether the stain appeared after rain, write “not verified.” With the owner's permission, you can ask the contractor who previously worked on the house whether they still have a record of the dates and scope. A walk-through by an estate agent is not the same as an assessment of the cause by an architect or contractor.\n\n## Should you go back the next time it rains?\n\nDon't climb onto the roof or enter a ceiling void during bad weather. If materials are sagging, water is dripping, or there is a leak near electrical equipment, stay out of the affected area and report what you can see from a safe location to the property manager or a specialist. Before painting over the mark or marketing the home, distinguish between the work needed to prepare it for letting and the facts to communicate when selling it.\n\nYou can start with what you know, even if the repair records or original plans are missing. [Discuss a vacant home with Yotsuba before clearing it](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. How do I record a ceiling stain when I don't know the cause?**\nA. Write “ceiling stain; cause not verified.” If you can take pictures from a safe position, take both a wider shot that shows where it is and a close-up of its shape and extent on the same day. Don't go onto the roof or under a damaged ceiling to get the photos.\n\n**Q. What if we don't know who did the repair or when?**\nA. Don't write “repaired” as a confirmed fact. Record any approximate dates, relatives' recollections and receipts separately. Ask a building professional to check the likely scope of the repair and the current condition.\n\n**Q. If no one has seen water coming in, can I say there's no leak?**\nA. No one seeing a leak in an empty house doesn't establish that none occurred. Record the last visit, the weather at the time and any period when no one was there to check.\n\n**Q. Is it all right to replace the wallpaper before a viewing?**\nA. Keep a record of the mark and the work within safe limits, and ask about identifying the cause before redecorating. A cosmetic repair doesn't establish that the underlying problem is resolved or that it no longer needs to be discussed.\n\n## Primary sources (in Japanese)\n\n- [Japan's Ministry of Land, Infrastructure, Transport and Tourism: What is a home history record?](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk4_000001.html)\n- [Tokyo Metropolitan Government: Steps to take when you acquire a vacant home](https://www.juutakuseisaku.metro.tokyo.lg.jp/akiya/learn/syutoku_subeki)\n- [Japan's Ministry of Land, Infrastructure, Transport and Tourism: Condition surveys for existing homes](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00063.html)\n\nSources checked on November 29, 2026.\n\nPhotos and a visual check alone cannot establish the cause, whether a leak has returned or whether the building is safe. Ask a qualified building or repair specialist.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "How do I record a ceiling stain when I don't know the cause?",
+            "answer": "Write “ceiling stain; cause not verified.” If you can take pictures from a safe position, take both a wider shot that shows where it is and a close-up of its shape and extent on the same day. Don't go onto the roof or under a damaged ceiling to get the photos."
+          },
+          {
+            "question": "What if we don't know who did the repair or when?",
+            "answer": "Don't write “repaired” as a confirmed fact. Record any approximate dates, relatives' recollections and receipts separately. Ask a building professional to check the likely scope of the repair and the current condition."
+          },
+          {
+            "question": "If no one has seen water coming in, can I say there's no leak?",
+            "answer": "No one seeing a leak in an empty house doesn't establish that none occurred. Record the last visit, the weather at the time and any period when no one was there to check."
+          },
+          {
+            "question": "Is it all right to replace the wallpaper before a viewing?",
+            "answer": "Keep a record of the mark and the work within safe limits, and ask about identifying the cause before redecorating. A cosmetic repair doesn't establish that the underlying problem is resolved or that it no longer needs to be discussed."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "老家天花板有水漬？重新粉刷前先整理修繕紀錄",
+        "excerpt": "親友說修過、找到施工單據、下雨後確實看過，並不是同一回事。把觀察、轉述、工單和後續狀況分開，才能說清楚空屋的問題。",
+        "category": "繼承",
+        "content": "**先說重點**：發現天花板有水漬，先記下位置和發現日期，不急著重新粉刷。「聽說以前修過」「有施工請款單」「修完後有在下雨時查看」是不同的資訊。把各項記錄的來源分開，不動產仲介或建築專業人士才容易掌握狀況。\n\n## 有哪些資料，才能說「已經修好了」？\n\n例如家人說「二樓的和室以前應該修過」。修了屋頂，和只換了天花板的壁紙，兩者差很多。即使找到施工公司的請款單，也無法單憑那張單據確認修完後遇到下雨時是否復發。\n\n| 分開記錄的項目 | 可以怎麼寫 |\n|---|---|\n| 親眼看到的事 | 「11 月到訪時，看見二樓和室靠窗處有水漬，有拍照」 |\n| 聽別人說的事 | 「家人說以前下雨時也曾發現，確切日期不明」 |\n| 施工紀錄 | 「手邊的請款單記載更換天花板壁紙，屋頂是否施工、施工範圍均未確認」 |\n| 修繕後的狀況 | 如實記下不清楚的地方，例如「沒有修繕後遇大雨的查看紀錄」 |\n\n日本國土交通省說明，平常把檢查結果、修繕內容和圖面等保存為「住宅履歷資訊」，在查找原因、維護房屋及買賣時都能派上用場。不需要一開始就把所有紙本分類，可以先找個信封，放進能看出施工位置的估價單和完工照片。\n\n## 家人已經記不得了，怎麼辦？\n\n不要為了把資料填滿，就把推測寫成事實。找不到舊資料就記「無紀錄」，不能確定和下雨有關就寫「未確認」。取得屋主同意後，也可以問先前施工的公司是否留有日期和施工內容的資料。房仲到現場看屋，和建築師或施工廠商診斷漏水原因，是不同的工作。\n\n## 要等下次下雨，再去老家確認嗎？\n\n不用為了確認而在風雨中爬上屋頂或鑽進天花板夾層。若天花板下垂、正在滴水，或電器設備附近有漏水，先別進入該處，確保安全，再向管理人員或專業廠商說明。不要只把表面重新粉刷就刊登物件；請把「出租前需要處理的問題」和「出售時要說清楚的事實」分開整理。\n\n修繕記錄或當初的建築圖面還沒找到，也可以先從已知的狀況開始諮詢。[四葉不動產｜清理前的空屋諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 不知道天花板水漬的成因，該怎麼記錄？**\nA. 可寫「天花板有水漬，原因未確認」。如果能從安全的地方拍攝，同一天各拍一張能辨識房間位置和水漬形狀、範圍的照片。不要為了拍照爬上屋頂或走到受損的天花板下方。\n\n**Q. 不知道誰修的，也不知道施工日期呢？**\nA. 不要斷定「已修好」。把已知的大致時間、家人轉述及找到的單據分開記，請專業人士確認施作範圍及目前的屋況。\n\n**Q. 從沒親眼看過漏水，可以說「沒有漏水」嗎？**\nA. 無人住在裡面的時段，「沒看到」與「沒發生」是兩回事。請如實說明最後一次查看的日期、當時的天氣，以及有哪些時段沒有查看。\n\n**Q. 看屋前可以先換壁紙嗎？**\nA. 先在安全範圍內留存痕跡與修繕紀錄，再請人確認原因。光是修整外觀，不能視為已解決成因，或因而不用說明原本的情況。\n\n## 參考資料（第一手來源）\n\n- [日本國土交通省：什麼是住宅履歷資訊（日文）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk4_000001.html)\n- [東京都住宅政策本部：取得空屋後應做的事（日文）](https://www.juutakuseisaku.metro.tokyo.lg.jp/akiya/learn/syutoku_subeki)\n- [日本國土交通省：既有住宅交易與建物狀況調查（日文）](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00063.html)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n單靠照片或目視，無法判斷漏水成因、是否復發或建物是否安全，請向建築或施工專業人士確認。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "不知道天花板水漬的成因，該怎麼記錄？",
+            "answer": "可寫「天花板有水漬，原因未確認」。如果能從安全的地方拍攝，同一天各拍一張能辨識房間位置和水漬形狀、範圍的照片。不要為了拍照爬上屋頂或走到受損的天花板下方。"
+          },
+          {
+            "question": "不知道誰修的，也不知道施工日期呢？",
+            "answer": "不要斷定「已修好」。把已知的大致時間、家人轉述及找到的單據分開記，請專業人士確認施作範圍及目前的屋況。"
+          },
+          {
+            "question": "從沒親眼看過漏水，可以說「沒有漏水」嗎？",
+            "answer": "無人住在裡面的時段，「沒看到」與「沒發生」是兩回事。請如實說明最後一次查看的日期、當時的天氣，以及有哪些時段沒有查看。"
+          },
+          {
+            "question": "看屋前可以先換壁紙嗎？",
+            "answer": "先在安全範圍內留存痕跡與修繕紀錄，再請人確認原因。光是修整外觀，不能視為已解決成因，或因而不用說明原本的情況。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "空置房天花板有水渍：刷漆前，先把看到的和听说的分开记",
+        "excerpt": "看到天花板有印子，先记日期和位置。家人说修过、找到施工单据、下雨后检查过，是三种不同的记录。把它们分开写，未确认的地方留给建筑专业人员核实。",
+        "category": "继承",
+        "content": "**先说结论**：发现天花板有水渍，先别急着刷漆，记下位置和发现日期。“家人说以前修过”“找到了施工单据”“修好后下雨时去查过”，不是一回事。把这些信息按来源分开记，才能让中介和建筑专业人员准确了解情况。\n\n## 要有怎样的记录，才能说“已经修过了”？\n\n比如，家人说“二楼和室应该修过”。修的是屋顶，还是只换了天花板上的墙纸？这两件事差别很大。就算找到了施工方开具的账单，也不能光凭账单知道后续下雨时有没有再漏。\n\n| 分开记录的项目 | 可以怎么写 |\n|---|---|\n| 自己看见的情况 | “11月到访时，二楼和室靠窗一侧有水渍，有照片。” |\n| 别人说过的话 | “家人说以前下雨时注意到过，具体日期不清楚。” |\n| 找得到的施工记录 | “现存账单写的是更换天花板墙纸；屋顶的施工范围未核实。” |\n| 之后的情况 | 如实写下不知道的部分，例如“修补后没有在大雨时检查的记录”。 |\n\n日本国土交通省介绍，集中留存检查结果、修缮内容和图纸等“住宅履历资料”，有助于日后排查问题和维护房屋，也可在买卖时作为参考。手头的资料不必一次归档。先把能看出修了哪里的报价单、完工照片放在一个文件袋里，就可以开始整理。\n\n## 家里没人记得修过哪里，怎么办？\n\n询问家人不是为了把所有空白填满。找不到旧资料，就写“无记录”；不知道和下雨有没有关系，就写“未确认”。经房主同意，也可以问当年请过的施工公司是否留有时间和施工项目的记录。中介查看房屋现状，与建筑师或施工人员诊断原因，是两件不同的事。\n\n## 要不要等下一场雨，自己再过去查？\n\n没有必要在恶劣天气中爬上屋顶或进入天花板夹层。如果发现顶面下垂、正在滴水，或电气设备附近有漏水，不要进入有危险的区域；先确保安全，向管理人员或专业施工方说明情况。不要只把表面涂好就发布房源。准备出租所需的修缮，以及出售时需要如实说明的情况，应分开整理。\n\n即使一时找不到维修单据或原始图纸，也可以先按已知情况咨询。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 不知道天花板水渍是什么原因，怎么记录？**\nA. 可写“天花板有水渍，原因未确认”。如果在安全位置能拍到，可在同一天分别拍一张显示位置的全景和一张显示水渍形状、范围的照片。不要为拍照爬屋顶或走到受损天花板下方。\n\n**Q. 修理人和日期都不知道，怎么办？**\nA. 不要直接写“已修好”。把大致时间、家人转述和找到的收据分开记，请专业人员核对实际修了哪些地方、现在又是什么状态。\n\n**Q. 我没看见过下雨漏水，可以写“从没漏过”吗？**\nA. 在无人居住的时段，“没有看见”和“没有发生”不能混为一谈。如实说明上次查看的日期、当时的天气，以及哪些时段没人检查。\n\n**Q. 有人来看房前，可以先换墙纸吗？**\nA. 先在安全的范围内留存痕迹和修缮记录，再咨询如何查明原因。只把外观处理好，不能据此说问题已解决，也不等于原来的情况无需说明。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国土交通省：什么是住宅履历资料](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk4_000001.html)\n- [东京都住宅政策本部：取得空置房后可以先做什么](https://www.juutakuseisaku.metro.tokyo.lg.jp/akiya/learn/syutoku_subeki)\n- [日本国土交通省：存量住宅交易中的建筑现状调查](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00063.html)\n\n资料核对日期：2026年11月29日。\n\n仅凭照片或目视不能确定漏水原因、是否复发、建筑是否安全。请向建筑或施工专业人员确认。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "不知道天花板水渍是什么原因，怎么记录？",
+            "answer": "可写“天花板有水渍，原因未确认”。如果在安全位置能拍到，可在同一天分别拍一张显示位置的全景和一张显示水渍形状、范围的照片。不要为拍照爬屋顶或走到受损天花板下方。"
+          },
+          {
+            "question": "修理人和日期都不知道，怎么办？",
+            "answer": "不要直接写“已修好”。把大致时间、家人转述和找到的收据分开记，请专业人员核对实际修了哪些地方、现在又是什么状态。"
+          },
+          {
+            "question": "我没看见过下雨漏水，可以写“从没漏过”吗？",
+            "answer": "在无人居住的时段，“没有看见”和“没有发生”不能混为一谈。如实说明上次查看的日期、当时的天气，以及哪些时段没人检查。"
+          },
+          {
+            "question": "有人来看房前，可以先换墙纸吗？",
+            "answer": "先在安全的范围内留存痕迹和修缮记录，再咨询如何查明原因。只把外观处理好，不能据此说问题已解决，也不等于原来的情况无需说明。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "bunkyo-akiya-zumen-gaiyosho-daicho",
+    "title": "文京区の実家の図面が見つからない。建築計画概要書と台帳証明で分かること",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "引き出しに図面がないからといって、実家の賃貸・売却の相談を諦める必要はありません。ほしいのが部屋の寸法なのか、建築確認の記録なのかで探す先が違います。文京区の窓口で閲覧できる書類が、手元の設計図の代わりになるとは限りません。",
+    "content": "**結論（先に要点）**：引き出しに図面がないからといって、実家の賃貸・売却の相談を諦める必要はありません。ほしいのが部屋の寸法なのか、建築確認の記録なのかで探す先が違います。文京区の窓口で閲覧できる書類が、手元の設計図の代わりになるとは限りません。\n\n## 探す書類は、何を知りたいかで変わる？\n\n| 知りたいこと | 最初に当たる資料・相手 | これだけでは分からないこと |\n|---|---|---|\n| 家具が通る幅、今の部屋の広さ | 手元の平面図・現地の採寸、以前の設計・施工担当 | 改装前の図面があっても現在の寸法とは限らない |\n| 建築時の概要や敷地内の建物位置 | 建築計画概要書の有無を区等に照会 | 室内の部屋割り・家具配置・設備の現況 |\n| 建築確認や検査に関する記録 | 確認・検査の台帳記載事項証明書など、必要な記載を窓口に相談 | 現在の建物の適法性・安全性を一括して保証するものではない |\n\n文京区が保管する建築計画概要書は、区所管で1989年4月1日以降に確認申請されたものが対象です。これより前のものや東京都所管のものは区に保管されていません。物件を特定しない大量閲覧や、営業目的など制度の趣旨に反する閲覧はできません。不動産会社に「何のためにこの資料が要るか」を聞いてから、窓口で必要な書類の種類を伝えると取り違えにくくなります。\n\n## 区の窓口には何を持って相談する？\n\n分かる範囲で、建物の所在地、建築当時のおおよその時期、建築主、地名地番、手元に残っている確認番号などを控えます。全部そろわないときは、行く前に足りない情報と特定できる可能性を確かめます。室内の平面図がほしい場合は、区に一式保管されていると期待するより、設計者、施工会社、マンションの管理側に保管状況を聞くことも候補です。\n\n## 見つからなければ募集できない？\n\n初回の相談と、募集資料を作る段階は別です。まずは図面が不明であることを伝えます。現地の確認や採寸が必要なら、その目的と範囲を決めてから依頼します。所有者の記憶だけで正確な間取り図のように描いたり、建築当時の図面を増改築後の現況として扱ったりはしません。増改築や用途変更に疑問があれば、建築士・所管窓口に確認します。\n\n「町名は分かるが図面はまだ見つからない」という段階でも、どの資料から当たるかをご案内できます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 建物の登記の面積と古い図面が違います。**\nA. どちらかを自己判断で直さず、資料名・作成時点・該当箇所を記録します。現況との関係は建築士、登記の調査・手続は必要に応じて担当専門家に確認します。\n\n**Q. 昔の広告に載った間取りをそのまま使えますか？**\nA. 現況と違う増改築や使い方の変更があり得ます。説明の手掛かりとして出所・作成年を記録し、現地確認せず現在の間取りとして使わないでください。現況に合っていても、広告への転載・利用を決められる方に、利用範囲を別に確認します。\n\n**Q. 確認済証や検査済証の原本がなくても調べられる？**\nA. 文京区の建築確認台帳の記載や概要書の有無を調べられる場合があります。記録の対象時期、保管先と証明事項に限りがあるため、まず所在地等をそろえて区の案内を確認します。\n\n**Q. 平面図を作り直せば建築法令に適合している証明になる？**\nA. 現況を描いた平面図と、法令への適合を確認することは別です。なぜ図面が必要かを先に伝えると、必要な調査と依頼先を誤りにくくなります。\n\n## この記事の出典（一次情報）\n\n- [文京区「各種証明書発行等の窓口業務について」](https://www.city.bunkyo.lg.jp/b033/p004716.html)\n- [文京区建築指導課「概要書及び台帳記載事項証明について」](https://www.city.bunkyo.lg.jp/documents/4542/gaiyosho.pdf)\n- [文京区「建築（築造）計画概要書等の閲覧」](https://www.city.bunkyo.lg.jp/b033/p004766.html)\n\n資料確認日：2026年11月29日。\n\n窓口・保存範囲は建築時期や物件ごとに異なります。図面、証明書を取得できることや建築上の適合性を保証するものではありません。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "文京区 古い家 間取り図 ない 建築計画概要書",
+      "空き家 片付け前 相談",
+      "地域 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "地域"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "建物の登記の面積と古い図面が違います。",
+        "answer": "どちらかを自己判断で直さず、資料名・作成時点・該当箇所を記録します。現況との関係は建築士、登記の調査・手続は必要に応じて担当専門家に確認します。"
+      },
+      {
+        "question": "昔の広告に載った間取りをそのまま使えますか？",
+        "answer": "現況と違う増改築や使い方の変更があり得ます。説明の手掛かりとして出所・作成年を記録し、現地確認せず現在の間取りとして使わないでください。現況に合っていても、広告への転載・利用を決められる方に、利用範囲を別に確認します。"
+      },
+      {
+        "question": "確認済証や検査済証の原本がなくても調べられる？",
+        "answer": "文京区の建築確認台帳の記載や概要書の有無を調べられる場合があります。記録の対象時期、保管先と証明事項に限りがあるため、まず所在地等をそろえて区の案内を確認します。"
+      },
+      {
+        "question": "平面図を作り直せば建築法令に適合している証明になる？",
+        "answer": "現況を描いた平面図と、法令への適合を確認することは別です。なぜ図面が必要かを先に伝えると、必要な調査と依頼先を誤りにくくなります。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Lost the floor plan for a Bunkyo home? What the ward's building records can tell you",
+        "excerpt": "A floor plan, a building-plan summary and a certificate from the building confirmation register answer different questions. Find out where to look in Bunkyo Ward and what each document can show.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** You can start discussing a rental or sale even if you can't find the plans for a family home in Bunkyo. Where to look depends on whether you need a doorway measurement, a record of building confirmation or something else. A document you can view at the ward office isn't necessarily a substitute for a floor plan.\n\n## Which document answers your question?\n\n| What you want to know | What to check first | What it doesn't establish |\n|---|---|---|\n| Whether furniture will fit through a doorway, or the dimensions of a room now | Any floor plan you have, measurements on site, or the original designer or contractor | An old plan may show dimensions before alterations, not what is there today. |\n| What was planned when the property was built, or where the building sits on the plot | Ask the ward or other responsible authority if a building-plan summary (建築計画概要書) is held for the property. | It doesn't show the current room layout, furniture placement or condition of fittings. |\n| What records exist for building confirmation or inspection | Ask the office which entries can be certified, such as those on a certificate from the building confirmation or inspection register (台帳記載事項証明書). | A register certificate isn't a blanket confirmation that today's building complies with the rules or is safe. |\n\nBunkyo Ward holds building-plan summaries for building confirmation applications made on or after April 1, 1989, under the ward's jurisdiction. It doesn't hold these summaries for earlier applications or ones under the Tokyo Metropolitan Government's jurisdiction. The ward doesn't allow bulk searches for unspecified properties or use that departs from the purpose of the system, such as sales prospecting. Ask your real estate agent what they are trying to establish, then tell the ward which record you need.\n\n## What information should you give the ward office?\n\nAs far as you can, bring the street address, approximate construction period, name of the original building applicant or owner, land lot number (地名地番) and any building confirmation number you still have. If you only have some of these, check with the office before visiting to see whether it can identify the property. For a floor plan, try asking the designer, contractor or condominium management rather than assuming the ward keeps a full set of interior drawings.\n\n## Can you list the home without finding the original plans?\n\nThe first consultation and preparation of listing materials are different steps. Start by telling the agent which drawings are missing. If a site visit or measurements are needed, agree what should be checked. Don't present a sketch from memory as an accurate floor plan or use original drawings as though they show the property after extensions or alterations. If you're unsure about alterations or a change of use, speak to an architect or the authority responsible for the property.\n\nEven if you only know the neighbourhood and haven't found the plans, we can help you work out where to look first. [Discuss a vacant home with Yotsuba before clearing it](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. What if the floor area on the property register differs from an old drawing?**\nA. Don't change either figure yourself. Note the name and date of each document and where the figure appears. Ask an architect how it relates to the building today, and the appropriate qualified specialist about registration records or changes.\n\n**Q. Can I reuse a floor plan from an old listing?**\nA. Keep the source and year as a clue, but don't present the plan as current without checking the site. Alterations or a different use may have changed the layout. Even if it still matches, check who can authorise reuse and where you may publish it.\n\n**Q. Can I still follow up if the original building confirmation or inspection certificate is missing?**\nA. The ward may be able to check an entry in its register or see whether a summary is on file. Which records are held, where they're kept and what can be certified depend on the property and the date. Gather the address and other identifying details and check the ward's guidance first.\n\n**Q. Does drawing up a new floor plan prove compliance with the building rules?**\nA. No. A plan of what is on site and a review of compliance are separate. Explain why you need the plan so you can request the right survey or specialist.\n\n## Primary sources (in Japanese)\n\n- [Bunkyo Ward: Counter services for building records and certificates](https://www.city.bunkyo.lg.jp/b033/p004716.html)\n- [Bunkyo Ward Building Guidance Division: Plan summaries and certifications of register entries (PDF)](https://www.city.bunkyo.lg.jp/documents/4542/gaiyosho.pdf)\n- [Bunkyo Ward: Viewing building-plan summaries and obtaining copies](https://www.city.bunkyo.lg.jp/b033/p004766.html)\n\nSources checked on November 29, 2026.\n\nRecords and the office responsible differ by property and construction date. This overview doesn't guarantee that a particular drawing or certificate is available or that a building complies with current requirements.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "What if the floor area on the property register differs from an old drawing?",
+            "answer": "Don't change either figure yourself. Note the name and date of each document and where the figure appears. Ask an architect how it relates to the building today, and the appropriate qualified specialist about registration records or changes."
+          },
+          {
+            "question": "Can I reuse a floor plan from an old listing?",
+            "answer": "Keep the source and year as a clue, but don't present the plan as current without checking the site. Alterations or a different use may have changed the layout. Even if it still matches, check who can authorise reuse and where you may publish it."
+          },
+          {
+            "question": "Can I still follow up if the original building confirmation or inspection certificate is missing?",
+            "answer": "The ward may be able to check an entry in its register or see whether a summary is on file. Which records are held, where they're kept and what can be certified depend on the property and the date. Gather the address and other identifying details and check the ward's guidance first."
+          },
+          {
+            "question": "Does drawing up a new floor plan prove compliance with the building rules?",
+            "answer": "No. A plan of what is on site and a review of compliance are separate. Explain why you need the plan so you can request the right survey or specialist."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "文京區老屋找不到平面圖，區公所有哪些資料可查？",
+        "excerpt": "要知道門寬、想查建築確認紀錄，或要看當初的配置，各有不同的查詢方式。先分清楚平面圖、建築計畫概要書和台帳證明。",
+        "category": "繼承",
+        "content": "**先說重點**：家裡找不到圖面，還是可以先諮詢老家的出租或出售。要找的是房間尺寸，還是要查日本的建築確認紀錄，該問的地方不一樣。文京區公所可以提供閱覽的文件，不一定能代替原本的設計圖。\n\n## 要找哪份文件，取決於想確認什麼？\n\n| 想確認的事 | 可以先查哪份資料、找誰 | 單看這份資料不能確認什麼 |\n|---|---|---|\n| 能讓家具通過的寬度、目前各房間的大小 | 手邊的平面圖、現場丈量，或詢問原設計人員、施工公司 | 改建前的圖面不一定符合現在的尺寸 |\n| 興建時的概要、建物在基地上的位置 | 問區公所等窗口有沒有建築計畫概要書（日文「建築計画概要書」） | 室內格局、家具配置和設備現況 |\n| 日本建築確認與檢查的紀錄 | 向窗口詢問建築確認或檢查台帳記載事項證明等文件，確認需要的記載 | 不能據此一併保證目前建物合法、構造安全 |\n\n文京區保存的建築計畫概要書，限於屬於文京區管轄、且自 1989 年 4 月 1 日起申請建築確認的案件。更早的案件，或由東京都主管的案件，不保存在區公所。不可不特定建物就大量閱覽，也不能以營業目的等有違制度用意的方式閱覽。先問房仲需要文件做什麼，再向窗口說明要查哪一類資料，可以避免拿錯文件。\n\n## 去區公所詢問前，要準備哪些資訊？\n\n把已知的建物地址、大致興建年代、當時的起造人、日本土地的地名及地號，以及手邊如有的建築確認編號先記下來。若資料不齊，可在出門前詢問缺了什麼、現有資料是否足以辨識建物。想找室內平面圖時，不必預設區公所存有整套圖。也可以問原設計者、施工公司或公寓大樓的管理單位是否留存。\n\n## 找不到平面圖，就不能招租或出售嗎？\n\n初次諮詢和製作招租或銷售資料是不同的階段。先告訴房仲圖面還沒找到。如果需要到現場查看或丈量，請先約定目的和範圍。不要憑屋主記憶畫出看似精準的格局，也不要用興建時的舊圖取代增改建後的現況。如果對增改建或用途變更有疑問，請向日本的建築師或主管機關確認。\n\n即使只知道町名、圖面還在找，也可以先詢問應該從哪份資料查起。[四葉不動產｜清理前的空屋諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 建物登記面積和舊圖面不一樣，怎麼辦？**\nA. 不要自行更改其中一份。先記下資料名稱、製作時間及有落差的位置。文件如何對應目前屋況，可請建築師確認；如需做登記調查或辦理登記，則向負責該業務的專業人士確認。\n\n**Q. 能直接使用以前廣告上的格局圖嗎？**\nA. 可能已做過增改建或改變用途。若把舊圖當作線索，請記下來源和製作年份，不要沒看現場就拿它當作現況。就算符合現況，轉載到廣告或另作使用，仍要另向有權同意的人確認可使用的範圍。\n\n**Q. 沒有「確認済証」或「検査済証」的正本，還能查嗎？**\nA. 有時可以查到文京區的建築確認台帳記載，或查詢是否有概要書。台帳記錄的年代、保管窗口及能證明的事項均有限制，請先備好所在地等資訊，再查文京區的說明。\n\n**Q. 重新畫一份平面圖，就能證明建物符合法規嗎？**\nA. 繪製現況平面圖，和查證建物是否符合法規，是兩回事。先說明為什麼需要圖面，才能判斷該委託哪類調查、找哪一類專業人士。\n\n## 參考資料（第一手來源）\n\n- [文京區：各項證明書申請及窗口服務（日文）](https://www.city.bunkyo.lg.jp/b033/p004716.html)\n- [文京區建築指導課：概要書及台帳記載事項證明（日文 PDF）](https://www.city.bunkyo.lg.jp/documents/4542/gaiyosho.pdf)\n- [文京區：建築（構造物）計畫概要書等文件的閱覽（日文）](https://www.city.bunkyo.lg.jp/b033/p004766.html)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n受理窗口及保存資料的範圍，視興建時間和個別建物而異。本文不保證可取得圖面或證明，也不判斷建物是否符合法規。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "建物登記面積和舊圖面不一樣，怎麼辦？",
+            "answer": "不要自行更改其中一份。先記下資料名稱、製作時間及有落差的位置。文件如何對應目前屋況，可請建築師確認；如需做登記調查或辦理登記，則向負責該業務的專業人士確認。"
+          },
+          {
+            "question": "能直接使用以前廣告上的格局圖嗎？",
+            "answer": "可能已做過增改建或改變用途。若把舊圖當作線索，請記下來源和製作年份，不要沒看現場就拿它當作現況。就算符合現況，轉載到廣告或另作使用，仍要另向有權同意的人確認可使用的範圍。"
+          },
+          {
+            "question": "沒有「確認済証」或「検査済証」的正本，還能查嗎？",
+            "answer": "有時可以查到文京區的建築確認台帳記載，或查詢是否有概要書。台帳記錄的年代、保管窗口及能證明的事項均有限制，請先備好所在地等資訊，再查文京區的說明。"
+          },
+          {
+            "question": "重新畫一份平面圖，就能證明建物符合法規嗎？",
+            "answer": "繪製現況平面圖，和查證建物是否符合法規，是兩回事。先說明為什麼需要圖面，才能判斷該委託哪類調查、找哪一類專業人士。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "文京区的空置房找不到图纸：量户型、查原始建筑记录，分别找谁？",
+        "excerpt": "室内平面图、建筑计划概要书和建筑确认台账证明，各自能说明的事不同。先确定要核对家具能否通过、房屋原来怎么建，还是要找申请和验收记录。没有图纸也可以先咨询。",
+        "category": "继承",
+        "content": "**先说结论**：家里找不到图纸，仍可以先咨询房屋出租或出售。想知道房间现有尺寸，和想查当年的建筑确认记录，找的不是同一份资料。文京区可以查阅的文件，不一定能代替原始设计图，更不能直接当作现状户型图。\n\n## 要找哪份文件，取决于想知道什么？\n\n| 您想确认的事 | 先看什么资料，或者问谁 | 光靠这些还不知道什么 |\n|---|---|---|\n| 家具能否通过、现在的房间有多大 | 查自家留存的平面图、实地测量，或问原来的设计、施工方 | 改造前的图纸不一定是现在的尺寸 |\n| 最初的建筑概要、建筑在地块上的位置 | 向区政府等主管部门询问是否保存“建筑计划概要书”（建築計画概要書） | 房间怎么分隔、家具怎么摆、设备目前如何 |\n| 建筑确认或检查的记录 | 向窗口说明要查哪些事项，例如能否出具建筑确认或检查台账记载事项证明 | 不能靠一份台账证明，认定现在的房子符合所有规定或一定安全 |\n\n文京区保存的建筑计划概要书，针对该区主管且自1989年4月1日起提交建筑确认申请的建筑。更早的申请，或由东京都主管的，区里不保存这些资料。也不能不指明具体房产就大量查阅，或为了牟利从事违反查阅制度宗旨的查询。先问中介为什么需要资料，再向区政府说明要查哪一类文件，比较不容易找错。\n\n## 去文京区窗口前，该准备哪些信息？\n\n把已知信息记下来：建筑所在地、大致建造时间、当时的建设方、登记所用的地块编号（地名地番），以及手头如有的建筑确认编号。不齐全时，可先问窗口缺哪一项、凭现有信息能否确定是哪栋建筑。如果您其实需要的是室内平面图，与其等区里找到全套设计图，不如同时问原来的设计方、施工方或公寓物业有没有存档。\n\n## 没找到原图，是不是就不能开始招租？\n\n初次咨询与制作正式房源资料，是不同的阶段。先告诉中介图纸还没找到；需要现场检查或量尺寸时，再确定检查的目的和范围。不要仅凭房主记忆就画成精确的平面图，也不要把原有图纸直接当成改扩建后的现状。对改扩建或用途变更有疑问时，请向建筑师或主管部门核对。\n\n即使现在只知道房屋在哪个街区，还没有图纸，也可以先了解该从哪份资料查起。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 不动产登记记载的建筑面积与老图纸不一致，怎么办？**\nA. 不要自己选一个数字覆盖另一个。先把资料名称、形成时间和有出入的位置记下来。建筑现状请建筑师核对；如需调查登记或办理手续，再向有相应资格的专业人士确认。\n\n**Q. 以前招租广告上的户型图，可以原样沿用吗？**\nA. 房屋可能已改建，或使用方式已变。可以记下图纸的出处和年份供核对，但不能不看现场就作为现状发布。即使与现状相符，也应向有权同意转载的人另行确认使用范围。\n\n**Q. 建筑确认或竣工检查的凭证原件不在了，还能查吗？**\nA. 可以先询问文京区是否有建筑确认台账记载或建筑计划概要书。档案覆盖的年份、保管地和能证明的事项都有限，宜先准备好所在地等信息，再看区政府的查阅说明。\n\n**Q. 重画一张平面图，就能证明房子符合建筑法规吗？**\nA. 如实画出现状，与确认是否符合建筑法规，是两个不同的工作。先说明图纸用来解决什么问题，再决定查什么、请谁查。\n\n## 参考来源（日本原始资料，日文）\n\n- [东京都文京区：各类证明文件的窗口办理说明](https://www.city.bunkyo.lg.jp/b033/p004716.html)\n- [文京区建筑指导课：概要书及台账记载事项证明说明（PDF）](https://www.city.bunkyo.lg.jp/documents/4542/gaiyosho.pdf)\n- [东京都文京区：查阅建筑计划概要书等和领取副本](https://www.city.bunkyo.lg.jp/b033/p004766.html)\n\n资料核对日期：2026年11月29日。\n\n应联系的窗口及档案覆盖范围，因房屋和建造时期而异。本文不保证能够取得图纸或证明，也不代表建筑符合法规。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "不动产登记记载的建筑面积与老图纸不一致，怎么办？",
+            "answer": "不要自己选一个数字覆盖另一个。先把资料名称、形成时间和有出入的位置记下来。建筑现状请建筑师核对；如需调查登记或办理手续，再向有相应资格的专业人士确认。"
+          },
+          {
+            "question": "以前招租广告上的户型图，可以原样沿用吗？",
+            "answer": "房屋可能已改建，或使用方式已变。可以记下图纸的出处和年份供核对，但不能不看现场就作为现状发布。即使与现状相符，也应向有权同意转载的人另行确认使用范围。"
+          },
+          {
+            "question": "建筑确认或竣工检查的凭证原件不在了，还能查吗？",
+            "answer": "可以先询问文京区是否有建筑确认台账记载或建筑计划概要书。档案覆盖的年份、保管地和能证明的事项都有限，宜先准备好所在地等信息，再看区政府的查阅说明。"
+          },
+          {
+            "question": "重画一张平面图，就能证明房子符合建筑法规吗？",
+            "answer": "如实画出现状，与确认是否符合建筑法规，是两个不同的工作。先说明图纸用来解决什么问题，再决定查什么、请谁查。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-kaigo-bed-rental-kaishu",
+    "title": "実家に介護ベッドが残ったら。家財整理の前に「返すもの」を見分ける方法",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "介護ベッドや手すりは、室内にあるからといって家の所有物とは限りません。施設入居後に実家を貸す・売る予定でも、片付け業者へ一括で引き渡す前に、契約書や事業者ラベルで貸与品か購入品かを確認し、返却方法を貸与元に尋ねましょう。",
+    "content": "**結論（先に要点）**：介護ベッドや手すりは、室内にあるからといって家の所有物とは限りません。施設入居後に実家を貸す・売る予定でも、片付け業者へ一括で引き渡す前に、契約書や事業者ラベルで貸与品か購入品かを確認し、返却方法を貸与元に尋ねましょう。\n\n## 同じ「手すり」でも、なぜ扱いが違う？\n\n厚生労働省が案内する福祉用具には、貸与の対象となるものと、購入するものがあります。取り付け工事を伴った住宅改修とも区別が必要です。例えば、床と天井の間に置いて使う手すりと、壁に固定してある手すりを見ただけで、誰の所有物かは決められません。貸与対象の品目でも、実際には家族が購入した場合もあります。\n\n| 部屋にあるものの例 | 何を手掛かりにするか | 確認までの扱い |\n|---|---|---|\n| 介護ベッド・柵・マット | 貸与事業者の表示、契約品名、付属品の明細 | 本体だけでなく部品を一緒に保管。家族だけで分解しない |\n| 車いす・歩行器 | 管理番号、納品書や購入時の記録 | 数が合うかを見て、返却先に種類と置いてある階を伝える |\n| 手すり・スロープ | 住宅改修の工事記録、貸与契約・購入記録 | 壁や階段から外す前に、取り外せる物か施工者等に確認 |\n\n## 施設に移った日に契約は終わっていますか？\n\n退居や転居、施設への入所日が、そのまま福祉用具の回収日とは限りません。利用者本人または連絡を任された方から、貸与事業者等に「契約の終了手続は済んだか」「回収対象の付属品」「搬出の日時と立会者」「返却を確認する控え」を尋ねます。連絡先が分からなければ、本人の同意を得てケアマネジャーに貸与元を尋ねるのも一案です。健康状況の説明を不動産会社に任せる必要はありません。\n\n## 内覧の日が先に来てしまったら？\n\n「返却予定・現在は室内」と担当者に伝え、引渡し時も置かれる設備と誤解させないようにします。他の家財までいっぺんに処分する必要はありません。返却品だけを一覧にし、貸与元と回収方法を決めましょう。重いベッドを家族で動かす必要はありません。残したい品・後で決める品と分ければ、次の作業日を決めやすくなります。\n\n福祉用具の回収がまだでも、家財を残しながら始められる不動産の相談はあります。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. ベッドに名札がないなら自宅の物ですか？**\nA. 名札がないことは所有の証明ではありません。貸与契約書、利用票、引落先や事業者名を調べ、分からなければケアマネジャー等に契約先を尋ねてください。\n\n**Q. ベッドとマットレスはまとめて返しますか？**\nA. 本体、マットレス、サイドレールなどで所有・契約先が違うことがあります。一点ずつ備品番号と引取対象を事業者に確認してからまとめます。\n\n**Q. 引取りの日に家族が立ち会えません。**\nA. 立会いの条件、代わりに鍵を扱える人、回収後の控えの受取方法を確認します。名札だけで訪問者や引取りの範囲を判断しないようにします。\n\n**Q. 貸与品以外の福祉用具はどうする？**\nA. 購入品、貸与品、住宅に固定された改修物を分けます。工事で固定された手すり等を外すことは、持ち運べる用具の返却とは別に検討してください。\n\n## この記事の出典（一次情報）\n\n- [厚生労働省「福祉用具・住宅改修」](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html)\n- [国土交通省「住まいのエンディングノート」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_fr3_000054.html)\n\n資料確認日：2026年11月29日。\n\n利用中の品の所有者や費用・返却時期は個々の契約で確認します。個別の介護給付や身体状態を判断する記事ではありません。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "施設入居 実家 介護ベッド 返却 レンタル",
+      "空き家 片付け前 相談",
+      "施設 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "施設"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "ベッドに名札がないなら自宅の物ですか？",
+        "answer": "名札がないことは所有の証明ではありません。貸与契約書、利用票、引落先や事業者名を調べ、分からなければケアマネジャー等に契約先を尋ねてください。"
+      },
+      {
+        "question": "ベッドとマットレスはまとめて返しますか？",
+        "answer": "本体、マットレス、サイドレールなどで所有・契約先が違うことがあります。一点ずつ備品番号と引取対象を事業者に確認してからまとめます。"
+      },
+      {
+        "question": "引取りの日に家族が立ち会えません。",
+        "answer": "立会いの条件、代わりに鍵を扱える人、回収後の控えの受取方法を確認します。名札だけで訪問者や引取りの範囲を判断しないようにします。"
+      },
+      {
+        "question": "貸与品以外の福祉用具はどうする？",
+        "answer": "購入品、貸与品、住宅に固定された改修物を分けます。工事で固定された手すり等を外すことは、持ち運べる用具の返却とは別に検討してください。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "A care bed is still at your parent's home: Check what needs to be returned before clearing it",
+        "excerpt": "A bed, mattress or handrail in the home may be rented, bought or installed as part of a renovation. Check the paperwork and arrange collection with the supplier before handing things to a clearance company.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** A care bed or handrail inside a house doesn't necessarily belong to the homeowner. If you're planning to rent or sell after a parent moves into care, check the contract and supplier's label before handing everything to a clearance company. Identify which items were rented and ask the rental supplier how they should be returned.\n\n## Why can two handrails be treated differently?\n\nJapan's Ministry of Health, Labour and Welfare distinguishes between equipment that may be rented, equipment that is purchased, and building adaptations that involve installation work. Looking at a tension-fit rail between the floor and ceiling, or a rail fixed to the wall, doesn't tell you who owns it. Families may buy an item even when that type of equipment is available for rental.\n\n| What is in the home? | What might identify it? | What to do while you check |\n|---|---|---|\n| Care bed, side rails and mattress | The rental provider's label, the item name on the contract, and any list of accessories. | Keep the parts together with the bed. Don't dismantle it yourselves. |\n| Wheelchair or walking frame | Equipment number, delivery slip or purchase record. | Check the number of items and tell the provider what kind of equipment is there and which floor it's on. |\n| Handrail or ramp | Records of home adaptation work, a rental agreement or proof of purchase. | Before removing anything from a wall or stairway, ask the installer or another appropriate specialist whether it can be taken out. |\n\n## Did the rental agreement end the day your parent moved into care?\n\nThe move-out date or day of admission isn't necessarily the collection date. The person using the equipment, or someone authorised to contact the supplier for them, can ask whether the rental agreement has been closed, which accessories will be collected, when the equipment will be taken out, who needs to be there, and how to get proof of return. If the family doesn't know the supplier, they can ask the care manager, with the person's consent. The real estate agent doesn't need to handle explanations about your parent's health.\n\n## What if a viewing is scheduled before collection?\n\nTell your agent, “This equipment is still here, but it's due to be returned,” so no one mistakes it for a fixture that will stay after handover. You don't need to dispose of the other belongings at the same time. List the items due back and agree on collection with the provider. Don't try to move a heavy bed yourselves. Separating items to return, items to keep and items you haven't decided about can make it easier to plan the next visit.\n\nYou can start a real estate consultation before rented equipment is collected or the other belongings are moved. [Discuss a vacant home with Yotsuba before clearing it](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. If the bed has no label, does it belong to my parent?**\nA. A missing label doesn't prove ownership. Check the rental agreement, care-service schedule, bank payment details or supplier name. If you're still not sure, ask the care manager or another appropriate contact who supplied it.\n\n**Q. Should we return the mattress with the bed?**\nA. The frame, mattress and side rails may have different owners or be covered by different agreements. Confirm the equipment number and collection list with the supplier for each item before grouping them together.\n\n**Q. What if no family member can be there for collection?**\nA. Ask who needs to be present, who can handle the keys in the family's place and how you'll receive proof of collection. Don't rely on a name badge alone to identify the visitor or confirm what they may take.\n\n**Q. What about equipment that wasn't rented?**\nA. Separate purchased items, rented items and adaptations fixed to the home. Removing an installed handrail is a different decision from returning portable equipment.\n\n## Primary sources (in Japanese)\n\n- [Japan's Ministry of Health, Labour and Welfare: Assistive equipment and home adaptations](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html)\n- [Japan's Ministry of Land, Infrastructure, Transport and Tourism: Planning notes for the future of your home](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_fr3_000054.html)\n\nSources checked on November 29, 2026.\n\nCheck the individual agreement for ownership, costs and return dates. This article doesn't assess anyone's health or eligibility for care benefits.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "If the bed has no label, does it belong to my parent?",
+            "answer": "A missing label doesn't prove ownership. Check the rental agreement, care-service schedule, bank payment details or supplier name. If you're still not sure, ask the care manager or another appropriate contact who supplied it."
+          },
+          {
+            "question": "Should we return the mattress with the bed?",
+            "answer": "The frame, mattress and side rails may have different owners or be covered by different agreements. Confirm the equipment number and collection list with the supplier for each item before grouping them together."
+          },
+          {
+            "question": "What if no family member can be there for collection?",
+            "answer": "Ask who needs to be present, who can handle the keys in the family's place and how you'll receive proof of collection. Don't rely on a name badge alone to identify the visitor or confirm what they may take."
+          },
+          {
+            "question": "What about equipment that wasn't rented?",
+            "answer": "Separate purchased items, rented items and adaptations fixed to the home. Removing an installed handrail is a different decision from returning portable equipment."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "父母搬到照護機構後，老家的照護床要還給誰？",
+        "excerpt": "照護床、輪椅、扶手可能是租借、購買或施工固定的。交給清理公司前，先辨認物品來源，再向出租業者確認回收和點交。",
+        "category": "繼承",
+        "content": "**先說重點**：照護床或扶手放在家裡，不一定就是家人買的。父母搬進照護機構後，即使已有出租、出售老家的計畫，也別把所有東西一起交給清理公司。先看契約或業者的標籤，確認哪些是租借品、哪些是購入品，並向租借業者詢問歸還方式。\n\n## 都是扶手，為什麼處理方式不同？\n\n日本厚生勞動省介紹的照護輔具有可租借的，也有須購買的，和經過施工的住宅改修又不一樣。舉例來說，不論是頂在地板和天花板之間的扶手，還是固定在牆上的扶手，都不能只看外觀判斷所有權。即使某類輔具可以租借，家人也可能是自行購買的。\n\n| 房間裡可能有的物品 | 可從哪裡找線索 | 確認前怎麼處理 |\n|---|---|---|\n| 照護床、床欄、床墊 | 租借業者標示、契約品名和配件明細 | 床架與配件一起留著，不要由家人自行拆解 |\n| 輪椅、助行器 | 管理編號、交貨單或購買紀錄 | 核對數量，向回收方說明種類及放在哪一層 |\n| 扶手、斜坡板 | 住宅改修施工紀錄、租借契約或購買紀錄 | 從牆上或樓梯拆除前，先問施工人員等能不能拆 |\n\n## 搬進照護機構那天，租借契約就結束了嗎？\n\n搬離、遷居或入住照護機構的日期，不一定就是輔具回收日。請由使用者本人或受託聯絡的人，向租借業者等確認：契約終止手續是否辦完、配件要收回哪些、何時搬出和由誰在場，以及如何取得歸還的存查紀錄。不知道該找誰時，可以先取得本人同意，再請日本的照護管理專員（ケアマネジャー）協助確認租借業者。不必由不動產仲介代為說明當事人的健康狀況。\n\n## 有人要看屋，但照護床還沒收走怎麼辦？\n\n可以告訴房仲「預計歸還，目前還在屋內」，避免讓看屋的人誤以為這是交屋時會留下的設備。其他家具不必一併處理。先只列要歸還的物品，跟業者定下回收方式，不用家人自己搬動沉重的照護床。把歸還品、想保留的物品和還未決定的物品分開，較容易安排下一次作業日期。\n\n即使照護輔具還沒回收、其他家具也還在，仍有房屋出租或出售的問題可以先談。[四葉不動產｜清理前的空屋諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 床上沒有貼業者標籤，就是自己家的嗎？**\nA. 沒貼標籤不能證明所有權。請先查租借契約、使用紀錄、扣款對象或業者名稱。不清楚時，可以向照護管理專員等詢問契約對象。\n\n**Q. 床和床墊要一起還嗎？**\nA. 床架、床墊、側邊床欄可能各有不同所有者或契約對象。請逐項核對物品編號，再向業者確認回收哪些東西。\n\n**Q. 回收當天家人無法到場，怎麼辦？**\nA. 請確認是否必須有人在場、誰能代為交接鑰匙，以及如何收到回收紀錄。不要單憑名牌判斷來訪者身分或回收範圍。\n\n**Q. 不是租借的輔具要怎麼辦？**\nA. 把購買品、租借品和施作後固定在房屋的設施分開。拆除固定施工的扶手，和歸還可搬走的輔具，是兩件事。\n\n## 參考資料（第一手來源）\n\n- [日本厚生勞動省：照護輔具與住宅改修（日文）](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html)\n- [日本國土交通省：住房生前整理手記（日文）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_fr3_000054.html)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n用品的所有權、費用和歸還時間，請以個別契約確認。本文不判斷個別照護給付或使用者的身體狀況。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "床上沒有貼業者標籤，就是自己家的嗎？",
+            "answer": "沒貼標籤不能證明所有權。請先查租借契約、使用紀錄、扣款對象或業者名稱。不清楚時，可以向照護管理專員等詢問契約對象。"
+          },
+          {
+            "question": "床和床墊要一起還嗎？",
+            "answer": "床架、床墊、側邊床欄可能各有不同所有者或契約對象。請逐項核對物品編號，再向業者確認回收哪些東西。"
+          },
+          {
+            "question": "回收當天家人無法到場，怎麼辦？",
+            "answer": "請確認是否必須有人在場、誰能代為交接鑰匙，以及如何收到回收紀錄。不要單憑名牌判斷來訪者身分或回收範圍。"
+          },
+          {
+            "question": "不是租借的輔具要怎麼辦？",
+            "answer": "把購買品、租借品和施作後固定在房屋的設施分開。拆除固定施工的扶手，和歸還可搬走的輔具，是兩件事。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "家人入住照护机构后，空屋里的护理床、扶手哪些要归还？",
+        "excerpt": "房子里的护理床、轮椅和扶手不一定是家里买的。请人清理前，先查看租用合同、标签或购买记录，找出租用品和它的配件，再向出租方确认怎么归还。",
+        "category": "继承",
+        "content": "**先说结论**：家里有护理床和扶手，不等于东西就归房主所有。即使家人已搬进照护机构、打算出租或出售房屋，也别把室内物品全交给清理公司。先看合同或器材上的标签，区分租来的和买下的，再向出租方问清如何归还。\n\n## 都叫“扶手”，为什么处理方式不同？\n\n日本厚生劳动省的资料把辅助器具的租用、购买与需要施工的住宅改造分开说明。比如，只看一根扶手是撑在地板和天花板之间，还是固定在墙上，并不能判断它归谁。就算某种器具可以租，家人也可能是自己买的。\n\n| 屋里的物品举例 | 可以找哪些线索 | 核实之前怎么处理 |\n|---|---|---|\n| 护理床、床栏、床垫 | 租赁公司的标签、合同品名、配件明细 | 床和配件都要留好，不要由家人自行拆解 |\n| 轮椅、助行器 | 管理编号、交货单或购买记录 | 核对数量，告诉回收方是什么器具、放在哪一层 |\n| 扶手、坡道 | 住宅改造施工记录、租用合同或购买记录 | 要从墙上或楼梯处拆除前，先向施工方等确认能否拆 |\n\n## 搬进照护机构那天，租用合同就结束了吗？\n\n离开原住处、搬家或入住照护机构的日期，不一定就是辅助器具回收的日期。可由使用者本人或获其委托的联系人问出租方：“终止手续办完了吗？哪些配件也要收回？几点搬、谁到场？有没有归还凭证？”\n\n找不到出租方时，可在取得本人同意后，向负责照护计划的工作人员（日本称“ケアマネジャー”）询问出租单位。不需要让不动产中介代为说明家人的健康状况。\n\n## 看房安排在回收之前，怎么说明？\n\n可以对中介说：“现在还在屋里，已打算归还。”不要让看房人误以为这些器具会作为房屋设备一并交付。其他物品不用跟着一次性处理。先单独列出要归还的器具，与出租方商量回收办法，家人没必要自己搬重的护理床。把该归还的、想留下的和以后再决定的东西分开，更容易安排下一次整理的日期。\n\n辅助器具还没有回收，也可以按家中仍有物品的现状，先咨询出租或出售。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 床上没贴标签，就说明是自己买的吗？**\nA. 没有标签不能证明归谁。可找租用合同、服务使用单据、扣款对象或出租公司名称。仍不清楚时，再问负责照护计划的工作人员等，确认合同是与谁签的。\n\n**Q. 护理床和床垫要一起归还吗？**\nA. 床架、床垫和侧边护栏，可能归不同的人或由不同公司出租。先逐件核对器材编号和回收范围，再集中放好。\n\n**Q. 回收当天家人不能到场怎么办？**\nA. 先问是否必须有人到场、可由谁代为保管或交接钥匙，以及怎样拿到回收凭证。不能只凭名牌认定来人身份或可取走哪些物品。\n\n**Q. 不是租来的器具，应该怎么处理？**\nA. 把购买的、租用的，以及施工固定在房屋上的分开。拆掉固定安装的扶手等设施，与归还能搬动的用具，要分别考虑。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本厚生劳动省：辅助器具与住宅改造](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html)\n- [日本国土交通省：《住房的晚年安排记录手册》](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_fr3_000054.html)\n\n资料核对日期：2026年11月29日。\n\n器材归谁、费用和归还日期，请按各自合同确认。本文不判断个人的照护给付资格或身体状况。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "床上没贴标签，就说明是自己买的吗？",
+            "answer": "没有标签不能证明归谁。可找租用合同、服务使用单据、扣款对象或出租公司名称。仍不清楚时，再问负责照护计划的工作人员等，确认合同是与谁签的。"
+          },
+          {
+            "question": "护理床和床垫要一起归还吗？",
+            "answer": "床架、床垫和侧边护栏，可能归不同的人或由不同公司出租。先逐件核对器材编号和回收范围，再集中放好。"
+          },
+          {
+            "question": "回收当天家人不能到场怎么办？",
+            "answer": "先问是否必须有人到场、可由谁代为保管或交接钥匙，以及怎样拿到回收凭证。不能只凭名牌认定来人身份或可取走哪些物品。"
+          },
+          {
+            "question": "不是租来的器具，应该怎么处理？",
+            "answer": "把购买的、租用的，以及施工固定在房屋上的分开。拆掉固定安装的扶手等设施，与归还能搬动的用具，要分别考虑。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "bunkyo-akiya-ame-naisui-genchi-zen",
+    "title": "文京区の空き家を見に行く前に。大雨時の内水・洪水マップはどう使い分ける？",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "大雨の最中に実家や残した荷物を確認するために出かけるのは避けてください。普段のうちに、空き家の場所だけでなく、駅や道路からの経路を内水・洪水などの地図で確認します。災害時の行動は、自治体の最新の避難情報を優先します。",
+    "content": "**結論（先に要点）**：大雨の最中に実家や残した荷物を確認するために出かけるのは避けてください。普段のうちに、空き家の場所だけでなく、駅や道路からの経路を内水・洪水などの地図で確認します。災害時の行動は、自治体の最新の避難情報を優先します。\n\n## 同じ「水害」でも、見る地図は同じ？\n\n文京区の内水ハザードマップは、下水道の排水能力を超えるなどして生じる内水氾濫を想定した地図です。一方、同区の洪水ハザードマップは神田川・荒川が氾濫する場合を扱います。高潮や土砂災害についても別の地図があります。家のある地点が一つの地図で着色されていなくても、通り道や別の種類の災害まで安全と分かるわけではありません。\n\n| 平時に確かめる場所 | 家族のメモ |\n|---|---|\n| 実家周辺 | 区のどの地図・どの版を見たか。想定と実際の被害は別であること |\n| 訪問までの経路 | 駅・道路から家までを別に見る。危険時は訪問しないと家族で決める |\n| 現地の連絡先 | 管理担当や連絡を承諾した家族。近隣に危険な確認を頼まない |\n| 事後に残す情報 | 安全が確認できた後の状況、訪問日、専門家へ調査を頼んだ箇所 |\n\n文京区は2026年に内水ハザードマップを公表し、従来の「文京区水害ハザードマップ」の配布を終了しています。昔印刷した地図だけに頼らず、区の一覧で現在の地図を確認してください。\n\n## 留守宅を遠くから心配しているときは？\n\n警報中に写真を撮ってもらうため、人を向かわせないことです。避難情報が出ていないことだけで建物に入れると判断もできません。停電・冠水・電気設備の浸水や建物損傷のおそれがある場合は、通電・入室を自己判断で試さず、行政・管理担当や専門業者等の案内に従います。\n\n## 後で貸す・売るとき、この地図で何を説明できる？\n\n地図で示された想定と、その家で実際に何があったかは別です。「地図上の想定」「家族が確認した日と状況」「修繕と点検の記録」を分けておけば、相手に推測と事実を混同させません。実際の募集や取引に必要な説明は、最新資料と物件の事情を担当者が確認します。\n\nご相談のために荒天時に資料や写真を取りに行く必要はありません。現地確認は、安全を確かめてから日を改められます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. ハザードマップに色がない敷地なら安心ですか？**\nA. 想定条件の下でその地点に色が表示されていない、という読み方です。雨の降り方、地形や設備などで実際の状況は変わるため、浸水しない保証にはなりません。\n\n**Q. 建物前の道路と家の中は同じ浸水深ですか？**\nA. 地図上の想定と個々の床の高さは同一ではありません。安全な時に道路、玄関、半地下への段差を記録し、気になる場所を現地の専門家に確認します。\n\n**Q. 遠方から強い雨の後に見に行くべき？**\nA. 警報・避難情報が出ているときや道の安全が不明なときは、確認のためだけに出向きません。危険が去ってから、見回りを依頼した人と安全な確認方法を相談します。\n\n**Q. 過去の浸水跡がない、と説明してよい？**\nA. 自分が把握する期間の記録と、知らない期間を分けて伝えます。地図に色がないことを、過去に被害が一度もなかったという説明に使わないでください。\n\n## この記事の出典（一次情報）\n\n- [文京区「内水ハザードマップ」](https://www.city.bunkyo.lg.jp/b009/p000028.html)\n- [文京区「防災地図・各種ハザードマップ」](https://www.city.bunkyo.lg.jp/bousaianzen/bousai/kinkyuusaigai/map/index.html)\n- [国土交通省「空き家の管理のやり方」](https://www.mlit.go.jp/jutakukentiku/house/akiya-taisaku/articles/2024020104.html)\n- [文京区「洪水・高潮ハザードマップ」](https://www.city.bunkyo.lg.jp/b009/p000029.html)\n\n資料確認日：2026年11月29日。\n\n本稿は平常時の準備のための一般情報です。現在の災害・避難指示や建物の安全を判定するものではありません。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "文京区 空き家 内水ハザード 半地下 見回り",
+      "空き家 片付け前 相談",
+      "地域 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "地域"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "ハザードマップに色がない敷地なら安心ですか？",
+        "answer": "想定条件の下でその地点に色が表示されていない、という読み方です。雨の降り方、地形や設備などで実際の状況は変わるため、浸水しない保証にはなりません。"
+      },
+      {
+        "question": "建物前の道路と家の中は同じ浸水深ですか？",
+        "answer": "地図上の想定と個々の床の高さは同一ではありません。安全な時に道路、玄関、半地下への段差を記録し、気になる場所を現地の専門家に確認します。"
+      },
+      {
+        "question": "遠方から強い雨の後に見に行くべき？",
+        "answer": "警報・避難情報が出ているときや道の安全が不明なときは、確認のためだけに出向きません。危険が去ってから、見回りを依頼した人と安全な確認方法を相談します。"
+      },
+      {
+        "question": "過去の浸水跡がない、と説明してよい？",
+        "answer": "自分が把握する期間の記録と、知らない期間を分けて伝えます。地図に色がないことを、過去に被害が一度もなかったという説明に使わないでください。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Before visiting a vacant home in Bunkyo: Check surface-water and river-flood maps",
+        "excerpt": "Check the address and the route from the station or road on Bunkyo Ward's maps before heavy rain. Surface-water and river flooding are mapped separately, and neither map establishes whether a building is safe to enter.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** Don't go out in heavy rain to check a vacant family home or the belongings inside. In good weather, use Bunkyo Ward's flood maps to check both the property and your route from the station or main road. In an emergency, follow the local authority's current evacuation information.\n\n## Which map shows which type of flooding?\n\nBunkyo Ward's surface-water flood map (内水ハザードマップ) shows areas that could flood when drains can't carry the rainwater away, for example if sewer capacity is exceeded. The ward's river flood map (洪水ハザードマップ) looks at what could happen if the Kanda River or Arakawa overflows. Separate maps cover storm surge and landslides. An uncoloured area on one map doesn't show that the route is safe or that there is no other hazard.\n\n| What to check in good weather | What to note |\n|---|---|\n| The area around the property | Which ward map and edition you checked. A modelled scenario isn't a record of actual damage. |\n| The route to the home | Check the route from the station or the road separately. Agree not to visit in dangerous conditions. |\n| Local contacts | Name the property manager or a family member who has agreed to be contacted. Don't ask neighbours to make a dangerous check. |\n| What to record afterwards | Once it is safe, note what was observed, the date of any visit and which areas have been referred to a specialist. |\n\nBunkyo Ward published its surface-water flood map in 2026 and stopped distributing its earlier water-hazard map (文京区水害ハザードマップ). Use the ward's current map directory instead of relying on an old printout.\n\n## What if you're worried about the house from far away?\n\nDon't send someone to collect photos while a warning is in effect. The absence of an evacuation alert doesn't itself mean a building is safe to enter. If there may be a power outage, flooding, water in electrical equipment or structural damage, don't test the power or enter the building on your own assessment. Follow guidance from the local authority, property manager or an appropriate specialist.\n\n## What can you explain to a future tenant or buyer?\n\nSeparate the scenario shown on the map from what actually happened at the home. Keep three records: the map and its assumptions, the dates and conditions the family observed, and any repairs or inspections. That keeps facts and estimates distinct. Your agent can check the latest materials and the circumstances of the property to work out what needs explaining in a listing or transaction.\n\nYou don't need to collect photos or records in bad weather for a consultation. A site visit can wait until the conditions are safe. [Discuss a vacant home with Yotsuba before clearing it](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. Does an uncoloured plot on the hazard map mean it can't flood?**\nA. It means that the plot isn't shaded under the assumptions used on that map. Actual rainfall, ground conditions and infrastructure can change the outcome. It isn't a guarantee against flooding.\n\n**Q. Is the flood depth in the road the same as inside the home?**\nA. A map shows an estimate for a location, not the height of a particular floor. When it is safe, record the steps and height differences between the road, entrance and any semi-basement. Ask a site specialist about anything that concerns you.\n\n**Q. Should I travel there to check after heavy rain?**\nA. Don't make the trip just to check if warnings or evacuation information are still in effect or if the route may be unsafe. Once the danger has passed, discuss a safe check with whoever looks after the home.\n\n**Q. Can I say there has never been flooding if there are no visible marks?**\nA. Separate the period you have records for from the period you don't know about. An uncoloured map isn't evidence that the property has never flooded.\n\n## Primary sources (in Japanese)\n\n- [Bunkyo Ward: Surface-water flood hazard map](https://www.city.bunkyo.lg.jp/b009/p000028.html)\n- [Bunkyo Ward: Disaster-preparedness and hazard map directory](https://www.city.bunkyo.lg.jp/bousaianzen/bousai/kinkyuusaigai/map/index.html)\n- [Japan's Ministry of Land, Infrastructure, Transport and Tourism: Looking after a vacant home](https://www.mlit.go.jp/jutakukentiku/house/akiya-taisaku/articles/2024020104.html)\n- [Bunkyo Ward: River flood and storm-surge maps](https://www.city.bunkyo.lg.jp/b009/p000029.html)\n\nSources checked on November 29, 2026.\n\nThis is general planning information, not a report on current hazards or evacuation instructions or a building-safety assessment.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "Does an uncoloured plot on the hazard map mean it can't flood?",
+            "answer": "It means that the plot isn't shaded under the assumptions used on that map. Actual rainfall, ground conditions and infrastructure can change the outcome. It isn't a guarantee against flooding."
+          },
+          {
+            "question": "Is the flood depth in the road the same as inside the home?",
+            "answer": "A map shows an estimate for a location, not the height of a particular floor. When it is safe, record the steps and height differences between the road, entrance and any semi-basement. Ask a site specialist about anything that concerns you."
+          },
+          {
+            "question": "Should I travel there to check after heavy rain?",
+            "answer": "Don't make the trip just to check if warnings or evacuation information are still in effect or if the route may be unsafe. Once the danger has passed, discuss a safe check with whoever looks after the home."
+          },
+          {
+            "question": "Can I say there has never been flooding if there are no visible marks?",
+            "answer": "Separate the period you have records for from the period you don't know about. An uncoloured map isn't evidence that the property has never flooded."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "文京區老家怕淹水？平常先查房屋和沿途的地圖",
+        "excerpt": "豪雨中別為了看老家或拿東西特地出門。平時先看內水和河川洪水地圖，也要查從車站、道路到家裡的路線。",
+        "category": "繼承",
+        "content": "**先說重點**：豪雨期間，請不要為了察看老家或裡面的物品而出門。天氣平穩時，先在內水、洪水等災害風險地圖上查空屋位置，也查從車站或道路到房子的路線。災害發生時，以當地政府最新的避難資訊為優先。\n\n## 都是水災，要看的地圖一樣嗎？\n\n文京區的內水災害風險地圖，模擬暴雨超過下水道排水能力等情況造成的積淹水。文京區的洪水災害風險地圖則是模擬神田川、荒川溢淹的情況。另有暴潮及土砂災害等地圖。屋址在某一張地圖上沒有著色，並不代表到房子的路線安全，也不能用它判定其他類型的災害風險。\n\n| 平時先查的事項 | 家人可以記下什麼 |\n|---|---|\n| 老家周邊 | 查的是文京區哪張地圖、哪一版；模擬情況不等於實際災害 |\n| 前往房屋的路線 | 另查從車站、道路到家的路徑；和家人先約定有危險時不去 |\n| 當地聯絡人 | 管理人員或已同意當聯絡人的家人；不要請鄰居冒險查看 |\n| 事後該記的資料 | 確認安全後看到的狀況、到訪日期和請專業人員勘查的地方 |\n\n文京區在 2026 年公布內水災害風險地圖，並停止發放以往的「文京区水害ハザードマップ」。不要只依賴多年前列印的版本，請到區公所的地圖一覽確認目前使用的圖資。\n\n## 人在外地，擔心空著的房子時怎麼做？\n\n警報期間，不要請別人趕去現場拍照。沒有發布避難資訊，也不表示可以進屋。若有停電、積淹水、電氣設備進水或房屋受損的疑慮，請勿自行試著送電或進屋查看，應遵循主管機關、管理人員或專業廠商的指示。\n\n## 日後出租或出售時，這些地圖可以用來說明什麼？\n\n地圖上的模擬情況，和實際上這間房子發生過什麼，是兩件事。把「地圖的模擬結果」「家人到場的日期和實際看到的狀況」「修繕和檢查紀錄」分開寫，就不會讓對方把推測當成事實。實際刊登或交易時應說明哪些資訊，應由承辦人查證最新資料及各物件的具體情況。\n\n沒有必要為了準備諮詢資料，在風雨中回去拿文件或拍照。確認安全後，再另外約時間到現場即可。[四葉不動產｜清理前的空屋諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 地圖上沒有顏色的地方，就不會淹水嗎？**\nA. 這只表示在該地圖採用的模擬條件下，該處沒顯示顏色。實際情況會受降雨、地形及排水設施等影響，沒有著色不是不會淹水的保證。\n\n**Q. 門前道路的模擬淹水深度，和屋內是一樣的嗎？**\nA. 地圖上的模擬情況，不能當作屋內地坪的實際高度。安全時可以記下道路、玄關和通往半地下室的高低差，請當地專業人員確認有疑慮的地方。\n\n**Q. 一場大雨過後，應該從外地趕回去看嗎？**\nA. 若警報、避難資訊仍在發布，或沿途是否安全還不清楚，不要只為查看就出門。危險過後，再和受託巡查的人商量怎麼安全查看。\n\n**Q. 可以跟買方或房客說，以前從沒有淹過水嗎？**\nA. 把自己掌握的期間、紀錄，和不清楚的時間分開說明。不能拿地圖沒有顏色當作過去從未受災的證明。\n\n## 參考資料（第一手來源）\n\n- [文京區：內水災害風險地圖（日文）](https://www.city.bunkyo.lg.jp/b009/p000028.html)\n- [文京區：防災地圖及各類災害風險地圖（日文）](https://www.city.bunkyo.lg.jp/bousaianzen/bousai/kinkyuusaigai/map/index.html)\n- [日本國土交通省：如何管理空屋（日文）](https://www.mlit.go.jp/jutakukentiku/house/akiya-taisaku/articles/2024020104.html)\n- [文京區：洪水與暴潮災害風險地圖（日文）](https://www.city.bunkyo.lg.jp/b009/p000029.html)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n以上供平時預作準備參考，不能用來判斷即時災情、避難指示或特定房屋的安全。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "地圖上沒有顏色的地方，就不會淹水嗎？",
+            "answer": "這只表示在該地圖採用的模擬條件下，該處沒顯示顏色。實際情況會受降雨、地形及排水設施等影響，沒有著色不是不會淹水的保證。"
+          },
+          {
+            "question": "門前道路的模擬淹水深度，和屋內是一樣的嗎？",
+            "answer": "地圖上的模擬情況，不能當作屋內地坪的實際高度。安全時可以記下道路、玄關和通往半地下室的高低差，請當地專業人員確認有疑慮的地方。"
+          },
+          {
+            "question": "一場大雨過後，應該從外地趕回去看嗎？",
+            "answer": "若警報、避難資訊仍在發布，或沿途是否安全還不清楚，不要只為查看就出門。危險過後，再和受託巡查的人商量怎麼安全查看。"
+          },
+          {
+            "question": "可以跟買方或房客說，以前從沒有淹過水嗎？",
+            "answer": "把自己掌握的期間、紀錄，和不清楚的時間分開說明。不能拿地圖沒有顏色當作過去從未受災的證明。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "暴雨时别赶去看空置房：平时怎么查文京区的内涝和洪水风险图？",
+        "excerpt": "查房子所在的位置，也查从车站到家门口的路线。文京区的内涝图和河流洪水图针对不同情况；没标颜色并不代表绝不会积水。遇到灾害，以当地最新的避难信息为准。",
+        "category": "继承",
+        "content": "**先说结论**：不要为了看一眼空置的老家，或去确认留在屋里的物品，而在暴雨期间出门。平时可用内涝、洪水等风险图查房屋所在地，也查从车站或道路到那里的路线。灾害发生时，以当地政府最新的避难信息为先。\n\n## 都是水灾，要看的是同一张地图吗？\n\n文京区的内涝风险图，显示排水系统超过负荷等情况下可能被淹的区域；洪水风险图则用于查看神田川、荒川泛滥的情形。另外还有风暴潮（日文“高潮”）和地质灾害的风险图。同一地址在某一张图上没有着色，并不代表沿途或其他类型灾害也没有风险。\n\n| 平时要核对哪儿 | 家人可以记下什么 |\n|---|---|\n| 房屋附近 | 看的是区政府的哪种图、哪个版本；图上是预测情形，不是实际受灾记录 |\n| 前往房屋的路线 | 单独看从车站或道路到房屋的路段，家里事先约定情况危险时不去现场 |\n| 当地联系人 | 管理人员，或已同意协助联系的家人；不请邻居冒险跑一趟 |\n| 事后要保留的记录 | 确认安全后看到的情况、到访日期、已请专业人员调查的部位 |\n\n文京区于2026年公布了内涝风险图，并停止发放以前的《文京区水灾风险图》。不要只靠早先打印的版本，请从区政府的地图目录查看现用版本。\n\n## 离得远、担心没人照看的房子，怎么办？\n\n警报持续期间，不要派人赶去拍照。没有避难通知，也不等于房屋已经可以进入。如果遇到停电、淹水，或怀疑电气设备进水、建筑受损，不要自己试着通电或进屋。请听从当地政府、管理人员或相关专业人员的指引。\n\n## 将来出租或出售时，这些地图能说明什么？\n\n图上显示的是预估情形，和这栋房子实际发生过什么，是两回事。把“地图上的预测”“家人在哪天看到什么”和“修缮、检查记录”分开留存，就不会把推测当作事实转述。正式招租、出售时需要哪些说明，应由负责人员结合最新资料和该房屋的实际情况核对。\n\n不用冒着大雨去拿资料或拍照。等确认安全后，可以另约时间到现场看。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 地块在风险图上没有着色，就安全了吗？**\nA. 这只表示在该图设定的情形下没有给这个点着色。降雨过程、地形和设施都可能影响实际情况，并不能保证不会积水或被淹。\n\n**Q. 门前道路和屋里，预计积水深度会一样吗？**\nA. 风险图的预测与每家的地板高度不同。天气和道路状况安全时，可以记录道路到入户门的高差、有无向下通往半地下层的台阶，再请当地的专业人员核对需要关注的位置。\n\n**Q. 下完大雨后，我应该专程过去看看吗？**\nA. 仍有警报或避难信息，或不了解沿途是否安全时，不为查看房屋而出门。危险过去后，再与受托巡查的人商量怎样安全确认。\n\n**Q. 屋里看不到水淹痕迹，能说“从来没被淹过”吗？**\nA. 区分自己掌握的检查记录和情况不明的时段。不能用地图上没着色，来证明房屋以前从未遭遇水灾。\n\n## 参考来源（日本原始资料，日文）\n\n- [东京都文京区：内涝风险图](https://www.city.bunkyo.lg.jp/b009/p000028.html)\n- [东京都文京区：防灾地图及各类风险图](https://www.city.bunkyo.lg.jp/bousaianzen/bousai/kinkyuusaigai/map/index.html)\n- [日本国土交通省：如何管理空置房](https://www.mlit.go.jp/jutakukentiku/house/akiya-taisaku/articles/2024020104.html)\n- [东京都文京区：洪水及风暴潮风险图](https://www.city.bunkyo.lg.jp/b009/p000029.html)\n\n资料核对日期：2026年11月29日。\n\n本文是平时做准备的一般信息，不判断当前灾情、是否需要避难或某栋房屋是否安全。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "地块在风险图上没有着色，就安全了吗？",
+            "answer": "这只表示在该图设定的情形下没有给这个点着色。降雨过程、地形和设施都可能影响实际情况，并不能保证不会积水或被淹。"
+          },
+          {
+            "question": "门前道路和屋里，预计积水深度会一样吗？",
+            "answer": "风险图的预测与每家的地板高度不同。天气和道路状况安全时，可以记录道路到入户门的高差、有无向下通往半地下层的台阶，再请当地的专业人员核对需要关注的位置。"
+          },
+          {
+            "question": "下完大雨后，我应该专程过去看看吗？",
+            "answer": "仍有警报或避难信息，或不了解沿途是否安全时，不为查看房屋而出门。危险过去后，再与受托巡查的人商量怎样安全确认。"
+          },
+          {
+            "question": "屋里看不到水淹痕迹，能说“从来没被淹过”吗？",
+            "answer": "区分自己掌握的检查记录和情况不明的时段。不能用地图上没着色，来证明房屋以前从未遭遇水灾。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-jibun-de-tsukau-hi-kashikata",
+    "title": "数年後に家族が使う空き家、いつまで貸せる？ 入居予定日から逆算する方法",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "家族が使う日が決まっているなら、賃貸契約の終わりをその前日に置かないことです。退去後の点検・引越し準備の時間も引き算します。戻る時期が読めないなら、期限を決めて貸す案だけでなく、一定期間は貸さずに管理する案も残しましょう。",
+    "content": "**結論（先に要点）**：家族が使う日が決まっているなら、賃貸契約の終わりをその前日に置かないことです。退去後の点検・引越し準備の時間も引き算します。戻る時期が読めないなら、期限を決めて貸す案だけでなく、一定期間は貸さずに管理する案も残しましょう。\n\n## 最初に書くのは募集開始日、それとも帰宅予定日？\n\n家族が使い始めたい時期です。例えば「子どもの進学時期に使いたい」なら、入学式だけでなく、準備や引越しに家がいつから必要かを家族で合わせます。下の表は日程整理の例で、法定期間の表ではありません。\n\n| カレンダーに置く日 | 確認する相手・内容 |\n|---|---|\n| 家族が鍵を受け取って使いたい日 | 利用者本人。家具の搬入、内装・設備の手直しに必要な時間 |\n| 借主から引渡しを受けたい日 | 不動産会社。契約内容、退去後の状態確認の工程 |\n| 賃貸借に必要な通知・手続をする日 | 契約の種類・期間に合う手続と担当者を資格者に確認 |\n| 片付け・工事後、実際に貸し出せる日 | 現地確認。不具合の修理、大型家財の扱い、募集に要する期間 |\n\n最後から順に期間を埋めると、貸せる期間が想定より短く、工事費を回収しにくいと分かる場合があります。数か月でも貸せれば必ず得とは限りません。\n\n## 「契約は2年」と書けば、2年後に使える？\n\n普通借家と、更新なしで期間満了を迎える定期建物賃貸借では仕組みが違い、契約期間の数字だけで部屋が空く日を決めることはできません。定期建物賃貸借を選ぶ場合は、契約前の説明、契約の方式、期間に応じた終了通知などが関わります。契約期間が1年以上なら、原則、貸主が満了の1年前から6か月前までに終了を通知します。期限を過ぎて通知した場合は、通知から6か月経つまで貸主から終了を主張できません。普通借家の貸主による更新拒絶には正当な事由が必要です。どちらも、家族の都合で途中で当然に戻れる仕組みではありません。個別の要件・日付は、募集前に契約を扱う資格者と確認します。\n\n## 自宅に戻る日が「未定」なら何を決める？\n\nまず決めるのは、再検討する日です。「次の面会後に、本人の希望と自宅を使う時期をもう一度聞く」と決め、空き家の間の見回りと連絡先を手配します。相続空き家を売るときの譲渡所得の特例には、売り方に応じた期間に、対象の家屋や敷地等を事業・賃貸・居住に使っていないことなどの要件があります。使った後で再び空き家にしても、使った事実はなくなりません。適用を考える方は、貸す・家族が住む前に税理士に確認してください。\n\n四葉では、いつまで家を残したいかを起点に、貸す期間と必要な準備を整理します。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 『あと2年』とだけ伝えれば募集できますか？**\nA. 家族が実際に使いたい日、退去後の点検・準備期間、契約の手続に必要な時間を分けます。期間が数字上合ってもその日に使えることは保証されません。\n\n**Q. 家族の予定が前倒しになったら？**\nA. 貸主の事情だけで退去時期を当然に変えられるわけではありません。契約を確認し、紛争が懸念される場合は弁護士に相談します。\n\n**Q. 入居中の家に荷物を取りに行く予定があります。**\nA. 貸主や家族でも自由に立ち入れる前提にはしません。物を移してから貸せるか、使う範囲を明確に区切って貸せるかを、募集前に整理してください。\n\n**Q. 貸さない間は何もしなくてよいですか？**\nA. 使わない期間にも見回りや緊急時の連絡体制が必要です。『いつ貸すか』と同時に『次に見直す日と管理する人』を決めると判断を放置せずにすみます。\n\n## この記事の出典（一次情報）\n\n- [国土交通省「定期建物賃貸借 Q&A」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000060.html)\n- [国土交通省「不動産業による空き家対策推進プログラム」掲載・空き家管理受託のガイドラインと契約書例](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html)\n- [国税庁「No.3306 被相続人の居住用財産（空き家）を売ったときの特例」](https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3306.htm)\n\n資料確認日：2026年11月30日。\n\n制度一般は[普通借家と定期借家の違い](/column/chugokugo-owner-teiki-shakuya-futsu-chigai-saikeiyaku)へ。契約終了日、明渡し、税制の適用は個別の確認が必要です。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月30日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家 子供が住むまで 貸す 戻る時期",
+      "空き家 片付け前 相談",
+      "貸す 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "貸す"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "『あと2年』とだけ伝えれば募集できますか？",
+        "answer": "家族が実際に使いたい日、退去後の点検・準備期間、契約の手続に必要な時間を分けます。期間が数字上合ってもその日に使えることは保証されません。"
+      },
+      {
+        "question": "家族の予定が前倒しになったら？",
+        "answer": "貸主の事情だけで退去時期を当然に変えられるわけではありません。契約を確認し、紛争が懸念される場合は弁護士に相談します。"
+      },
+      {
+        "question": "入居中の家に荷物を取りに行く予定があります。",
+        "answer": "貸主や家族でも自由に立ち入れる前提にはしません。物を移してから貸せるか、使う範囲を明確に区切って貸せるかを、募集前に整理してください。"
+      },
+      {
+        "question": "貸さない間は何もしなくてよいですか？",
+        "answer": "使わない期間にも見回りや緊急時の連絡体制が必要です。『いつ貸すか』と同時に『次に見直す日と管理する人』を決めると判断を放置せずにすみます。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Renting out a vacant home your family will need again: Plan backwards from move-in day",
+        "excerpt": "Work back from when your family needs the keys. Allow time for move-out, inspection and repairs, then check the lease and notice requirements in Japan before listing the home.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** If your family knows when it will need the home, don't plan for the lease to end the day before. Allow for a post-tenancy inspection and time to prepare for the move. If the date is uncertain, compare letting the property for a set period with keeping it vacant and arranging for someone to look after it.\n\n## Which date comes first: the listing or your family's return?\n\nStart with when your family needs to use the house. If a child will live there when they start a new school, the first day of class isn't the only date that matters. Agree on when they need the keys to prepare the rooms and move in. This table is a planning aid, not a timetable of statutory deadlines.\n\n| Date to put on the calendar | Who or what to check |\n|---|---|\n| When your family needs the keys | Ask the family member who will use the house how much time they need to bring in furniture and address flooring, fixtures or other preparations. |\n| When you want the tenant to hand the home back | Discuss the lease terms and the time needed for the move-out inspection with the real estate agent. |\n| When lease notices or other steps are due | Ask a qualified professional to check the steps and who is responsible based on the lease type and length. |\n| When the home can actually be let after preparation | From a site visit, work out what needs repair, what to do with large belongings and how much time to allow for finding a tenant. |\n\nWorking backwards may show that you can let the house for less time than you thought, making it harder to recover the cost of work. A few months of rent won't necessarily cover the expense of getting the home ready.\n\n## If the lease says “two years,” will we get the house back in two years?\n\nIn Japan, an ordinary building lease (普通建物賃貸借) and a fixed-term building lease (定期建物賃貸借) work differently. Neither a proposed duration nor a date printed on a lease is enough on its own to say when the home will be vacant. A properly concluded fixed-term building lease ends without renewal at the end of its term. It has requirements for the pre-contract explanation, the form of the agreement and, depending on the term, notice of expiry.\n\nFor a fixed term of one year or more, the landlord generally must notify the tenant of expiry during the window from one year to six months before the end date. If the landlord gives notice after that window, they cannot assert that the lease has ended against the tenant until six months have passed from the notice. Under an ordinary building lease, a landlord needs justifiable grounds to refuse renewal. Neither lease type automatically lets an owner take the home back early because family plans change. Have a qualified professional confirm the particular requirements and dates before listing.\n\n## What can we decide if we don't know when someone will return?\n\nSet the next decision date. You might agree to ask your parent again after your next visit about their wishes and when they might use the house. In the meantime, make a plan for periodic checks and decide whom to call if something goes wrong.\n\nIf you may eventually sell a home inherited in Japan, check the rules separately with a Japanese tax accountant. Depending on how you sell, Japan's special deduction on gains from selling an inherited vacant home may require that the home or land concerned was not used for business, rented out or used as a residence during the applicable period after inheritance. Leaving the property empty again doesn't erase earlier use. Ask about the potential effect of renting it out or letting a family member move in before deciding.\n\nStart by telling us when your family may need the house again. We can help you organise the rental period and the preparations to consider. [Discuss a vacant home with Yotsuba before clearing it](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. Can I just say the house is available for two years?**\nA. Write down three separate things: when your family actually needs it, the time required after the tenant leaves, and the time needed for lease formalities. Even if the dates fit on paper, that doesn't guarantee the home will be available that day.\n\n**Q. What if my family needs to move in sooner?**\nA. The owner's plans alone don't automatically change the move-out date. Check the lease and consult a lawyer in Japan if a dispute is likely.\n\n**Q. Can I keep belongings there and pick them up after the tenant moves in?**\nA. Don't assume that owning the home gives you or your family unrestricted access. Before listing, consider moving the belongings out or discuss whether the leased area and a separate storage area can be clearly defined.\n\n**Q. What should I arrange while the home is empty?**\nA. Decide who will check the property and who can be reached in an emergency. Pick a date to review whether to let it, so the decision doesn't drift.\n\n## Primary sources (in Japanese)\n\n- [Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT): Fixed-term building lease Q&A](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000060.html)\n- [MLIT: Vacant-home programme, including management guidelines and a sample contract](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html)\n- [Japan's National Tax Agency, No. 3306: Special deduction for the sale of a deceased person's former home](https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3306.htm)\n\nSources checked on November 30, 2026.\n\nSee [ordinary and fixed-term leases in Japan](https://luck428.com/en/column/chugokugo-owner-teiki-shakuya-futsu-chigai-saikeiyaku) for the general distinction. The lease end date, handover and eligibility for tax relief need to be confirmed for each case.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 30, 2026.",
+        "faq": [
+          {
+            "question": "Can I just say the house is available for two years?",
+            "answer": "Write down three separate things: when your family actually needs it, the time required after the tenant leaves, and the time needed for lease formalities. Even if the dates fit on paper, that doesn't guarantee the home will be available that day."
+          },
+          {
+            "question": "What if my family needs to move in sooner?",
+            "answer": "The owner's plans alone don't automatically change the move-out date. Check the lease and consult a lawyer in Japan if a dispute is likely."
+          },
+          {
+            "question": "Can I keep belongings there and pick them up after the tenant moves in?",
+            "answer": "Don't assume that owning the home gives you or your family unrestricted access. Before listing, consider moving the belongings out or discuss whether the leased area and a separate storage area can be clearly defined."
+          },
+          {
+            "question": "What should I arrange while the home is empty?",
+            "answer": "Decide who will check the property and who can be reached in an emergency. Pick a date to review whether to let it, so the decision doesn't drift."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "家人以後想住回老家？出租前先倒推這 4 個日期",
+        "excerpt": "家人有預計搬回老家的日期，租約就不宜排到前一天才結束。從搬家、退租點交、契約通知和可出租日倒推，才知道實際能租多久。",
+        "category": "繼承",
+        "content": "**先說重點**：如果家人已經確定何時要搬回老家，不要把租期排到前一天才結束。退租後還要檢查屋況、準備搬家，這些時間也要留出來。如果還不知道何時會搬回去，除了考慮限期出租，也可以先不出租，安排一段時間的空屋管理。\n\n## 先定開始招租的日期，還是家人搬回去的日期？\n\n先定家人何時需要用到房子。比如孩子升學要住回去，不能只看入學典禮是哪一天，還要和家人確認何時得搬家具進去、何時需要住進去。下表只是安排時程的範例，不是法定期限表。\n\n| 在行事曆上標出的日期 | 向誰確認、確認什麼 |\n|---|---|\n| 家人希望拿到鑰匙、開始使用的日期 | 問實際入住的人，搬家具和整理室內、設備需要多久 |\n| 希望房客退租點交的日期 | 和房仲核對租約條件，以及退租後檢查屋況的流程 |\n| 辦理租約所需的通知或手續的日期 | 請具備相關資格的專業人士確認，依租約種類及租期要辦哪些手續、由誰辦理 |\n| 清理、施工後，實際可出租的日期 | 到現場確認哪些地方要修、大型家具如何處理、招租預計要多久 |\n\n從最後要達成的入住日一項項往前推，有時會發現實際能出租的時間比原先想的短，工程費也較難回收。能租幾個月，不表示一定划算。\n\n## 租約寫「兩年」，兩年後就能自己住嗎？\n\n日本的一般租約（普通借家）和期滿不續約的定期建物租賃（定期建物賃貸借）制度不同，不能只看租期長度就斷定哪天會把房子空出來。採用定期建物租賃時，涉及簽約前的說明、訂約方式，以及依租期而定的終止通知。租期達一年以上時，原則上房東要在期滿前一年起至期滿前六個月止的期間內，通知房客租約期滿終止。錯過這段期間才通知時，房東要等實際通知滿六個月後，才能對房客主張租約終止。一般租約的房東要拒絕續約，則須具備正當事由。無論採哪種租約，都不能因家人臨時需要房子，就當然能提前收回。個案要辦的手續與日期，請在招租前向負責契約的合格專業人士確認。\n\n## 何時住回老家還沒定，現在可以決定什麼？\n\n先約定下次重新討論的日期。比如「下次探視後，再確認本人想不想回家、何時會用到房子」，並安排空屋巡查與聯絡窗口。日本出售繼承空屋的讓渡所得特例，依出售方式，適用條件可能包括在繼承後的適用期間內，該房屋或土地未曾供營業、出租或居住使用。使用過再空置，並不會抹去曾使用的事實。若打算適用這項特例，請在出租或讓家人住進去前先問日本的稅理士。\n\n四葉會先和您確認希望把房子留到什麼時候，再整理可考慮的出租期間與準備事項。[四葉不動產｜清理前的空屋諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 只要告訴房仲「還有兩年」，就能開始招租嗎？**\nA. 請把家人實際要入住的日期、退租後的檢查與準備，以及契約手續所需時間分開列出。表面上算起來有兩年，也不保證那天就能入住。\n\n**Q. 如果家人打算提早搬回去呢？**\nA. 房東不能只因自己的情況改變，就當然能更改房客搬出的時間。請先確認契約，有發生爭議的疑慮時，再向日本律師諮詢。\n\n**Q. 出租後還想回屋裡拿東西，可以嗎？**\nA. 即使是房東或家人，也不能預設自己可以自由進屋。招租前先考慮把東西搬出，或確認是否能清楚劃分出租與不出租的範圍。\n\n**Q. 暫時不出租，可以什麼都不做嗎？**\nA. 即使暫不使用，也需要安排巡查和緊急聯絡。除了想何時出租，也可以先決定下次重議的日期和這段時間由誰管理。\n\n## 參考資料（第一手來源）\n\n- [日本國土交通省：定期建物租賃常見問題（日文）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000060.html)\n- [日本國土交通省：不動產業推動空屋對策計畫，含空屋管理委託指引與契約範本（日文）](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html)\n- [日本國稅廳 No.3306：出售被繼承人自住用不動產（空屋）的特例（日文）](https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3306.htm)\n\n資料查閱日期：2026 年 11 月 30 日。\n\n制度的一般說明請參閱[日本一般租約和定期租約的差別](https://luck428.com/zh-tw/column/chugokugo-owner-teiki-shakuya-futsu-chigai-saikeiyaku)。租約終止日、返還房屋及稅制適用須按個案確認。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 30 日",
+        "faq": [
+          {
+            "question": "只要告訴房仲「還有兩年」，就能開始招租嗎？",
+            "answer": "請把家人實際要入住的日期、退租後的檢查與準備，以及契約手續所需時間分開列出。表面上算起來有兩年，也不保證那天就能入住。"
+          },
+          {
+            "question": "如果家人打算提早搬回去呢？",
+            "answer": "房東不能只因自己的情況改變，就當然能更改房客搬出的時間。請先確認契約，有發生爭議的疑慮時，再向日本律師諮詢。"
+          },
+          {
+            "question": "出租後還想回屋裡拿東西，可以嗎？",
+            "answer": "即使是房東或家人，也不能預設自己可以自由進屋。招租前先考慮把東西搬出，或確認是否能清楚劃分出租與不出租的範圍。"
+          },
+          {
+            "question": "暫時不出租，可以什麼都不做嗎？",
+            "answer": "即使暫不使用，也需要安排巡查和緊急聯絡。除了想何時出租，也可以先決定下次重議的日期和這段時間由誰管理。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "将来还想自住，空置房能先租出去吗？先从家人要用房的日期倒排",
+        "excerpt": "家人已经有搬回去的计划，别把租期定到搬家前一天。给退租检查和搬入准备留时间，再确认日本的普通租赁与定期租赁各有哪些要求。如果自住日期未定，也可以先管理房屋，暂不出租。",
+        "category": "继承",
+        "content": "**先说结论**：家人已有用房日期，别把租约安排到那天的前一天才结束。租客交房后，还要留出检查房屋、准备搬家的时间。如果还不知道什么时候搬回去，除了定期限出租，也可先安排巡查，留着暂不出租这个选项。\n\n## 先记下哪一天：开始招租，还是家人要用房？\n\n先问家人什么时候实际需要这套房。比如为了孩子升学使用，不能只看开学典礼是哪天，还要算上置办物品和搬家所需的时间。下面是一张倒排日程的示例表，不是法定期限表。\n\n| 要在日历上记下哪一天 | 该找谁确认什么 |\n|---|---|\n| 家人想领钥匙、开始使用的日子 | 和实际使用人确认搬家具、修整内装或设备需要几天 |\n| 希望租客返还房屋的日子 | 和中介确认合同约定及收房后检查需要的时间 |\n| 该发送租赁通知、办理手续的日子 | 请具备相应日本执业资格的专业人士核对谁来办理、有哪些手续，以及与合同类型和租期对应的日期 |\n| 整理、维修后实际能够出租的日子 | 现场确认维修项目和大件物品怎么处理，并预留招租时间 |\n\n顺着这张表从家人用房的日子往前推，有时会发现实际可出租的时间比想象中短，工程费不容易收回来。能租几个月，并不一定就划算。\n\n## 租约写“两年”，两年后就一定能搬回去吗？\n\n在日本，普通房屋租赁（「普通借家」）和约定到期不续约的定期建筑物租赁（「定期建物賃貸借」）不是同一种合同。不能仅凭合同里写的租期，推断房屋哪一天一定能收回。\n\n选择定期建筑物租赁时，要核对签约前的说明、签约形式及按租期适用的到期通知。租期为1年或以上时，出租人原则上要在期满前1年至期满前6个月之间向租客通知租约将于期满时结束；如果逾期才通知租客，出租人要等通知后经过6个月，才可向租客主张合同结束。普通房屋租赁则不同，出租人拒绝续约须有正当理由。这两种合同都不会因为家人临时要用房，就自动让房主在租期内收回房屋。招租前，请让负责日本租赁合同的专业人士核对具体条件和日期。\n\n## 还不知道哪天回来，眼下要先定什么？\n\n先定下次重新讨论的日期。比如约在下次探望后，再问本人愿不愿意回家、什么时候可能用房，同时安排空置期间的巡查和紧急联系人。\n\n如果将来可能出售继承而来的空置房，日本关于转让所得的特别扣除有适用条件，根据出售方式，可能要求有关房屋或土地在继承后的适用期间内未用于经营、出租或居住。使用过后再恢复空置，并不会改变此前使用过的事实。打算考虑这项特别扣除的，可在出租或家人入住前先向日本税理士确认。\n\n您可以告诉我们希望把房子保留到什么时候，再讨论能否安排出租、需要做哪些准备。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 只告诉中介“还有两年”，能开始招租吗？**\nA. 先区分家人实际需要用房的日期、租客交房后的检查和准备时间，以及签约和通知所需的时间。单看租期够不够，不能保证那一天一定能用房。\n\n**Q. 如果家人要提前搬回来呢？**\nA. 仅凭出租人一方的情况，退租日期并不会自动改变。请先核对合同。如预料可能发生争议，可向日本律师咨询。\n\n**Q. 我打算在租客入住后回去拿自己的东西，可以吗？**\nA. 房主或家人也不能假定可以随意进去。招租前先看看是否能把物品移出，或能否明确划定出租给对方的范围。\n\n**Q. 暂不出租期间，可以先什么都不做吗？**\nA. 空置期间也需要有人巡查，并留好紧急联系方式。决定“何时再考虑出租”时，把下次讨论的日期和管理人一起定下来，不容易一直搁着。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国土交通省：定期建筑物租赁问答](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000060.html)\n- [日本国土交通省：“不动产业推进空置房对策计划”，含空置房受托管理指南及合同示例](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html)\n- [日本国税厅 No.3306：出售被继承人原自住房屋（空置房）时的特别扣除](https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3306.htm)\n\n资料核对日期：2026年11月30日。\n\n两种租赁方式的基本区别，请参阅[日本的普通租赁和定期租赁有什么不同](https://luck428.com/zh/column/chugokugo-owner-teiki-shakuya-futsu-chigai-saikeiyaku)。合同结束日、返还房屋的安排及税务特别扣除是否适用，需要根据实际情况核对。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月30日",
+        "faq": [
+          {
+            "question": "只告诉中介“还有两年”，能开始招租吗？",
+            "answer": "先区分家人实际需要用房的日期、租客交房后的检查和准备时间，以及签约和通知所需的时间。单看租期够不够，不能保证那一天一定能用房。"
+          },
+          {
+            "question": "如果家人要提前搬回来呢？",
+            "answer": "仅凭出租人一方的情况，退租日期并不会自动改变。请先核对合同。如预料可能发生争议，可向日本律师咨询。"
+          },
+          {
+            "question": "我打算在租客入住后回去拿自己的东西，可以吗？",
+            "answer": "房主或家人也不能假定可以随意进去。招租前先看看是否能把物品移出，或能否明确划定出租给对方的范围。"
+          },
+          {
+            "question": "暂不出租期间，可以先什么都不做吗？",
+            "answer": "空置期间也需要有人巡查，并留好紧急联系方式。决定“何时再考虑出租”时，把下次讨论的日期和管理人一起定下来，不容易一直搁着。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-hitoma-nimotsu-kashihan-i",
+    "title": "実家の一部屋だけ荷物を残して貸したい。図面で先に確かめること",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "一部屋を家主の物置として残せるかは、施錠できるかだけでは決まりません。借主が使える範囲、家主が出し入れする経路、設備や避難への影響を図面で確かめます。生活空間を通らないと荷物を出せない家では、外部保管も比較しましょう。",
+    "content": "**結論（先に要点）**：一部屋を家主の物置として残せるかは、施錠できるかだけでは決まりません。借主が使える範囲、家主が出し入れする経路、設備や避難への影響を図面で確かめます。生活空間を通らないと荷物を出せない家では、外部保管も比較しましょう。\n\n## 図面に引くのは、どの線？\n\n「2階の一部屋だけ閉めておきたい」ときは、①借主が使う範囲、②貸さない候補の部屋、③荷物を出し入れする動線を別に色分けします。貸さないつもりの部屋を通らないとバルコニーに出られない、給湯・分電盤の点検をできない、といった場合は設計を見直します。\n\n| 図面に書く欄 | 確認の例 |\n|---|---|\n| 使える場所・使えない場所 | 押し入れ、物置、庭、駐車場も含めて境界が伝わるか |\n| 人の通り道 | 荷物の取出し・点検時に、借主の居間や寝室を経由しないか |\n| 維持管理 | 湿気、漏水、害虫に気づく手段があるか。所有物と建物の損傷を誰に連絡するか |\n| 広告の表示 | 見せる間取り図・広さ・使える部屋数が実際の引渡し内容と合うか |\n\n## 「たまに取りに来る」なら問題ない？\n\n借主にとって家は生活の場です。「大家だから、いつでも鍵で入る」という前提にはできません。国土交通省の賃貸住宅標準契約書も、貸室への立入りについて、管理上特に必要がある場合でも、原則として事前に借主の承諾を得る形です。貸主が私物を取りに行くために、室内へ自由に入れる許可ではありません。荷物の出し入れが頻繁なら、独立した外部収納を借りる費用と、部屋を含めて貸す案を比較します。\n\n## 保管を諦める前に比べたい別案は？\n\n家族が引き取る時期を決めて募集開始を遅らせる、写真や手紙だけを自宅で保管して大型家具は別途判断する、建物から独立した物置があるか確かめる、といった選択肢があります。売る場合は、売主の荷物を将来いつでも取れる前提ではなく、買主と引渡し条件を確定する必要があります。\n\n安全な避難・点検経路を確保できない場合や、契約上の線引きが伝わらない場合は、一部屋を除外する案のまま募集しません。\n\n残したい物が少しある方は、まず物の大きさ・使う頻度・取り出したい時期をお知らせください。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 玄関を共用すれば物置の部屋に自由に入れますか？**\nA. 玄関の利用と借主の生活空間への立入りは別の問題です。荷物を取り出す動線や日時、連絡手順を現地と契約で確認し、無断での出入りを前提にしません。\n\n**Q. 押し入れ一つだけ残す場合も説明しますか？**\nA. 借主が使える収納かどうかは住み方に影響します。区画、鍵の有無、募集図面の表示をそろえ、引渡し時も現物と照らします。\n\n**Q. 貸さない部屋の窓や配管が故障したら？**\nA. 借主を通らないと確認できない場合があります。点検・修理の動線と連絡方法を考え、区分して貸す案が無理なら、先に荷物の別置きも検討します。\n\n**Q. 家財を減らせないなら売却しかありませんか？**\nA. いいえ。残したい量と取り出す頻度によって、別の保管場所、家を管理しながら待つ方法、一部を整理して貸す方法などを比較できます。\n\n## この記事の出典（一次情報）\n\n- [国土交通省「賃貸住宅標準契約書」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [国土交通省「賃貸住宅標準契約書」家賃債務保証業者型：頭書（1）と、貸室への立入りに関する条項](https://www.mlit.go.jp/common/001479824.pdf)\n\n資料確認日：2026年11月29日。\n\n一部を除外して貸せるか、立入り条件や広告表示、避難上の適否は個別に確認が必要です。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家 家具 一部屋だけ残して 貸す",
+      "空き家 片付け前 相談",
+      "貸す 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "貸す"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "玄関を共用すれば物置の部屋に自由に入れますか？",
+        "answer": "玄関の利用と借主の生活空間への立入りは別の問題です。荷物を取り出す動線や日時、連絡手順を現地と契約で確認し、無断での出入りを前提にしません。"
+      },
+      {
+        "question": "押し入れ一つだけ残す場合も説明しますか？",
+        "answer": "借主が使える収納かどうかは住み方に影響します。区画、鍵の有無、募集図面の表示をそろえ、引渡し時も現物と照らします。"
+      },
+      {
+        "question": "貸さない部屋の窓や配管が故障したら？",
+        "answer": "借主を通らないと確認できない場合があります。点検・修理の動線と連絡方法を考え、区分して貸す案が無理なら、先に荷物の別置きも検討します。"
+      },
+      {
+        "question": "家財を減らせないなら売却しかありませんか？",
+        "answer": "いいえ。残したい量と取り出す頻度によって、別の保管場所、家を管理しながら待つ方法、一部を整理して貸す方法などを比較できます。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Can you keep one room for storage when letting a family home?",
+        "excerpt": "A lock on the door isn't enough. Mark what the tenant can use, how you would reach your belongings, and whether the set-up leaves escape routes and access to essential fittings clear.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** Whether you can keep one room as the owner's storage depends on more than whether it locks. Use a floor plan to check what the tenant can use, how you would retrieve your belongings, and what that means for access to utilities and escape routes. If you can reach the room only through the tenant's living area, compare storing the belongings elsewhere.\n\n## What should you mark on the floor plan?\n\nIf you want to lock an upstairs room, use different colours for three things: the parts of the home the tenant would use, the room you might keep out of the lease, and the route for taking belongings in or out. Rethink the arrangement if the only path to a balcony crosses the room you would lock, or if keeping it closed would prevent someone from checking the water heater or electrical panel.\n\n| What to mark | What to check |\n|---|---|\n| What is included and excluded | Will the tenant understand which built-in cupboards, outbuildings, garden areas and parking spaces are available? |\n| Access routes | Can you retrieve belongings or carry out checks without crossing the tenant's living room or bedroom? |\n| Upkeep and repairs | How would anyone notice damp, leaks or pests? Who should be told about damage to belongings or to the building? |\n| Listing details | Do the advertised plan, floor area and number of usable rooms match what the tenant will actually receive? |\n\n## Is it all right if you only come back for things occasionally?\n\nOnce someone moves in, it is their home. Don't assume the landlord can let themselves in whenever they have a key. Under Japan's Ministry of Land, Infrastructure, Transport and Tourism's standard residential lease template, a landlord generally needs the tenant's permission in advance even where there is a particular need to enter for property management. That template doesn't give the landlord free access to collect personal belongings. If you expect to come and go regularly, compare the cost of separate storage with the option of letting the whole house.\n\n## What alternatives are worth comparing?\n\nYou could set a date for relatives to collect things and delay listing; keep photos and letters elsewhere while deciding separately what to do with large furniture; or check for a storage shed that is independent of the house. If you decide to sell instead, agree on handover terms with the buyer, rather than assuming you'll be able to come back for belongings whenever you like.\n\nIf you can't keep escape routes and maintenance access safe, or the proposed lease boundary can't be made clear, don't list the home on a one-room-excluded basis.\n\nStart by telling us what you want to keep, how large the items are, and when or how often you want to get to them. [Discuss a vacant home with Yotsuba before clearing it](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. If we share the entrance, can I go straight to the storage room whenever I like?**\nA. Sharing an entrance and entering the tenant's living area are different matters. Check access in person and in the lease, and agree on the route, timing and who needs to be contacted. Don't assume you can go in without permission.\n\n**Q. Should we disclose that one built-in cupboard is reserved?**\nA. The storage a tenant can use affects how they can live there. Make the boundary, lock arrangements and listing plan consistent, then check them against the actual space at handover.\n\n**Q. What if plumbing or a window needs repair in the room we're keeping?**\nA. That may require access through the rented space. Decide how inspections or repairs would be arranged and who would contact whom. If the split doesn't work, consider moving the stored belongings elsewhere.\n\n**Q. If we can't cut down on what we keep, do we have to sell?**\nA. No. Depending on the amount and how often you need it, compare using separate storage, keeping the home under care until you decide, or clearing only what is needed to make a rental possible.\n\n## Primary sources (in Japanese)\n\n- [Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT): Standard residential lease](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [MLIT: Standard residential lease with a rent guarantee company, schedule item (1) and entry provision (PDF)](https://www.mlit.go.jp/common/001479824.pdf)\n\nSources checked on November 29, 2026.\n\nWhether part of the home can be excluded, and how to handle access, advertising and escape routes, needs to be checked for the specific property and lease.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "If we share the entrance, can I go straight to the storage room whenever I like?",
+            "answer": "Sharing an entrance and entering the tenant's living area are different matters. Check access in person and in the lease, and agree on the route, timing and who needs to be contacted. Don't assume you can go in without permission."
+          },
+          {
+            "question": "Should we disclose that one built-in cupboard is reserved?",
+            "answer": "The storage a tenant can use affects how they can live there. Make the boundary, lock arrangements and listing plan consistent, then check them against the actual space at handover."
+          },
+          {
+            "question": "What if plumbing or a window needs repair in the room we're keeping?",
+            "answer": "That may require access through the rented space. Decide how inspections or repairs would be arranged and who would contact whom. If the split doesn't work, consider moving the stored belongings elsewhere."
+          },
+          {
+            "question": "If we can't cut down on what we keep, do we have to sell?",
+            "answer": "No. Depending on the amount and how often you need it, compare using separate storage, keeping the home under care until you decide, or clearing only what is needed to make a rental possible."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "老家想留一間房放東西，其他空間可以出租嗎？",
+        "excerpt": "能上鎖不等於能留作儲藏室。先畫出出租範圍和進出路線，核對設備檢修、逃生動線與廣告內容，再比較搬到外面保管的方案。",
+        "category": "繼承",
+        "content": "**先說重點**：一間房能不能留下來當屋主的儲藏室，不是有鎖就可以。請在平面圖上標出房客可以使用的範圍、屋主要取放物品如何進出，以及安排是否影響設備檢修或逃生。如果一定要穿過房客的生活空間才能拿東西，也請比較放到屋外另行保管的做法。\n\n## 平面圖上要畫出哪些界線？\n\n例如想把二樓的一間房鎖起來，可以用不同顏色標出三項：房客可以使用的範圍、考慮不出租的房間，以及取放物品的路線。如果必須經過那間房才能到陽台，或因此無法檢查熱水設備、配電盤，就要重新考慮這個安排。\n\n| 平面圖要標出的項目 | 要確認的事 |\n|---|---|\n| 可以和不可以使用的空間 | 包含壁櫥、儲藏室、庭院、停車位，界線是否清楚 |\n| 人員的進出路線 | 取物或檢查時，是否會經過房客的客廳或臥室 |\n| 維護管理 | 能否察覺潮濕、漏水與蟲害；物品或建物受損時要通知誰 |\n| 廣告怎麼寫 | 招租的格局圖、大小、可使用的房間數，是否和實際點交內容一致 |\n\n## 只是「偶爾回來拿東西」，也要和房客先說好嗎？\n\n房屋是房客的生活空間，不能預設「我是房東，任何時候都能拿鑰匙進去」。日本國土交通省的住宅租賃契約範本中，即使管理上特別有必要進入出租空間，原則上也應先取得房客同意。範本並沒有讓屋主為了取回私人物品，就能自由進出房客住處的安排。如果常需要取放物品，可比較另租獨立儲物空間的費用，以及把那一間房也一併出租的方案。\n\n## 不想丟掉所有東西，還有哪些做法？\n\n可以先定家人來領取物品的時間，再延後招租；也可以只把照片、信件搬回自己家，大型家具另外決定，或檢查屋外有沒有獨立的儲藏空間。如果打算賣房，不要預設點交後還能隨時回來拿東西，應事先與買方確定交屋條件。\n\n如果無法保留安全的逃生與檢修路線，或沒有辦法在契約中清楚交代使用範圍，就不宜按「留一間房不出租」的方案刊登招租。\n\n若有少量物品想留下，初次諮詢時可以先說明大小、使用頻率和何時需要取出。[四葉不動產｜清理前的空屋諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 玄關可以共用，就能自由進儲藏室嗎？**\nA. 共用玄關，和進入房客的生活空間，是兩回事。請就取物路線、日期時間及聯絡方式，核對現場與契約，不要以可未經同意進出為前提。\n\n**Q. 只留一個壁櫥，也要說明嗎？**\nA. 房客能不能使用這個收納空間，會影響日常生活。請讓實際區隔、是否上鎖和招租格局圖的標示一致，點交時也一起核對。\n\n**Q. 不出租的房間，窗戶或管線壞了怎麼辦？**\nA. 可能需要經過房客使用的地方，才能看到故障處。先確認檢查、維修的路線及聯絡方式。若無法清楚分開出租範圍，可先考慮把物品移到別處。\n\n**Q. 家具和物品沒辦法減少，就只能賣房嗎？**\nA. 不一定。依想保留的數量與取用頻率，可以比較另找地方存放、先管理一段時間，或只整理一部分後再出租等做法。\n\n## 參考資料（第一手來源）\n\n- [日本國土交通省：住宅租賃契約範本（日文）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [日本國土交通省：住宅租賃契約範本（租金債務保證業者版）首頁第 1 項及進入出租空間的條文（日文 PDF）](https://www.mlit.go.jp/common/001479824.pdf)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n能否排除部分空間出租、進出條件、廣告標示及逃生安排是否妥當，均須按個案確認。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "玄關可以共用，就能自由進儲藏室嗎？",
+            "answer": "共用玄關，和進入房客的生活空間，是兩回事。請就取物路線、日期時間及聯絡方式，核對現場與契約，不要以可未經同意進出為前提。"
+          },
+          {
+            "question": "只留一個壁櫥，也要說明嗎？",
+            "answer": "房客能不能使用這個收納空間，會影響日常生活。請讓實際區隔、是否上鎖和招租格局圖的標示一致，點交時也一起核對。"
+          },
+          {
+            "question": "不出租的房間，窗戶或管線壞了怎麼辦？",
+            "answer": "可能需要經過房客使用的地方，才能看到故障處。先確認檢查、維修的路線及聯絡方式。若無法清楚分開出租範圍，可先考慮把物品移到別處。"
+          },
+          {
+            "question": "家具和物品沒辦法減少，就只能賣房嗎？",
+            "answer": "不一定。依想保留的數量與取用頻率，可以比較另找地方存放、先管理一段時間，或只整理一部分後再出租等做法。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "出租空置房，能不能留一间锁起来放自己的东西？先在平面图上划清范围",
+        "excerpt": "留一间房不出租，不是装一把锁就够了。先看租客能用哪些地方，房东取物是否经过租客生活区域，设备检修和疏散会不会受影响。如果路线分不开，也可比较另租仓储的费用。",
+        "category": "继承",
+        "content": "**先说结论**：能否留一间房给房主存放物品，不只看门能不能锁。先在平面图上确认租客可用的范围、房主取物的路线，以及对设备检修和疏散的影响。如果取物非得穿过租客生活的区域，也应把在别处存放物品的方案放在一起比较。\n\n## 平面图上，要划清哪几条线？\n\n如果打算“只把二楼的一间房锁起来”，可以用三种颜色分别标出租客可用的区域、打算不出租的房间，以及取放物品的路线。要是去阳台只能穿过拟保留的房间，或如此安排会让人无法检查热水设备和配电箱，就要重新考虑怎么划分。\n\n| 要在图上说明的项目 | 具体要确认什么 |\n|---|---|\n| 能用与不能用的地方 | 储物柜、储藏间、院子和车位的使用界线是否也能说清 |\n| 人怎么走 | 房主取物或人员检查时，是否必须经过租客的客厅、卧室 |\n| 如何管理 | 能否及时发现受潮、漏水和虫害；物品或建筑受损时联系谁 |\n| 招租广告怎么写 | 广告里的户型图、面积和可用房间数，与实际交给租客使用的范围是否相符 |\n\n## 只是“偶尔回来取东西”，需要提前约定吗？\n\n对租客来说，出租的房子是日常生活空间，不能把“我是房东，有钥匙就随时能进去”当作前提。日本国土交通省的《住宅租赁标准合同》示范文本写到，即使因管理特别需要进入租赁房屋，原则上也要事先取得租客同意。这不是房东可以为取私人物品而自由出入的许可。需要频繁取放物品的，可以把另租独立储物空间的费用，与整套房一并出租的方案作比较。\n\n## 如果不能留一间房存东西，还有什么办法？\n\n可以先定好家人来取物的时间，再开始招租；也可以只把照片、信件带回现在住的家，大件家具另作安排；还可以看看有没有与住宅分开的储物间。若考虑出售，则应事先与买家明确交房条件，不要假定卖掉以后还可以随时回来取自己的东西。\n\n如果无法留出安全的疏散或检修路线，或合同很难说清实际的使用范围，就不要按“留一间不租”的方案挂牌。\n\n如果只剩几件东西想保留，不妨先告诉我们物品尺寸、多久会用一次、想何时取走。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 和租客共用入户门，就能随意去储物间吗？**\nA. 共用入户门与进入租客的生活区域，是两回事。先核对现场条件，并在合同里说清取物路线、时间和联系办法，不能以未经同意也可出入为前提。\n\n**Q. 只留一个壁橱不出租，也要写清吗？**\nA. 壁橱能不能用，会影响租客如何安排生活。请把储物区的位置、是否上锁和招租图上的标识对应起来，交房时再核对。\n\n**Q. 不出租的房间里，窗户或管道坏了怎么办？**\nA. 有的房子需要经过租客使用的空间才能去检查。先考虑如何联系、怎么进入检修区域。如果划分使用范围的方案行不通，可以先考虑另找地方存放物品。\n\n**Q. 家具没办法再减少，是不是只剩卖掉这条路？**\nA. 不一定。可以按想保留的数量、取用频率，比较另找地方存放、暂时管理房屋，或先整理一部分再出租。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国土交通省：《住宅租赁标准合同》示范文本](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [日本国土交通省：《住宅租赁标准合同》租金债务担保公司版，首页第（1）栏及关于进入租赁房屋的条款（PDF）](https://www.mlit.go.jp/common/001479824.pdf)\n\n资料核对日期：2026年11月29日。\n\n能否把某一部分留在出租范围之外，进入条件、广告标示和疏散安排是否合适，需要结合现场和合同分别确认。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "和租客共用入户门，就能随意去储物间吗？",
+            "answer": "共用入户门与进入租客的生活区域，是两回事。先核对现场条件，并在合同里说清取物路线、时间和联系办法，不能以未经同意也可出入为前提。"
+          },
+          {
+            "question": "只留一个壁橱不出租，也要写清吗？",
+            "answer": "壁橱能不能用，会影响租客如何安排生活。请把储物区的位置、是否上锁和招租图上的标识对应起来，交房时再核对。"
+          },
+          {
+            "question": "不出租的房间里，窗户或管道坏了怎么办？",
+            "answer": "有的房子需要经过租客使用的空间才能去检查。先考虑如何联系、怎么进入检修区域。如果划分使用范围的方案行不通，可以先考虑另找地方存放物品。"
+          },
+          {
+            "question": "家具没办法再减少，是不是只剩卖掉这条路？",
+            "answer": "不一定。可以按想保留的数量、取用频率，比较另找地方存放、暂时管理房屋，或先整理一部分再出租。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-pet-chintai-oya-boshu-joken",
+    "title": "実家を「ペット可」で貸す前に。床を張り替えるより先に決める飼育条件",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "空き家をペットと暮らせる住まいにしたいときは、まず建物で認められる条件と、家主が引き受けられる範囲を確認します。犬・猫の種類や頭数、既存の傷まで整理してから、必要な床や壁の工事を決めれば、改装が先走るのを防げます。",
+    "content": "**結論（先に要点）**：空き家をペットと暮らせる住まいにしたいときは、まず建物で認められる条件と、家主が引き受けられる範囲を確認します。犬・猫の種類や頭数、既存の傷まで整理してから、必要な床や壁の工事を決めれば、改装が先走るのを防げます。\n\n## 「相談可」と「飼育可」では何が違う？\n\n例えば家主は猫の飼育を想定していても、相談者は大型犬を2頭飼えると思うかもしれません。マンションでは管理規約・使用細則の定めも確認します。管理組合が認めない条件を、個別の家主の了承だけで「可」として募集することはできません。身体障害者補助犬の利用については一般のペットと区別し、希望を聞いたうえで建物や契約の状況を個別に確認します。\n\n| 貸主が書き出す項目 | 募集前の確認 |\n|---|---|\n| 建物のルール | 飼育の可否、対象となる動物、頭数や体格、必要な届出。戸建てと共同住宅を分ける |\n| 住戸の条件 | 庭・バルコニーなど使ってよい範囲、既存の床傷、通風や出入口の状態 |\n| 借主への説明 | 飼育開始・頭数変更時の連絡先、におい・鳴き声や共用部での配慮 |\n| 退去時の扱い | 入居時の状態を記録し、通常の使用と飼育に伴う傷・においを区別して確認する方法 |\n\n## 古い床は張り替えないと貸せない？\n\n全て新品にすれば借りてもらえると決まってはいません。床材が浮いている、ささくれがあるなど、安全や使用に関わる部分は先に点検します。一方、使用に差し支えない古い擦り傷は、隠すために塗り替えるより、写真と位置を借主と共有する方法もあります。工事後に認められる飼育条件が変わらないなら、家賃と工事費の比較を見てから発注できます。\n\n## ペットがいれば退去時の補修はすべて借主負担？\n\n一律には決まりません。国土交通省のガイドラインは、通常の使用による変化と、飼育に起因する傷・臭いなどを区別して考えます。ペットの飼育を認めている場合も、その飼育で生じた柱のひっかき傷やにおい等の補修・消臭が借主負担になる場合はあります。一方、入居前からあった傷や建物全体の老朽化まで、すべて飼育に結び付けないことです。入居時に双方で状態を記録し、具体的な負担は契約と実際の損傷に応じて確認します。\n\n家族の家に残る傷をどう扱うか、改装なしでどんな借主が検討できるかを、所有者の立場からご相談いただけます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 猫を希望する人だけを対象にできますか？**\nA. 希望を条件にするなら、規約等に反しない範囲で犬・猫などの可否や頭数を具体化します。『ペット相談』という一語で全種類が飼えるような表示にはしません。\n\n**Q. 申込時にまだ動物を飼っていない場合は？**\nA. 入居後に迎える場合の申請方法を決めます。その動物が条件に合うか、追加の取り決めが必要かを、迎えた後に初めて話し合う状況を避けられます。\n\n**Q. 庭があるから放し飼い可能と言ってよい？**\nA. 庭の専用使用範囲や隣地との境界、管理規約、逃走防止の条件を確かめます。庭がある事実だけでは、すべての使い方が承認済みとはいえません。\n\n**Q. 入居前の傷は何を残せばよい？**\nA. 床・壁・建具の状態を貸主・借主が確認できる記録にします。退去時は入居前後の違いと原因を見て扱いを相談し、動物がいるだけで一律請求しません。\n\n## この記事の出典（一次情報）\n\n- [国土交通省「マンション標準管理規約」](https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html)\n- [国土交通省「原状回復をめぐるトラブルとガイドライン」再改訂版・別表等](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000021.html)\n- [国土交通省「賃貸住宅標準契約書」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [厚生労働省掲載資料「賃貸住宅・分譲マンションにおける補助犬の同伴」](https://www.mhlw.go.jp/content/000877765.pdf)\n\n資料確認日：2026年11月29日。\n\n飼育条件と修繕負担は個別に確認します。特定の入居者の紹介や成約を保証するものではありません。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家 ペット可 貸す オーナー 条件",
+      "空き家 片付け前 相談",
+      "貸す 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "貸す"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "猫を希望する人だけを対象にできますか？",
+        "answer": "希望を条件にするなら、規約等に反しない範囲で犬・猫などの可否や頭数を具体化します。『ペット相談』という一語で全種類が飼えるような表示にはしません。"
+      },
+      {
+        "question": "申込時にまだ動物を飼っていない場合は？",
+        "answer": "入居後に迎える場合の申請方法を決めます。その動物が条件に合うか、追加の取り決めが必要かを、迎えた後に初めて話し合う状況を避けられます。"
+      },
+      {
+        "question": "庭があるから放し飼い可能と言ってよい？",
+        "answer": "庭の専用使用範囲や隣地との境界、管理規約、逃走防止の条件を確かめます。庭がある事実だけでは、すべての使い方が承認済みとはいえません。"
+      },
+      {
+        "question": "入居前の傷は何を残せばよい？",
+        "answer": "床・壁・建具の状態を貸主・借主が確認できる記録にします。退去時は入居前後の違いと原因を見て扱いを相談し、動物がいるだけで一律請求しません。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Letting a family home to tenants with pets: Set the rules before replacing the floor",
+        "excerpt": "Before paying for new flooring, check which animals the building permits, agree what the owner can accommodate, and record any existing scratches or wear.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** Before advertising a vacant home as pet-friendly, check the building's rules and decide what the owner can accommodate. Work out which animals and how many would be allowed, and record any existing damage. Then decide what work the floors or walls actually need.\n\n## What does “pets considered” mean compared with “pets allowed”?\n\nAn owner might be willing to accept one cat, while someone reading “pets considered” might assume they can bring two large dogs. For a condominium, check the building's management rules and any separate rules of use. The owner's agreement alone is no basis for advertising something the building's management association does not allow. Assistance dogs for people with physical disabilities are not pets. Listen to what the person needs and check the building and lease arrangements separately rather than treating the pet policy as the answer.\n\n| What the owner should write down | What to check before listing |\n|---|---|\n| Building rules | Whether pets are allowed, which animals, how many, any size limits, and whether a notice or application is required. A detached home and a home in a shared building may differ. |\n| The home's condition | What parts of the garden or balcony may be used, any existing scratches, and the condition of ventilation and entrances. |\n| What to explain to the tenant | Whom to contact before getting a pet or changing the number, and how to manage noise, odours and shared areas. |\n| What to check at move-out | Record the condition at move-in and agree how to distinguish ordinary wear from damage or odours caused by an animal. |\n\n## Do you need to replace an old floor before letting the house?\n\nNew flooring won't guarantee a tenant. First check anything that affects safe use, such as loose flooring or splinters. For old scuffs that don't affect use, consider sharing dated photos and noting their locations with the tenant rather than refinishing solely to hide them. If the pet rules would be the same after the work, compare the expected rent with the cost before placing an order.\n\n## Does having a pet make the tenant responsible for every move-out repair?\n\nNot automatically. Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) distinguishes ordinary wear from scratches, odours and other damage attributable to keeping animals. Even if the lease allows a pet, a tenant may be responsible for repairing claw marks on a post or treating odours caused by that pet. Pre-existing scratches and deterioration from age aren't all attributable to the animal. Record the condition together at move-in, and check the agreement and actual damage before deciding who bears a specific cost.\n\nWe can discuss how to handle existing wear and what rental options may be realistic without renovating first. [Discuss a vacant home with Yotsuba before clearing it](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. Can I offer the home to people with cats but not dogs?**\nA. State which animals and how many the owner may accept, subject to the building rules and the separate treatment of assistance dogs. Don't use “pets considered” in a way that suggests every kind of animal is allowed.\n\n**Q. What if an applicant doesn't have a pet yet?**\nA. Decide how tenants should apply if they want to get an animal after moving in. They can then check whether the animal fits the terms and whether anything else needs to be agreed before bringing it home.\n\n**Q. Can I say pets can roam freely because there is a garden?**\nA. Check what part of the garden the tenant has sole use of, the boundaries, any building rules and what prevents animals escaping. Having a garden doesn't mean every use is permitted.\n\n**Q. What should we record about scratches already there at move-in?**\nA. Make a record of the floors, walls, doors and other fittings that both parties can check. At move-out, compare the before-and-after condition and consider the cause. Don't charge a blanket fee simply because an animal was kept at the home.\n\n## Primary sources (in Japanese)\n\n- [MLIT: Model condominium management rules](https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html)\n- [MLIT: Guidelines and examples on disputes over restoring rental premises at move-out](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000021.html)\n- [MLIT: Standard residential lease](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [Japan's Ministry of Health, Labour and Welfare: Assistance dogs in rental housing and condominiums (PDF)](https://www.mhlw.go.jp/content/000877765.pdf)\n\nSources checked on November 29, 2026.\n\nPet terms and responsibility for repair costs must be checked case by case. This article does not promise to find a particular tenant or secure a rental agreement.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "Can I offer the home to people with cats but not dogs?",
+            "answer": "State which animals and how many the owner may accept, subject to the building rules and the separate treatment of assistance dogs. Don't use “pets considered” in a way that suggests every kind of animal is allowed."
+          },
+          {
+            "question": "What if an applicant doesn't have a pet yet?",
+            "answer": "Decide how tenants should apply if they want to get an animal after moving in. They can then check whether the animal fits the terms and whether anything else needs to be agreed before bringing it home."
+          },
+          {
+            "question": "Can I say pets can roam freely because there is a garden?",
+            "answer": "Check what part of the garden the tenant has sole use of, the boundaries, any building rules and what prevents animals escaping. Having a garden doesn't mean every use is permitted."
+          },
+          {
+            "question": "What should we record about scratches already there at move-in?",
+            "answer": "Make a record of the floors, walls, doors and other fittings that both parties can check. At move-out, compare the before-and-after condition and consider the cause. Don't charge a blanket fee simply because an animal was kept at the home."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "空屋想租給養寵物的房客？房東先定招租條件",
+        "excerpt": "先查大樓規約，再決定動物種類、數量、活動範圍及點交方式。屋況和條件有了底，才知道地板、牆面要不要先整修。",
+        "category": "繼承",
+        "content": "**先說重點**：想把空屋租給養寵物的人，先查建物允許的條件，再想房東自己能接受什麼。把犬貓種類、數量和原有刮痕弄清楚，再決定地板、牆面哪些要動工，就不會在招租方向還不確定時先花錢整修。\n\n## 「寵物可談」和「可養寵物」有什麼不同？\n\n房東也許只想到養貓，看屋的人卻可能以為能養兩隻大型犬。如果是公寓大樓，還要查看管理規約和使用細則。日本的大樓管理組合不允許的條件，不能只因個別屋主同意，就在招租時寫成「可以」。日本的身體障礙者輔助犬，不宜和一般寵物放在一起判斷；先了解當事人需求，再依該建物及契約狀況個別確認。\n\n| 房東可以先列出的項目 | 招租前要確認的事 |\n|---|---|\n| 建物規定 | 能否飼養、動物種類、數量、體型及需不需要申報；獨棟住宅和集合住宅分開確認 |\n| 住宅本身的條件 | 庭院、陽台等可以使用的範圍，地板已有的刮痕、通風及出入口狀況 |\n| 向房客說明的事項 | 開始飼養或調整數量要聯絡誰，如何留意氣味、叫聲及公共空間的使用 |\n| 退租時的確認方式 | 記錄入住時的狀況，釐清如何區分一般使用造成的變化和飼養造成的刮痕、氣味 |\n\n## 舊地板沒換新，就租不出去嗎？\n\n不一定要全部換新才租得出去。地板翹起、有木刺等影響安全或使用的地方，應優先檢查。至於不妨礙使用的舊刮痕，可以和房客共同確認照片及位置，不必為了蓋掉刮痕而重漆。如果施工並不改變可接受的飼養條件，可以先比較租金和工程費，再決定要不要發包。\n\n## 有寵物，退租修繕費就全部由房客負擔嗎？\n\n不能一概而論。日本國土交通省的指引區分一般使用造成的變化與飼養引起的刮痕、氣味等。即使允許飼養，若柱子因寵物抓傷、留下須處理的氣味，修補或除臭費仍可能由房客負擔。但不能把原有刮痕或整棟建物老化，都算成飼養造成的。入住時雙方先把屋況記下，再依租約和實際損傷確認具體費用由誰負擔。\n\n老家的舊刮痕怎麼處理、不整修能考慮哪些承租需求，都可以先從屋主的角度諮詢。[四葉不動產｜清理前的空屋諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 可以只接受想養貓的房客嗎？**\nA. 若要設定飼養條件，可以在不違反規約等前提下，寫明是否接受犬、貓，以及數量上限。不要只寫「寵物可談」，讓人以為所有種類都可以養。\n\n**Q. 申請租屋時，房客還沒養寵物怎麼辦？**\nA. 可以先定好入住後想養寵物的申請方式，避免養了才討論是否符合條件、是否需要補充約定。\n\n**Q. 有庭院就可以說能讓寵物自由活動嗎？**\nA. 請檢查庭院是否為專用、和鄰地的界線、管理規約及防止寵物跑出去的條件。不能只因有庭院，就認為任何使用方式都已獲同意。\n\n**Q. 入住前的刮痕，應該記錄什麼？**\nA. 把地板、牆面、門窗等狀況記成雙方都能確認的資料。退租時，再看入住前後的差異和原因，不會只因房客養了動物就一律要求付費。\n\n## 參考資料（第一手來源）\n\n- [日本國土交通省：公寓大樓管理規約範本（日文）](https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html)\n- [日本國土交通省：租屋恢復原狀的爭議與指引，再修訂版及附表等（日文）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000021.html)\n- [日本國土交通省：住宅租賃契約範本（日文）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [日本厚生勞動省刊載資料：租賃住宅及公寓大樓的輔助犬陪同（日文 PDF）](https://www.mhlw.go.jp/content/000877765.pdf)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n飼養條件與修繕費用須按個案確認。本文不保證能介紹特定房客或促成成交。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "可以只接受想養貓的房客嗎？",
+            "answer": "若要設定飼養條件，可以在不違反規約等前提下，寫明是否接受犬、貓，以及數量上限。不要只寫「寵物可談」，讓人以為所有種類都可以養。"
+          },
+          {
+            "question": "申請租屋時，房客還沒養寵物怎麼辦？",
+            "answer": "可以先定好入住後想養寵物的申請方式，避免養了才討論是否符合條件、是否需要補充約定。"
+          },
+          {
+            "question": "有庭院就可以說能讓寵物自由活動嗎？",
+            "answer": "請檢查庭院是否為專用、和鄰地的界線、管理規約及防止寵物跑出去的條件。不能只因有庭院，就認為任何使用方式都已獲同意。"
+          },
+          {
+            "question": "入住前的刮痕，應該記錄什麼？",
+            "answer": "把地板、牆面、門窗等狀況記成雙方都能確認的資料。退租時，再看入住前後的差異和原因，不會只因房客養了動物就一律要求付費。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "想把空置房租给养宠物的人？房东先定招租条件，再决定要不要翻新",
+        "excerpt": "“养宠物可商量”不等于“所有宠物都能养”。发广告前，先核对楼内规定、宠物种类和数量，记下地板原有损伤；允许养宠物也不等于退租时所有修缮都由租客付费。",
+        "category": "继承",
+        "content": "**先说结论**：想让租客能带宠物住进空置房，先核对这栋建筑允许什么，再明确房东能接受的范围。把宠物的种类、体型、数量以及原有损伤写清楚，再决定地板和墙面要不要修，能避免条件未定就先花钱装修。\n\n## “养宠物可商量”和“允许养宠物”，有什么区别？\n\n房东心里想的是“可以养猫”，看房的人却可能理解为“可以养两只大型犬”。出租公寓时，也要核对本楼的管理规约和使用细则。对于公寓管理组织（管理組合）不允许的普通宠物饲养方式，不能只凭某一位房东同意，就在广告中承诺允许。\n\n辅助犬（日本所称“身体障害者補助犬”）不是普通宠物。遇到希望与辅助犬一同入住的申请，应单独听取本人的需求，结合日本相关要求、建筑和合同的具体情况核对如何安排，不用普通宠物的条件代替判断。\n\n| 房东要列出的项目 | 招租前确认什么 |\n|---|---|\n| 建筑的规定 | 能否养宠物，允许哪些动物、体型和数量，是否需要申报；独栋住宅和公寓分开核对 |\n| 这套房的实际条件 | 院子、阳台哪些地方可以用；地板原有的划痕，以及通风和出入口情况 |\n| 要向租客说明的事 | 开始饲养或增加数量时联系谁；如何控制气味、叫声，在公共区域有哪些注意事项 |\n| 退租时怎么处理 | 入住时记录原状，退租时区别正常使用造成的损耗和饲养造成的损伤、气味 |\n\n## 地板旧了，不换就租不出去吗？\n\n全部换新也不保证有人租。如果地板起翘、露出木刺，先检查会不会影响安全和正常使用。不影响使用的旧划痕，可以记好位置和照片，与租客核对，不必为了遮盖痕迹就重做。要是翻新也不会改变允许饲养的条件，先比较预计租金和工程费，再决定是否开工。\n\n## 养了宠物，退租后所有修缮费都由租客承担吗？\n\n不能一概而论。日本国土交通省的指南区分正常使用导致的变化和因饲养造成的损伤、异味。即使允许养宠物，饲养造成的柱子抓痕或异味，也可能由租客承担相应的修补、除味费用。不过，入住前已有的损伤或建筑老化，不能都归因于饲养。入住时由双方共同记录，具体费用按合同及实际损伤确认。\n\n如果想保留家里的原有装修，可以先从房东的角度讨论：旧损伤怎么记录，现状下可以设定哪些招租条件。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 想只允许养猫，可以怎么写？**\nA. 在不违反楼内规则等规定的前提下，具体写清能否养猫、养狗，以及数量。不要只写“养宠物可商量”，却让读者误以为所有动物都可以养。\n\n**Q. 申请时还没养，入住后才想养，怎么办？**\nA. 可先明确入住后申请饲养的方式。这样在接宠物回家前，就能核对它是否符合房屋条件、是否需要补充约定。\n\n**Q. 房子有院子，就能说“可以在院内放养”吗？**\nA. 先核对院子能专用到哪里、与相邻地块的界线、管理规约以及防止动物跑出去的条件。房子有院子，并不表示任何用法都已获准。\n\n**Q. 入住前已有的损伤，该留哪些记录？**\nA. 把地板、墙面和门窗等部位的状况记录下来，供双方核对。退租时再比较前后差异并确认原因，不能仅因租客养了宠物就一律收费。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国土交通省：《公寓标准管理规约》](https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html)\n- [日本国土交通省：《关于恢复原状的纠纷与指南》再修订版及附表](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000021.html)\n- [日本国土交通省：《住宅租赁标准合同》示范文本](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [日本厚生劳动省公布的资料：租赁住宅和产权公寓中与辅助犬一同居住（PDF）](https://www.mhlw.go.jp/content/000877765.pdf)\n\n资料核对日期：2026年11月29日。\n\n饲养条件和修缮费用由谁承担，需要结合实际情况确认。本文不保证能介绍特定租客或达成租赁合同。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "想只允许养猫，可以怎么写？",
+            "answer": "在不违反楼内规则等规定的前提下，具体写清能否养猫、养狗，以及数量。不要只写“养宠物可商量”，却让读者误以为所有动物都可以养。"
+          },
+          {
+            "question": "申请时还没养，入住后才想养，怎么办？",
+            "answer": "可先明确入住后申请饲养的方式。这样在接宠物回家前，就能核对它是否符合房屋条件、是否需要补充约定。"
+          },
+          {
+            "question": "房子有院子，就能说“可以在院内放养”吗？",
+            "answer": "先核对院子能专用到哪里、与相邻地块的界线、管理规约以及防止动物跑出去的条件。房子有院子，并不表示任何用法都已获准。"
+          },
+          {
+            "question": "入住前已有的损伤，该留哪些记录？",
+            "answer": "把地板、墙面和门窗等部位的状况记录下来，供双方核对。退租时再比较前后差异并确认原因，不能仅因租客养了宠物就一律收费。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-junkai-chintai-kanri-kirikae",
+    "title": "空き家の見回り契約は、貸した後もそのまま？ 募集・入居時の引継ぎ表",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "留守宅の換気や外観確認を委託していても、入居後の家賃管理・修繕受付まで頼んだことにはなりません。また、入居後は空き家の時と同じようには入れません。募集を始める日と鍵を渡す日の2回、誰が何をするかを見直しましょう。",
+    "content": "**結論（先に要点）**：留守宅の換気や外観確認を委託していても、入居後の家賃管理・修繕受付まで頼んだことにはなりません。また、入居後は空き家の時と同じようには入れません。募集を始める日と鍵を渡す日の2回、誰が何をするかを見直しましょう。\n\n## 見回りと賃貸管理では何が変わる？\n\n国土交通省は、空き家の管理を受託する際のガイドラインと契約書例を公表しています。賃貸住宅については別に管理受託契約の標準書式があります。所有者が頼みたいのが外回りの点検のみか、入居者対応までかによって、依頼すべき仕事は違います。\n\n| 時期 | 誰のための何の作業か | 引き継ぐこと |\n|---|---|---|\n| 空き家のまま | 所有者への外観・室内の見回り報告など | 頻度、鍵の保管、異常時の連絡、費用に含まれない作業 |\n| 募集を開始 | 賃貸仲介会社による案内。留守宅の管理は別に必要な場合がある | 内覧の目的で入れる人、施錠確認、管理契約が続く期限 |\n| 入居・引渡し | 入居者の生活の場。国交省の標準契約書では、管理上特に必要な立入りも原則として借主の事前承諾が必要 | 借主の故障連絡先、設備表、家賃や修繕対応の担当、鍵の返却・引継ぎ |\n\n## 会社が同じなら口頭で任せてもよい？\n\n登録を受けた賃貸住宅管理業者に管理を委託するときは、原則として契約前に重要事項の書面を受けて説明を聞き、締結後は確定した条件を記した別の書面が遅滞なく交付されます。所定の手続による電子交付もあります。入室は、管理上の必要性と借主の承諾を確認し、緊急時の例外と事後の連絡方法を契約で定めます。\n\n「今まで通りよろしく」だけでは、例えば深夜に給湯器が壊れたときに、どこが連絡を受けるか分かりません。見回りの終了日と料金、入居者対応の開始日と料金、所有者の了解なく発注できる範囲を確認します。外観報告などを続ける場合も、入居者に関する情報が必要以上に共有されない方法を決めます。\n\n## 募集中に売却へ切り替えたら？\n\n内覧の窓口、鍵を持つ人、広告停止の確認は誰が担うかを点検し直します。賃貸で既に申し込みや契約がある場合は、その段階に応じた確認が必要です。新しい担当者に「前の会社が持っているはず」と伝えるだけで終えず、鍵の本数、最終報告、未処理の修繕依頼まで確かめると、手配漏れを見つけられます。\n\nまだ売るか貸すか決まっていない場合も、決まるまでの巡回と、決まった後の仲介・管理を切り分けて相談できます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 見回り業者がいるなら入居時もそのままで大丈夫？**\nA. 現在の契約がどこまでを対象にしているかを確認します。入居後の設備故障、家賃、借主からの連絡等の担当者が決まっていなければ、開始前に引き継ぎます。\n\n**Q. 二つの契約が重なる期間は必ず無駄ですか？**\nA. 鍵の受渡しや緊急対応の引き継ぎがあると、一部の役割が重なる日が生じます。二重請求がないかだけでなく、誰も対応しない時間がないかも確認します。\n\n**Q. 見回りの写真は新しい管理先に全部送りますか？**\nA. 漏水の履歴、設備の場所など引き継ぎに必要な情報を選びます。家族の書類や私物が写る写真は送付範囲を確認し、関係のない写真をまとめて共有しないでください。\n\n**Q. 入居日が延期になったら何を変える？**\nA. 鍵の管理者、緊急連絡先、見回り終了日を再確認します。課金日や対応開始日を契約上の記録に合わせ、関係者に同じ日程が伝わるようにします。\n\n## この記事の出典（一次情報）\n\n- [国土交通省「不動産業による空き家対策推進プログラム」掲載・空き家管理受託のガイドラインと契約書例](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html)\n- [国土交通省「賃貸住宅管理業法ポータルサイト／管理業者の業務」](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/pm_portal/administrator_duties.html)\n- [国土交通省「賃貸住宅標準契約書」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [国土交通省「賃貸住宅標準契約書」家賃債務保証業者型：貸室への立入りに関する条項](https://www.mlit.go.jp/common/001479824.pdf)\n\n資料確認日：2026年11月30日。\n\n実際の引継ぎ範囲は各契約によります。見回り・賃貸仲介・賃貸管理・入室の同意を同じものとして扱わないための整理例です。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月30日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家管理 賃貸管理 切り替え 鍵 誰",
+      "空き家 片付け前 相談",
+      "管理から賃貸 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "管理から賃貸"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "見回り業者がいるなら入居時もそのままで大丈夫？",
+        "answer": "現在の契約がどこまでを対象にしているかを確認します。入居後の設備故障、家賃、借主からの連絡等の担当者が決まっていなければ、開始前に引き継ぎます。"
+      },
+      {
+        "question": "二つの契約が重なる期間は必ず無駄ですか？",
+        "answer": "鍵の受渡しや緊急対応の引き継ぎがあると、一部の役割が重なる日が生じます。二重請求がないかだけでなく、誰も対応しない時間がないかも確認します。"
+      },
+      {
+        "question": "見回りの写真は新しい管理先に全部送りますか？",
+        "answer": "漏水の履歴、設備の場所など引き継ぎに必要な情報を選びます。家族の書類や私物が写る写真は送付範囲を確認し、関係のない写真をまとめて共有しないでください。"
+      },
+      {
+        "question": "入居日が延期になったら何を変える？",
+        "answer": "鍵の管理者、緊急連絡先、見回り終了日を再確認します。課金日や対応開始日を契約上の記録に合わせ、関係者に同じ日程が伝わるようにします。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "From vacant-home checks to rental management: Who does what when a tenant moves in?",
+        "excerpt": "A company that airs a vacant home doesn't automatically collect rent or take repair calls. Review who handles keys, costs and urgent problems when the home is listed and again when it is handed over.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** A service that airs rooms and checks the exterior of an empty home isn't automatically responsible for rent or repair calls after move-in. Access also changes once someone lives there. Review who does what twice: when you list the house and when you hand over the keys.\n\n## What changes between routine checks and rental management?\n\nJapan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) publishes vacant-home management guidelines and a sample contract. It also offers a separate standard agreement for managing rental homes. The two serve different needs: someone who checks the outside of a house for its owner isn't necessarily the contact for a tenant whose heater stops working.\n\n| Stage | What work is being done, and for whom? | What to hand over |\n|---|---|---|\n| The home is vacant | Inspections of the exterior or interior, with reports to the owner. | Frequency, who keeps the keys, who gets an urgent call and what the fee doesn't cover. |\n| The home is listed | A real estate agent arranges viewings. Vacant-home checks may still be needed separately. | Who may enter for viewings, how to verify the home is locked afterwards, and when the vacant-home agreement ends. |\n| Keys are handed over and the tenant moves in | This is now the tenant's home. Under MLIT's model lease, even where there is a particular need to enter for property management, the tenant's prior consent is generally required. | The tenant's repair contact, the list of fixtures and appliances, who handles rent and repairs, and who returns or takes over the keys. |\n\n## Is a verbal handover enough if the same company will do both jobs?\n\nWhen engaging a registered residential rental manager in Japan, you will generally receive a document explaining the important terms and an explanation before the contract is made. The manager then provides a separate document recording the final terms without delay after the agreement is concluded. Electronic delivery is possible when the prescribed steps are followed. Check how the lease deals with management access, prior consent, any emergency exception and notification after emergency entry.\n\n“Carry on as before” doesn't tell a tenant where to call if the water heater fails late at night. Check when vacant-home visits and their fees stop, when tenant support and its fees start, and what work the manager can order without first asking the owner. If exterior reports continue, agree on a way to avoid sharing unnecessary information about the tenant.\n\n## What if you decide to sell after listing the home for rent?\n\nCheck again who handles viewings, who holds the keys and who confirms that the rental listing has been taken down. If an application or lease is already in place, the necessary steps depend on that stage. Don't leave the new contact to guess what the former company has. Confirm the key count, final report and any outstanding repair requests.\n\nEven if you haven't decided whether to sell or let, you can plan separately for checks while the home is empty and for brokerage or management after you decide. [Discuss a vacant home with Yotsuba before clearing it](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. Can the person who already checks the empty home just continue after move-in?**\nA. Check what the current contract actually covers. If no one is assigned to handle equipment failures, rent or calls from the tenant, agree on the handover before move-in.\n\n**Q. Is an overlap between the two contracts always a waste?**\nA. Some duties may overlap while keys and emergency arrangements change hands. Check for duplicate charges and for any gap when no one is responsible.\n\n**Q. Should every photo from the vacant-home visits go to the new manager?**\nA. Select what they actually need, such as the location of equipment or a record of a leak. Review the sharing arrangement if family documents or possessions appear, and don't send unrelated photos in bulk.\n\n**Q. What needs updating if the move-in date slips?**\nA. Recheck who holds the keys, whom to call in an emergency and when vacant-home checks should stop. Match billing and service dates to the contract records, and tell everyone involved the same dates.\n\n## Primary sources (in Japanese)\n\n- [MLIT: Vacant-home programme, including management guidelines and a sample contract](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html)\n- [MLIT: Duties of registered rental property managers and standard contract forms](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/pm_portal/administrator_duties.html)\n- [MLIT: Standard residential lease](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [MLIT: Standard residential lease with a rent guarantee company, including the entry provision (PDF)](https://www.mlit.go.jp/common/001479824.pdf)\n\nSources checked on November 30, 2026.\n\nThe actual handover depends on each agreement. This planning example keeps checks of a vacant home, brokerage, rental management and consent to enter distinct.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 30, 2026.",
+        "faq": [
+          {
+            "question": "Can the person who already checks the empty home just continue after move-in?",
+            "answer": "Check what the current contract actually covers. If no one is assigned to handle equipment failures, rent or calls from the tenant, agree on the handover before move-in."
+          },
+          {
+            "question": "Is an overlap between the two contracts always a waste?",
+            "answer": "Some duties may overlap while keys and emergency arrangements change hands. Check for duplicate charges and for any gap when no one is responsible."
+          },
+          {
+            "question": "Should every photo from the vacant-home visits go to the new manager?",
+            "answer": "Select what they actually need, such as the location of equipment or a record of a leak. Review the sharing arrangement if family documents or possessions appear, and don't send unrelated photos in bulk."
+          },
+          {
+            "question": "What needs updating if the move-in date slips?",
+            "answer": "Recheck who holds the keys, whom to call in an emergency and when vacant-home checks should stop. Match billing and service dates to the contract records, and tell everyone involved the same dates."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "空屋開始招租，巡查和租賃管理怎麼交接？",
+        "excerpt": "原本有人開窗通風，不代表入住後會代收租金或處理修繕。開始招租、交鑰匙給房客，這兩個時間點都應核對分工。",
+        "category": "繼承",
+        "content": "**先說重點**：委託業者替空屋通風、巡查外觀，不代表也委託了房客入住後的租金管理和修繕通報。房客入住後，業者也不能和空置時一樣進出。請在開始招租、交鑰匙給房客這兩個時間點，各確認一次誰負責哪些工作。\n\n## 從空屋巡查改成租賃管理，有哪些工作不一樣？\n\n日本國土交通省公布了受託管理空屋的指引和契約範本，另有租賃住宅管理委託契約的標準格式。屋主想委託的若只是定期看看房屋外觀，和需要處理入住後房客的各種聯絡，工作範圍並不相同。\n\n| 階段 | 為誰做哪些工作 | 要交接的事項 |\n|---|---|---|\n| 房子仍空著 | 為屋主巡查內外部並回報 | 巡查頻率、鑰匙保管、發現異狀時的聯絡方式、費用不包含哪些服務 |\n| 開始招租 | 租賃仲介安排看屋；空屋仍可能需要另外管理 | 誰可以為了帶看而進入、如何確認已上鎖、管理契約何時到期 |\n| 房客入住、點交 | 房屋已是房客的生活空間；依日本國土交通省的租賃契約範本，即使管理上特別有必要進入，原則上也應事先取得房客同意 | 設備故障時房客要找誰、設備清單，誰處理租金和修繕，以及鑰匙歸還或交接 |\n\n## 如果委託的是同一家業者，可以只用口頭交代嗎？\n\n委託日本依法登記的租賃住宅管理業者時，原則上會在簽約前收到記載重要事項的文件，並聽取說明；契約締結後，應儘速另行交付記載確定條件的文件。按規定辦理也可以電子方式交付。需要進屋時，請確認有無管理上的必要、是否取得房客同意，並在契約裡訂明緊急狀況的例外，以及如何事後通知。\n\n只說「麻煩照舊」，到了半夜熱水器故障，可能就不知道該找誰。請確認巡查何時停止、費用怎麼算，房客入住後的服務何時開始、費用多少，以及有哪些工作不必先取得屋主同意就能發包。如果仍然要提供外觀巡查等報告，也要約定如何避免過度分享房客資訊。\n\n## 招租期間改成出售，要重新確認什麼？\n\n重新確認由誰安排看屋、誰保管鑰匙、誰確認原廣告已下架。若已有人提出租屋申請，甚至已簽約，需要依進度確認該怎麼處理。不要只告訴新承辦人「資料應該在上一家」。核對鑰匙數量、最後一份報告和還沒處理的修繕需求，才較容易找出有沒有漏掉的工作。\n\n還沒決定出售或出租，也可以把「決定前怎麼巡查」與「決定後怎麼委託仲介及管理」分開討論。[四葉不動產｜清理前的空屋諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 已經有業者巡查，房客入住後照舊就好嗎？**\nA. 先看現有契約到底包含哪些服務。入住後的設備故障、租金及房客聯絡若還沒人負責，請在服務開始前安排交接。\n\n**Q. 兩份契約有幾天重疊，一定是浪費嗎？**\nA. 若要交接鑰匙或緊急應變，有些工作的負責期間可能重疊。不只要確認有沒有重複收費，也要看有沒有某段時間無人負責。\n\n**Q. 巡查照片要全部傳給新管理業者嗎？**\nA. 只選交接必要的資訊，例如漏水紀錄、設備位置。含家人文件或私人物品的照片，先核對可交付範圍，別把無關照片整批共享。\n\n**Q. 房客入住延後，要改哪些安排？**\nA. 重新確認誰保管鑰匙、緊急聯絡窗口和原巡查的結束日。收費和新服務開始時間應與契約紀錄相符，也要讓相關人員收到同一份日程。\n\n## 參考資料（第一手來源）\n\n- [日本國土交通省：不動產業推動空屋對策計畫，含空屋管理委託指引與契約範本（日文）](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html)\n- [日本國土交通省：租賃住宅管理業法入口網站，管理業者的工作（日文）](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/pm_portal/administrator_duties.html)\n- [日本國土交通省：住宅租賃契約範本（日文）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [日本國土交通省：住宅租賃契約範本（租金債務保證業者版），進入出租空間的條文（日文 PDF）](https://www.mlit.go.jp/common/001479824.pdf)\n\n資料查閱日期：2026 年 11 月 30 日。\n\n實際交接範圍依各份契約而定。本文用來說明如何區分空屋巡查、租賃仲介、出租後的管理，以及進入出租空間的同意。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 30 日",
+        "faq": [
+          {
+            "question": "已經有業者巡查，房客入住後照舊就好嗎？",
+            "answer": "先看現有契約到底包含哪些服務。入住後的設備故障、租金及房客聯絡若還沒人負責，請在服務開始前安排交接。"
+          },
+          {
+            "question": "兩份契約有幾天重疊，一定是浪費嗎？",
+            "answer": "若要交接鑰匙或緊急應變，有些工作的負責期間可能重疊。不只要確認有沒有重複收費，也要看有沒有某段時間無人負責。"
+          },
+          {
+            "question": "巡查照片要全部傳給新管理業者嗎？",
+            "answer": "只選交接必要的資訊，例如漏水紀錄、設備位置。含家人文件或私人物品的照片，先核對可交付範圍，別把無關照片整批共享。"
+          },
+          {
+            "question": "房客入住延後，要改哪些安排？",
+            "answer": "重新確認誰保管鑰匙、緊急聯絡窗口和原巡查的結束日。收費和新服務開始時間應與契約紀錄相符，也要讓相關人員收到同一份日程。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "空置房有人巡查，租客入住后还要换什么？在招租和交钥匙时各核对一次",
+        "excerpt": "请人通风和查看房屋外观，不等于已经委托对方收租或接报修。开始招租和交钥匙是两次核对的机会：分别写清谁能进屋、谁接故障电话、谁保管钥匙，以及原巡查何时结束。",
+        "category": "继承",
+        "content": "**先说结论**：您请人给空置房通风、查看外观，不等于对方也会在租客入住后管理租金、受理报修。入住以后，进出房屋的条件也变了。开始招租和交钥匙这两个时间点，各核对一次谁负责什么。\n\n## 空置房巡查，和租客入住后的管理有什么不同？\n\n日本国土交通省公布了受托管理空置房的指南和合同示例，也另有出租住宅的标准管理委托合同。房东只想找人察看外墙，还是希望对方也处理租客的问题，要约定的工作不一样。\n\n| 房屋所处阶段 | 为谁做什么 | 要交接的信息 |\n|---|---|---|\n| 房屋仍空置 | 巡查外部和室内，向房主报告 | 巡查频率、钥匙保管方式、发现异常联系谁、费用里不包括什么 |\n| 开始招租 | 中介带看；无人居住时的巡查有时仍要另作安排 | 谁能进屋带看、怎样确认离开时已锁门、巡查合同持续到哪天 |\n| 租客入住、交房 | 房屋成为租客的生活空间；按日本国土交通省的租赁合同示范文本，即使因管理特别需要进入，原则上也应事先取得租客同意 | 租客报修联系谁、设备清单、谁管租金和维修、钥匙交接与归还情况 |\n\n## 还是同一家公司，口头交代“照旧”就够了吗？\n\n委托在日本登记的租赁住宅管理业者时，原则上应在签约前收到载有重要事项的文件，并听取对方的说明。合同签订后，还应另行及时收到记载最终条件的文件。按规定办理的，也可以电子形式交付。\n\n需要进屋时，要核对管理上的必要性和租客是否同意。紧急情况下的例外以及事后通知方式，也应在合同里说清。\n\n只说“就照之前那样做”，半夜热水设备坏了，可能还不知道谁接电话。应核对巡查结束日期和费用、租客服务开始日期和费用，以及哪些项目可以不经房主另行同意安排施工。继续汇报外观等情况时，也要约定如何避免过度共享与租客有关的信息。\n\n## 招租过程中改为出售，要重新确认什么？\n\n重新核对谁负责看房、谁持有钥匙、谁确认原招租广告已经停止。如果租赁已有申请或已签约，要按所处阶段另行确认。不要只对新负责人说“钥匙应该在原公司手里”。确认钥匙数量、最后一次巡查报告和未处理的报修，有助于及早发现交接遗漏。\n\n如果还没决定出租还是出售，也可以分别商量“决定以前怎么巡查”和“决定以后怎么安排中介和管理”。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 现在有人巡查空置房，租客入住后就继续找他们吗？**\nA. 先看现在的合同管到哪一步。如果还没确定入住后谁收租、谁接电话、谁处理设备故障，在入住前做好交接。\n\n**Q. 两份合同有几天重叠，一定是浪费吗？**\nA. 交钥匙或交接紧急事务，有时需要两边在同几天承担不同任务。除了看是否重复收费，也要确认有没有一段时间两边都不负责。\n\n**Q. 以前巡查所拍的照片，要全发给新管理方吗？**\nA. 挑出交接需要的内容，例如漏水记录、设备位置。照片里有家人的文件或私人物品时，先确认哪些能发送；无关照片不要打包共享。\n\n**Q. 租客推迟入住，哪些日期也要跟着改？**\nA. 重新核对钥匙由谁保管、紧急联系人以及巡查何时终止。把计费和服务开始日期与合同记录对齐，并使相关人员收到同一个日期。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国土交通省：“不动产业推进空置房对策计划”，含空置房受托管理指南及合同示例](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html)\n- [日本国土交通省：租赁住宅管理业法专题，管理业者的工作](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/pm_portal/administrator_duties.html)\n- [日本国土交通省：《住宅租赁标准合同》示范文本](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [日本国土交通省：《住宅租赁标准合同》租金债务担保公司版，关于进入租赁房屋的条款（PDF）](https://www.mlit.go.jp/common/001479824.pdf)\n\n资料核对日期：2026年11月30日。\n\n实际交接范围以各自合同为准。以上是用来区分巡查、租赁中介、租赁管理与入室同意的整理示例。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月30日",
+        "faq": [
+          {
+            "question": "现在有人巡查空置房，租客入住后就继续找他们吗？",
+            "answer": "先看现在的合同管到哪一步。如果还没确定入住后谁收租、谁接电话、谁处理设备故障，在入住前做好交接。"
+          },
+          {
+            "question": "两份合同有几天重叠，一定是浪费吗？",
+            "answer": "交钥匙或交接紧急事务，有时需要两边在同几天承担不同任务。除了看是否重复收费，也要确认有没有一段时间两边都不负责。"
+          },
+          {
+            "question": "以前巡查所拍的照片，要全发给新管理方吗？",
+            "answer": "挑出交接需要的内容，例如漏水记录、设备位置。照片里有家人的文件或私人物品时，先确认哪些能发送；无关照片不要打包共享。"
+          },
+          {
+            "question": "租客推迟入住，哪些日期也要跟着改？",
+            "answer": "重新核对钥匙由谁保管、紧急联系人以及巡查何时终止。把计费和服务开始日期与合同记录对齐，并使相关人员收到同一个日期。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-kasaihoken-mukyoju-tsutaekata",
+    "title": "実家が空き家になったら火災保険はどう伝える？ 解約する前の確認メモ",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "親御さんが転居して誰も住んでいないときは、片付けや売却が終わるのを待たず、契約中の保険会社・代理店に現況を伝えてください。家財があるかだけでは分かりません。一時的な不在か、今後どう使う予定かを、分かる範囲で整理します。",
+    "content": "**結論（先に要点）**：親御さんが転居して誰も住んでいないときは、片付けや売却が終わるのを待たず、契約中の保険会社・代理店に現況を伝えてください。家財があるかだけでは分かりません。一時的な不在か、今後どう使う予定かを、分かる範囲で整理します。\n\n## 「空き家ですが大丈夫ですか」以外に何を伝える？\n\n次のメモは、保険会社から判断材料を聞き取るための例です。証券番号などは契約先にだけ知らせ、広告や不動産相談の自由記載欄には載せません。\n\n| 伝えること | 例 |\n|---|---|\n| 住んでいた人・時期 | 「本人が施設に移り、何月から寝泊まりしていない」 |\n| 現在の使われ方 | 家財の有無、家族が立ち寄る頻度、見回りを誰がしているか |\n| 今後の予定 | 「戻る時期は未定」「募集中ではなく、賃貸を検討中」など現在の事実 |\n| 契約内容 | 建物と家財のどちらが対象か、契約者や連絡先に変更があるか |\n\n都合のよい予定を仮に作らず、「売るか貸すかは未定」とそのまま伝えます。落ち着いて家に戻れる状態と、大規模な工事や解体が決まっている状態とでは、保険会社が確認したい点も違い得ます。\n\n## 保険料の引落しが続いていれば同じ補償？\n\n引落しがあることだけで、建物の使い方が変わっても同じ条件で補償されるとは判断できません。例えば三井住友海上の「GK すまいの保険」「GK すまいの保険 グランド」のFAQでは、一時的に誰も住んでいない建物などを、その他の空き家と分けて説明しています。これはこの商品で契約できる建物の説明です。既存契約を続けられるか、事故時に保険金が出るかを一律に判断する資料ではありません。\n\n電話では、「今の契約を続けられるか」「変更手続や別の契約が必要か」「切り替わる日と次に連絡する時期」を聞き、担当窓口と回答日を控えます。自己判断で先に解約せず、必要な補償に空白が生じないかを契約先に確認しましょう。\n\n## 貸す・売る方針が決まったら何を更新する？\n\n募集を始めた日、入居の開始、売却・引渡しなど、どの時点で再連絡が必要かを尋ねます。「空き家のまま相談中」「募集を開始」「引渡し済み」は別の段階です。家の運用を決めるメモに、保険の連絡欄を一つ足しておくと、あとで探し回らずに済みます。\n\n不動産会社は保険の補償可否を決められませんが、貸す・売る・当面管理する場合の予定を整理するところから相談できます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 家具も電気契約も残っています。『居住中』ですか？**\nA. 家具や通電の有無だけで保険上の取扱いを決めません。最後に寝泊まりした時期、以後の利用状況、戻る見込みを事実として加入先に伝えます。\n\n**Q. 代理店には何を手元に置いて電話しますか？**\nA. 証券番号、契約物件の表示、建物・家財の対象、退去した時期、見回り頻度をまとめます。契約者以外の家族が連絡する場合、照会できる範囲も先に確かめます。\n\n**Q. 貸す予定になった場合は？**\nA. 空き家としての見回りから賃貸に変わる旨を、契約前に代理店・保険会社へ連絡します。貸主の保険と借主が加入する保険では誰の何を補うかが異なります。\n\n**Q. 回答はどのように残すと役立ちますか？**\nA. 問い合わせ日、担当窓口、伝えた事実、回答、次の手続・期限を一枚にします。別の保険会社のウェブページではなく、ご自身の契約についての個別回答を残してください。\n\n## この記事の出典（一次情報）\n\n- [損保ジャパン「ご契約内容確認のポイント」](https://www.sompo-japan.co.jp/info/kasaidm/)\n- [三井住友海上「空家でも契約できますか？」](https://faq2.ms-ins.com/faq/show/1264?site_domain=default)\n\n資料確認日：2026年11月29日。\n\n加入・継続・支払可否や保険商品の選定は、ご契約先の保険会社・代理店にご確認ください。本記事は個別商品を推奨するものではありません。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家 火災保険 施設入居 伝えること",
+      "空き家 片付け前 相談",
+      "維持 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "維持"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "家具も電気契約も残っています。『居住中』ですか？",
+        "answer": "家具や通電の有無だけで保険上の取扱いを決めません。最後に寝泊まりした時期、以後の利用状況、戻る見込みを事実として加入先に伝えます。"
+      },
+      {
+        "question": "代理店には何を手元に置いて電話しますか？",
+        "answer": "証券番号、契約物件の表示、建物・家財の対象、退去した時期、見回り頻度をまとめます。契約者以外の家族が連絡する場合、照会できる範囲も先に確かめます。"
+      },
+      {
+        "question": "貸す予定になった場合は？",
+        "answer": "空き家としての見回りから賃貸に変わる旨を、契約前に代理店・保険会社へ連絡します。貸主の保険と借主が加入する保険では誰の何を補うかが異なります。"
+      },
+      {
+        "question": "回答はどのように残すと役立ちますか？",
+        "answer": "問い合わせ日、担当窓口、伝えた事実、回答、次の手続・期限を一枚にします。別の保険会社のウェブページではなく、ご自身の契約についての個別回答を残してください。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Your parent's home is now vacant: What to tell their fire insurer before changing cover",
+        "excerpt": "Tell the existing insurer or agent when your parent stopped living there, how the home is used now and what is still undecided. Ask about the policy before cancelling it or assuming the cover stays the same.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** If your parent has moved out and no one lives in their home in Japan, tell the existing insurer or agent now rather than waiting for the property to be cleared or sold. Furniture left inside doesn't tell the whole story. Explain whether it is temporarily unoccupied and what you know about its likely future use.\n\n## What should you tell the insurer beyond “the house is empty”?\n\nUse notes like these to give the insurer the facts it needs. Share private details such as the policy number only with your insurer or its agent, not in a public listing or a real estate enquiry form.\n\n| What to report | Example |\n|---|---|\n| Who lived there and when | “My parent moved into a care facility and hasn't stayed overnight since [month].” |\n| How the home is used now | Whether belongings remain, how often family members visit and who checks the property. |\n| What is planned | “We don't know when they may come back,” or “We're considering letting it, but haven't listed it.” |\n| Details of the existing policy | Whether it covers the building, household belongings or both, and whether the policyholder or contact details have changed. |\n\nIf your family hasn't decided whether to rent or sell, say so. An insurer may need different information about a home the owner expects to move back into than about a building scheduled for major works or demolition.\n\n## Does the same cover continue if premiums are still being collected?\n\nA direct debit shows that a payment was collected, not how the insurer will treat a change in the building's use. For example, Mitsui Sumitomo Insurance's FAQ for its GK Home Insurance products (GK すまいの保険 and GK すまいの保険 グランド) distinguishes temporary vacancy from other vacant properties when explaining which buildings can be insured under those products. It isn't a ruling on an existing policy or whether any particular claim would be paid.\n\nAsk whether your current policy can continue, whether an amendment or a different policy is needed, when a change would take effect, and when to get back in touch. Record the date and the team you spoke to. Before cancelling anything, ask your insurer or agent whether it would leave a gap in the cover you need.\n\n## What changes should you report once you decide to let or sell?\n\nAsk when you should update the insurer: when you start marketing the property, when a tenant moves in, or when a sale or handover takes place. “Vacant while we consider the options,” “now listed” and “handed over” are different stages. Add the insurer's follow-up date to the same notes you use for the property.\n\nA real estate agent can't decide what your insurance covers. We can help you put together a timeline for letting, selling or keeping the property under care for now. [Discuss a vacant home with Yotsuba before clearing it](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. There is still furniture and the electricity is on. Does that mean the home counts as occupied?**\nA. Furniture and an active electricity supply don't settle how your insurer will classify the home. Tell the insurer when someone last stayed overnight, how the property has been used since, and whether anyone plans to move back in.\n\n**Q. What should I have to hand when I call the insurance agent?**\nA. Have the policy number, insured property details, what the policy covers, the move-out date and how often the home is checked. If you aren't the policyholder, ask what the agent can discuss with you.\n\n**Q. What if we decide to let the property?**\nA. Tell the agent or insurer about the planned change from vacancy to letting before signing a lease. A landlord's policy and any insurance the tenant takes out are intended to cover different people and interests.\n\n**Q. What should I keep from the conversation?**\nA. Record the date, who you contacted, the facts you gave, the answer and any next step or deadline. Keep the answer about your own policy rather than relying on another insurer's website.\n\n## Primary sources (in Japanese)\n\n- [Sompo Japan: Points to check in your policy details](https://www.sompo-japan.co.jp/info/kasaidm/)\n- [Mitsui Sumitomo Insurance: Can I take out fire insurance for a vacant home?](https://faq2.ms-ins.com/faq/show/1264?site_domain=default)\n\nSources checked on November 29, 2026.\n\nAsk your own insurer or agent about taking out or continuing cover, claim eligibility and which products may be suitable. This article does not recommend a specific product.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "There is still furniture and the electricity is on. Does that mean the home counts as occupied?",
+            "answer": "Furniture and an active electricity supply don't settle how your insurer will classify the home. Tell the insurer when someone last stayed overnight, how the property has been used since, and whether anyone plans to move back in."
+          },
+          {
+            "question": "What should I have to hand when I call the insurance agent?",
+            "answer": "Have the policy number, insured property details, what the policy covers, the move-out date and how often the home is checked. If you aren't the policyholder, ask what the agent can discuss with you."
+          },
+          {
+            "question": "What if we decide to let the property?",
+            "answer": "Tell the agent or insurer about the planned change from vacancy to letting before signing a lease. A landlord's policy and any insurance the tenant takes out are intended to cover different people and interests."
+          },
+          {
+            "question": "What should I keep from the conversation?",
+            "answer": "Record the date, who you contacted, the facts you gave, the answer and any next step or deadline. Keep the answer about your own policy rather than relying on another insurer's website."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "父母搬走後，老家的火災保險要怎麼確認？",
+        "excerpt": "清理和賣房可以慢慢決定，保險先向承保公司確認。整理最後一次有人住的時間、目前如何使用、未來打算，再問既有保單怎麼處理。",
+        "category": "繼承",
+        "content": "**先說重點**：父母搬走後，如果家裡已經沒有人住，不用等清理或出售完才聯絡保險公司。先向現有保單的承保公司或代理店說明屋況。單憑家具還在，不能判定保障是否相同。請把是不是暫時沒有人住、接下來打算怎麼使用等已知的事情整理好。\n\n## 除了問「變成空屋還有保障嗎」，還要說什麼？\n\n下表是一份通話備忘，方便向保險公司確認其判斷所需資料。保單號碼只提供給自己的承保公司或代理店，不要寫在房屋廣告或不動產諮詢表單的自由填寫欄。\n\n| 要說明的事情 | 可以怎麼說 |\n|---|---|\n| 原本誰住、住到什麼時候 | 「本人已搬進照護機構，從某月起就沒有在屋裡過夜」 |\n| 目前如何使用 | 有沒有家具和物品、家人多久去一趟、由誰巡查 |\n| 接下來的計畫 | 如實說「還不知道何時搬回去」或「正在考慮出租，目前還沒招租」 |\n| 現有保單內容 | 保障的是建物、家中財物，或兩者都有；要保人或聯絡方式有沒有變更 |\n\n還沒決定的事就說「還沒決定賣或租」，不用先假設一個有利的安排。只是暫時不在家、日後仍可搬回去，和已確定要大修或拆除，是不同狀況，保險公司要確認的事項也可能不同。\n\n## 保費一直有扣款，就表示保障沒變嗎？\n\n持續扣款，不代表建物使用狀況改變後，保障一定照舊。比如日本三井住友海上的「GK すまいの保険」和「GK すまいの保険 グランド」，在常見問題說明中，把暫時沒人居住的房屋等情況與其他空屋分開說明。該說明是針對這兩項商品可以承保的建物，不代表所有現有保單都能續保，也不能單憑這份說明判斷發生事故後會不會理賠。\n\n致電時可以問：「現有保單能繼續嗎？需要辦契約變更或另行投保嗎？哪天開始切換，下次什麼時候通知？」並記下回覆日期和承辦窗口。不要自行先解約，先向自己的保險公司或代理店確認所需保障是否會出現空窗。\n\n## 決定出租或出售後，什麼時候要再通知？\n\n請問保險公司，開始招租、房客入住、出售或完成交屋等各階段，有哪些時間點要再聯絡。「空著、還在諮詢」「開始招租」「完成交屋」不是同一階段。在房屋運用的計畫表加一欄保險聯絡紀錄，日後就容易查到。\n\n房仲無法判斷保險是否承保或理賠，但可以和您先整理出租、出售或暫時管理的各種時程。[四葉不動產｜清理前的空屋諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 家具和用電契約都還在，算「有人居住」嗎？**\nA. 家具和供電有無，不能單獨決定保險上的認定。請把最後一次有人在屋裡過夜的時間、此後如何使用及是否預計搬回去，如實告訴投保的公司。\n\n**Q. 打給代理店前，要準備什麼？**\nA. 先整理保單號碼、保單所載的房屋資料、建物與家中財物的承保範圍、搬離的時間，以及多久巡查一次。由要保人以外的家人聯絡時，請先問可以查詢哪些資料。\n\n**Q. 後來決定出租，要怎麼做？**\nA. 請在簽租約前通知代理店或保險公司，房屋會從空屋巡查改成出租。房東和房客各自投保時，保障的對象與內容可能不同。\n\n**Q. 要怎麼留下有用的回覆紀錄？**\nA. 在同一張紙記下詢問日期、承辦窗口、告知的事實、對方回覆，以及下一步手續和期限。要留下的是自己保單的具體答覆，不是別家保險公司的網頁說明。\n\n## 參考資料（第一手來源）\n\n- [損保ジャパン：契約內容確認要點（日文）](https://www.sompo-japan.co.jp/info/kasaidm/)\n- [日本三井住友海上：空屋可以投保嗎？（日文）](https://faq2.ms-ins.com/faq/show/1264?site_domain=default)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n投保、續保、能否獲得理賠及商品選擇，請向現有保單的保險公司或代理店確認。本文並非推薦任何特定保險商品。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "家具和用電契約都還在，算「有人居住」嗎？",
+            "answer": "家具和供電有無，不能單獨決定保險上的認定。請把最後一次有人在屋裡過夜的時間、此後如何使用及是否預計搬回去，如實告訴投保的公司。"
+          },
+          {
+            "question": "打給代理店前，要準備什麼？",
+            "answer": "先整理保單號碼、保單所載的房屋資料、建物與家中財物的承保範圍、搬離的時間，以及多久巡查一次。由要保人以外的家人聯絡時，請先問可以查詢哪些資料。"
+          },
+          {
+            "question": "後來決定出租，要怎麼做？",
+            "answer": "請在簽租約前通知代理店或保險公司，房屋會從空屋巡查改成出租。房東和房客各自投保時，保障的對象與內容可能不同。"
+          },
+          {
+            "question": "要怎麼留下有用的回覆紀錄？",
+            "answer": "在同一張紙記下詢問日期、承辦窗口、告知的事實、對方回覆，以及下一步手續和期限。要留下的是自己保單的具體答覆，不是別家保險公司的網頁說明。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "父母搬走后，空置房的火灾保险怎么办？给保险公司打电话前先记这几项",
+        "excerpt": "房屋无人居住后，不必等卖掉或清理完再联系保险公司。保险费照扣，也不代表保障没有变化。把什么时候搬走、现在如何使用、今后打算怎么办说清楚，再问需要在何时办理哪些手续。",
+        "category": "继承",
+        "content": "**先说结论**：父母搬走、房子无人居住后，不要等清理完或卖掉再说，宜先把现状告诉承保的保险公司或代理机构。房里有没有家具，不足以判断保险会怎么处理。把这次是暂时离开还是长期空置、以后打算怎么用房子，如实说明即可。\n\n## 除了问“空着还能保吗”，还要说明哪些情况？\n\n下面这张表可以用来准备和保险公司的通话。保单号码等资料只提供给自己的保险公司或代理机构，不写进广告，也不填在普通房产咨询的自由留言栏里。\n\n| 准备说明什么 | 可以怎么说 |\n|---|---|\n| 之前谁住、什么时候搬走 | “房主已搬进照护机构，从某月起没有在这套房过夜。” |\n| 目前怎么使用 | 还有没有家具等物品、家人多久来一次、谁在巡查 |\n| 下一步准备怎么做 | 如实说“何时搬回尚未确定”或“在考虑出租，暂未开始招租” |\n| 现有保单保什么 | 承保的是建筑物、室内财物还是两者；投保人或联系方式有没有变 |\n\n如果出租还是出售尚未决定，可以直接说“未定”，不必临时编一个确定的计划。房屋暂时无人过夜但可能恢复居住，与已经决定进行大型施工或拆除，保险公司要核对的问题也可能不同。\n\n## 保费仍在扣，保障就和以前一样吗？\n\n不能仅凭自动扣费判断：房屋用途变了，还能不能按原来的条件获得保障。比如，日本三井住友海上的“GK すまいの保険”和“GK すまいの保険 グランド”问答，就把暂时无人居住的建筑等情况和其他空置房分开说明。这是对这两款产品可以承保哪些建筑的说明，并不能用来判断所有现有保单是否都能继续，或出险后是否会赔付。\n\n通话时可问：“现有保单能继续吗？要办变更手续，还是需要另签保险合同？从哪天起发生变化、下次什么时候联系？”同时记下受理窗口和答复日期。不要在没问清前自行解约，先请承保方核对所需保障会不会出现空档。\n\n## 决定出租或出售以后，哪一步要再通知？\n\n问清实际开始招租、租客入住、售出或交房，分别到哪一步需要再次联系保险公司。“空着并在咨询”“已经开始招租”和“已经交房”是不同的阶段。在房屋安排的记录中留一栏专记保险联系事项，以后不用再四处找。\n\n中介不能判断会不会获得保险赔付，但可以先和您梳理出租、出售或暂时管理的计划。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 家具没搬、电也还通着，保险上就算“有人住”吗？**\nA. 有没有家具、是否通电，不足以判断保险如何认定。请把最后一次留宿的时间、此后的使用情况，以及有没有搬回的计划告诉承保方。\n\n**Q. 给代理机构打电话，手边该放哪些资料？**\nA. 先找出保单号码、保单标明的房屋、承保对象是建筑还是室内财物，并记下搬走时间和巡查频率。若由投保人以外的家人联系，先问清能够查询哪些信息。\n\n**Q. 决定要出租了，怎么办？**\nA. 签租约前，向保险公司或代理机构说明，房子将从空置巡查转为出租。房东的保险与租客购买的保险，保障的是不同的人和财产，应分别核对。\n\n**Q. 保险公司的答复怎么记比较有用？**\nA. 把联系日期、受理窗口、已告知的事实、答复和后续步骤或期限写在一起。该留的是对您本人保单的答复，不能用其他保险公司的网站内容来替代。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本损害保险公司損保ジャパン：核对火灾保险合同内容的要点](https://www.sompo-japan.co.jp/info/kasaidm/)\n- [日本三井住友海上：空置房也可以签保险合同吗？](https://faq2.ms-ins.com/faq/show/1264?site_domain=default)\n\n资料核对日期：2026年11月29日。\n\n能否投保、续保或获得赔付，以及如何选择保险产品，请向您签约的保险公司或代理机构确认。本文不推荐任何特定保险产品。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "家具没搬、电也还通着，保险上就算“有人住”吗？",
+            "answer": "有没有家具、是否通电，不足以判断保险如何认定。请把最后一次留宿的时间、此后的使用情况，以及有没有搬回的计划告诉承保方。"
+          },
+          {
+            "question": "给代理机构打电话，手边该放哪些资料？",
+            "answer": "先找出保单号码、保单标明的房屋、承保对象是建筑还是室内财物，并记下搬走时间和巡查频率。若由投保人以外的家人联系，先问清能够查询哪些信息。"
+          },
+          {
+            "question": "决定要出租了，怎么办？",
+            "answer": "签租约前，向保险公司或代理机构说明，房子将从空置巡查转为出租。房东的保险与租客购买的保险，保障的是不同的人和财产，应分别核对。"
+          },
+          {
+            "question": "保险公司的答复怎么记比较有用？",
+            "answer": "把联系日期、受理窗口、已告知的事实、答复和后续步骤或期限写在一起。该留的是对您本人保单的答复，不能用其他保险公司的网站内容来替代。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-jutakuloan-chintai-ginko-sodan",
+    "title": "住宅ローン返済中の自宅を貸したい。募集の前に金融機関に聞くこと",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "住宅ローンが残る家は、空き家になったからすぐ貸せるとは限りません。借入先に「住めなくなった事情」「戻る見込み」「どんな期間、誰に貸したいか」を伝え、契約上の扱いを確認します。金融機関の回答前に入居日を確約しないことが大切です。",
+    "content": "**結論（先に要点）**：住宅ローンが残る家は、空き家になったからすぐ貸せるとは限りません。借入先に「住めなくなった事情」「戻る見込み」「どんな期間、誰に貸したいか」を伝え、契約上の扱いを確認します。金融機関の回答前に入居日を確約しないことが大切です。\n\n## 事情を伝えるとき、どんなメモがあればよい？\n\n売るか貸すかを家族で迷っている段階なら、確定事項と検討中の事項を書き分けます。金融機関には、契約者本人または適切な権限のある人から連絡します。\n\n| 銀行に伝える項目 | 一言メモの例 |\n|---|---|\n| ローンの種類・対象の家 | 契約商品と名義を手元で照合。残高・契約番号は借入先にだけ伝える |\n| 空き家になった理由・時期 | 一時的な転居か、現時点で戻る時期が見通せないか |\n| 検討している使い方 | 「第三者への居住用賃貸を考えているが、募集・契約はまだ」 |\n| 確認したいこと | 認められる使い方、必要な届出・承認・資料、結果を記録する方法 |\n\n## 「転勤なら貸せる」と聞いた。どのローンでも同じ？\n\n同じではありません。例として住宅金融支援機構の【フラット35】は、返済中の賃貸について、転勤等のやむを得ない事情で一時的に居住できず、戻ることを前提とする場合の取扱いと、融資を受けている金融機関での住所変更手続を案内しています。最初から投資用物件を買う資金にする等の目的外利用が判明したときは、全額を一括返済するよう求められる場合があるとも説明しています。この案内は、介護施設への入居や将来の賃貸のすべてを一律に認めるものでも、各銀行の別の商品にそのまま使えるものでもありません。\n\n金融機関の担当者に確認したら、回答日、条件、誰がどう届け出るかを控えます。借主に伝える入居日や契約期間は、それから不動産会社と具体化する方が行き違いを避けられます。\n\n## 賃貸の見通しが立たない間は何ができる？\n\n町名と建物の状態から賃貸・売却の選択肢や準備に要する費用を調べたり、留守宅の管理を手配したりはできます。借換えや繰上返済が必ず必要と決めつけて工事・募集を先行しないことです。相続した家に亡くなった方の債務や抵当権が残るケースは、本稿の「本人が返済している家」とは別の論点です。\n\n住宅ローンの扱いは借入先に確かめながら、家としてどのように貸せるか、あるいは売れるかは、準備段階からご相談いただけます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. 返済が遅れていなければ問題ありませんか？**\nA. 返済状況と、住宅を誰が何に使う契約かは別に確認します。本人が住まなくなった事情、賃貸したい期間、契約の商品名を借入先に伝えてください。\n\n**Q. 引越しが決まっただけでも相談してよい？**\nA. 募集の前に相談する方が、後戻りする前に条件を確かめられます。すでに退去していればその日付を、戻る予定がまだなければ未定と、事実に沿って伝えます。\n\n**Q. フラット35の取扱いを民間ローンにも当てはめられる？**\nA. いいえ。契約商品と事情が違えば必要な手続も違います。住宅金融支援機構の事例は参考にとどめ、ご自身の借入先からの回答を確認します。\n\n**Q. 借入先の回答を待つ間に何ができますか？**\nA. 家財の残り方や修理歴の確認、売却・賃貸それぞれの費用の整理はできます。募集条件の確定や入居の約束は、借入先の取扱いが明らかになるまで分けて扱います。\n\n## この記事の出典（一次情報）\n\n- [住宅金融支援機構「返済中に融資住宅を賃貸にしてもいいですか」](https://jhffaq.jp/jhffaq/flat35/web/knowledge3149.html)\n- [住宅金融支援機構【フラット35】「住所・氏名等の変更」](https://www.flat35.com/user/attension_change.html)\n\n資料確認日：2026年11月29日。\n\n融資契約の変更・承認や返済条件は住宅ローンを借りている金融機関へご確認ください。本記事は借換え・貸付の斡旋や承認の保証ではありません。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "住宅ローン 残る 空き家 貸す 銀行 相談 質問",
+      "空き家 片付け前 相談",
+      "融資と貸出 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "融資と貸出"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "返済が遅れていなければ問題ありませんか？",
+        "answer": "返済状況と、住宅を誰が何に使う契約かは別に確認します。本人が住まなくなった事情、賃貸したい期間、契約の商品名を借入先に伝えてください。"
+      },
+      {
+        "question": "引越しが決まっただけでも相談してよい？",
+        "answer": "募集の前に相談する方が、後戻りする前に条件を確かめられます。すでに退去していればその日付を、戻る予定がまだなければ未定と、事実に沿って伝えます。"
+      },
+      {
+        "question": "フラット35の取扱いを民間ローンにも当てはめられる？",
+        "answer": "いいえ。契約商品と事情が違えば必要な手続も違います。住宅金融支援機構の事例は参考にとどめ、ご自身の借入先からの回答を確認します。"
+      },
+      {
+        "question": "借入先の回答を待つ間に何ができますか？",
+        "answer": "家財の残り方や修理歴の確認、売却・賃貸それぞれの費用の整理はできます。募集条件の確定や入居の約束は、借入先の取扱いが明らかになるまで分けて扱います。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Can you rent out a home in Japan while repaying a mortgage? What to ask the lender",
+        "excerpt": "Tell the lender why the home is vacant, whether there is a plan to return, and what kind of rental is being considered. Wait for the lender's answer before promising a tenant a move-in date.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** A home becoming vacant doesn't mean the mortgage terms allow you to let it. Tell the lender why the home became vacant, whether there is a plan to return, and who might rent the home for how long. Check the loan terms with the lender before promising a tenant a move-in date.\n\n## What should you have ready when you speak to the lender?\n\nIf the family is still choosing between renting and selling, separate what is settled from what is only being considered. The borrower or someone with appropriate authority should contact the lender.\n\n| What to tell the lender | What to note first |\n|---|---|\n| The loan and the property it covers | Confirm the loan product and whose name it is in. Share the balance and loan number only with the lender. |\n| Why and when the home became vacant | Is this a temporary move, or is there no known date for returning? |\n| What use you're considering | “We are considering a residential lease to someone else, but have not advertised or agreed a lease.” |\n| What you want the lender to clarify | What the loan permits, any notice, approval or documents required, and how to keep a record of the answer. |\n\n## If a work transfer can be an exception, does that apply to every mortgage?\n\nNo. As one example, the Japan Housing Finance Agency's Flat 35 guidance describes letting during repayment when an unavoidable circumstance such as a work transfer temporarily prevents occupation of the financed home and there is a plan to return. In that situation, the guidance directs the borrower to file a change of address with the lender. The agency also warns that the full loan may be called in if it discovers misuse, such as financing the purchase of an investment property intended for third-party rental from the outset.\n\nThat guidance doesn't mean all moves into a care facility or all future rentals are allowed. It doesn't establish what other lenders or loan products permit. Keep the date and conditions of your own lender's answer and note who needs to file what. Work out the lease term and move-in date with your agent after you know where you stand.\n\n## What can you do while the rental option is uncertain?\n\nYou can use the location and condition of the home to compare selling with letting, estimate preparation costs, or arrange for someone to look after the empty home. Don't assume you must refinance or repay early, or get ahead of the lender's answer by ordering works or advertising on that assumption. An inherited property with a deceased person's outstanding loan or registered mortgage raises different questions from the situation covered here, where the borrower is still repaying their own housing loan.\n\nAsk your lender about its loan terms. You can discuss with us how the home might be let or sold before you begin clearing it. [Discuss a vacant home with Yotsuba before clearing it](https://luck428.com/en/souzoku/akiya)\n\n## Frequently asked questions\n\n**Q. Is it all right if the repayments are up to date?**\nA. A current payment record and the terms governing who can use the home and for what are separate issues. Tell the lender why the home became vacant, how long you hope to let it and which loan product you have.\n\n**Q. Can I ask as soon as I know I will be moving out?**\nA. Asking before listing gives you a chance to check the terms before making commitments. Give the date if you've already moved out, and say so if you don't know when you'll return.\n\n**Q. Can I apply the Flat 35 guidance to a private mortgage?**\nA. No. Other products and circumstances can mean different procedures. Treat the Japan Housing Finance Agency's example as a reference and get an answer from your own lender.\n\n**Q. What can I do while waiting for the lender to respond?**\nA. Record what is still in the home, look for repair records and list the likely costs of selling and renting. Keep those steps separate from settling rental terms or promising a move-in date.\n\n## Primary sources (in Japanese)\n\n- [Japan Housing Finance Agency: Can a Flat 35 property be let during repayment?](https://jhffaq.jp/jhffaq/flat35/web/knowledge3149.html)\n- [Japan Housing Finance Agency, Flat 35: Reporting a change of address, name or other details](https://www.flat35.com/user/attension_change.html)\n\nSources checked on November 29, 2026.\n\nAsk your lender about any loan modification, approval or repayment terms. This article doesn't arrange loans or refinancing or guarantee the lender's consent.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)\n\nLast updated: November 29, 2026.",
+        "faq": [
+          {
+            "question": "Is it all right if the repayments are up to date?",
+            "answer": "A current payment record and the terms governing who can use the home and for what are separate issues. Tell the lender why the home became vacant, how long you hope to let it and which loan product you have."
+          },
+          {
+            "question": "Can I ask as soon as I know I will be moving out?",
+            "answer": "Asking before listing gives you a chance to check the terms before making commitments. Give the date if you've already moved out, and say so if you don't know when you'll return."
+          },
+          {
+            "question": "Can I apply the Flat 35 guidance to a private mortgage?",
+            "answer": "No. Other products and circumstances can mean different procedures. Treat the Japan Housing Finance Agency's example as a reference and get an answer from your own lender."
+          },
+          {
+            "question": "What can I do while waiting for the lender to respond?",
+            "answer": "Record what is still in the home, look for repair records and list the likely costs of selling and renting. Keep those steps separate from settling rental terms or promising a move-in date."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "老家房貸還沒繳完，變成空屋可以出租嗎？",
+        "excerpt": "房屋空著，不表示原先的住宅貸款契約允許出租。先備好搬離原因、是否會搬回與出租計畫，向承貸金融機構確認，再談入住日期。",
+        "category": "繼承",
+        "content": "**先說重點**：住宅貸款還沒繳完的房子，不一定能在空置後立刻出租。請告訴承貸金融機構，為何搬離、是否還打算搬回去、想租給誰及租多久，再確認原貸款契約如何處理。在金融機構回答前，不要承諾房客何時可以入住。\n\n## 向金融機構說明前，備忘可以怎麼寫？\n\n如果家人還沒決定要賣還是要租，可以把已知的事實和還在考慮的事分開寫。請由貸款契約人本人，或有適當權限的人聯絡金融機構。\n\n| 要向金融機構說明的事 | 備忘範例 |\n|---|---|\n| 貸款種類和所涉房屋 | 先核對商品名稱與契約名義人；貸款餘額和契約編號只告訴承貸金融機構 |\n| 何時、為什麼變成空屋 | 是暫時搬走，還是目前看不出何時能搬回去 |\n| 正考慮怎麼使用 | 「想租給第三人居住，但還沒招租，也還沒簽租約」 |\n| 需要確認的事 | 哪些用途可以接受、要不要申報或核准、需備哪些資料、如何留下答覆紀錄 |\n\n## 聽說因為調職可以出租，每一種房貸都一樣嗎？\n\n不一樣。以日本住宅金融支援機構的「Flat 35」（フラット35）為例，官方說明涉及因調職等不得已的情形，暫時無法住在仍在還款的房屋、並以日後搬回為前提時，出租該如何處理；也提醒到原承貸金融機構辦理地址變更。如果查出挪作原貸款目的以外的用途，例如一開始就用貸款來買投資物件，借款人也可能被要求一次清償全部貸款。這份說明並不表示因入住照護機構而出租，或未來有任何出租計畫都會獲准，也不能直接套用到其他金融機構的貸款商品。\n\n向金融機構確認後，記下答覆日期、條件、由誰辦理哪些申報。之後再與房仲談妥要向房客提出的入住日期及租期，較不容易出現落差。\n\n## 能不能出租還不確定，現在可以做什麼？\n\n可以從町名及屋況著手，比較出租與出售的選項及準備費用，也能先安排空屋管理。不要先認定一定要轉貸或提前還款，也不要在沒確認貸款契約前就動工或招租。若繼承的房屋還留有往生者的債務或抵押權，和本文提到「借款人本人仍在繳房貸」是不同的問題。\n\n房貸的適用條件請向承貸金融機構確認；房屋本身適合如何出租或出售，則可從準備階段先諮詢。[四葉不動產｜清理前的空屋諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 房貸一直按時繳，就一定沒有問題嗎？**\nA. 有沒有按時還款，和原先約定由誰、為何使用住宅，是兩回事。請向承貸金融機構說明搬離原因、想出租多久，以及目前的貸款商品名稱。\n\n**Q. 剛決定要搬家，現在就可以問嗎？**\nA. 招租前就詢問，較容易在方案還能調整時弄清條件。如果已經搬走，就說明搬離日期；還沒有搬回去的預定，就如實告知尚未確定。\n\n**Q. Flat 35 的處理方式也適用於民間銀行的房貸嗎？**\nA. 不能直接套用。貸款商品與個別情況不同，手續也可能不同。這是日本住宅金融支援機構的例子，請以自己的承貸金融機構答覆為準。\n\n**Q. 等金融機構答覆時，可以先做什麼？**\nA. 可盤點屋內還有哪些家具和物品、整理修繕紀錄，以及出租或出售各要花哪些費用。正式訂定招租條件或承諾入住日期，請等貸款方的處理方式確定後再做。\n\n## 參考資料（第一手來源）\n\n- [日本住宅金融支援機構：還款中的房屋可以出租嗎？（日文）](https://jhffaq.jp/jhffaq/flat35/web/knowledge3149.html)\n- [日本住宅金融支援機構 Flat 35：地址、姓名等資料變更（日文）](https://www.flat35.com/user/attension_change.html)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n貸款契約的變更、是否核准及還款條件，請向承貸金融機構確認。本文不提供轉貸或貸款媒介，也不保證能獲得核准。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "房貸一直按時繳，就一定沒有問題嗎？",
+            "answer": "有沒有按時還款，和原先約定由誰、為何使用住宅，是兩回事。請向承貸金融機構說明搬離原因、想出租多久，以及目前的貸款商品名稱。"
+          },
+          {
+            "question": "剛決定要搬家，現在就可以問嗎？",
+            "answer": "招租前就詢問，較容易在方案還能調整時弄清條件。如果已經搬走，就說明搬離日期；還沒有搬回去的預定，就如實告知尚未確定。"
+          },
+          {
+            "question": "Flat 35 的處理方式也適用於民間銀行的房貸嗎？",
+            "answer": "不能直接套用。貸款商品與個別情況不同，手續也可能不同。這是日本住宅金融支援機構的例子，請以自己的承貸金融機構答覆為準。"
+          },
+          {
+            "question": "等金融機構答覆時，可以先做什麼？",
+            "answer": "可盤點屋內還有哪些家具和物品、整理修繕紀錄，以及出租或出售各要花哪些費用。正式訂定招租條件或承諾入住日期，請等貸款方的處理方式確定後再做。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "日本房贷还没还完，想把自住房出租？先问贷款机构这几件事",
+        "excerpt": "房子空了，不一定就能招租。先向贷款机构如实说明为什么不再居住、是否计划搬回，以及想租给谁、租多久。得到明确答复前，不要承诺租客入住日期。",
+        "category": "继承",
+        "content": "**先说结论**：房贷还没还完，即使人已搬走，也不一定能马上出租。先向贷款机构说明为何不能继续住、有没有搬回的计划，以及想让谁住、租多久，再核对房贷合同如何处理。在贷款机构答复前，不要向租客承诺入住日期。\n\n## 联系贷款机构时，手边该准备什么？\n\n家里如果还在讨论出租还是出售，把已经确定的事实和仍在商量的计划分开写。应由借款人本人或有相应权限的人联系贷款机构。\n\n| 要说明的项目 | 可以怎样记 |\n|---|---|\n| 贷款产品和涉及的房屋 | 核对产品名称和借款人。余额、合同编号只告诉放贷机构 |\n| 为什么空着、从何时开始 | 是暂时搬家，还是眼下还不知道能否、何时搬回 |\n| 计划中的用途 | “考虑租给第三方居住，还没有发布广告或签租约。” |\n| 想向贷款机构确认的事 | 允许怎么使用，要不要申报、取得同意或提供材料，如何保留答复 |\n\n## 听说“工作调动就能租出去”，所有贷款都这样吗？\n\n并不是。例如，日本住宅金融支援机构的“FLAT35”（フラット35）说明：因工作调动等不得已的情况暂时不能居住，在以日后搬回为前提的情况下，有可能在还款期间出租；同时要到办理贷款的金融机构完成地址变更手续。该机构也说明，如果查出资金被用于贷款约定以外的用途，例如从一开始就用来购置旨在对外出租的投资性房产，借款人可能被要求一次性偿还全部贷款。\n\n这不是对入住照护机构或日后出租等各种情况的一概许可，也不能直接套用到其他银行的贷款产品。向贷款机构负责人问清后，记下答复日期、附带条件，以及由谁办理哪些申报手续。再与中介落实给租客的入住日和租期，可以减少双方理解不一致。\n\n## 等答复的时候，还能做哪些准备？\n\n可以根据房屋所在街区和房屋状况，先了解出租、出售的选项和准备费用，也可以安排房屋空置期间的管理。不要先认定一定要换贷款或提前还款，也不要在条件未明时就开工、招租。如果继承的房屋还留有原房主的债务或抵押权，那与本文所说的“借款人本人正在还贷”需要分开讨论。\n\n房贷怎样处理，请向自己的贷款机构确认。房屋本身能怎样出租、能否出售，可以在准备阶段先讨论。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 我的贷款没有逾期，就可以出租吗？**\nA. 还款是否按时，与房贷合同允许谁使用房屋、作何用途，要分开确认。请告诉贷款机构您不再居住的原因、打算出租多久，以及具体贷款产品的名称。\n\n**Q. 现在只是确定要搬家，还没搬，也可以先问吗？**\nA. 可以在招租前问清条件，避免做到一半又改计划。已经搬走的，告诉对方搬走日期；没有确定何时搬回的，就如实说还没定。\n\n**Q. “FLAT35”的处理方式也适用于商业银行房贷吗？**\nA. 不能直接套用。贷款产品和个人情况不同，手续也可能不同。住宅金融支援机构的说明只能作为参考，具体请向自己的贷款机构确认。\n\n**Q. 等贷款机构回复时，我能先做什么？**\nA. 可以记录屋里还留着什么、查看以前的维修记录，并分别整理出租和出售的费用。暂不确定招租条件，也不向租客承诺入住，等贷款机构明确适用条件后再推进。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本住宅金融支援机构：贷款尚在偿还，可以把贷款购置的房屋出租吗？](https://jhffaq.jp/jhffaq/flat35/web/knowledge3149.html)\n- [日本住宅金融支援机构“FLAT35”：地址、姓名等信息的变更](https://www.flat35.com/user/attension_change.html)\n\n资料核对日期：2026年11月29日。\n\n房贷合同变更、是否同意出租以及还款条件，请向您的贷款机构确认。本文不提供转贷或贷款撮合，也不保证任何审批结果。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "我的贷款没有逾期，就可以出租吗？",
+            "answer": "还款是否按时，与房贷合同允许谁使用房屋、作何用途，要分开确认。请告诉贷款机构您不再居住的原因、打算出租多久，以及具体贷款产品的名称。"
+          },
+          {
+            "question": "现在只是确定要搬家，还没搬，也可以先问吗？",
+            "answer": "可以在招租前问清条件，避免做到一半又改计划。已经搬走的，告诉对方搬走日期；没有确定何时搬回的，就如实说还没定。"
+          },
+          {
+            "question": "“FLAT35”的处理方式也适用于商业银行房贷吗？",
+            "answer": "不能直接套用。贷款产品和个人情况不同，手续也可能不同。住宅金融支援机构的说明只能作为参考，具体请向自己的贷款机构确认。"
+          },
+          {
+            "question": "等贷款机构回复时，我能先做什么？",
+            "answer": "可以记录屋里还留着什么、查看以前的维修记录，并分别整理出租和出售的费用。暂不确定招租条件，也不向租客承诺入住，等贷款机构明确适用条件后再推进。"
+          }
+        ]
+      }
+    }
   }
 ];

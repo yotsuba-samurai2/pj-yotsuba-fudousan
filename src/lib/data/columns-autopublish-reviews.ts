@@ -3457,5 +3457,599 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-11-29",
     "validThrough": "2026-12-01"
+  },
+  {
+    "key": "realestate:akiya-kagu-tatemono-chosa-mienai",
+    "fingerprint": "1610dd6cbd798d5f815b74198860a30eef7a9d16511a071c024da8596b72e775",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00063.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国土交通省の建物状況調査制度の解説では、媒介契約約款の見直しで調査の限界（瑕疵の有無を判定するものではない等）を明記すると説明。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001735111.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国土交通省「宅地建物取引業法における建物状況調査に関するQ&A」2章：所定研修、調査範囲・非破壊の方法、目視できず調査できなかった場合の記録・再調査を説明。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-diy-chintai-nuru-mae-shodaku",
+    "fingerprint": "9267daedafe99d90c5959ba9a30df179bdd105cca68b2f4108ce596a89ae8bc2",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000046.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国土交通省のDIY型賃貸借の契約書式例は、改修内容や明渡し時の原状回復を、貸主・借主が合意・承諾し書面化する方法を例示。全ての工事を一律に認める法規と扱わない。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-shisetsu-nyukyo-oya-no-kibo-memo",
+    "fingerprint": "41b32de261eda742e465d43a821c9941850dd1cb41bee6667bd734e5dce39b28",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_fr3_000054.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国土交通省・司法書士会連合会等が作成した住まいのエンディングノートは、住まいに関する本人の希望・情報を残し、家族で話すためのツール。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_25_04/index.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "裁判所「概要・申立人」：成年後見人等が代理する場合、居住用不動産の売却・賃貸借の締結等には家裁許可が必要。施設入所前の自宅等も含み得る。保佐人・補助人は当該処分代理権がある場合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-shashin-sodan-kokoku-tsukaiwake",
+    "fingerprint": "83bd268e87d82f96ac93b21602c7a67a8ad2a6ba2c4e56948dc7b611d6a1c73f",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.ppc.go.jp/news/privacy_awareness_week/PAW2021/",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "個人情報保護委員会・自室撮影の事例：写真・動画に写った氏名等や画像に含まれる位置情報から本人が特定され、他者の情報も含まれ得る。公開後の回収が困難。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/totikensangyo/const/content/001855526.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省「宅地建物取引業法の解釈・運用の考え方」第32条関係：事実との顕著な相違や購入者に誤解を招く表示を虚偽・誇大広告として説明。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-baikyaku-sateisho-zentei-hikaku",
+    "fingerprint": "dcfbaa7c213306eb49feaf5ebb54019058afc1d359f3754f7670c36882214e34",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.reinfolib.mlit.go.jp/realEstatePrices/",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省の検索・ダウンロード画面は不動産価格を「取引価格・成約価格」として掲載。掲載中の希望価格とは区別できる。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000069.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省の不動産取引価格情報提供制度は取引当事者へのアンケートに基づく。提供は町・大字レベル、取引時期・価格・土地面積・用途・構造等であり、対象の家財を残す値引額を特定する資料ではない。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-reform-yachin-kaishu-hikaku",
+    "fingerprint": "ed6bb5e42ca4326a245e39a0beafdb055b876d1f0d96d594279ad4915c8ce60b",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.juutakuseisaku.metro.tokyo.lg.jp/fudosan/tousi",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "東京都住宅政策本部の本文を直接確認。賃貸経営では収入だけでなく多様な費用とリスクが生じ、具体額を表にして収支把握するよう助言。例示数値は都の公表相場ではなく当該記事の架空例。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/common/001285579.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省「賃貸住宅の計画的な維持管理及び性能向上の推進」概要版：計画修繕・性能向上等の選択肢、賃貸経営の入居率や需要減などのリスクを含む判断を説明。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-kagi-azukari-hokan-henkyaku",
+    "fingerprint": "c76f98273e4e7a0488ac88a108e0301ed4010ed8a8c4c2b30416e88f9b2fa3e3",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001750012.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省「空き家管理受託における管理委託契約書の例」頭書(3)、第7条2項・3項：預託鍵は複製しない。再委託先に鍵を管理させるには前もって委託者の承諾。これは参考契約例。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-mansion-kagu-hanshutsu-kanri",
+    "fingerprint": "83f6d43bde5e8426869e7c163803a91443186e063e233b9051614c0e8d83e276",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.city.bunkyo.lg.jp/b039/p000932/index.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "文京区では家庭の粗大ごみは事前申込。集合住宅は収集日午前8時までに指定された1階の収集場所へ出す。業者による室内搬出とは別。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mansion-info.mlit.go.jp/manshion_kanri/329/",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "管理規約・使用細則では共用部分の使用条件を確認する。エレベーター予約・養生の要否は各棟の実際のルール次第。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-amajimi-shuri-rireki-memo",
+    "fingerprint": "74474ab0f076c6f65e4a23463cecd805d5a6c66aab7effb878fc9d5e31a0005b",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk4_000001.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省「住宅履歴情報とは」：図面・点検・修繕記録を蓄積し、不具合原因を特定する際の参考、今後の維持管理や売買に活用できる。記録自体が修理成功を保証するとはしていない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00063.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省による既存住宅調査制度の解説：調査に限界があり、建物の瑕疵の有無そのものを判定する手続ではない。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:bunkyo-akiya-zumen-gaiyosho-daicho",
+    "fingerprint": "1715440833d2425ffeffb2bdd79dbdd613ce1639a4eda1a5e321e1a6a501157a",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.city.bunkyo.lg.jp/b033/p004766.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "文京区で閲覧する建築計画概要書は区で保管する平成元年4月1日以降の確認申請分など。都の所管や過去のすべての建物を網羅せず、不特定多数についての閲覧は不可。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.bunkyo.lg.jp/documents/4542/gaiyosho.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "区による建築計画概要書の閲覧と台帳記載事項証明の対象と所管の早見表。こうした行政記録が現在の採寸図や安全の証明であるとはしない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.bunkyo.lg.jp/b033/p004716.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "文京区が台帳記載事項証明等の種類・申請窓口を案内する。見つからない建物の資料が必ず取得できるとの保証ではない。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-kaigo-bed-rental-kaishu",
+    "fingerprint": "2f9c563942daed449e1a1894b950e1af3290abbf4c9ae0bdfb849442118c40b8",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "厚労省は福祉用具貸与・販売、住宅改修を区別し、車いす・特殊寝台や付属品等を貸与の対象種目としている。現物ごとの所有や保険給付の可否を本記事で判断せず、表示・書類・契約先に確認する。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:bunkyo-akiya-ame-naisui-genchi-zen",
+    "fingerprint": "4b0e7b9555ec4b48a4db4b5db4d53c2155e010e547e56907e7877ece76160484",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.city.bunkyo.lg.jp/b009/p000028.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "文京区の内水ハザードマップは下水道の排水能力を超える等の場合の浸水想定を扱う。現行版を使い、個別住所・経路の現時点の安全は地図だけで保証しない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.bunkyo.lg.jp/b009/p000029.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "区は神田川、荒川の洪水と高潮を区別して案内し、それぞれ見るべき図を示す。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.bunkyo.lg.jp/documents/83/dosyahm_j_r8.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "区の令和8年8月版土砂災害ハザードマップp.2では区内の危険は崖崩れ（急傾斜地の崩壊）。簡体字の原稿固有だった「泥石流」の例示を削除した現文を日英繁体字に照合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-jibun-de-tsukau-hi-kashikata",
+    "fingerprint": "123fdb426396f9630709b8a7f24871c576e465aa4e9d0e24647f29ab1a5ea1aa",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000060.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省Q1・Q10・Q11：定期建物賃貸借と普通借家の相違。期間1年以上の終了通知は満了1年前から6か月前まで、遅れて賃借人に通知した場合は通知から6か月が経過するまで対抗できない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3306.htm",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国税庁No.3306（令和8年4月1日現在）。空き家特例の譲渡類型ごとに、相続以降の関係する期間に家屋等を事業・貸付け・居住に使っていないことなどの要件がある。個別適否への断言はない。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-hitoma-nimotsu-kashihan-i",
+    "fingerprint": "b71a88a40086c707641c584f4eac551f5358bfe3dbb5b9c25744fd091ffd087f",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/common/001479824.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "賃貸住宅標準契約書の頭書（1）は対象を特定。第16条は管理上特に必要な場合の事前承諾と火災等による緊急立入り及び不在時の事後通知を区別。荷物回収のための自由立入りを認めてはいない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省自身が標準契約書をひな形とし、使用は義務ではないと説明。図面上の線引きのみで個別の賃貸の可否は決まらない。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-pet-chintai-oya-boshu-joken",
+    "fingerprint": "46d7b581ed47882bb33902b7eeeb3c8921d0d81fa975f70b99a894b79de59ed4",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mansion-info.mlit.go.jp/manshion_kanri/329/",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省ポータルのチェックシートでペット飼育を含む管理規約・使用細則を確認。貸主の意向のみで規約を変更したことにはならない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/common/001016469.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省原状回復ガイドライン別表1（20頁）はペットの傷・臭いと通常損耗を区別。状況・契約等を踏まえるため一律の全額負担とはしない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/stf/newpage_15684.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "厚生労働省は身体障害者補助犬をペットとは区別する。一般住宅の個別要件について断定せず、ペット可の募集条件から切り分ける。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-junkai-chintai-kanri-kirikae",
+    "fingerprint": "a406ce808b648fd90d997b54e4284da38e9ce6250ec17b70e0ec64e2b6d1e933",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00066.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省は空き家の管理受託と契約範囲を定める参考契約を掲載。これを入居中の賃貸管理と同一にはしない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/pm_portal/administrator_duties.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "登録を受けた賃貸住宅管理業者に関し、管理受託契約締結前の説明等と成立時の書面交付を国交省が区別。あらゆる管理契約に同一義務がかかるとは述べない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/common/001479824.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "標準契約書第16条は管理のための立入りの事前承諾及び火災等の緊急時の例外を区別する。合鍵の引継ぎは入居後の自由立入りではない。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-kasaihoken-mukyoju-tsutaekata",
+    "fingerprint": "d0654dd7c8dd3d746184d9641a545df71976bb7dfec0dfd44be348fd165cadf0",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.city.kushiro.lg.jp/kurashi/sumai/1004491/1018256.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "釧路市建築指導課は、従来の住まいが空き家になると既存火災保険が対象外の場合があり、契約中の保険会社へ速やかに連絡するよう案内。各保険会社で要件が違う。特定の商品についての行政判断としては用いない。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:akiya-jutakuloan-chintai-ginko-sodan",
+    "fingerprint": "a41778fae1f2d989199f67627d0ef78c1161021efb7a82647a71a1f5e343c2d2",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.jhf.go.jp/faq/contact/index.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "住宅金融支援機構は返済中の具体的な相談や申請を返済中の金融機関へ案内。この窓口案内だけから貸出し許可や個別の例外は推定しない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/report/interview/daijin190507.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交大臣会見はフラット35が本人又は親族の居住用住宅取得を目的とすることと、当初から投資目的の利用の場合の一括返済に言及。途中の転勤等のすべてに適用としない。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/565"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
   }
 ];
