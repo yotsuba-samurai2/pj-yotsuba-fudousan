@@ -4051,5 +4051,224 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-11-30",
     "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede",
+    "fingerprint": "d128166068b8bbc8725bc04b166586daf41c4b56abeb7b9d4d140b59abe04f35",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/law/332AC0000000106",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "駐車場法第2条、第11〜13条。一般公共用の駐車部分に係る技術基準、有料と区域条件の届出、管理規程の事前制定・供用後10日以内の届出を区別。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/toshi/toshi_gairo_tk_000023.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国交省の駐車場法案内。管理規程を定めたうえで供用開始後に届出する流れ。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.bunkyo.lg.jp/b034/p001121.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "文京区による路外駐車場届出の対象と区の窓口。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/332CO0000000340",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "駐車場法施行令第7〜10条、出入口と車路等の技術的基準。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/566"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku",
+    "fingerprint": "a0478b72c69acc839bddb6c68c089b54c3625036c686953086c7cb28e7850c13",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://houmukyoku.moj.go.jp/hiroshima/static/131016-2.htm",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "広島法務局が公表する筆界特定の標準処理期間6か月。",
+        "verified": true
+      },
+      {
+        "url": "https://houmukyoku.moj.go.jp/yokohama/standard/hikkai.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "横浜地方法務局の標準処理期間9か月は2025年10月1日以降の受付分に適用。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/MINJI/minji104.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "筆界特定の性質、所有権界と異なること、申請・費用の整理。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/MINJI/minji05_00599.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "相続登記の知った日を基準とする期限と経過措置。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/566"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd",
+    "fingerprint": "aebe7cf71e3d33116139ffdb9b5a2c71c2a61ae524c0f529d788ea3619447e18",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/tochi_fudousan_kensetsugyo_const_tk3_000001_00063.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "建物状況調査と媒介、重要事項説明の対象となる期間の1年・2年の区別。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001735111.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国土交通省のQ&A。第37条の構造耐力上主要な部分と雨水の浸入を防止する部分、当事者双方の確認事項。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/common/001147946.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "個人間売買の検査事業者保証型と直接請求の相手・条件。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/566"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "legal:shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer",
+    "fingerprint": "99578677799dcda07000e57e7f5de5cb26ee97b2beab15b3a56bb2becd273d26",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/2-04.htm",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "国税庁基本通達7条1項関係7・8。決裁・上申経路別の標準処理期間と起算日。",
+        "verified": true
+      },
+      {
+        "url": "https://www.nta.go.jp/taxes/sake/menkyo/tebiki/0022003-177_01.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "果実酒等の製造免許の手引。新規・上申経路、申請添付、登録免許税と免許通知。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "酒税法第7条第1〜3項、第9・10条。品目・製造場、数量、例外、販売・審査。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/414AC0000000189",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "構造改革特別区域法第25・26条。地域・原料・申請条件が異なる特例。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/566"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
+  },
+  {
+    "key": "labor:chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu",
+    "fingerprint": "98e398a86355854caaf56134a4651ac1d0149d3375a4fc4400b62b8921122b34",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb2519&dataType=1&pageNo=1",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "基発932号。組入れ・指揮監督と、出向元払いを含め出向先が保険料を納付する申出の条件。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc2943&dataType=1&pageNo=1",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "厚生労働省『適用事業所の報酬調査の徹底について』。海外出向と双方支給時の雇用契約・給与規程・台帳等の確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/001762902.pdf",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "在籍型出向ハンドブック。雇用保険は主たる生計を維持する賃金に対応する雇用関係。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mofa.go.jp/mofaj/ila/et/page22_003095.html",
+        "checkedAt": "2026-11-30",
+        "relevantClaim": "外務省『日・中社会保障協定』本文第2条、発効日。年金のみの適用範囲。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/566"
+    },
+    "reviewedAt": "2026-11-30",
+    "validThrough": "2026-12-02"
   }
 ];
