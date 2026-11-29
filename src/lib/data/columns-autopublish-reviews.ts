@@ -3367,5 +3367,95 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-11-29",
     "validThrough": "2026-12-01"
+  },
+  {
+    "key": "realestate:bunkyo-akiya-kazai-mitsumori-hikaku",
+    "fingerprint": "55edd29ee131bcff158be8f0f7bf41dcaf7201c0f6b7056397fa4c5b0311fdf9",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen525.html",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "遺品整理サービスでは複数見積りで作業内容・料金を比較し、残す物と処分する物を区別する。家庭の不用品を廃棄物として収集・運搬するための市町村の許可・委託と、古物買取に使う古物商許可は別で、市町村に照会できる。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.bunkyo.lg.jp/b039/p000932/index.html",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "文京区の家庭の粗大ごみは品目別に事前申込みが必要。テレビ・エアコン・冷蔵庫／冷凍庫・洗濯機／衣類乾燥機とパソコンは粗大ごみ収集の対象外で、別の出し方を案内。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.bunkyo.lg.jp/b032/p007802.html",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "文京区の区内空家所有者向け相談・東京都の相談窓口があり、売却・賃貸・家財整理を相談テーマとして区別している。四葉による回収や行政手続の代行を示すものではない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.bunkyo.lg.jp/b038/p007494.html",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "家庭のごみを一度に多量に出す場合について、区公式Q&Aが文京清掃事務所への相談を案内。原稿は当日の回収可否・金額・重量基準を独自に断定していない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.env.go.jp/recycle/kaden/tv-recycle/qa.html",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "環境省のQ1が市区町村の一般廃棄物処理業の許可または市区町村の委託の必要を示し、Q3で古物商の許可だけでは家庭の廃棄物を回収できないことを説明。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/559"
+    },
+    "reviewedAt": "2026-11-29",
+    "validThrough": "2026-12-01"
+  },
+  {
+    "key": "realestate:akiya-chintai-aircon-shomei-setsubihyo",
+    "fingerprint": "198137c481acb640fb297c2251944a0cb45321f3128747e84a9740bfdd2fb1ba",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "国土交通省が賃貸住宅標準契約書をトラブル防止のモデルとして公開し、家賃債務保証業者型のPDFを案内。法律・一律の業務処理や特約有効性の保証としては引用していない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/common/001479824.pdf",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "現行掲載先の国土交通省資料の1ページ目・頭書（1）に給湯・冷暖房・備え付け照明の有無の欄を確認。同4ページ目の標準契約第9条は必要な修繕と原因に応じた費用負担を区別し、名称だけで全件借主負担にしない説明と整合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000024.html",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "国土交通省の原状回復Q&A（Q5等）は通常損耗と借主の責めによる損傷、特約の有効性を区別。引渡し・原状回復の一般説明として参照し、契約期間中の修繕の根拠は別掲の標準契約書で確認。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/559"
+    },
+    "reviewedAt": "2026-11-29",
+    "validThrough": "2026-12-01"
   }
 ];

@@ -19005,5 +19005,247 @@ export const REALESTATE_COLUMNS_DAILY_SEED: RealestateSeedColumnDaily[] = [
         ]
       }
     }
+  },
+  {
+    "business": "realestate",
+    "slug": "bunkyo-akiya-kazai-mitsumori-hikaku",
+    "title": "文京区で実家の片付けを頼む前に。「一式」の見積りを比べる5項目",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "空き家の片付け費用は、同じ部屋数でも残す品、階段の有無、当日の追加作業で変わります。安い方に決める前に、同じ部屋・同じ品を指定して比べましょう。相談のために、家じゅうを空にする見積りを先に取る必要はありません。",
+    "content": "**結論（先に要点）**：空き家の片付け費用は、同じ部屋数でも残す品、階段の有無、当日の追加作業で変わります。安い方に決める前に、同じ部屋・同じ品を指定して比べましょう。相談のために、家じゅうを空にする見積りを先に取る必要はありません。\n\n## 2社にどう頼むと比較できる？\n\n「家の片付け一式」ではなく、例えば「玄関と居間から家具を出す。寝室のたんすと押し入れは触らない。作業前に知らせてほしい品は別紙に記す」と両社に同じ条件を渡します。写真を提供する場合は、撮影・共有を決められる方の了解を得て、書類の氏名などが写らないものにします。\n\n| 同じ条件で聞く項目 | 金額以外に見るところ |\n|---|---|\n| 1. 作業範囲 | 仕分け・梱包・搬出・清掃のどこまでか。触らない部屋はどこか |\n| 2. 搬出条件 | 階数・階段・エレベーター・駐車位置を織り込み済みか |\n| 3. 廃棄物を実際に運ぶ人 | 事業者名、区の許可・委託を確認する方法。買取と廃棄は分ける |\n| 4. 追加費用 | どんなときに生じるか。追加作業は誰の了解を得てから行うか |\n| 5. 支払・取消・引き渡し | 税込総額、支払時期、取消料、完了時の確認と鍵の返却方法 |\n\n国民生活センターは、見積りを複数取ることに加えて、残したい物と処分する物を区別するよう案内しています。不用品を家庭の廃棄物として引き取って運ぶ場合、古物商の許可だけで足りるわけではありません。実際に運ぶ事業者について、区の清掃窓口などで確認できます。\n\n## 何を区に相談し、何を事業者に見せる？\n\n文京区の粗大ごみは、一般家庭の大型ごみを品目に応じて申し込む制度です。テレビ・エアコン・冷蔵庫（冷凍庫）・洗濯機（衣類乾燥機）やパソコンなどは、同じ申込みでは処分できません。大量の家財を一度に出す場合も、通常のごみ置場に出さず、区に方法を確かめます。ひとつの見積書にまとめる場合でも、別ルートの物が含まれていないかを見ます。\n\n## まだ貸すか売るか未定なら？\n\n通路を確保する作業と、家を空にする作業を分けて見積もってみてください。手放すと決めていない家具は「処分しない」に先に入れます。訪問査定や賃貸の現地確認に必要な範囲だけを先に聞けば、二度の搬出を避けられる場合もあります。\n\n片付けを発注する前でも、売却・賃貸それぞれの準備に必要な片付けの範囲を一緒に整理できます。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. タンスだけの見積りは取れますか？**\nA. 家全体の整理と一品の搬出では手段が異なります。寸法、設置階、通る階段などを伝え、区の粗大ごみ収集を使う場合の持ち出し条件とも比べます。\n\n**Q. 『一式』の見積書はどこを聞き返す？**\nA. 対象外品と追加請求の条件です。『押入れの箱』『ベランダの鉢』など具体例を示し、当日になって初めて作業外と判明するのを防ぎます。\n\n**Q. 買取額と作業代は相殺した総額だけでよい？**\nA. 品物別の買取対象、作業代、最終支払額を分けて書いてもらう方が比較できます。売る権限や所有者が確かでない品は最初から買取対象に含めません。\n\n**Q. 分からない品を現地で見つけたら？**\nA. 保留箱に分け、作業責任者と『誰の確認があれば処分を再開できるか』を決めます。値札や見た目だけで廃棄・買取に振り分けないでください。\n\n## この記事の出典（一次情報）\n\n- [国民生活センター「遺品整理を頼むときは、事業者選びは慎重に」](https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen525.html)\n- [文京区「粗大ごみの出し方」](https://www.city.bunkyo.lg.jp/b039/p000932/index.html)\n- [文京区「空家等に関すること」](https://www.city.bunkyo.lg.jp/b032/p007802.html)\n- [文京区「ごみと資源の収集全般に関する質問・回答」大量のごみの出し方](https://www.city.bunkyo.lg.jp/b038/p007494.html)\n- [環境省「廃棄物の処分に無許可の回収業者を利用しないでください」](https://www.env.go.jp/recycle/kaden/tv-recycle/qa.html)\n\n資料確認日：2026年11月29日。\n\n費用・収集可否は、物量や当日の条件、自治体・事業者ごとの確認によります。四葉不動産の廃棄物収集サービスを案内する記事ではありません。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "文京区 空き家 片付け 見積り 比較",
+      "空き家 片付け前 相談",
+      "片付け 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "片付け"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "タンスだけの見積りは取れますか？",
+        "answer": "家全体の整理と一品の搬出では手段が異なります。寸法、設置階、通る階段などを伝え、区の粗大ごみ収集を使う場合の持ち出し条件とも比べます。"
+      },
+      {
+        "question": "『一式』の見積書はどこを聞き返す？",
+        "answer": "対象外品と追加請求の条件です。『押入れの箱』『ベランダの鉢』など具体例を示し、当日になって初めて作業外と判明するのを防ぎます。"
+      },
+      {
+        "question": "買取額と作業代は相殺した総額だけでよい？",
+        "answer": "品物別の買取対象、作業代、最終支払額を分けて書いてもらう方が比較できます。売る権限や所有者が確かでない品は最初から買取対象に含めません。"
+      },
+      {
+        "question": "分からない品を現地で見つけたら？",
+        "answer": "保留箱に分け、作業責任者と『誰の確認があれば処分を再開できるか』を決めます。値札や見た目だけで廃棄・買取に振り分けないでください。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Clearing out a family home in Bunkyo? Five ways to compare quotes",
+        "excerpt": "Compare clear-out quotes by checking what stays, how items will be moved, who collects waste, when extra fees apply, and terms for payment and cancellation.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** Two homes with the same number of rooms can cost different amounts to clear. The price depends on what stays, whether there are stairs, and what extra work comes up on the day. Before you choose the cheaper quote, ask each company to price the job for the same rooms and items. You can talk to a real estate agent before getting a quote to empty the whole house.\n\n## How do you ask two companies for comparable quotes?\n\nInstead of asking for a single price to clear the house, give both companies the same instructions. For example: “Remove the furniture from the entryway and living room. Leave the bedroom chest of drawers and the built-in closet untouched. See the separate list for items you need to check with us about before doing any work.” If you share photos, get permission from the person authorized to approve the photography and sharing. Use photos that do not show names on paperwork or other personal details.\n\n| What to ask each company | What to check besides the price |\n|---|---|\n| 1. Scope of work | Does it cover sorting, packing, removal and cleaning? Which rooms are off-limits? |\n| 2. Access for removal | Does the quote account for the floor level, stairs, elevator and where the vehicle can park? |\n| 3. Who actually transports the waste | What is the hauler’s name? How can you verify it has a municipal general-waste collection permit or a municipal contract to collect household waste? Keep purchases of secondhand items separate from waste collection. |\n| 4. Extra charges | What triggers them, and whose approval is needed before extra work begins? |\n| 5. Payment, cancellation and handover | What's the total including tax? When is payment due? Are there cancellation fees? How will you check the work at the end and get the keys back? |\n\nJapan's National Consumer Affairs Center recommends obtaining several quotes and clearly separating what you want to keep from what can be discarded. A secondhand dealer's license alone does not authorize a company to collect and transport household waste. Ask the ward's waste office how to verify the company that will actually haul it away.\n\n## What should you check with the ward and with the contractor?\n\nBunkyo City takes bookings for eligible bulky household waste. TVs, air conditioners, refrigerators and freezers, washing machines and clothes dryers, and computers are not accepted through the ward’s bulky-waste collection. Check the ward’s guidance for the appropriate route for each item. If you have a large volume of belongings to discard at once, check with the ward rather than putting everything at the usual collection point. Even if one company gives you a combined quote, check which items need to go through a separate collection or recycling service.\n\n## What if you haven't decided whether to rent or sell?\n\nAsk for separate estimates for clearing walkways and emptying the whole house. Mark furniture you haven't decided to part with as “do not discard.” If you first ask what needs to be moved for an in-person sale appraisal or a visit to assess the home for rental, you may avoid having to move things twice.\n\nBefore hiring a clear-out company, you can talk through how much needs to be cleared to rent or sell the home. [Talk to Yotsuba Real Estate before clearing out a vacant home](https://luck428.com/en/souzoku/akiya)\n\n## Frequently Asked Questions\n\n**Q. Can I get a quote for just one chest of drawers?**\nA. Ask the company for a quote for that item alone. Removing one item calls for a different approach from sorting out an entire home. Give the company its dimensions, the floor it's on, and details of any stairs along the route. Compare that with what you'd have to do to put the item out for the ward's bulky waste collection.\n\n**Q. What should I ask about if the quote only gives a single price?**\nA. Ask what is excluded and what triggers extra charges. Mention specific items, such as boxes in a closet or pots on the balcony, so you don't find out on the day that they're outside the agreed scope.\n\n**Q. Is a final total enough if the company deducts what it's paying for my belongings?**\nA. It is easier to compare quotes if the company lists the items it intends to buy and what it will pay for them, the service charge, and what you will actually owe. Leave out anything if you aren't sure who owns it or who has authority to sell it.\n\n**Q. What if we find an item on the day and aren't sure what to do with it?**\nA. Put it in a box set aside for decisions still to be made. Agree with the person in charge whose approval is needed before anyone disposes of it. Don't decide what to throw away or sell based only on its appearance or a price tag.\n\n## Primary sources (in Japanese)\n\n- [国民生活センター「遺品整理を頼むときは、事業者選びは慎重に」](https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen525.html)\n- [文京区「粗大ごみの出し方」](https://www.city.bunkyo.lg.jp/b039/p000932/index.html)\n- [文京区「空家等に関すること」](https://www.city.bunkyo.lg.jp/b032/p007802.html)\n- [文京区「ごみと資源の収集全般に関する質問・回答」大量のごみの出し方](https://www.city.bunkyo.lg.jp/b038/p007494.html)\n- [Ministry of the Environment of Japan: why not to use unlicensed household waste collectors (in Japanese)](https://www.env.go.jp/recycle/kaden/tv-recycle/qa.html)\n\nSources checked on November 29, 2026.\n\nCosts and collection options depend on the volume, conditions on the day, and the municipality and provider involved. This article is not an offer of waste collection by Yotsuba Real Estate.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)",
+        "faq": [
+          {
+            "question": "Can I get a quote for just one chest of drawers?",
+            "answer": "Ask the company for a quote for that item alone. Removing one item calls for a different approach from sorting out an entire home. Give the company its dimensions, the floor it's on, and details of any stairs along the route. Compare that with what you'd have to do to put the item out for the ward's bulky waste collection."
+          },
+          {
+            "question": "What should I ask about if the quote only gives a single price?",
+            "answer": "Ask what is excluded and what triggers extra charges. Mention specific items, such as boxes in a closet or pots on the balcony, so you don't find out on the day that they're outside the agreed scope."
+          },
+          {
+            "question": "Is a final total enough if the company deducts what it's paying for my belongings?",
+            "answer": "It is easier to compare quotes if the company lists the items it intends to buy and what it will pay for them, the service charge, and what you will actually owe. Leave out anything if you aren't sure who owns it or who has authority to sell it."
+          },
+          {
+            "question": "What if we find an item on the day and aren't sure what to do with it?",
+            "answer": "Put it in a box set aside for decisions still to be made. Agree with the person in charge whose approval is needed before anyone disposes of it. Don't decide what to throw away or sell based only on its appearance or a price tag."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "在文京區請人清理老家前：比較「整戶清理」報價的 5 個項目",
+        "excerpt": "同樣是清理空屋，保留哪些物品、要不要走樓梯、當天是否追加作業，都會影響費用。先用同一份清單向兩家業者詢價，才比得出報價的差別。",
+        "category": "繼承",
+        "content": "**先說重點**：即使房間數相同，保留哪些東西、搬運時要不要走樓梯、當天有沒有追加作業，都會影響空屋清理費用。先請兩家業者針對同樣的房間和物品報價，再比較價格。不必為了諮詢出售或出租，就先請人估算整間房子清空的費用。\n\n## 怎麼請兩家業者報價，才有得比？\n\n與其只說「整戶清理」（日文報價常寫「一式」），不如把同一份條件交給兩家業者，例如：「搬走玄關和客廳的家具，臥室的衣櫃和壁櫥不要動。附件列的物品，動手前請先通知我們。」若要提供照片，先取得有權決定是否拍攝、分享的人同意，並避開文件上的姓名等個人資料。\n\n| 兩家都要問的項目 | 除了金額，還要看什麼？ |\n|---|---|\n| 1. 作業範圍 | 分類、打包、搬出、清掃包含哪些？哪些房間不動？ |\n| 2. 搬運條件 | 樓層、樓梯、電梯和貨車停放位置是否已算進報價？ |\n| 3. 實際清運廢棄物的業者 | 由哪家公司清運？怎麼查核是否取得區方許可或受區方委託？收購和廢棄物清運要分開。 |\n| 4. 追加費用 | 什麼情況下會加價？追加作業要先取得誰的同意？ |\n| 5. 付款、取消與交接 | 含稅總額、付款時間、取消費，以及完工時如何驗收、歸還鑰匙。 |\n\n日本國民生活中心建議，不只要向多家業者詢價，也要先分清楚哪些東西想留下、哪些要處理。如果業者是把不要的東西當作家庭廢棄物收走，只有日本的二手物品買賣許可（古物商許可）並不夠。實際負責清運的業者是否具備所需資格，可以向區方的清潔業務窗口查詢。\n\n## 哪些要問文京區？哪些要讓業者知道？\n\n日本東京都文京區的一般家庭，如要丟棄大型垃圾，可依品項向區方申請收運。電視、冷氣、冰箱、冷凍櫃、洗衣機、衣物乾燥機及電腦等，都不能向文京區申請「大型垃圾」收運，須依品項另循適用的處理管道。如果要一次清出大量家中物品，也不要直接放到平常的垃圾集中處，先向區方確認處理方式。即使業者把費用開在同一張報價單，也要確認哪些物品得走不同的回收或清運管道。\n\n## 還沒決定出租或出售，怎麼報價？\n\n可以請業者把「先清出通道」與「整屋清空」分開報價。還沒決定要不要放手的家具，先列入「不處理」。先向不動產業者問清楚到場估價或出租前勘查需要清出哪些地方，有時就不必前後搬兩次。\n\n不必先發包清理，就能釐清出售或出租各需要整理到什麼程度。[四葉不動產｜空屋清理前諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 只搬一個衣櫃也能請業者報價嗎？**\nA. 清理整間房子和搬一件家具，需要的做法不一樣。先告訴業者衣櫃的尺寸、所在樓層、搬運要經過的樓梯等，再比較文京區大型垃圾收運對搬到指定地點的要求。\n\n**Q. 報價單只寫「一式」，要追問什麼？**\nA. 問哪些東西不包含在報價內，以及什麼情況會另外收費。可以直接舉例問「壁櫥裡的箱子」或「陽台的盆栽」算不算，以免到了當天才發現不在作業範圍內。\n\n**Q. 業者收購物品的金額抵掉工錢，只寫最後要付多少就好嗎？**\nA. 請業者分開列出收購的品項、作業費和最後應付的金額，比較起來才清楚。物品歸誰，或誰有權出售還不確定時，先不要放進收購清單。\n\n**Q. 現場發現一件不知道怎麼處理的物品，該怎麼辦？**\nA. 先放進待確認的箱子，並與現場負責人約定要由誰確認才能處理。不要只看標價或外觀，就決定丟掉或交給業者收購。\n\n## 資料來源\n\n以下為日本官方一手資料，連結為日文原文。\n\n- [日本國民生活中心：「委託整理遺物時，慎選業者」](https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen525.html)\n- [東京都文京區：「大型垃圾的處理方式」](https://www.city.bunkyo.lg.jp/b039/p000932/index.html)\n- [東京都文京區：「空屋等相關資訊」](https://www.city.bunkyo.lg.jp/b032/p007802.html)\n- [東京都文京區：「垃圾與資源回收常見問答」，含大量垃圾的處理方式](https://www.city.bunkyo.lg.jp/b038/p007494.html)\n\n- [日本環境省：「處理廢棄物，請勿委託未經許可的清運業者」](https://www.env.go.jp/recycle/kaden/tv-recycle/qa.html)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n費用及能否清運，須視物品數量、現場條件，以及地方政府和業者的確認而定。本文並非介紹四葉不動產的廢棄物清運服務。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "只搬一個衣櫃也能請業者報價嗎？",
+            "answer": "清理整間房子和搬一件家具，需要的做法不一樣。先告訴業者衣櫃的尺寸、所在樓層、搬運要經過的樓梯等，再比較文京區大型垃圾收運對搬到指定地點的要求。"
+          },
+          {
+            "question": "報價單只寫「一式」，要追問什麼？",
+            "answer": "問哪些東西不包含在報價內，以及什麼情況會另外收費。可以直接舉例問「壁櫥裡的箱子」或「陽台的盆栽」算不算，以免到了當天才發現不在作業範圍內。"
+          },
+          {
+            "question": "業者收購物品的金額抵掉工錢，只寫最後要付多少就好嗎？",
+            "answer": "請業者分開列出收購的品項、作業費和最後應付的金額，比較起來才清楚。物品歸誰，或誰有權出售還不確定時，先不要放進收購清單。"
+          },
+          {
+            "question": "現場發現一件不知道怎麼處理的物品，該怎麼辦？",
+            "answer": "先放進待確認的箱子，並與現場負責人約定要由誰確認才能處理。不要只看標價或外觀，就決定丟掉或交給業者收購。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "请人清理父母在文京区的空房：比较“打包报价”，先看这5项",
+        "excerpt": "同样是清理几间屋子，哪些东西要留、有没有楼梯、当天要不要加做，都会影响价格。给两家公司同一份清单，再比较作业范围、搬运条件和追加费用。不必为了咨询就先让人按整套房子清空来报价。",
+        "category": "继承",
+        "content": "**先说结论**：即使房间数量相同，清理空置房的费用也会因要留下的东西、有没有楼梯、当天要不要加做而不同。选择便宜的那家之前，先请两家公司按相同的房间、相同的物品报价。要咨询房屋今后怎么用，不必先请人给全屋清理报价。\n\n## 怎样向两家公司询价，拿到的报价才好比较？\n\n与其只说“整套房子打包清理”，不如给两家公司同一份说明。例如：“把玄关和客厅里的家具搬出去。卧室的衣柜和壁橱都不要动。哪些物品要先通知我再处理，另附清单。”如果需要提供照片，要先征得有权决定拍摄和分享照片的人同意，避开文件上的姓名等个人信息。\n\n| 按相同条件询问的5项 | 除了金额，还要核对什么 |\n|---|---|\n| 1. 作业范围 | 分类、打包、搬出、清扫包括哪几项？哪些房间不要动？ |\n| 2. 搬运条件 | 报价有没有考虑楼层、楼梯、电梯以及车辆可以停在哪里？ |\n| 3. 实际清运废弃物的是谁 | 写清清运公司的名称，以及如何核实它是否取得区的相应许可或受区委托。收购旧物和清运垃圾要分开问。 |\n| 4. 追加费用 | 哪些情况会加价？加做之前须征得谁的同意？ |\n| 5. 付款、取消和交接 | 含税总价是多少、何时付款、取消如何收费？完工后怎样验收、归还钥匙？ |\n\n日本国民生活中心建议，除了向多家公司询价，还要把想保留的东西和决定处置的东西分开。在日本，把家中不要的物品作为生活垃圾收走并运走，仅有经营旧货的“古物商”许可并不够。可以向文京区负责垃圾收运的窗口核实负责实际清运的公司是否具备相应资格。\n\n## 哪些要问文京区，哪些要告诉清理公司？\n\n日本东京都文京区的大件垃圾收集按品类受理，供普通家庭预约。电视机、空调、冰箱和冷柜、洗衣机和干衣机，以及电脑等，不属于文京区上述大件垃圾预约收集的范围。请按区里公布的相应回收渠道处理。如果一次要清掉大量家具和杂物，也不要直接堆到平时的垃圾投放点，要先问区里该怎么处理。即使公司只开一份报价单，也要核对清单里是否有需要另走回收渠道的物品。\n\n## 还没决定出租还是出售，清理到什么程度？\n\n可以请对方分别报价：一项是清出可以通行的路线，另一项是清空整套房子。还没决定是否舍弃的家具，先列入“不处置”一栏。也可以先问房产中介，为上门估价或查看出租条件，哪些地方需要能走到、看清楚。有时这样能省去第二次搬运。\n\n还没委托清理，也可以先分别理清出租和出售各需要腾出哪些地方。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 只想搬走一个衣柜，可以单独询价吗？**\nA. 搬走一件家具和整理全屋的做法不一样。询价时说明衣柜尺寸、所在楼层、需要经过的楼梯，再和文京区大件垃圾收集对自行搬到收集点的要求作比较。\n\n**Q. 报价单只写了“打包清理”，该追问什么？**\nA. 问清哪些不包括、什么情况会额外收费。拿具体物品来问，例如“壁橱里的箱子算不算？”“阳台的花盆收不收？”不要到当天才发现不在报价内。\n\n**Q. 旧物收购款抵扣作业费后，只写最后应付多少就行吗？**\nA. 分别写明哪些物品作价收购、作业费是多少、抵扣后实际应付多少，才方便比较。还不清楚物品归谁，或谁有权出售的，不要列入收购清单。\n\n**Q. 现场发现拿不准该不该扔的东西，怎么办？**\nA. 另放入“待确认”箱，并与现场负责人约定：要等谁确认，才继续处理。不要单凭价签或外观决定是丢弃还是收购。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国民生活中心：委托整理遗物，应慎选服务商](https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen525.html)\n- [东京都文京区：如何投放大件垃圾](https://www.city.bunkyo.lg.jp/b039/p000932/index.html)\n- [东京都文京区：关于空置房等事项](https://www.city.bunkyo.lg.jp/b032/p007802.html)\n- [东京都文京区：垃圾与可回收资源收集问答，含大量垃圾的处理方法](https://www.city.bunkyo.lg.jp/b038/p007494.html)\n- [日本环境省：不要委托未经许可的经营者回收生活垃圾](https://www.env.go.jp/recycle/kaden/tv-recycle/qa.html)\n\n资料核对日期：2026年11月29日。\n\n费用和能否收运取决于物品数量及现场条件，须分别向当地政府和服务商确认。本文并非四叶不动产株式会社的废弃物清运服务介绍。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "只想搬走一个衣柜，可以单独询价吗？",
+            "answer": "搬走一件家具和整理全屋的做法不一样。询价时说明衣柜尺寸、所在楼层、需要经过的楼梯，再和文京区大件垃圾收集对自行搬到收集点的要求作比较。"
+          },
+          {
+            "question": "报价单只写了“打包清理”，该追问什么？",
+            "answer": "问清哪些不包括、什么情况会额外收费。拿具体物品来问，例如“壁橱里的箱子算不算？”“阳台的花盆收不收？”不要到当天才发现不在报价内。"
+          },
+          {
+            "question": "旧物收购款抵扣作业费后，只写最后应付多少就行吗？",
+            "answer": "分别写明哪些物品作价收购、作业费是多少、抵扣后实际应付多少，才方便比较。还不清楚物品归谁，或谁有权出售的，不要列入收购清单。"
+          },
+          {
+            "question": "现场发现拿不准该不该扔的东西，怎么办？",
+            "answer": "另放入“待确认”箱，并与现场负责人约定：要等谁确认，才继续处理。不要单凭价签或外观决定是丢弃还是收购。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "akiya-chintai-aircon-shomei-setsubihyo",
+    "title": "空き家のエアコンや照明は残せる？ 募集前に作る設備表",
+    "date": "2026-11-30",
+    "category": "相続",
+    "excerpt": "以前使っていた家電が室内にあっても、すべてが借主に提供する設備になるわけではありません。部屋ごとに「貸す設備」「搬出するもの」「まだ未定」を分け、動作・故障時の連絡先・費用の扱いを広告に載せる前にそろえましょう。",
+    "content": "**結論（先に要点）**：以前使っていた家電が室内にあっても、すべてが借主に提供する設備になるわけではありません。部屋ごとに「貸す設備」「搬出するもの」「まだ未定」を分け、動作・故障時の連絡先・費用の扱いを広告に載せる前にそろえましょう。\n\n## エアコンが2台ある家ならどう書く？\n\n「エアコン2台付き」と先に広告に出すと、どちらも使える前提で内覧に来る方がいます。例えば居間の1台は点検済みでも、寝室のもう1台は電源も確認していないかもしれません。次は架空の記入例です。\n\n| 場所・品物 | 分かっている状態 | 募集前に決めること |\n|---|---|---|\n| 居間・エアコン | 点検日と結果を手元に保存 | 貸す設備に含めるか。故障時の窓口と修繕の扱い |\n| 寝室・エアコン | リモコン不明、動作未確認 | 点検して残すか、撤去するか。現時点で「使用可」と表示しない |\n| 食堂・ペンダント照明 | 家族が持ち帰りたい | 撤去時期、引渡し時の照明の有無、写真を差し替える時期 |\n| 玄関・ルーター | 契約先と所有者が不明 | 借り物なら返却先を確認。借主が使える設備と混同しない |\n\n国土交通省の賃貸住宅標準契約書には、冷暖房・給湯・備え付け照明などの有無を記す欄があります。一覧に品名を足すだけでなく、「使えると伝える根拠」と「故障時の扱い」がそろっているかを見ます。\n\n## 「残置物」と書いておけば修理費は借主負担？\n\n名前を付けただけでは決められません。設備として提供するのか、取り外すのか、借主が希望して使うものなのか。修理・交換の窓口と費用をどうするかを具体化し、広告、説明資料、契約書の間で矛盾させないことが大切です。生活に必要な修繕を一律に借主負担にする説明はしません。所有者の分からない品も譲らないでください。\n\n## 引き渡す日は何を照合する？\n\n借主と一緒に一覧を見て、残した機器、付属品、説明書を確認します。動作確認した場合はその日と方法を、確認できていなければその旨を書きます。焦げた跡や水漏れなどの異常があれば、ご家族で通電を試さず、管理担当や専門業者に引き継ぎます。\n\n型番調べや家電の買い替えは、最初のお問い合わせの条件ではありません。何を残せるか未定のままでご相談ください。 [四葉不動産の片付け前の空き家相談](/souzoku/akiya)\n\n## よくある質問\n\n**Q. エアコンにリモコンが見つからないときは？**\nA. 『リモコンなし・動作未確認』と記録し、修理・撤去・交換の判断先を決めます。外観の写真だけを根拠に『冷暖房完備』とは表示しません。\n\n**Q. 説明書のない照明も貸せますか？**\nA. 型番が分かれば記録し、点灯の有無と交換範囲を確認します。高所の照明を家族が無理に外す必要はなく、確認できない部分は『未確認』にします。\n\n**Q. 募集後に交換したら何を直しますか？**\nA. 設備表、募集の写真・説明と、借主に渡す資料を同じ内容にそろえます。廃棄した旧機種の写真を残さず、引渡し時の現物を一緒に確認します。\n\n**Q. 『サービス品』と書けば修理費は借主負担ですか？**\nA. その呼び名だけでは決まりません。何を貸すか、故障時の連絡先や修理の扱いがどう合意されているかを、契約内容と現況に沿って確認してください。\n\n## この記事の出典（一次情報）\n\n- [国土交通省「賃貸住宅標準契約書」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [国土交通省「賃貸住宅標準契約書」頭書（1）・家賃債務保証業者型](https://www.mlit.go.jp/common/001479824.pdf)\n- [国土交通省「原状回復をめぐるトラブルとガイドライン」Q&A](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000024.html)\n\n資料確認日：2026年11月29日。\n\n一般的な募集準備の例です。特約の有効性や修繕負担は、個別の事情と契約に応じて資格者に確認してください。\n\n本記事は一般的な情報提供です。個別の法的判断は有資格者にご確認ください。不動産仲介は四葉不動産株式会社が担当します。専門家に個別業務を依頼する場合は、それぞれ直接ご契約いただき、紹介料のやり取りはありません。\n\n[浦松 丈二｜四葉不動産株式会社 代表取締役・宅地建物取引士](/about/uramatsu)\n\n更新日：2026年11月29日",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "空き家 貸す エアコン 残置物 照明",
+      "空き家 片付け前 相談",
+      "貸す 空き家"
+    ],
+    "tags": [
+      "空き家",
+      "貸す"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "エアコンにリモコンが見つからないときは？",
+        "answer": "『リモコンなし・動作未確認』と記録し、修理・撤去・交換の判断先を決めます。外観の写真だけを根拠に『冷暖房完備』とは表示しません。"
+      },
+      {
+        "question": "説明書のない照明も貸せますか？",
+        "answer": "型番が分かれば記録し、点灯の有無と交換範囲を確認します。高所の照明を家族が無理に外す必要はなく、確認できない部分は『未確認』にします。"
+      },
+      {
+        "question": "募集後に交換したら何を直しますか？",
+        "answer": "設備表、募集の写真・説明と、借主に渡す資料を同じ内容にそろえます。廃棄した旧機種の写真を残さず、引渡し時の現物を一緒に確認します。"
+      },
+      {
+        "question": "『サービス品』と書けば修理費は借主負担ですか？",
+        "answer": "その呼び名だけでは決まりません。何を貸すか、故障時の連絡先や修理の扱いがどう合意されているかを、契約内容と現況に沿って確認してください。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Renting out a vacant home: Can the AC and light fixtures stay?",
+        "excerpt": "Make a room-by-room inventory before you advertise. Record which fixtures and appliances stay, what has been tested, and who handles and pays for repairs.",
+        "category": "Inheritance",
+        "content": "**Key takeaway:** Appliances already in the house do not automatically come with the rental. Room by room, list what comes with the home, what will be removed, and what is still undecided. Before you advertise, check what works, who the tenant should contact if something breaks, and how repair costs will be handled.\n\n## What should you list if the house has two air conditioners?\n\nIf you advertise “two air conditioners included,” people may come to view the house expecting both to work. The living-room unit might have been checked, for example, while no one has even turned on the bedroom unit. Here's a sample inventory for a fictional home.\n\n| Room and item | What you know | What to decide before advertising |\n|---|---|---|\n| Living room: air conditioner | You have a record of the inspection date and results. | Whether it comes with the rental, who to contact if it breaks, and how repairs will be handled. |\n| Bedroom: air conditioner | The remote is missing and the unit hasn't been tested. | Whether to have it checked and leave it in place, or remove it. Don't list it as working now. |\n| Dining room: pendant light | A family member wants to take it home. | When to remove it, whether there will be a light fixture at handover, and when to replace the listing photos. |\n| Entryway: router | The service provider and owner are unknown. | Find out where to return it if it's on loan. Don't list it as something the tenant can use. |\n\nJapan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) provides a model residential lease with fields for heating and cooling, hot water, and built-in lighting. For each item you list, check both how you know it works and what happens if it breaks.\n\n## Can you make the tenant pay for repairs by labeling something an “item left behind”?\n\nThe label alone doesn't decide who pays. For each item, decide whether it comes with the rental, will be removed, or will be left for the tenant to use at their request. Specify who to contact about repairs or replacement and how the costs will be handled. Keep the listing, explanatory documents, and lease consistent. Don't describe all repairs necessary for normal use of the home as the tenant's responsibility. Don't transfer an item if you don't know who owns it.\n\n## What should you check at handover?\n\nGo through the inventory with the tenant and check the items left in place, their accessories, and any manuals. Note when and how you tested an item, or record that it hasn't been tested. If you see scorch marks, a water leak, or another sign of trouble, don't try turning the item on. Contact the property manager or a qualified technician.\n\nThere's no need to find every model number or replace appliances before you first get in touch. You can start the conversation while you're still deciding what to leave. [Talk to Yotsuba Real Estate before clearing out a vacant home](https://luck428.com/en/souzoku/akiya)\n\n## Frequently Asked Questions\n\n**Q. What if I can't find the air conditioner's remote?**\nA. Record “remote missing; operation not checked,” and decide who will make the call on repairing, removing, or replacing the unit. A photo of the unit alone is not enough to claim that the rental comes with working heating and cooling.\n\n**Q. Can I leave a light fixture if I don't have the manual?**\nA. Note the model number if you can find it. Check whether it turns on and what would need replacing if it doesn't. There's no need to take down a fixture that's out of reach. Mark anything you can't check as “not checked.”\n\n**Q. What should I update if I replace an item after advertising the home?**\nA. Update the inventory, listing photos and description, and the documents you give the tenant so they all agree. Remove any photo of the old unit once it's been discarded, and check the replacement with the tenant at handover.\n\n**Q. If I call an appliance a “courtesy item,” does the tenant pay for repairs?**\nA. The name alone doesn't determine that. Check what comes with the rental, who to contact if the item breaks, and what was agreed about repairs. Use both the terms of the lease and the actual condition of the item.\n\n## Primary sources (in Japanese)\n\n- [国土交通省「賃貸住宅標準契約書」](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [国土交通省「賃貸住宅標準契約書」頭書（1）・家賃債務保証業者型](https://www.mlit.go.jp/common/001479824.pdf)\n- [国土交通省「原状回復をめぐるトラブルとガイドライン」Q&A](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000024.html)\n\nSources checked on November 29, 2026.\n\nThis is a general example of how to prepare a rental listing in Japan. Ask a qualified professional how repair costs are allocated and whether any special clauses are enforceable in your circumstances.\n\nThis article provides general information. For legal questions about your own situation, consult a qualified professional in Japan. Real estate brokerage is provided by Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社). If you need another specialist, you engage them directly under a separate contract. No referral fees are paid or received.\n\n[Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. and Licensed Real Estate Transaction Specialist](https://luck428.com/en/about/uramatsu)",
+        "faq": [
+          {
+            "question": "What if I can't find the air conditioner's remote?",
+            "answer": "Record “remote missing; operation not checked,” and decide who will make the call on repairing, removing, or replacing the unit. A photo of the unit alone is not enough to claim that the rental comes with working heating and cooling."
+          },
+          {
+            "question": "Can I leave a light fixture if I don't have the manual?",
+            "answer": "Note the model number if you can find it. Check whether it turns on and what would need replacing if it doesn't. There's no need to take down a fixture that's out of reach. Mark anything you can't check as “not checked.”"
+          },
+          {
+            "question": "What should I update if I replace an item after advertising the home?",
+            "answer": "Update the inventory, listing photos and description, and the documents you give the tenant so they all agree. Remove any photo of the old unit once it's been discarded, and check the replacement with the tenant at handover."
+          },
+          {
+            "question": "If I call an appliance a “courtesy item,” does the tenant pay for repairs?",
+            "answer": "The name alone doesn't determine that. Check what comes with the rental, who to contact if the item breaks, and what was agreed about repairs. Use both the terms of the lease and the actual condition of the item."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "空屋的冷氣、燈具可以留下嗎？刊登出租廣告前先做設備清單",
+        "excerpt": "留在屋裡的家電不一定會隨屋出租。按房間列出要提供、要搬走和還沒決定的物品，再確認能否使用、故障時找誰、維修費怎麼負擔。",
+        "category": "繼承",
+        "content": "**先說重點**：以前用過的家電即使還在屋裡，也不會自動成為提供給房客的設備。以房間為單位，把物品分成「隨屋出租」、「會搬走」、「還沒決定」三類。確認設備能不能用、故障時找誰、費用怎麼處理，再刊登出租廣告。\n\n## 屋內有 2 台冷氣，設備清單怎麼寫？\n\n如果廣告先寫「附 2 台冷氣」，來看屋的人可能會以為兩台都可以用。但客廳那台檢查過了，臥室那台可能連通電測試都沒做。下面是假設的填寫範例。\n\n| 位置與物品 | 目前已知狀況 | 刊登前要決定的事 |\n|---|---|---|\n| 客廳：冷氣 | 檢查日期與結果已留存 | 是否隨屋出租？故障時找誰？怎麼處理維修？ |\n| 臥室：冷氣 | 找不到遙控器，尚未確認是否能正常運作 | 是要檢查後留下，還是拆除？現在不要標示「可使用」。 |\n| 餐廳：吊燈 | 家人想帶走 | 何時拆除？點交時還有沒有燈具？何時更換廣告照片？ |\n| 玄關：路由器 | 不知道是哪家業者的契約，也不確定是誰的 | 如屬租借品，先確認還給誰。不要當成房客可用的設備。 |\n\n日本國土交通省的《賃貸住宅標準契約書》範本，設有欄位記載冷暖氣、熱水設備、固定照明等設備是否提供。除了列出名稱，也要記下為什麼能說它「可以用」，以及發生故障時要怎麼處理。\n\n## 只寫「遺留物品」，修理費就由房客負擔嗎？\n\n只標註「遺留物品」（日文「残置物」），還不能決定費用由誰負擔。先分清楚：這是隨屋提供的設備、點交前會拆掉的東西，還是房客自己希望使用的物品？把維修、更換找誰以及費用如何處理寫清楚，並讓出租廣告、說明資料和契約的內容一致。不要把維持居住所需的修繕一律說成房客自費。還不清楚物品屬於誰，也不要把它轉讓給房客。\n\n## 點交當天要核對什麼？\n\n和房客一起拿設備清單核對留下的機器、配件及使用說明書。測試過的設備，記下日期和測試方式；沒有確認的，就註明未確認。若有燒焦痕跡、漏水等異常，不要自行接電測試，交由房屋管理人員或專業業者處理。\n\n不用先查齊型號或換新家電才來詢問，還沒決定哪些東西要留下，也可以先談。[四葉不動產｜空屋清理前諮詢](https://luck428.com/zh-tw/souzoku/akiya)\n\n## 常見問題\n\n**Q. 找不到冷氣遙控器，怎麼辦？**\nA. 記下「找不到遙控器，尚未確認能否正常運作」，並確認由誰決定維修、拆除或換新。不要只憑外觀照片就在廣告寫「冷暖氣設備齊全」。\n\n**Q. 燈具沒有說明書，可以隨屋出租嗎？**\nA. 找得到型號就先記下，再確認能否點亮、哪些部分要更換。家人不用勉強拆下高處的燈具，無法核對的部分請標「未確認」。\n\n**Q. 刊登廣告後換了設備，要改哪些資料？**\nA. 同步更新設備清單、廣告照片和文字，以及交給房客的資料。撤掉已丟棄的舊設備照片，點交時再與房客一起核對現場的設備。\n\n**Q. 註明「免費附用」（日文常寫「サービス品」），修理費就是房客付嗎？**\nA. 不是只看這個名稱。請依契約約定和現場狀況，確認實際提供哪些設備、故障時找誰，以及修理費如何處理。\n\n## 資料來源\n\n以下為日本官方一手資料，連結為日文原文。\n\n- [日本國土交通省：《賃貸住宅標準契約書》（出租住宅標準契約）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [日本國土交通省：《賃貸住宅標準契約書》，開頭（1），由租金債務保證公司擔保的版本](https://www.mlit.go.jp/common/001479824.pdf)\n- [日本國土交通省：《原状回復をめぐるトラブルとガイドライン》（恢復原狀爭議與指引）問答](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000024.html)\n\n資料查閱日期：2026 年 11 月 29 日。\n\n本文是出租前準備的通用範例。特別約定是否有效、修繕費用由誰負擔，仍須依個別情況及契約向具備相關資格的人士確認。\n\n本文僅提供一般資訊。個案的法律判斷，請向具備相關資格的專業人士確認。不動產仲介由四葉不動產株式會社負責。如需委託其他專業服務，請直接與各專業人士簽約，四葉不動產與專業人士之間不收付介紹費。\n\n[浦松 丈二｜四葉不動產株式會社 代表取締役、日本宅地建物取引士](https://luck428.com/zh-tw/about/uramatsu)\n\n更新日期：2026 年 11 月 29 日",
+        "faq": [
+          {
+            "question": "找不到冷氣遙控器，怎麼辦？",
+            "answer": "記下「找不到遙控器，尚未確認能否正常運作」，並確認由誰決定維修、拆除或換新。不要只憑外觀照片就在廣告寫「冷暖氣設備齊全」。"
+          },
+          {
+            "question": "燈具沒有說明書，可以隨屋出租嗎？",
+            "answer": "找得到型號就先記下，再確認能否點亮、哪些部分要更換。家人不用勉強拆下高處的燈具，無法核對的部分請標「未確認」。"
+          },
+          {
+            "question": "刊登廣告後換了設備，要改哪些資料？",
+            "answer": "同步更新設備清單、廣告照片和文字，以及交給房客的資料。撤掉已丟棄的舊設備照片，點交時再與房客一起核對現場的設備。"
+          },
+          {
+            "question": "註明「免費附用」（日文常寫「サービス品」），修理費就是房客付嗎？",
+            "answer": "不是只看這個名稱。請依契約約定和現場狀況，確認實際提供哪些設備、故障時找誰，以及修理費如何處理。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "空置房出租，空调和灯具能留下吗？先列一张设备清单",
+        "excerpt": "屋里原有的电器，不一定都是随房出租的设备。发布招租广告前，按房间写清哪些要留、哪些要搬走、哪些还没决定，并记下是否试用过、出了故障找谁、维修费用怎么处理。",
+        "category": "继承",
+        "content": "**先说结论**：家里原先用的电器，不一定都是随房提供给租客的设备。发布招租广告前，按房间列出“随房出租”“要搬走”“还没决定”三类，并对清单逐项核对：能不能用、发生故障找谁、费用怎么处理。\n\n## 屋里有两台空调，招租时怎么写？\n\n如果先在广告里写“配有两台空调”，来看房的人可能会以为两台都能用。实际情况可能是：客厅里的一台检查过，卧室里那台却连能否开机都没确认过。下面是一个虚构的填写示例。\n\n| 位置与物品 | 已经知道的情况 | 招租前还要决定什么 |\n|---|---|---|\n| 客厅：空调 | 已留存检查日期和结果 | 是否随房出租？出了故障联系谁，维修怎么处理？ |\n| 卧室：空调 | 找不到遥控器，未确认能否运行 | 检查后留下，还是拆走？现在不能标注为“可用”。 |\n| 餐厅：吊灯 | 家人想带走 | 何时拆走？交房时是否有灯？招租照片何时更换？ |\n| 玄关：路由器 | 不清楚与哪家公司签了约，也不知道设备归谁 | 如果是租借的，先确认还给谁。不要误列为租客可以使用的设备。 |\n\n日本国土交通省的《住宅租赁标准合同》示范文本设有专栏，填写房屋是否配备冷暖设备、热水设备和固定灯具等。除了写下名称，还要看两件事：有什么依据说明设备能用，出了故障又怎么处理。\n\n## 标成“遗留物品”，就可以让租客出维修费吗？\n\n仅凭“遗留物品”（日文「残置物」）这个名称不能决定费用由谁承担。先说清这件东西是随房提供的设备、交房前要拆走的物品，还是仅在租客希望使用时才留下。维修、更换找谁、费用怎么承担，也要具体写明，确保广告、说明资料和合同三者一致。不要笼统地告诉租客，维持日常居住所必需的修缮一律由租客出钱。产权归属不清楚的物品也不要擅自转给租客。\n\n## 交房当天要逐项核对什么？\n\n和租客一起对照清单，查看实际留下的电器、附件和说明书。测试过的，记下哪天、怎么测试的；没测试的，就写“未确认”。如有烧焦的痕迹、漏水等异常，家人不要自行通电试机，应交给房屋管理人员或专业人员处理。\n\n第一次咨询不要求先查好型号，也不必提前换新家电。哪些东西能留，还没想好也可以咨询。[向四叶不动产株式会社咨询：空置房清理之前](https://luck428.com/zh/souzoku/akiya)\n\n## 常见问题\n\n**Q. 找不到空调遥控器，应该怎么写？**\nA. 记为“无遥控器，未确认能否运行”，并确定由谁决定维修、拆走还是更换。不能只看外观照片，就在广告中写“冷暖齐全”。\n\n**Q. 没有说明书的灯具也能随房出租吗？**\nA. 能找到型号就记下来，再核实灯能不能亮、需要更换时涉及哪些部件。家人不必冒险拆下高处的灯具，查不到的部分就标为“未确认”。\n\n**Q. 发布招租广告后更换了设备，要更新哪些材料？**\nA. 同时更新设备清单、招租照片和文字说明，以及交给租客的资料。不要继续使用已经处理掉的旧设备照片，交房时与租客一起核对实物。\n\n**Q. 广告里写“免费附带品”，维修费就由租客承担吗？**\nA. 单凭这个称呼（日文「サービス品」）并不能决定。要结合合同和现场实际情况，核实双方约定出租哪些设备、发生故障联系谁，以及维修怎么处理。\n\n## 参考来源（日本原始资料，日文）\n\n- [日本国土交通省：《住宅租赁标准合同》示范文本](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000023.html)\n- [日本国土交通省：《住宅租赁标准合同》租金债务担保公司版，首页第（1）栏“租赁标的物”（PDF）](https://www.mlit.go.jp/common/001479824.pdf)\n- [日本国土交通省：《关于恢复原状的纠纷与指南》问答](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000024.html)\n\n资料核对日期：2026年11月29日。\n\n以上是招租前整理设备信息的一般示例。个别特别约定是否有效、修缮费用应由谁承担，请根据具体情况和合同内容咨询具备相应日本执业资格的专业人士。\n\n本文仅提供一般信息。涉及具体事项的法律判断，请咨询具备相应日本执业资格的专业人士。房地产中介业务由四叶不动产株式会社负责。如另行委托其他专业人士，由您分别与对方直接签约，各方之间不支付或收取介绍费。\n\n[浦松丈二｜四叶不动产株式会社代表董事、日本宅地建物取引士](https://luck428.com/zh/about/uramatsu)\n\n更新日期：2026年11月29日",
+        "faq": [
+          {
+            "question": "找不到空调遥控器，应该怎么写？",
+            "answer": "记为“无遥控器，未确认能否运行”，并确定由谁决定维修、拆走还是更换。不能只看外观照片，就在广告中写“冷暖齐全”。"
+          },
+          {
+            "question": "没有说明书的灯具也能随房出租吗？",
+            "answer": "能找到型号就记下来，再核实灯能不能亮、需要更换时涉及哪些部件。家人不必冒险拆下高处的灯具，查不到的部分就标为“未确认”。"
+          },
+          {
+            "question": "发布招租广告后更换了设备，要更新哪些材料？",
+            "answer": "同时更新设备清单、招租照片和文字说明，以及交给租客的资料。不要继续使用已经处理掉的旧设备照片，交房时与租客一起核对实物。"
+          },
+          {
+            "question": "广告里写“免费附带品”，维修费就由租客承担吗？",
+            "answer": "单凭这个称呼（日文「サービス品」）并不能决定。要结合合同和现场实际情况，核实双方约定出租哪些设备、发生故障联系谁，以及维修怎么处理。"
+          }
+        ]
+      }
+    }
   }
 ];
