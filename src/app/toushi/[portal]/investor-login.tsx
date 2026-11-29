@@ -41,6 +41,7 @@ export default function InvestorLogin({path,locale,item,budget,kind,region,statu
         {status === "invite-required" && <p role="alert" className={s.warning}>{t("inviteRequired")}</p>}
         {status === "members-retry" && <p role="alert" className={s.warning}>{t("memberRetry")}</p>}
         <InviteForm path={path} locale={locale} item={item} budget={budget} kind={kind} region={region} allowDemo={allowsDemoOverview()}/>
+        <p className={s.note}>{t("auditNotice")}</p>
         <aside className={s.signInDiscreet} aria-labelledby="folia-discretion">
           <h2 id="folia-discretion">{t("discreetTitle")}</h2><p>{t("discreetBody")}</p><p>{t("discreetReferral")}</p>
         </aside>

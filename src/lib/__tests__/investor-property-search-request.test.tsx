@@ -10,9 +10,14 @@ vi.mock("next/headers", () => ({ cookies: async () => ({
   get: (key: string) => key === COOKIE && state.token ? { value: state.token }
     : key === OVERVIEW_COOKIE && state.shared ? { value: "fixture-shared" } : undefined,
 }) }));
+// Mock only the additional DB control layer here; preserve real cookie verification.
+vi.mock("@/lib/investor-invite-control", async () => {
+  const { getMember } = await vi.importActual<typeof import("../investor-lounge")>("@/lib/investor-lounge");
+  return { authorizeInvestorMember: async (token?: string) => getMember(token) };
+});
 vi.mock("@/lib/investor-audit", () => ({
-  authorizeInvestorOverview: async (token?: string) => token === "fixture-shared",
-  auditInvestor: async () => true,
+  authorizeInvestorOverviewActor: async (token?: string) => token === "fixture-shared" ? "overview-fixture" : null,
+  auditInvestorView: async () => true,
 }));
 
 const portal = "folia-aurea-123456";

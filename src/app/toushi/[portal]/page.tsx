@@ -5,9 +5,10 @@ import { investorCopy } from "./copy";
 import { notFound } from "next/navigation";
 import { investorMaterialsPath, isInvestorPortal } from "@/lib/investor-path";
 import { cookies } from "next/headers";
-import { activeFolders, COOKIE, OVERVIEW_COOKIE, getMember, getDocument, isInvestorId, investorBudget, investorBudgets, investorKind, investorKindFilters, investorKindGroup, investorPriceBand, investorGallery, investorCover, investorRegion, investorRegions, type InvestorBudget, type InvestorCatalogItem, type InvestorKindFilter, type InvestorRegion } from "@/lib/investor-lounge";
+import { activeFolders, COOKIE, OVERVIEW_COOKIE, getDocument, isInvestorId, investorBudget, investorBudgets, investorKind, investorKindFilters, investorKindGroup, investorPriceBand, investorGallery, investorCover, investorRegion, investorRegions, type InvestorBudget, type InvestorCatalogItem, type InvestorKindFilter, type InvestorRegion } from "@/lib/investor-lounge";
 import { loadInvestorCatalog } from "@/lib/investor-catalog";
-import { auditInvestor, authorizeInvestorOverview } from "@/lib/investor-audit";
+import { authorizeInvestorMember } from "@/lib/investor-invite-control";
+import { auditInvestorView, authorizeInvestorOverviewActor } from "@/lib/investor-audit";
 import LanguageNav from "./language-nav";
 import ClubWordmark from "./club-wordmark";
 import CopyEmail from "./copy-email";
@@ -52,13 +53,14 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
   const locale = investorLocale(lang);
   const t = (key: Parameters<typeof investorCopy>[1]) => investorCopy(locale, key);
   const jar = await cookies();
-  const commonMember = view === "members" && await authorizeInvestorOverview(jar.get(OVERVIEW_COOKIE)?.value);
-  const member = view === "private" ? getMember(jar.get(COOKIE)?.value) : null;
+  const overviewActor = view === "members" ? await authorizeInvestorOverviewActor(jar.get(OVERVIEW_COOKIE)?.value) : null;
+  const commonMember = !!overviewActor;
+  const member = view === "private" ? await authorizeInvestorMember(jar.get(COOKIE)?.value) : null;
   if (!commonMember && !member) return <InvestorLogin path={path} locale={locale}
     item={isInvestorId(item) ? item : undefined} budget={budget} kind={kind} region={region} status={status}/>;
   const folders = activeFolders(member);
   const selected = !item && folder ? folders.find(entry => entry.id === folder) : undefined;
-  const ready = member && await auditInvestor(member.id, selected ? "folder_open" : "page_view", selected?.id);
+  const ready = !!member;
   const privateUrl = (folderId?: string) => path + "?" + new URLSearchParams({
     view: "private", ...(locale !== "ja" ? {lang: locale} : {}), ...(folderId ? {folder: folderId} : {}),
   }).toString();
@@ -68,6 +70,10 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
   const showOverview = !!ready || commonMember;
   const listings = ready && member ? await loadInvestorCatalog(member.id) : commonMember ? await loadInvestorCatalog(null) : [];
   const selectedItem = isInvestorId(item) ? listings.find(listing=>listing.id === item) : undefined;
+  const actor = member?.id ?? overviewActor;
+  if (!actor || !(await auditInvestorView(actor, selected?.id, selectedItem?.id))) {
+    return <InvestorLogin path={path} locale={locale} budget={budget} kind={kind} region={region} status="unavailable"/>;
+  }
   const itemUrl = (value: string) => base() + "&item=" + encodeURIComponent(value);
   const entries = item ? (selectedItem ? [selectedItem] : []) : listings.filter((x) => (!budget || (x.priceYen !== null && investorPriceBand(x.priceYen) === budget)) && (!kind || investorKindGroup(x.kind) === kind) && (!region || x.region === region));
   const gallery = selectedItem ? investorGallery(selectedItem) : [];
