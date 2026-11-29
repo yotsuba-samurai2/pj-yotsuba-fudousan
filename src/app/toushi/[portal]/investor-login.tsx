@@ -31,16 +31,19 @@ export default function InvestorLogin({path,locale,item,budget,kind,region,statu
         <p className={s.signInEyebrow}>PRIVATE PROPERTY CLUB</p>
         <h1 id="folia-signin-title" className={s.clubHeroLockup}><span className={s.clubSeal} aria-hidden="true"/><ClubWordmark locale={locale}/></h1>
         <div className={s.signInLine} aria-hidden="true"/>
-        <PropertySearchRequest locale={locale}/>
         <div className={s.signInWelcome}>
-          <p>{t("welcome")}</p><p>{t("welcomeStory")}</p>
+          <p>{t("welcomeStory")}</p>
         </div>
-        <p className={s.signInInstruction}>{t("loginInstruction")}</p>
+        <section className={s.signInBox} aria-labelledby="club-login-heading">
+          <h2 id="club-login-heading">{t("loginHeading")}</h2>
+          <p className={s.signInInstruction}>{t("loginInstruction")}</p>
         {status === "retry" && <p role="alert" className={s.warning}>{t("retry")}</p>}
         {status === "unavailable" && <p role="alert" className={s.warning}>{t("unavailable")}</p>}
         {status === "invite-required" && <p role="alert" className={s.warning}>{t("inviteRequired")}</p>}
         {status === "members-retry" && <p role="alert" className={s.warning}>{t("memberRetry")}</p>}
         <InviteForm path={path} locale={locale} item={item} budget={budget} kind={kind} region={region} allowDemo={allowsDemoOverview()}/>
+        </section>
+        <PropertySearchRequest locale={locale}/>
         <aside className={s.signInDiscreet} aria-labelledby="folia-discretion">
           <h2 id="folia-discretion">{t("discreetTitle")}</h2><p>{t("discreetBody")}</p><p>{t("discreetReferral")}</p>
         </aside>
