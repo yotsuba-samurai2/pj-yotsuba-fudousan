@@ -275,7 +275,7 @@
 .cardMeasure{font-size:.8rem;color:#59453d;margin:0 0 8px}
 .detailMaterials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
 .materialSection{min-width:0;border:1px solid #dfd0b7;border-radius:6px;background:#fffcf6;padding:12px}
-.materialSection h4{margin:0 0 8px;color:#651d2f}
+.materialSection h2{font-size:1.05rem;margin:0 0 8px;color:#651d2f}
 .materialDrawing{display:block;width:100%;height:auto}
 .materialNote{font-size:.79rem;line-height:1.55;color:#644f44;margin:.55em 0 0}
 .rentRoll{width:100%;border-collapse:collapse;font-size:.78rem;overflow-wrap:anywhere}
@@ -283,11 +283,24 @@
 #request-heading{scroll-margin-top:16px}
 @media(max-width:700px){.detailMaterials{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.contactDock{flex-direction:column;gap:3px;padding-block-start:6px}.contactDockActions a{font-size:.81rem}}
-.gallery h4{margin-bottom:9px;color:#651d2f}
+.propertyDetail h1{font-size:clamp(1.6rem,3.2vw,2.35rem);line-height:1.35;margin:4px 0 10px;overflow-wrap:anywhere}
+.gallery h2{font-size:1.05rem;margin-bottom:9px;color:#651d2f}
 .photoGallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px}
 .photoGallery figure{margin:0;min-width:0}
 .photoGallery img{display:block;width:100%;height:auto;background:#f6eddc;border-radius:5px}
 .photoGallery figcaption{font-size:.8rem;margin-top:4px}
+.propertyCard:focus-visible,.galleryLink:focus-visible{outline:3px solid #651d2f;outline-offset:3px}
+.cardMore{display:flex;align-items:center;justify-content:space-between;gap:.6rem;min-height:44px;padding:8px 10px;border:1px solid #d3b591;border-radius:5px;background:#f8edd9;color:#651d2f;font-size:.89rem;font-weight:650;line-height:1.35}
+.cardMore span{flex:none}
+.coverBadge,.galleryLink span{position:absolute;z-index:1;right:7px;bottom:7px;padding:3px 7px;background:#fffaf2;color:#572236;border:1px solid #d5c1a4;border-radius:4px;font-size:.75rem;line-height:1.35}
+.coverImage{display:block;position:absolute;inset:0}
+.coverImage:focus-visible{outline:3px solid #651d2f;outline-offset:-3px;z-index:1}
+.propertyArt[data-media-kind="floorplan"] img,.propertyDetailArt[data-media-kind="floorplan"] img{object-fit:contain}
+.editorNote{margin:16px 0;padding:12px 16px;background:#fbf5e9;border-inline-start:3px solid #ac824e;overflow-wrap:anywhere}
+.editorNote h2{font-size:1.05rem;margin:0 0 5px;color:#651d2f}
+.editorNote p{margin:0;white-space:pre-line}
+.galleryLink{display:block;position:relative}
+.galleryLink span{font-size:1rem}
 
 .clubFooter{align-items:center;row-gap:14px;margin-top:36px;padding-block:23px 32px;border-top:1px solid #dfcfb5}
 .clubFooter form{margin-inline-start:auto}

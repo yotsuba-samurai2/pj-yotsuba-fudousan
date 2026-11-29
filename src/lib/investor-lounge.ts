@@ -19,6 +19,8 @@ export function investorPriceBand(priceYen: number): InvestorBudget {
 }
 const localized = z.string().trim().min(1).max(500);
 const text = z.object({ ja: localized, en: localized, zh: localized, "zh-tw": localized });
+const mediaKind = z.enum(["photo", "cg", "floorplan"]);
+export type InvestorMediaKind = z.infer<typeof mediaKind>;
 export const investorKinds = ["building", "business", "land", "residence"] as const;
 export type InvestorKind = (typeof investorKinds)[number];
 export const investorKindFilters = ["investment", "residence", "land"] as const;
@@ -39,6 +41,8 @@ export function investorRegion(value: unknown): InvestorRegion | undefined {
 
 const publicItem = z.object({
   id, title: text, summary: text,
+  // Only owner-supplied, member-facing copy; no fallback into another language.
+  editorComment: z.partialRecord(text.keyof(), z.string().trim().max(500)).optional(),
   area: text.optional(),
   region: z.enum(investorRegions).optional(),
   floorM2: z.number().positive().finite().optional(),
@@ -54,12 +58,14 @@ const publicItem = z.object({
   illustrationNo: z.number().int().min(1).max(20).optional(),
   photos: z.array(z.object({
     id,
+    kind: mediaKind.optional(),
     storageKey: z.string().max(260).regex(/^member-gallery\/[A-Za-z0-9_-]{1,100}\.(?:jpg|jpeg|png|webp)$/),
     approved: z.boolean(),
     redactionChecked: z.boolean(),
     caption: text.optional(),
   })).max(80).optional(),
   thumbnail: z.object({
+    kind: mediaKind.optional(),
     storageKey: z.string().max(260).regex(/^member-thumbnails\/[A-Za-z0-9_-]{1,100}\.(?:jpg|jpeg|png|webp)$/),
     approved: z.boolean(),
     redactionChecked: z.boolean().optional(),
@@ -216,10 +222,13 @@ export function investorGallery(item: CatalogItem) {
   if (new Set(photos.map(p => p.id)).size !== photos.length) return [];
   return photos.filter(p => p.approved && p.redactionChecked);
 }
+export function investorCover(item: CatalogItem) {
+  const thumb = item.thumbnail;
+  return thumb?.approved && thumb.redactionChecked ? thumb : investorGallery(item)[0] ?? null;
+}
 export function investorThumbnail(items: CatalogItem[], id: string, photoId?: string) {
   const item = items.find(entry => entry.id === id);
   if (!item) return null;
   if (photoId !== undefined) return investorGallery(item).find(p => p.id === photoId)?.storageKey ?? null;
-  const photo = item.thumbnail;
-  return photo?.approved && photo.redactionChecked ? photo.storageKey : investorGallery(item)[0]?.storageKey ?? null;
+  return investorCover(item)?.storageKey ?? null;
 }
