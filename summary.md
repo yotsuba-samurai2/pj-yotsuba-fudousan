@@ -1,11 +1,28 @@
-# コラムの自動公開とSearch Consoleの確認（2026/11/30 0:46:08）
+# コラムの自動公開とSearch Consoleの確認（2026/11/30 1:26:31）
 
 ## 正午の自動公開
 
-- 公開結果：部分成功
-- 公開した記事：2本
-  - https://luck428.com/column/akiya-chintai-aircon-shomei-setsubihyo　空き家のエアコンや照明は残せる？ 募集前に作る設備表
-  - https://luck428.com/column/bunkyo-akiya-kazai-mitsumori-hikaku　文京区で実家の片付けを頼む前に。「一式」の見積りを比べる5項目
+- 公開結果：dry-run
+- dry-run（公開していません）：公開予定 18本
+  - https://luck428.com/column/akiya-amajimi-shuri-rireki-memo　実家の天井に古い雨染み。見積りや査定で役立つ修繕履歴の残し方
+  - https://luck428.com/column/akiya-baikyaku-sateisho-zentei-hikaku　片付け前の空き家、2社の売却査定が違ったら？ 先にそろえる4つの前提
+  - https://luck428.com/column/akiya-diy-chintai-nuru-mae-shodaku　空き家をDIY可で貸したい。借主が壁を塗る前に決めること
+  - https://luck428.com/column/akiya-hitoma-nimotsu-kashihan-i　実家の一部屋だけ荷物を残して貸したい。図面で先に確かめること
+  - https://luck428.com/column/akiya-jibun-de-tsukau-hi-kashikata　数年後に家族が使う空き家、いつまで貸せる？ 入居予定日から逆算する方法
+  - https://luck428.com/column/akiya-junkai-chintai-kanri-kirikae　空き家の見回り契約は、貸した後もそのまま？ 募集・入居時の引継ぎ表
+  - https://luck428.com/column/akiya-jutakuloan-chintai-ginko-sodan　住宅ローン返済中の自宅を貸したい。募集の前に金融機関に聞くこと
+  - https://luck428.com/column/akiya-kagi-azukari-hokan-henkyaku　空き家の合鍵を預ける前に。遠方の家主が受取票に残したいこと
+  - https://luck428.com/column/akiya-kagu-tatemono-chosa-mienai　家具が残った実家でも建物状況調査はできる？ 見えない場所の伝え方
+  - https://luck428.com/column/akiya-kaigo-bed-rental-kaishu　実家に介護ベッドが残ったら。家財整理の前に「返すもの」を見分ける方法
+  - https://luck428.com/column/akiya-kasaihoken-mukyoju-tsutaekata　実家が空き家になったら火災保険はどう伝える？ 解約する前の確認メモ
+  - https://luck428.com/column/akiya-mansion-kagu-hanshutsu-kanri　空き家マンションから家具を出す日、管理室に先に聞くこと
+  - https://luck428.com/column/akiya-pet-chintai-oya-boshu-joken　実家を「ペット可」で貸す前に。床を張り替えるより先に決める飼育条件
+  - https://luck428.com/column/akiya-reform-yachin-kaishu-hikaku　空き家を貸す前のリフォーム、家賃差で何年かかる？ 2案を比べる計算例
+  - https://luck428.com/column/akiya-shashin-sodan-kokoku-tsukaiwake　実家の売却・賃貸で室内写真を頼まれたら？ 相談用と広告用の分け方
+  - https://luck428.com/column/akiya-shisetsu-nyukyo-oya-no-kibo-memo　親が施設に入ったら、実家をどうする？ 最初の面会で聞きたい3つのこと
+  - https://luck428.com/column/bunkyo-akiya-ame-naisui-genchi-zen　文京区の空き家を見に行く前に。大雨時の内水・洪水マップはどう使い分ける？
+  - https://luck428.com/column/bunkyo-akiya-zumen-gaiyosho-daicho　文京区の実家の図面が見つからない。建築計画概要書と台帳証明で分かること
+- 公開した記事：0本
 - 公開保留：60本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。
 - 保留中（自動公開していない）：60本
   - 印刷会社の開業・労務——有機溶剤や深夜勤務の安全衛生と労働時間管理
@@ -133,8 +150,8 @@
 
 ## Search Console
 
-- サイトマップを送り直しました（https://luck428.com/sitemap.xml）
-- 確認の対象：直近45日の日本語コラム 209本（今回確かめたのは102本）
+- dry-run のため、Search Console への接続・サイトマップ送信・URL検査を行っていません
+- 確認の対象：直近45日の日本語コラム 209本（今回確かめたのは0本）
 - 登録済み（PASS）110本・除外（NEUTRAL）99本・エラー（FAIL）0本・未確認 0本
 
 ## 手でリクエストする候補（公開から3日以上たって未登録）
