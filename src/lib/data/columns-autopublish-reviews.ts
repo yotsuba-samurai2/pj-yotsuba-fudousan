@@ -3367,5 +3367,62 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-11-29",
     "validThrough": "2026-12-01"
+  },
+  {
+    "key": "labor:shogaisha-koyo-goriteki-hairyo-teikyo-gimu-sokushinho",
+    "fingerprint": "126a410a6e3bb6fefe27da006df7bbb95edf015b83e0876cc50a924159027a30",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/law/335AC0000000123/20261001_507AC0000000063",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "Articles 34–35 distinguish recruitment discrimination and discriminatory treatment after hiring; Articles 36-2–36-5 establish accommodation duties, employee consultation and the basis for guidance; Articles 74-6–74-7 distinguish labour-bureau assistance from non-recruitment conciliation by the commission.",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=75059000&dataType=0&pageNo=1",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "Official MHLW statutory text corroborates the scope, actors and distinctions of the cited provisions.",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00009600&dataType=0&pageNo=1",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "MHLW Notice 117 verifies the 2016 effective date, distinction between hiring and post-hire processes, six undue-burden factors, available public-support assumption, feasible alternatives, and notice versus requested explanation.",
+        "verified": true
+      },
+      {
+        "url": "https://www.cao.go.jp/press/new_wave/20240520.html",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "Private-sector accommodation rule effective April 2024 is distinct from the specialized employment regime.",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/shougaisha-koyou_00002.html",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "June 1 disability-employment situation reporting and Hello Work as the submission route.",
+        "verified": true
+      },
+      {
+        "url": "https://www.jeed.go.jp/disability/about_levy_grant_system.html",
+        "checkedAt": "2026-11-29",
+        "relevantClaim": "JEED levy and adjustment-grant system applies separately from the accommodation duty and has employer-size eligibility rules.",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/554"
+    },
+    "reviewedAt": "2026-11-29",
+    "validThrough": "2026-12-01"
   }
 ];
