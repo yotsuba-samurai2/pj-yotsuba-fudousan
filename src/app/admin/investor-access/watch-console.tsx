@@ -166,12 +166,12 @@ export default function InvestorWatchConsole() {
       <p className="text-sm">{model.mode === "required" ? "確認済みの招待だけが利用できます。未確認・停止済み・期限切れは開けません。"
         : model.mode === "prepare" ? "移行準備中：名簿にある未確認の招待もまだ利用できます。停止済みはこの段階でも利用できません。"
         : "招待設定の誤りによりアクセスを拒否しています。運用設定を確認してください。" }
-        {model.mode === "prepare" && " 切替前の未確認：" + pending + "件。"}</p>
+        {model.mode === "prepare" && " 利用未確認：" + pending + "件。"}</p>
       <p className="text-sm">所有者の記録除外：設定{model.ownerAliases}アドレス／有効期限内の招待との一致{model.matchedAliases}アドレス。
         {model.matchedAliases < model.ownerAliases && " 一致しない分は社内台帳で確認し、切替を保留してください。"}</p>
-      <p className="text-sm">最近アクセスのあった順です。氏名との照合は社内の招待台帳で行ってください。</p>
-      <div className="overflow-x-auto"><table className="w-full text-left text-sm"><thead><tr>{["招待ID","状態","最終アクセス（日本）","招待期限（日本）","操作"].map(h=><th key={h} scope="col" className="p-2">{h}</th>)}</tr></thead>
-        <tbody>{model.invites.map(i=><tr className="scroll-mt-4 border-t" id={"watch-invite-"+i.id} key={i.id}><td className="max-w-48 break-all p-2"><code>{i.id}</code></td><td className="p-2">{states[i.state]}{i.revokedAt && <small className="block">{when(i.revokedAt)}</small>}</td><td className="p-2">{i.omitted ? "所有者・記録対象外" : when(i.lastSeen)}</td><td className="p-2">{when(i.expiresAt)}</td>
+      <p className="text-sm">登録メールアドレスはこの管理画面だけに表示し、閲覧履歴には保存しません。</p>
+      <div className="overflow-x-auto"><table className="w-full text-left text-sm"><thead><tr>{["招待ID","登録メールアドレス","状態","最終アクセス（日本）","操作"].map(h=><th key={h} scope="col" className="p-2">{h}</th>)}</tr></thead>
+        <tbody>{model.invites.map(i=><tr className="scroll-mt-4 border-t" id={"watch-invite-"+i.id} key={i.id}><td className="max-w-48 break-all p-2"><code>{i.id}</code></td><td className="max-w-64 break-all p-2">{i.email ?? "—"}</td><td className="p-2">{states[i.state]}{i.revokedAt && <small className="block">{when(i.revokedAt)}</small>}</td><td className="p-2">{i.omitted ? "所有者・記録対象外" : when(i.lastSeen)}</td>
           <td className="p-2"><div className="flex flex-wrap gap-1">
             {!i.omitted && <button className={button} onClick={()=>apply({...emptyFilters,member:i.id})}>履歴</button>}
             {i.actionTag && model.mode !== "invalid" && <>
@@ -181,9 +181,9 @@ export default function InvestorWatchConsole() {
           </div></td></tr>)}
           {!model.invites.length && <tr><td className="p-2" colSpan={5}>設定済みの招待はありません。</td></tr>}</tbody></table></div>
       {selection && selected && <div role="group" aria-label="招待の変更確認" className="space-y-2 rounded border-2 border-amber-600 bg-amber-50 p-3">
-        <p><strong>対象の招待ID：<code className="break-all">{selected.id}</code></strong>（{states[selected.state]}）</p>
+        <p><strong>対象の招待ID：<code className="break-all">{selected.id}</code></strong>（{states[selected.state]}）{selected.email && <><br/>登録メールアドレス：{selected.email}</>}</p>
         <p>{selection.action === "revoke" ? "この1件を停止します。ログイン中でも次のページ・画像・資料の取得から拒否します。表示済みの画面、保存済みの資料、共有済みの外部リンクは回収できません。停止は取り消せず、再開には新しいID・リンクが必要です。"
-          : "社内台帳で宛先と有効期限を確認したこの1件に限り、現在の招待を有効とします。招待メールや資料は送信しません。"}</p>
+          : "表示された宛先を確認したこの1件に限り、現在の招待を有効とします。招待メールや資料は送信しません。"}</p>
         <button className={button} disabled={changing} onClick={()=>setSelection(null)}>キャンセル</button>{" "}
         <button className={button+" text-red-800"} disabled={stale || changing || selected.actionTag!==selection.tag} onClick={finishChange}>
           {changing ? "反映中…" : selection.action === "revoke" ? "この招待1件を停止する" : "この招待1件の利用を確定する"}</button>

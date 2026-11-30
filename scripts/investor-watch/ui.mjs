@@ -47,6 +47,8 @@ export async function checkWatchUi({origin,authOrigin,token,id,expiresAt,memberC
     await history.getByText("2ページ目・50件",{exact:false}).waitFor();
     await waitRead(()=>history.getByRole("button",{name:"条件を解除"}).click());
     const entry=inv.getByRole("row").filter({has:tab.getByRole("cell",{name:"guest-ui01",exact:true})});
+    await entry.getByRole("cell",{name:"ui-fixture@example.invalid",exact:true}).waitFor();
+    assert.equal(await inv.getByRole("columnheader",{name:/招待期限/}).count(),0);
     await entry.getByRole("button",{name:"利用を確認…"}).click();
     let box=inv.getByRole("group",{name:"招待の変更確認"});
     await box.getByRole("button",{name:"この招待1件の利用を確定する"}).click();

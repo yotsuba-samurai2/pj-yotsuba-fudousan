@@ -148,7 +148,17 @@ export function grants(raw = process.env.INVESTOR_GRANTS) {
 }
 export const hashCode = (code: string) => createHash("sha256").update(code).digest("hex");
 const equal = (a: string, b: string) => a.length === b.length && timingSafeEqual(Buffer.from(a), Buffer.from(b));
-const active = (entry: Grant, now: number) => Date.parse(entry.expiresAt) > now;
+// An existing deadline remains part of the grant signature. The explicit
+// production cutover only changes enforcement for then-current and new grants.
+export function investorInviteEnd(entry: Grant) {
+  const expiry = Date.parse(entry.expiresAt);
+  const configured = process.env.INVESTOR_INVITES_NO_EXPIRY_AFTER;
+  const cutover = configured && z.iso.datetime().safeParse(configured).success ? Date.parse(configured) : NaN;
+  return expiry > cutover ? Infinity : expiry;
+}
+export function activeInvestorGrant(entry: Grant, now = Date.now()) {
+  return investorInviteEnd(entry) > now;
+}
 function signature(payload: string, entry: Grant, key: string) {
   return createHmac("sha256", key).update(`${payload}.${entry.inviteHash}.${entry.email.toLowerCase()}.${entry.expiresAt}`).digest("hex");
 }
@@ -161,13 +171,13 @@ export function normalizeEmail(value: string) {
 export function findInvite(invite: string, entries = grants(), now = Date.now()) {
   if (!/^[A-Za-z0-9_-]{43}$/.test(invite)) return null;
   const digest = hashCode(invite);
-  return entries.find((entry) => active(entry, now) && equal(digest, entry.inviteHash)) ?? null;
+  return entries.find((entry) => activeInvestorGrant(entry, now) && equal(digest, entry.inviteHash)) ?? null;
 }
 export function signIn(entry: Grant, address: string, key = process.env.INVESTOR_SESSION_KEY, now = Date.now()) {
-  if (!keyIsValid(key) || !active(entry, now)) return null;
+  if (!keyIsValid(key) || !activeInvestorGrant(entry, now)) return null;
   const submitted = normalizeEmail(address);
   if (!submitted || !equal(hashCode(submitted), hashCode(entry.email.toLowerCase()))) return null;
-  const end = Math.min(now + SESSION_SECONDS * 1_000, Date.parse(entry.expiresAt));
+  const end = Math.min(now + SESSION_SECONDS * 1_000, investorInviteEnd(entry));
   const payload = `${entry.id}.${end}`;
   return `${payload}.${signature(payload, entry, key)}`;
 }
@@ -178,7 +188,7 @@ export function getMember(token?: string, entries = grants(), key = process.env.
   const [, memberId, expiry, sig] = match;
   if (Number(expiry) <= now) return null;
   const entry = entries.find((e) => e.id === memberId);
-  return entry && active(entry, now) && equal(signature(`${memberId}.${expiry}`, entry, key), sig) ? entry : null;
+  return entry && activeInvestorGrant(entry, now) && equal(signature(`${memberId}.${expiry}`, entry, key), sig) ? entry : null;
 }
 export function activeDocuments(member: Grant | null, now = Date.now()) {
   return (member?.documents ?? []).filter(doc => doc.disclosureApproved && !doc.closed && doc.release.nameUp !== "pending" && doc.release.agreement !== "pending" &&
@@ -206,7 +216,7 @@ export function allowsDemoOverview(environment = process.env.NODE_ENV) {
   return environment === "development" || environment === "test";
 }
 export function hasActiveOverviewGrant(digest: string, entries = grants(), key = process.env.INVESTOR_SESSION_KEY, now = Date.now()) {
-  return entries.some(entry => active(entry, now) && equal(digest, investorEmailDigest(entry.email,key) ?? ""));
+  return entries.some(entry => activeInvestorGrant(entry, now) && equal(digest, investorEmailDigest(entry.email,key) ?? ""));
 }
 export function openMemberOverview(address: string, entries = grants(), key = process.env.INVESTOR_SESSION_KEY, now = Date.now()) {
   const digest = investorEmailDigest(address,key);

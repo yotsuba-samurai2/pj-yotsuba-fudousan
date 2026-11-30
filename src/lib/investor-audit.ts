@@ -91,6 +91,16 @@ export async function reserveInvestorAttempt(member: string) {
   return allowed.length === 1;
 }
 
+/** Atomically consume a verified, short-lived challenge. */
+export async function consumeInvestorChallenge(nonce: string) {
+  if (!/^[a-f0-9]{32}$/.test(nonce)) return false;
+  const used = await prisma.$executeRaw`
+    INSERT INTO "investor_signin_limit" ("member_id","window_start","attempts")
+    VALUES (${"email-used-"+nonce}, CURRENT_TIMESTAMP, 1)
+    ON CONFLICT ("member_id") DO NOTHING`;
+  return used === 1;
+}
+
 async function overviewEnabled(digest: string) {
   const [row] = await prisma.$queryRaw<{ enabled: boolean }[]>`
     SELECT "enabled" FROM "investor_overview_members" WHERE "email_digest" = ${digest}`;

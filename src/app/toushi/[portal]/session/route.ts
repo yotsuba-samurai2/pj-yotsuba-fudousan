@@ -1,10 +1,15 @@
 import { investorAbout, investorLocale } from "@/lib/investor-locales";
 import { investorMaterialsPath, isInvestorPortal } from "@/lib/investor-path";
 import { NextRequest, NextResponse } from "next/server";
-import { COOKIE, OVERVIEW_COOKIE, SESSION_SECONDS, allowsDemoOverview, commonAttemptScope, findInvite, investorBudget, investorEmailDigest, investorKind, investorRegion, isInvestorId, issueMemberOverview, signIn } from "@/lib/investor-lounge";
+import { COOKIE, OVERVIEW_COOKIE, SESSION_SECONDS, allowsDemoOverview, commonAttemptScope, findInvite, investorBudget, investorEmailDigest, investorKind, investorRegion, isInvestorId, issueMemberOverview, normalizeEmail, signIn } from "@/lib/investor-lounge";
 
 import { inviteCanAccess } from "@/lib/investor-invite-control";
-import { auditInvestor, investorOverviewRegistered, reserveInvestorAttempt } from "@/lib/investor-audit";
+import { auditInvestor, consumeInvestorChallenge, investorOverviewRegistered, reserveInvestorAttempt } from "@/lib/investor-audit";
+
+import { Resend } from "resend";
+import { FROM_EMAIL } from "@/lib/contact-mail";
+import { activeGrantsForEmail, CHALLENGE_COOKIE, CHALLENGE_SECONDS, challengeGrant, createChallenge, emailLoginEnabled, readChallenge } from "@/lib/investor-email-challenge";
+import { emailLoginCopy } from "../email-login-copy";
 
 export async function POST(request: NextRequest, {params}: {params: Promise<{portal:string}>}) {
   if (!isInvestorPortal((await params).portal)) return new NextResponse(null,{status:404});
@@ -58,6 +63,55 @@ async function submit(request: NextRequest, origin: string, path: string) {
     httpOnly: true,
     sameSite: "strict" as const,
   };
+  const intent = form.get("intent");
+  if (intent === "email-start" || intent === "email-code") {
+    if (!emailLoginEnabled()) return new NextResponse(null,{status:404});
+    const redirect = (status: string) => {
+      next.searchParams.set("status",status);
+      return NextResponse.redirect(next,303);
+    };
+    try {
+      if (intent === "email-start") {
+        const address = normalizeEmail(form.get("email") || "");
+        const ip = request.headers.get("x-vercel-forwarded-for")?.split(",")[0]?.trim() || "unknown";
+        const ipScope = commonAttemptScope("email-login:"+ip);
+        const addressDigest = investorEmailDigest(address);
+        let eligible = null;
+        if (ipScope && addressDigest && await reserveInvestorAttempt(ipScope) &&
+            await reserveInvestorAttempt("email-send-"+addressDigest)) {
+          const candidates = activeGrantsForEmail(address);
+          const active = [];
+          for (const candidate of candidates) if (await inviteCanAccess(candidate)) active.push(candidate);
+          if (active.length === 1) eligible = active[0];
+        }
+        const challenge = createChallenge(eligible);
+        if (eligible) {
+          const copy = emailLoginCopy(locale);
+          const {error} = await new Resend(process.env.RESEND_API_KEY).emails.send({
+            from: `Yotsuba Club <${FROM_EMAIL}>`, to: eligible.email,
+            subject:copy.subject, text:copy.mail+"\n\n"+challenge.code,
+          },{idempotencyKey:"investor-login/"+challenge.nonce});
+          if (error) console.error("investor_email_code_send_failed");
+        }
+        const response = redirect("code-sent");
+        response.cookies.set(CHALLENGE_COOKIE,challenge.cookie,{...cookieOptions,maxAge:CHALLENGE_SECONDS});
+        return response;
+      }
+      const challenge = readChallenge(request.cookies.get(CHALLENGE_COOKIE)?.value);
+      if (!challenge || !(await reserveInvestorAttempt("email-verify-"+challenge.nonce))) return redirect("code-retry");
+      const member = challengeGrant(challenge,form.get("code") || "");
+      if (!member || !(await inviteCanAccess(member)) || !(await consumeInvestorChallenge(challenge.nonce))) return redirect("code-retry");
+      const token=signIn(member,member.email);
+      if (!token || !(await auditInvestor(member.id,"sign_in"))) return redirect("unavailable");
+      next.searchParams.set("view","private");
+      const response=NextResponse.redirect(next,303);
+      response.cookies.set(CHALLENGE_COOKIE,"",{...cookieOptions,maxAge:0});
+      response.cookies.set(COOKIE,token,{...cookieOptions,maxAge:SESSION_SECONDS});
+      return response;
+    } catch {
+      return redirect(intent === "email-start" ? "code-sent" : "code-retry");
+    }
+  }
   if (form.get("intent") === "members" && !form.has("invite")) {
     if (!allowsDemoOverview()) {
       next.searchParams.set("status", "invite-required");
@@ -107,6 +161,9 @@ async function submit(request: NextRequest, origin: string, path: string) {
   }
   const response = NextResponse.redirect(logout ? investorAbout[locale] : next, 303);
   response.cookies.set(COOKIE, token || "", {...cookieOptions, maxAge: token ? SESSION_SECONDS : 0});
-  if (logout) response.cookies.set(OVERVIEW_COOKIE, "", {...cookieOptions, maxAge: 0});
+  if (logout) {
+    response.cookies.set(OVERVIEW_COOKIE, "", {...cookieOptions, maxAge: 0});
+    response.cookies.set(CHALLENGE_COOKIE, "", {...cookieOptions, maxAge: 0});
+  }
   return response;
 }

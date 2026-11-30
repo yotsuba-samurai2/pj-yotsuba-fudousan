@@ -141,7 +141,9 @@ try {
   let s=await snapshot();assert.equal(s.mode,"prepare");assert.equal(s.activeCount,0);assert.equal(s.ownerAliases,3);assert.equal(s.matchedAliases,3);
   assert.equal(s.invites.find(i=>i.id==="guest-expired").state,"expired");
   assert.ok(s.invites.find(i=>i.id==="owner-0001").omitted);
-  assert.ok(!JSON.stringify(s).includes("Fixture display name") && !JSON.stringify(s).includes("@example.invalid"));
+  assert.ok(!JSON.stringify(s).includes("Fixture display name"));
+  assert.equal(s.invites.find(i=>i.id==="owner-0001").email,"owner1@example.invalid");
+  assert.ok(!JSON.stringify(s.rows).includes("@example.invalid"));
   const b=await login("b","b@example.invalid");assert.match(b.location,/view=private/); // existing pending allowed in prepare
   for (const id of ["guest-0001","owner-0001","owner-0002","owner-0003"]) await change(id,"confirm");
   await startApp("required");
@@ -152,10 +154,10 @@ try {
   const cards=await page(a.cookie,"?view=private");
   assert.match(cards,/SYNTHETIC_ITEM_0/);assert.doesNotMatch(cards,/LEGACY_ENV_ONLY/);
   assert.match(cards,/id="property-search-title"/);assert.match(cards,/YOTSUBA-REQUEST/);
-  assert.match(cards,/表面利回り（満室想定）/);assert.match(cards,/5\.79%/);
+  assert.match(cards,/表面利回り（満室想定）/);assert.match(cards,/5\.79(?:<!-- -->)?%/);
   assert.match(cards,/ネームアップ必須/);
   const material=await page(a.cookie,"?view=private&item=item-0000");
-  assert.match(material,/表面利回り（満室想定）/);assert.match(material,/5\.79%/);
+  assert.match(material,/表面利回り（満室想定）/);assert.match(material,/5\.79(?:<!-- -->)?%/);
   assert.match(material,/区画図・測量図/);assert.match(material,/material-map/);assert.match(material,/photo=map-0001/);
   assert.match(material,/ネームアップと秘密保持契約の締結後/);assert.doesNotMatch(material,/photo=rent-0001/);
   for (let i=0;i<5;i++) {const html=await page(a.cookie,"?view=private&item=item-000"+i);assert.ok(html.includes("SYNTHETIC_ITEM_"+i));assert.ok(!html.includes("/admin/investor-access"));}

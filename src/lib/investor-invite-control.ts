@@ -1,6 +1,6 @@
 import { createHmac } from "node:crypto";
 import { prisma } from "@/lib/prisma";
-import { getMember, grants, type Grant } from "@/lib/investor-lounge";
+import { getMember, grants, type Grant, activeInvestorGrant } from "@/lib/investor-lounge";
 import { investorAuditScope } from "@/lib/investor-audit-scope";
 import type { InviteAction, InviteMode, InviteState, InviteWatch } from "@/lib/investor-watch-shared";
 
@@ -18,13 +18,13 @@ function revision(grant: Grant, domain: "row" | "action") {
 export function classifyInvite(grant: Grant | undefined, stored?: Stored, now = Date.now()): InviteState {
   if (stored?.revoked_at) return "revoked";
   if (!grant) return "removed";
-  if (Date.parse(grant.expiresAt) <= now) return "expired";
+  if (!activeInvestorGrant(grant, now)) return "expired";
   if (!stored) return "pending";
   return stored.revision === revision(grant, "row") ? "active" : "changed";
 }
 export async function inviteCanAccess(grant: Grant) {
   const mode = inviteControlMode();
-  if (mode === "invalid" || Date.parse(grant.expiresAt) <= Date.now()) return false;
+  if (mode === "invalid" || !activeInvestorGrant(grant)) return false;
   // No cache: stopping a grant also covers previously signed member cookies.
   const [row] = await prisma.$queryRaw<Stored[]>`
     SELECT member_id,revision,revoked_at,omit_activity FROM investor_invite_controls WHERE member_id = ${grant.id}`;
@@ -45,7 +45,7 @@ export async function watchedInvites(): Promise<InviteWatch[]> {
   return [...new Set([...directory.keys(), ...stored.keys()])].map(id => {
     const g = directory.get(id), row = stored.get(id);
     const state = classifyInvite(g,row);
-    return { id, state, expiresAt: g?.expiresAt ?? null, revokedAt: row?.revoked_at?.toISOString() ?? null, lastSeen: null, omitted: !!row?.omit_activity || exclusions.history.includes(id),
+    return { id, email: g?.email ?? null, state, revokedAt: row?.revoked_at?.toISOString() ?? null, lastSeen: null, omitted: !!row?.omit_activity || exclusions.history.includes(id),
       actionTag: g && (state === "active" || state === "pending") ? revision(g,"action") : null };
   });
 }
@@ -54,7 +54,7 @@ export async function watchedInvites(): Promise<InviteWatch[]> {
 export async function changeInviteControl(id: string, action: InviteAction, tag: string) {
   if (inviteControlMode() === "invalid") return false;
   const grant = grants().find(g => g.id === id);
-  if (!grant || Date.parse(grant.expiresAt) <= Date.now() || revision(grant,"action") !== tag) return false;
+  if (!grant || !activeInvestorGrant(grant) || revision(grant,"action") !== tag) return false;
   const rev = revision(grant,"row");
   const omit = investorAuditScope().isOwner(grant);
   if (action === "confirm") {
