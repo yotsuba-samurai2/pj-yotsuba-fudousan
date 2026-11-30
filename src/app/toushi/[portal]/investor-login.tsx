@@ -7,14 +7,11 @@ import LanguageNav from "./language-nav";
 import ClubWordmark from "./club-wordmark";
 import CopyEmail from "./copy-email";
 import PropertySearchRequest from "./property-search-request";
-import { emailLoginEnabled } from "@/lib/investor-email-challenge";
-import { emailLoginCopy } from "./email-login-copy";
 import s from "./portal.module.css";
 
 export default function InvestorLogin({path,locale,item,budget,kind,region,status}:{
   path:string; locale:InvestorLocale; item?:string; budget?:InvestorBudget; kind?:InvestorKindFilter; region?:InvestorRegion; status?:string;
 }) {
-  const emailLogin = emailLoginEnabled();
   const t = (key:Parameters<typeof investorCopy>[1])=>investorCopy(locale,key);
   return <main className={s.signInShell} lang={investorLanguage[locale]}>
     <div className={s.signInArt}>
@@ -39,13 +36,12 @@ export default function InvestorLogin({path,locale,item,budget,kind,region,statu
         </div>
         <section className={s.signInBox} aria-labelledby="club-login-heading">
           <h2 id="club-login-heading">{t("loginHeading")}</h2>
-          <p className={s.signInInstruction}>{emailLogin ? emailLoginCopy(locale).instruction : t("loginInstruction")}</p>
+          <p className={s.signInInstruction}>{t("loginInstruction")}</p>
           {status === "retry" && <p role="alert" className={s.warning}>{t("retry")}</p>}
           {status === "unavailable" && <p role="alert" className={s.warning}>{t("unavailable")}</p>}
           {status === "invite-required" && <p role="alert" className={s.warning}>{t("inviteRequired")}</p>}
           {status === "members-retry" && <p role="alert" className={s.warning}>{t("memberRetry")}</p>}
-          <InviteForm path={path} locale={locale} item={item} budget={budget} kind={kind} region={region} allowDemo={allowsDemoOverview()} emailLogin={emailLogin} status={status}/>
-          <p className={s.note}>{t("auditNotice")}</p>
+          <InviteForm path={path} locale={locale} item={item} budget={budget} kind={kind} region={region} allowDemo={allowsDemoOverview()}/>
         </section>
         <PropertySearchRequest locale={locale}/>
         <aside className={s.signInDiscreet} aria-labelledby="folia-discretion">

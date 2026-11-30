@@ -155,7 +155,6 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
             </li>)}</ul></> : <ul className={s.list}>{folders.map(entry => <li key={entry.id}>
               <a href={privateUrl(entry.id)}><span>{entry.title[locale]}</span><span>{t("openFolder")} →</span></a>
             </li>)}</ul>}
-          <p className={s.note}>{t("auditNotice")}</p>
         </section> : null}
         {showOverview && <section className={s.panel} aria-labelledby="overview-title">
           {selectedItem ? <p id="overview-title" className={s.eyebrow}>{t("detail")}</p> : <h2 id="overview-title">{t("overview")}</h2>}
