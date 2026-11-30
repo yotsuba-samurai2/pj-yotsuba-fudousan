@@ -49,7 +49,6 @@ export function parseWatchFilter(params: URLSearchParams): WatchFilter {
 export type Entry = { id: string; member: string; event: InvestorEvent; document: string | null; property: string | null; time: string };
 export type InviteState = "pending" | "active" | "revoked" | "expired" | "changed" | "removed";
 export type InviteMode = "prepare" | "required" | "invalid";
-export type InviteAction = "confirm" | "revoke";
 export type InviteWatch = { id: string; email: string | null; state: InviteState; revokedAt: string | null; lastSeen: string | null; omitted: boolean; actionTag: string | null };
 export type WatchSnapshot = {
   rows: Entry[]; next: string | null; asOf: string; demoOverview: boolean;

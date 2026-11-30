@@ -1,6 +1,6 @@
 import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
-import { allowsDemoOverview, grants, investorEmailDigest, overviewSessionDigest } from "@/lib/investor-lounge";
+import { grants, investorEmailDigest, overviewSessionDigest } from "@/lib/investor-lounge";
 import { inviteCanAccess, inviteControlMode, watchedInvites } from "@/lib/investor-invite-control";
 import { investorAuditScope } from "@/lib/investor-audit-scope";
 import { opaqueId, watchEvents, watchPageSize, watchThreshold, type Entry, type InvestorEvent, type WatchFilter, type WatchSnapshot } from "@/lib/investor-watch-shared";
@@ -71,7 +71,7 @@ export async function investorWatchSnapshot(filter: WatchFilter): Promise<WatchS
   }));
   return {
     rows: page, next: rows.length > watchPageSize ? page[page.length-1].id : null,
-    asOf: new Date().toISOString(), ownerAliases: ownerScope.ownerAliases, matchedAliases: ownerScope.matchedAliases, demoOverview: allowsDemoOverview(), mode: inviteControlMode(),
+    asOf: new Date().toISOString(), ownerAliases: ownerScope.ownerAliases, matchedAliases: ownerScope.matchedAliases, demoOverview: true, mode: inviteControlMode(),
     invites: invites.map(i=>({...i,lastSeen:byMember.get(i.id)?.last_seen.toISOString() ?? null})).sort((a,b)=>(b.lastSeen ?? "").localeCompare(a.lastSeen ?? "") || a.id.localeCompare(b.id)),
     activeCount: recent.filter(r => r.active).length,
     alerts: recent.filter(r => opaqueId.test(r.member) && (r.properties >= watchThreshold || r.documents >= watchThreshold))
@@ -96,7 +96,7 @@ async function overviewEnabled(digest: string) {
     SELECT "enabled" FROM "investor_overview_members" WHERE "email_digest" = ${digest}`;
   if (row?.enabled === false) return false;
   // A stopped private invitation must not keep its demo overview access via the
-  // legacy email-directory fallback. The email-only path is off in production.
+  // existing email directory. Management permissions are separate.
   const linked = grants().filter(g => investorEmailDigest(g.email) === digest);
   if (linked.length) {
     for (const g of linked) if (await inviteCanAccess(g)) return true;
@@ -118,7 +118,6 @@ export async function setInvestorOverviewMember(address: string, enabled: boolea
 }
 
 export async function authorizeInvestorOverviewActor(token?: string) {
-  if (!allowsDemoOverview()) return null;
   const digest = overviewSessionDigest(token);
   if (!digest) return null;
   try { return await overviewEnabled(digest) ? "overview-" + digest : null; }

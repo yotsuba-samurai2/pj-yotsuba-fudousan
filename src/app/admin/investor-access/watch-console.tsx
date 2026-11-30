@@ -4,7 +4,7 @@ import { getAccessToken } from "@/lib/admin-api";
 import { getSupabaseClient } from "@/lib/supabase/client";
 import { startWatchPoll } from "@/lib/investor-watch-poll";
 import { emptyFilters, parseWatchFilter, pollingMs, watchEvents, watchPageSize, watchThreshold,
-  type FilterFields, type InviteAction, type InviteState, type InviteWatch, type WatchSnapshot } from "@/lib/investor-watch-shared";
+  type FilterFields, type InviteState, type InviteWatch, type WatchSnapshot } from "@/lib/investor-watch-shared";
 
 const panel = "space-y-3 rounded-lg border bg-white p-4 sm:p-5";
 const button = "rounded border px-3 py-2 text-sm font-medium disabled:opacity-50";
@@ -13,7 +13,7 @@ const dt = new Intl.DateTimeFormat("ja-JP", { dateStyle:"short",timeStyle:"mediu
 const when = (s: string | null) => s ? dt.format(new Date(s)) : "記録なし";
 const states: Record<InviteState,string> = { pending:"未確認", active:"有効", revoked:"停止済み", expired:"期限切れ", changed:"招待内容の変更で失効", removed:"名簿から削除・失効" };
 const toQuery = (f: FilterFields) => new URLSearchParams(Object.entries(f).filter(([,v])=>v));
-type Selection = { id: string; action: InviteAction; tag: string };
+type Selection = { id: string; tag: string };
 
 export default function InvestorWatchConsole() {
   const [draft,setDraft] = useState(emptyFilters), [applied,setApplied] = useState(emptyFilters);
@@ -79,14 +79,14 @@ export default function InvestorWatchConsole() {
     catch (e) { setValidation(e instanceof Error ? e.message : "条件を確認してください。"); return; }
     setDraft(fields); setApplied(fields); setCursors([""]); setValidation(""); setRefresh(n=>n+1);
   }
-  function choose(i: InviteWatch, action: InviteAction) {
+  function choose(i: InviteWatch) {
     if (!i.actionTag) return;
-    setSelection({ id:i.id, action, tag:i.actionTag }); setActionNote("");
+    setSelection({ id:i.id, tag:i.actionTag }); setActionNote("");
   }
   async function finishChange() {
     if (!selection || !model || stale || changing) return;
     const row = model.invites.find(i=>i.id === selection.id && i.actionTag === selection.tag);
-    if (!row || (selection.action === "confirm" && row.state !== "pending")) {
+    if (!row) {
       setSelection(null); setActionNote("招待の状態が変わりました。最新の状態をご確認ください。"); return;
     }
     setChanging(true);
@@ -95,15 +95,14 @@ export default function InvestorWatchConsole() {
       if (!token) throw new Error();
       const r = await fetch("/api/admin/investor-invites",{method:"POST",cache:"no-store",headers:{
         "Content-Type":"application/json",Authorization:"Bearer " + token,
-      },body:JSON.stringify({id:row.id,action:selection.action,actionTag:selection.tag}),signal:AbortSignal.timeout(12_000)});
+      },body:JSON.stringify({id:row.id,action:"revoke",actionTag:selection.tag}),signal:AbortSignal.timeout(12_000)});
       if (!r.ok) throw new Error();
-      setActionNote(row.id + (selection.action === "revoke" ? " を停止しました。次のアクセスから拒否します。" : " の利用を確認しました。"));
+      setActionNote(row.id + " を停止しました。次のアクセスから拒否します。");
     } catch { setActionNote("変更結果を確認できません。最新の状態を確認してから再操作してください。"); }
     finally { setSelection(null); setChanging(false); setRefresh(n=>n+1); }
   }
   const selected = selection && model?.invites.find(i=>i.id === selection.id);
   const field = (k: keyof FilterFields, value: string) => setDraft({...draft,[k]:value});
-  const pending = model?.invites.filter(i=>i.state === "pending").length ?? 0;
   if (!result) return <section className={panel+" m-4"} aria-label="所有者の確認">
     <h1 className="text-xl font-bold">四葉倶楽部のアクセス管理</h1>
     {error ? <><p role="alert">{error}</p><button className={button} onClick={()=>setRefresh(n=>n+1)}>再確認する</button></>
@@ -112,7 +111,7 @@ export default function InvestorWatchConsole() {
   return <div className="mx-auto max-w-6xl space-y-4 px-3 py-4 pb-10 sm:px-6 sm:py-6">
     <header className="rounded-lg border-l-4 border-[#a88852] bg-[#431e29] px-5 py-4 text-white"><p className="text-xs font-semibold tracking-wider text-[#ead9b6]">四葉倶楽部 ／ 所有者専用</p><h1 className="mt-1 text-2xl font-bold">アクセス管理</h1>
       <p className="mt-1 text-sm">いつ、どの招待IDから、どの物件・資料にアクセスしたかを確認できます。所有者ご自身の閲覧は記録・表示しません。氏名や職業は表示・推定しません。</p></header>
-    <nav className="flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium underline" aria-label="アクセス管理ページ内"><a href="#recent">直近のアクセス</a><a href="#history">履歴を検索</a><a href="#invites">招待の確認・停止</a></nav>
+    <nav className="flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium underline" aria-label="アクセス管理ページ内"><a href="#recent">直近のアクセス</a><a href="#history">履歴を検索</a><a href="#invites">登録メールの利用状況・停止</a></nav>
     <section className={panel} aria-label="更新状態">
       <div className="flex flex-wrap items-center justify-between gap-2"><span role="status" className="font-semibold">
         {error ? "更新失敗" : !live ? (cursor ? "過去ページを表示中・自動更新停止" : "自動更新停止中") : stale ? "更新が遅れています" : model ? "ライブ更新中（15秒ごと）" : "本人確認・読み込み中"}
@@ -162,39 +161,34 @@ export default function InvestorWatchConsole() {
         </div></>}
     </section>
 
-    {model && <section className={panel} aria-labelledby="invites"><h2 className="text-lg font-bold" id="invites">招待ごとの利用許可・停止</h2>
-      <p className="text-sm">{model.mode === "required" ? "確認済みの招待だけが利用できます。未確認・停止済み・期限切れは開けません。"
-        : model.mode === "prepare" ? "移行準備中：名簿にある未確認の招待もまだ利用できます。停止済みはこの段階でも利用できません。"
-        : "招待設定の誤りによりアクセスを拒否しています。運用設定を確認してください。" }
-        {model.mode === "prepare" && " 利用未確認：" + pending + "件。"}</p>
+    {model && <section className={panel} aria-labelledby="invites"><h2 className="text-lg font-bold" id="invites">登録メールの利用状況・停止</h2>
+      {model.mode === "invalid" && <p className="text-sm">設定の誤りによりアクセスを拒否しています。</p>}
       <p className="text-sm">所有者の記録除外：設定{model.ownerAliases}アドレス／有効期限内の招待との一致{model.matchedAliases}アドレス。
         {model.matchedAliases < model.ownerAliases && " 一致しない分は社内台帳で確認し、切替を保留してください。"}</p>
       <p className="text-sm">登録メールアドレスはこの管理画面だけに表示し、閲覧履歴には保存しません。</p>
       <div className="overflow-x-auto"><table className="w-full text-left text-sm"><thead><tr>{["招待ID","登録メールアドレス","状態","最終アクセス（日本）","操作"].map(h=><th key={h} scope="col" className="p-2">{h}</th>)}</tr></thead>
-        <tbody>{model.invites.map(i=><tr className="scroll-mt-4 border-t" id={"watch-invite-"+i.id} key={i.id}><td className="max-w-48 break-all p-2"><code>{i.id}</code></td><td className="max-w-64 break-all p-2">{i.email ?? "—"}</td><td className="p-2">{states[i.state]}{i.revokedAt && <small className="block">{when(i.revokedAt)}</small>}</td><td className="p-2">{i.omitted ? "所有者・記録対象外" : when(i.lastSeen)}</td>
+        <tbody>{model.invites.map(i=><tr className="scroll-mt-4 border-t" id={"watch-invite-"+i.id} key={i.id}><td className="max-w-48 break-all p-2"><code>{i.id}</code></td><td className="max-w-64 break-all p-2">{i.email ?? "—"}</td><td className="p-2">{i.state === "pending" ? (model.mode === "prepare" ? "有効" : "利用不可") : states[i.state]}{i.revokedAt && <small className="block">{when(i.revokedAt)}</small>}</td><td className="p-2">{i.omitted ? "所有者・記録対象外" : when(i.lastSeen)}</td>
           <td className="p-2"><div className="flex flex-wrap gap-1">
             {!i.omitted && <button className={button} onClick={()=>apply({...emptyFilters,member:i.id})}>履歴</button>}
             {i.actionTag && model.mode !== "invalid" && <>
-              {i.state === "pending" && <button disabled={stale || changing} className={button} onClick={()=>choose(i,"confirm")}>利用を確認…</button>}
-              <button disabled={stale || changing} className={button+" text-red-800"} onClick={()=>choose(i,"revoke")}>招待を停止…</button>
+              <button disabled={stale || changing} className={button+" text-red-800"} onClick={()=>choose(i)}>招待を停止…</button>
             </>}
           </div></td></tr>)}
           {!model.invites.length && <tr><td className="p-2" colSpan={5}>設定済みの招待はありません。</td></tr>}</tbody></table></div>
-      {selection && selected && <div role="group" aria-label="招待の変更確認" className="space-y-2 rounded border-2 border-amber-600 bg-amber-50 p-3">
-        <p><strong>対象の招待ID：<code className="break-all">{selected.id}</code></strong>（{states[selected.state]}）{selected.email && <><br/>登録メールアドレス：{selected.email}</>}</p>
-        <p>{selection.action === "revoke" ? "この1件を停止します。ログイン中でも次のページ・画像・資料の取得から拒否します。表示済みの画面、保存済みの資料、共有済みの外部リンクは回収できません。停止は取り消せず、再開には新しいID・リンクが必要です。"
-          : "表示された宛先を確認したこの1件に限り、現在の招待を有効とします。招待メールや資料は送信しません。"}</p>
+      {selection && selected && <div role="group" aria-label="停止の確認" className="space-y-2 rounded border-2 border-amber-600 bg-amber-50 p-3">
+        <p><strong>停止するID：<code className="break-all">{selected.id}</code></strong>{selected.email && <><br/>登録メールアドレス：{selected.email}</>}</p>
+        <p>この1件を停止します。次のアクセスから閲覧できなくなります。</p>
         <button className={button} disabled={changing} onClick={()=>setSelection(null)}>キャンセル</button>{" "}
         <button className={button+" text-red-800"} disabled={stale || changing || selected.actionTag!==selection.tag} onClick={finishChange}>
-          {changing ? "反映中…" : selection.action === "revoke" ? "この招待1件を停止する" : "この招待1件の利用を確定する"}</button>
+          {changing ? "反映中…" : "この1件を停止する"}</button>
       </div>}
       {actionNote && <p role="status">{actionNote}</p>}
     </section>}
-    {model?.demoOverview && <DemoDirectory/>}
+    {model?.demoOverview && <MemberDirectory/>}
   </div>;
 }
 
-function DemoDirectory() {
+function MemberDirectory() {
   const [email,setEmail] = useState(""), [note,setNote] = useState(""), [saving,setSaving] = useState(false);
   async function save(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -207,11 +201,11 @@ function DemoDirectory() {
         "Content-Type":"application/json",Authorization:"Bearer "+token,
       },body:JSON.stringify({email,enabled})});
       if (!r.ok) throw new Error();
-      setNote(enabled ? "確認版の登録を受け付けました。本番の招待は発行しません。" : "確認版の概要閲覧を停止しました。本番の個別招待は別管理です。"); setEmail("");
+      setNote(enabled ? "会員メールを登録しました。メールは送信していません。" : "このメールアドレスでの閲覧を停止しました。"); setEmail("");
     } catch { setNote("変更できませんでした。"); } finally { setSaving(false); }
   }
-  return <details className={panel}><summary className="cursor-pointer">開発・確認版のみ：概要閲覧メール登録</summary>
-    <form className="space-y-2" onSubmit={save}><label>架空の試験アドレス<input className={input} value={email} onChange={e=>setEmail(e.target.value)} type="email" required maxLength={254}/></label>
-      <button className={button} value="enable" disabled={saving}>確認版に登録</button>{" "}<button className={button} value="disable" disabled={saving}>確認版を停止</button>
+  return <details className={panel}><summary className="cursor-pointer">会員メールの登録・停止</summary>
+    <form className="space-y-2" onSubmit={save}><label>登録するメールアドレス<input className={input} value={email} onChange={e=>setEmail(e.target.value)} type="email" required maxLength={254}/></label>
+      <button className={button} value="enable" disabled={saving}>会員に登録</button>{" "}<button className={button} value="disable" disabled={saving}>メールでの閲覧を停止</button>
       {note && <p role="status">{note}</p>}</form></details>;
 }

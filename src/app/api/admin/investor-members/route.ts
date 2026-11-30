@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { AuthError, verifyInquiryOwner } from "@/lib/api-auth";
-import { allowsDemoOverview } from "@/lib/investor-lounge";
 import { setInvestorOverviewMember } from "@/lib/investor-audit";
 
 const input = z.object({ email: z.string().trim().max(254).pipe(z.email()), enabled: z.boolean() });
@@ -9,7 +8,6 @@ const headers = {"Cache-Control":"private, no-store","X-Robots-Tag":"noindex"};
 export async function POST(request: NextRequest) {
   try {
     await verifyInquiryOwner(request);
-    if (!allowsDemoOverview()) return NextResponse.json({ok:false},{status:404,headers});
     if (!request.headers.get("content-type")?.startsWith("application/json")) {
       return NextResponse.json({ok:false},{status:400,headers});
     }

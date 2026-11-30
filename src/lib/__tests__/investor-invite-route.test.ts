@@ -1,14 +1,15 @@
 import { afterEach, expect, it, vi } from "vitest";
 import { NextRequest } from "next/server";
+import { GET as retiredDocument } from "../../app/toushi/[portal]/doc/[id]/route";
 import { POST } from "../../app/toushi/[portal]/session/route";
-import { hashCode, getMember, COOKIE } from "../investor-lounge";
+import { hashCode, overviewSessionDigest, investorEmailDigest, OVERVIEW_COOKIE } from "../investor-lounge";
 import { investorMaterialsPath } from "../investor-path";
 
-const mocks = vi.hoisted(() => ({ send: vi.fn(), allow: vi.fn(), reserve: vi.fn(), audit: vi.fn() }));
+const mocks = vi.hoisted(() => ({ send: vi.fn(), allow: vi.fn(), reserve: vi.fn(), audit: vi.fn(), registered:vi.fn() }));
 vi.mock("resend", () => ({Resend: class {emails={send:mocks.send};}}));
 vi.mock("@/lib/investor-invite-control", () => ({inviteCanAccess:mocks.allow}));
 vi.mock("@/lib/investor-audit", () => ({
-  auditInvestor:mocks.audit, reserveInvestorAttempt:mocks.reserve, investorOverviewRegistered:vi.fn(),
+  auditInvestor:mocks.audit, reserveInvestorAttempt:mocks.reserve, investorOverviewRegistered:mocks.registered,
 }));
 
 const email = "club-member@example.test";
@@ -45,16 +46,20 @@ it("rejects obsolete code forms without sending email, even with the old setting
   expect(mocks.audit).not.toHaveBeenCalled();
 });
 
-it("uses a registered email and its existing invitation, without a second step", async () => {
+it("admits a registered address from the common form; no code, no private invitation", async () => {
   setup();
-  const ok=await request({email,invite});
-  expect(ok.headers.get("location")).toContain("view=private");
-  expect(getMember(ok.cookies.get(COOKIE)?.value)?.id).toBe(entries[0].id);
-  const noInvite=await request({email});
-  expect(noInvite.cookies.get(COOKIE)?.value).toBe("");
-  const wrongEmail=await request({email:"other@example.test",invite});
-  expect(wrongEmail.cookies.get(COOKIE)?.value).toBe("");
-  mocks.allow.mockResolvedValueOnce(false);
-  expect((await request({email,invite})).cookies.get(COOKIE)?.value).toBe("");
+  mocks.registered.mockImplementation(async (address:string) => address === email);
+  const ok=await request({email,intent:"members"});
+  expect(ok.headers.get("location")).toContain("view=members");
+  expect(overviewSessionDigest(ok.cookies.get(OVERVIEW_COOKIE)?.value)).toBe(investorEmailDigest(email));
+  expect((await request({email:"other@example.test",intent:"members"})).cookies.get(OVERVIEW_COOKIE)).toBeUndefined();
+  expect((await request({email,invite})).cookies.get(OVERVIEW_COOKIE)).toBeUndefined();
   expect(mocks.send).not.toHaveBeenCalled();
+});
+
+it("retires individual file delivery without a redirect or a file body", async () => {
+  const res = await retiredDocument();
+  expect(res.status).toBe(404);
+  expect(res.headers.get("Cache-Control")).toBe("private, no-store");
+  expect(await res.text()).toBe("");
 });

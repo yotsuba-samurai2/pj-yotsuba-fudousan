@@ -1,4 +1,3 @@
-"use client";
 import type { InvestorBudget, InvestorKindFilter, InvestorRegion } from "@/lib/investor-lounge";
 import { investorLocales, languageName, investorLanguage, type InvestorLocale } from "@/lib/investor-locales";
 import { investorCopy } from "./copy";
@@ -13,7 +12,7 @@ export default function LanguageNav({path, locale, view, item, folder, budget, k
       });
       const href = path + (query.size ? "?" + query.toString() : "");
       return <a key={code} href={href} lang={investorLanguage[code]} aria-current={locale===code ? "page" : undefined}
-        onClick={event=>{event.currentTarget.hash=window.location.hash;}}>{languageName[code]}</a>;
+       >{languageName[code]}</a>;
     })}
   </nav>;
 }

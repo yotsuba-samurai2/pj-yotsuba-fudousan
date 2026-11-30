@@ -2,7 +2,7 @@ import { createHmac } from "node:crypto";
 import { prisma } from "@/lib/prisma";
 import { getMember, grants, type Grant, activeInvestorGrant } from "@/lib/investor-lounge";
 import { investorAuditScope } from "@/lib/investor-audit-scope";
-import type { InviteAction, InviteMode, InviteState, InviteWatch } from "@/lib/investor-watch-shared";
+import type { InviteMode, InviteState, InviteWatch } from "@/lib/investor-watch-shared";
 
 type Stored = { member_id: string; revision: string; revoked_at: Date | null; omit_activity: boolean };
 export function inviteControlMode(raw = process.env.INVESTOR_INVITE_CONTROL_MODE): InviteMode {
@@ -51,17 +51,12 @@ export async function watchedInvites(): Promise<InviteWatch[]> {
 }
 /** One existing configured grant only; no invitation is issued or sent here.
  * Never clear revoked_at. A fresh invitation needs a fresh ID and link. */
-export async function changeInviteControl(id: string, action: InviteAction, tag: string) {
+export async function revokeInvestorInvite(id: string, tag: string) {
   if (inviteControlMode() === "invalid") return false;
   const grant = grants().find(g => g.id === id);
   if (!grant || !activeInvestorGrant(grant) || revision(grant,"action") !== tag) return false;
   const rev = revision(grant,"row");
   const omit = investorAuditScope().isOwner(grant);
-  if (action === "confirm") {
-    return (await prisma.$executeRaw`
-      INSERT INTO investor_invite_controls (member_id,revision,omit_activity) VALUES (${id},${rev},${omit})
-      ON CONFLICT (member_id) DO NOTHING`) === 1;
-  }
   return (await prisma.$executeRaw`
     INSERT INTO investor_invite_controls AS c (member_id,revision,omit_activity,revoked_at) VALUES (${id},${rev},${omit},CURRENT_TIMESTAMP)
     ON CONFLICT (member_id) DO UPDATE SET revoked_at = CURRENT_TIMESTAMP, omit_activity = c.omit_activity OR EXCLUDED.omit_activity

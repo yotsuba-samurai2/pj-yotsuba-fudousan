@@ -1,4 +1,4 @@
-import { allowsDemoOverview, type InvestorBudget, type InvestorKindFilter, type InvestorRegion } from "@/lib/investor-lounge";
+import { type InvestorBudget, type InvestorKindFilter, type InvestorRegion } from "@/lib/investor-lounge";
 import Image from "next/image";
 import {investorEmail, investorLanguage, type InvestorLocale} from "@/lib/investor-locales";
 import {investorCopy} from "./copy";
@@ -41,7 +41,7 @@ export default function InvestorLogin({path,locale,item,budget,kind,region,statu
           {status === "unavailable" && <p role="alert" className={s.warning}>{t("unavailable")}</p>}
           {status === "invite-required" && <p role="alert" className={s.warning}>{t("inviteRequired")}</p>}
           {status === "members-retry" && <p role="alert" className={s.warning}>{t("memberRetry")}</p>}
-          <InviteForm path={path} locale={locale} item={item} budget={budget} kind={kind} region={region} allowDemo={allowsDemoOverview()}/>
+          <InviteForm path={path} locale={locale} item={item} budget={budget} kind={kind} region={region}/>
         </section>
         <PropertySearchRequest locale={locale}/>
         <aside className={s.signInDiscreet} aria-labelledby="folia-discretion">
