@@ -1,5 +1,5 @@
 import { createHmac, randomBytes, randomInt, timingSafeEqual } from "node:crypto";
-import { grants, investorEmailDigest, type Grant } from "@/lib/investor-lounge";
+import { activeInvestorGrant, grants, investorEmailDigest, type Grant } from "@/lib/investor-lounge";
 
 export const CHALLENGE_COOKIE = "yotsuba_investor_challenge";
 export const CHALLENGE_SECONDS = 600;
@@ -17,7 +17,7 @@ function mac(secret: string, domain: string, value: string) {
   return createHmac("sha256",secret).update(domain+":"+value).digest("hex");
 }
 export function activeGrantsForEmail(address: string, now = Date.now()) {
-  return grants().filter(g=>g.email.toLowerCase() === address && Date.parse(g.expiresAt)>now);
+  return grants().filter(g=>g.email.toLowerCase() === address && activeInvestorGrant(g,now));
 }
 export function createChallenge(member: Grant | null, now = Date.now()) {
   const secret = key();
@@ -46,7 +46,7 @@ export function challengeGrant(c: Challenge, code: string, now = Date.now()) {
   const secret=key();
   if (!secret || c.expiry<=now || !isEmailCode(code) ||
       !matches(c.proof,mac(secret,"member-code",c.nonce+":"+code))) return null;
-  const member=grants().find(g=>g.id===c.memberId && Date.parse(g.expiresAt)>now);
+  const member=grants().find(g=>g.id===c.memberId && activeInvestorGrant(g,now));
   const digest=member && investorEmailDigest(member.email);
   return member && digest && matches(digest,c.digest) ? member : null;
 }

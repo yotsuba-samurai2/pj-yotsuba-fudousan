@@ -4,7 +4,7 @@ import { AuthError, verifyInquiryOwner } from "@/lib/api-auth";
 import { changeInviteControl } from "@/lib/investor-invite-control";
 import { opaqueId } from "@/lib/investor-watch-shared";
 
-const command = z.strictObject({ id: z.string().regex(opaqueId), action: z.literal("confirm"), actionTag: z.string().regex(/^[a-f0-9]{64}$/) });
+const command = z.strictObject({ id: z.string().regex(opaqueId), action: z.enum(["confirm","revoke"]), actionTag: z.string().regex(/^[a-f0-9]{64}$/) });
 const headers = { "Cache-Control": "private, no-store, max-age=0", "X-Robots-Tag": "noindex, nofollow", "Vary": "Authorization" };
 const reply = (status: number) => NextResponse.json({ ok: status === 200 }, { status, headers });
 export async function POST(req: NextRequest) {

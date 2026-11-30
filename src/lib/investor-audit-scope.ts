@@ -1,4 +1,4 @@
-import { grants, investorEmailDigest, normalizeEmail, type Grant } from "@/lib/investor-lounge";
+import { activeInvestorGrant, grants, investorEmailDigest, normalizeEmail, type Grant } from "@/lib/investor-lounge";
 import { opaqueId } from "@/lib/investor-watch-shared";
 
 /** Server-side configuration only: never trust an email, cookie field, member
@@ -19,7 +19,7 @@ export function investorAuditScope() {
   const isOwner = (g: Grant) => owners.has(normalizeEmail(g.email));
   const matched = new Set<string>();
   for (const g of grants()) {
-    if (isOwner(g)) { current.add(g.id); if (Date.parse(g.expiresAt) > Date.now()) matched.add(normalizeEmail(g.email)); }
+    if (isOwner(g)) { current.add(g.id); if (activeInvestorGrant(g)) matched.add(normalizeEmail(g.email)); }
     else if (history.has(g.id) || current.has(g.id) || /^overview-[a-f0-9]{64}$/.test(g.id)) throw new Error("Previously excluded ID was reused");
   }
   return { current, ownerAliases: owners.size, matchedAliases: matched.size, history: [...new Set([...current,...history])], isOwner };

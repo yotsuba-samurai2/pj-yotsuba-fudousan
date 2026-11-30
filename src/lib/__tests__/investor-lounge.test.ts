@@ -1,5 +1,5 @@
-import { describe, expect, it } from "vitest";
-import { allowsDemoOverview, activeFolders, getDocument, findInvite, getMember, grants, hashCode, openMemberOverview, isMemberOverview, investorThumbnail, investorListingsForAudience, investorGallery, investorKind, investorKindGroup, investorPriceBand, investorRegion, PRIVATE_DOCUMENT_PRICE_LIMIT, publicItems, signIn } from "../investor-lounge";
+import { describe, expect, it, vi } from "vitest";
+import { activeInvestorGrant, allowsDemoOverview, activeFolders, getDocument, findInvite, getMember, grants, hashCode, openMemberOverview, isMemberOverview, investorThumbnail, investorListingsForAudience, investorGallery, investorKind, investorKindGroup, investorPriceBand, investorRegion, PRIVATE_DOCUMENT_PRICE_LIMIT, publicItems, signIn } from "../investor-lounge";
 
 const now = Date.parse("2026-11-29T09:00:00Z");
 const key = "a".repeat(64);
@@ -131,4 +131,20 @@ it("keeps owner-review listings and thumbnails invisible to other members, even 
   expect(allowed[0]?.videoUrl).toBe(restricted.videoUrl);
   expect(investorThumbnail(allowed,restricted.id)).toBe(restricted.thumbnail.storageKey);
   expect(publicItems(JSON.stringify([{...restricted,audience:undefined}]))).toEqual([]);
+});
+
+it("removes deadlines only from invitations still current at the cutover, with bounded member sessions",()=>{
+  vi.stubEnv("INVESTOR_INVITES_NO_EXPIRY_AFTER","2026-11-30T13:55:00Z");
+  try {
+    const pastDeadline={...entries[1],expiresAt:"2026-11-30T13:54:59Z"};
+    const future=Date.parse("2027-01-05T00:00:00Z");
+    expect(activeInvestorGrant(pastDeadline,future)).toBe(false);
+    expect(activeInvestorGrant(entries[0],future)).toBe(true);
+    expect(findInvite(first,entries,future)?.id).toBe(member.id);
+    const s=signIn(entries[0],entries[0].email,key,future)!;
+    expect(getMember(s,entries,key,future)).not.toBeNull();
+    expect(getMember(s,entries,key,future+8*3600_000)).toBeNull();
+    vi.stubEnv("INVESTOR_INVITES_NO_EXPIRY_AFTER","not-a-date");
+    expect(activeInvestorGrant(entries[0],future)).toBe(false);
+  } finally { vi.unstubAllEnvs(); }
 });

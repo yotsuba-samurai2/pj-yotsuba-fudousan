@@ -6,7 +6,7 @@ import { grants, hashCode, isInvestorId, normalizeEmail } from "../src/lib/inves
 
 // Input via stdin with a locally protected file; do not put client data in CLI args.
 const shape = z.object({
-  id: z.string().regex(/^[A-Za-z0-9_-]{6,80}$/), name: z.string().trim().min(1).max(100).optional(), email: z.email(), expiresAt: z.iso.datetime(), item: z.string().refine(isInvestorId).optional(),
+  id: z.string().regex(/^[A-Za-z0-9_-]{6,80}$/), name: z.string().trim().min(1).max(100).optional(), email: z.email(), expiresAt: z.iso.datetime().default("2099-12-31T00:00:00Z"), item: z.string().refine(isInvestorId).optional(),
 });
 try {
   const route = investorMaterialsPath();
