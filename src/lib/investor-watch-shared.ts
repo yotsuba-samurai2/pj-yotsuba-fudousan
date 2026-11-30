@@ -50,7 +50,7 @@ export type Entry = { id: string; member: string; event: InvestorEvent; document
 export type InviteState = "pending" | "active" | "revoked" | "expired" | "changed" | "removed";
 export type InviteMode = "prepare" | "required" | "invalid";
 export type InviteAction = "confirm" | "revoke";
-export type InviteWatch = { id: string; state: InviteState; expiresAt: string | null; revokedAt: string | null; lastSeen: string | null; omitted: boolean; actionTag: string | null };
+export type InviteWatch = { id: string; email: string | null; state: InviteState; expiresAt: string | null; revokedAt: string | null; lastSeen: string | null; omitted: boolean; actionTag: string | null };
 export type WatchSnapshot = {
   rows: Entry[]; next: string | null; asOf: string; demoOverview: boolean;
   mode: InviteMode; ownerAliases: number; matchedAliases: number; invites: InviteWatch[]; activeCount: number;

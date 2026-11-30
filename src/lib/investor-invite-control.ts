@@ -45,8 +45,8 @@ export async function watchedInvites(): Promise<InviteWatch[]> {
   return [...new Set([...directory.keys(), ...stored.keys()])].map(id => {
     const g = directory.get(id), row = stored.get(id);
     const state = classifyInvite(g,row);
-    return { id, state, expiresAt: g?.expiresAt ?? null, revokedAt: row?.revoked_at?.toISOString() ?? null, lastSeen: null, omitted: !!row?.omit_activity || exclusions.history.includes(id),
-      actionTag: g && (state === "active" || state === "pending") ? revision(g,"action") : null };
+    return { id, email: g?.email ?? null, state, expiresAt: g?.expiresAt ?? null, revokedAt: row?.revoked_at?.toISOString() ?? null, lastSeen: null, omitted: !!row?.omit_activity || exclusions.history.includes(id),
+      actionTag: g && state === "pending" ? revision(g,"action") : null };
   });
 }
 /** One existing configured grant only; no invitation is issued or sent here.

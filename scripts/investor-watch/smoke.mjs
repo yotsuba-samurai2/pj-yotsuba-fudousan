@@ -141,7 +141,9 @@ try {
   let s=await snapshot();assert.equal(s.mode,"prepare");assert.equal(s.activeCount,0);assert.equal(s.ownerAliases,3);assert.equal(s.matchedAliases,3);
   assert.equal(s.invites.find(i=>i.id==="guest-expired").state,"expired");
   assert.ok(s.invites.find(i=>i.id==="owner-0001").omitted);
-  assert.ok(!JSON.stringify(s).includes("Fixture display name") && !JSON.stringify(s).includes("@example.invalid"));
+  assert.ok(!JSON.stringify(s).includes("Fixture display name"));
+  assert.equal(s.invites.find(i=>i.id==="owner-0001").email,"owner1@example.invalid");
+  assert.ok(!JSON.stringify(s.rows).includes("@example.invalid"));
   const b=await login("b","b@example.invalid");assert.match(b.location,/view=private/); // existing pending allowed in prepare
   for (const id of ["guest-0001","owner-0001","owner-0002","owner-0003"]) await change(id,"confirm");
   await startApp("required");
@@ -202,7 +204,9 @@ try {
     await (await import("./ui.mjs")).checkWatchUi({origin,authOrigin:"http://127.0.0.1:"+mock.address().port,token:ownerToken,memberCookie:ownerCookies[2],lounge,
       id:"11111111-1111-4111-8111-111111111111",expiresAt:Math.floor(Date.now()/1000)+3600});
   }
-  await change("guest-0001","revoke");
+  assert.equal((await admin("investor-invites",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:"guest-0001",action:"revoke",actionTag:"a".repeat(64)})})).status,400);
+  assert.equal((await snapshot()).invites.find(i=>i.id==="guest-0001").state,"active");
+  db("UPDATE investor_invite_controls SET revoked_at = CURRENT_TIMESTAMP WHERE member_id = 'guest-0001'");
   assert.equal((await snapshot()).invites.find(i=>i.id==="guest-0001").state,"revoked");
   assert.match((await login("a","a@example.invalid")).location,/status=retry/);
   const after=fileCalls;
@@ -211,7 +215,7 @@ try {
   assert.equal(fileCalls,after);assert.equal((await file(b.cookie,"/doc/file-0001")).status,200);
   for (let i=0;i<4;i++) assert.match((await login("c","owner1@example.invalid")).location,/view=private/);
   assert.match((await login("c","owner1@example.invalid")).location,/status=retry/); // owner still rate limited
-  await change("owner-0002","revoke");assert.equal((await file(ownerCookies[1],"/doc/file-0001")).status,404);
+  db("UPDATE investor_invite_controls SET revoked_at = CURRENT_TIMESTAMP WHERE member_id = 'owner-0002'");assert.equal((await file(ownerCookies[1],"/doc/file-0001")).status,404);
   db("ALTER TABLE investor_private.catalog_snapshot RENAME TO synthetic_catalog_offline");
   assert.doesNotMatch(await page(b.cookie,"?view=private"),/LEGACY_ENV_ONLY|SYNTHETIC_ITEM_0/);
   assert.equal((await file(ownerCookies[2],"/thumb/item-0000")).status,404);

@@ -31,7 +31,7 @@ export async function checkWatchUi({origin,authOrigin,token,id,expiresAt,memberC
     await tab.getByText("自動更新停止中",{exact:true}).waitFor();
     const pausedReads=reads;await tab.waitForTimeout(15_500);assert.equal(reads,pausedReads);
     await waitRead(()=>tab.getByRole("button",{name:"今すぐ更新",exact:true}).click());
-    const history=tab.getByRole("region",{name:"閲覧履歴",exact:true}), inv=tab.getByRole("region",{name:"招待ごとの利用許可・停止",exact:true});
+    const history=tab.getByRole("region",{name:"閲覧履歴",exact:true}), inv=tab.getByRole("region",{name:"招待と登録メールアドレス",exact:true});
     await history.getByLabel("物件ID（詳細表示）").fill("item-0002");
     await history.getByLabel("操作",{exact:true}).selectOption("item_view");
     await waitRead(()=>history.getByRole("button",{name:"条件を適用"}).click());
@@ -51,12 +51,8 @@ export async function checkWatchUi({origin,authOrigin,token,id,expiresAt,memberC
     let box=inv.getByRole("group",{name:"招待の変更確認"});
     await box.getByRole("button",{name:"この招待1件の利用を確定する"}).click();
     await entry.getByRole("cell",{name:"有効",exact:true}).waitFor();
-    await entry.getByRole("button",{name:"招待を停止…"}).click();
-    await box.getByRole("button",{name:"キャンセル"}).click();assert.equal(await box.count(),0);
-    await entry.getByRole("cell",{name:"有効",exact:true}).waitFor();
-    await entry.getByRole("button",{name:"招待を停止…"}).click();
-    await box.getByRole("button",{name:"この招待1件を停止する"}).click();
-    await entry.getByText("停止済み",{exact:false}).waitFor();
+    await entry.getByRole("cell",{name:"ui-fixture@example.invalid",exact:true}).waitFor();
+    assert.equal(await entry.getByRole("button",{name:"招待を停止…"}).count(),0);
     const badPath=origin+"/api/admin/investor-access**";
     await tab.route(badPath,r=>r.fulfill({status:503,contentType:"application/json",body:"{}"}));
     await tab.getByRole("button",{name:"今すぐ更新",exact:true}).click();

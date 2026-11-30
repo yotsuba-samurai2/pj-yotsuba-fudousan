@@ -9,7 +9,6 @@ import { auditInvestor, consumeInvestorChallenge, investorOverviewRegistered, re
 import { Resend } from "resend";
 import { FROM_EMAIL } from "@/lib/contact-mail";
 import { activeGrantsForEmail, CHALLENGE_COOKIE, CHALLENGE_SECONDS, challengeGrant, createChallenge, emailLoginEnabled, readChallenge } from "@/lib/investor-email-challenge";
-import { investorAuditScope } from "@/lib/investor-audit-scope";
 import { emailLoginCopy } from "../email-login-copy";
 
 export async function POST(request: NextRequest, {params}: {params: Promise<{portal:string}>}) {
@@ -145,9 +144,6 @@ async function submit(request: NextRequest, origin: string, path: string) {
   let token = null;
   if (member) {
     try {
-      if (emailLoginEnabled() && process.env.INVESTOR_RETIRE_OWNER_INVITES === "enabled" && investorAuditScope().isOwner(member)) {
-        return NextResponse.redirect(next,303);
-      }
       if (await reserveInvestorAttempt(member.id) && await inviteCanAccess(member)) {
         token = signIn(member, form.get("email") || "");
         if (token && !(await auditInvestor(member.id, "sign_in"))) throw new Error();
