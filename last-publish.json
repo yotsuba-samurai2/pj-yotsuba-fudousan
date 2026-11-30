@@ -1,54 +1,8 @@
 {
   "dryRun": false,
-  "runAt": "2026-11-29T23:44:47.094Z",
+  "runAt": "2026-11-30T12:49:09.712Z",
   "todayJst": "2026-11-30",
-  "targets": [
-    {
-      "key": "labor:chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu",
-      "business": "labor",
-      "slug": "chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu",
-      "title": "中国・台湾の親会社から日本子会社へ出向する外国人──給与較差補填の労務と社会保険の算定",
-      "date": "2026-11-29",
-      "category": "社会保険",
-      "path": "/labor/column/chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu"
-    },
-    {
-      "key": "legal:shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer",
-      "business": "legal",
-      "slug": "shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer",
-      "title": "酒類製造免許のとり方——酒税法の最低製造数量基準と、クラフトビール・果実酒（ワイナリー）の申請実務",
-      "date": "2026-11-29",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer"
-    },
-    {
-      "key": "realestate:chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd",
-      "business": "realestate",
-      "slug": "chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd",
-      "title": "中古住宅を買う中国語の買主へ：既存住宅状況調査（インスペクション）と瑕疵保険をデューデリに組み込む",
-      "date": "2026-11-29",
-      "category": "投資・事業用不動産",
-      "path": "/column/chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd"
-    },
-    {
-      "key": "realestate:jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede",
-      "business": "realestate",
-      "slug": "jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede",
-      "title": "時間貸駐車場（コインパーキング）の用地を探す：駐車場法の路外駐車場届出と都市計画法で見る物件の可否",
-      "date": "2026-11-29",
-      "category": "投資・事業用不動産",
-      "path": "/column/jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede"
-    },
-    {
-      "key": "realestate:souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku",
-      "business": "realestate",
-      "slug": "souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku",
-      "title": "相続した土地が地図混乱地域で公図と現況が合わない：売る前にやること、頼む先の順番",
-      "date": "2026-11-29",
-      "category": "相続",
-      "path": "/column/souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku"
-    }
-  ],
+  "targets": [],
   "held": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -775,54 +729,7 @@
   ],
   "scheduled": [],
   "ok": false,
-  "published": [
-    {
-      "key": "labor:chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu",
-      "business": "labor",
-      "slug": "chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu",
-      "title": "中国・台湾の親会社から日本子会社へ出向する外国人──給与較差補填の労務と社会保険の算定",
-      "date": "2026-11-29",
-      "category": "社会保険",
-      "path": "/labor/column/chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu"
-    },
-    {
-      "key": "legal:shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer",
-      "business": "legal",
-      "slug": "shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer",
-      "title": "酒類製造免許のとり方——酒税法の最低製造数量基準と、クラフトビール・果実酒（ワイナリー）の申請実務",
-      "date": "2026-11-29",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer"
-    },
-    {
-      "key": "realestate:chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd",
-      "business": "realestate",
-      "slug": "chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd",
-      "title": "中古住宅を買う中国語の買主へ：既存住宅状況調査（インスペクション）と瑕疵保険をデューデリに組み込む",
-      "date": "2026-11-29",
-      "category": "投資・事業用不動産",
-      "path": "/column/chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd"
-    },
-    {
-      "key": "realestate:jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede",
-      "business": "realestate",
-      "slug": "jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede",
-      "title": "時間貸駐車場（コインパーキング）の用地を探す：駐車場法の路外駐車場届出と都市計画法で見る物件の可否",
-      "date": "2026-11-29",
-      "category": "投資・事業用不動産",
-      "path": "/column/jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede"
-    },
-    {
-      "key": "realestate:souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku",
-      "business": "realestate",
-      "slug": "souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku",
-      "title": "相続した土地が地図混乱地域で公図と現況が合わない：売る前にやること、頼む先の順番",
-      "date": "2026-11-29",
-      "category": "相続",
-      "path": "/column/souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku"
-    }
-  ],
-  "skipped": [],
+  "published": [],
   "errors": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1066,6 +973,6 @@
     }
   ],
   "blocked": "60本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "partial",
+  "outcome": "held",
   "httpStatus": "409"
 }
