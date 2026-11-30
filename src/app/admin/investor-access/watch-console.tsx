@@ -190,11 +190,11 @@ export default function InvestorWatchConsole() {
       </div>}
       {actionNote && <p role="status">{actionNote}</p>}
     </section>}
-    {model?.demoOverview && <DemoDirectory/>}
+    {model?.demoOverview && <MemberDirectory/>}
   </div>;
 }
 
-function DemoDirectory() {
+function MemberDirectory() {
   const [email,setEmail] = useState(""), [note,setNote] = useState(""), [saving,setSaving] = useState(false);
   async function save(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -207,11 +207,11 @@ function DemoDirectory() {
         "Content-Type":"application/json",Authorization:"Bearer "+token,
       },body:JSON.stringify({email,enabled})});
       if (!r.ok) throw new Error();
-      setNote(enabled ? "確認版の登録を受け付けました。本番の招待は発行しません。" : "確認版の概要閲覧を停止しました。本番の個別招待は別管理です。"); setEmail("");
+      setNote(enabled ? "会員メールを登録しました。メールは送信していません。" : "このメールアドレスでの閲覧を停止しました。"); setEmail("");
     } catch { setNote("変更できませんでした。"); } finally { setSaving(false); }
   }
-  return <details className={panel}><summary className="cursor-pointer">開発・確認版のみ：概要閲覧メール登録</summary>
-    <form className="space-y-2" onSubmit={save}><label>架空の試験アドレス<input className={input} value={email} onChange={e=>setEmail(e.target.value)} type="email" required maxLength={254}/></label>
-      <button className={button} value="enable" disabled={saving}>確認版に登録</button>{" "}<button className={button} value="disable" disabled={saving}>確認版を停止</button>
+  return <details className={panel}><summary className="cursor-pointer">会員メールの登録・停止</summary>
+    <form className="space-y-2" onSubmit={save}><label>登録するメールアドレス<input className={input} value={email} onChange={e=>setEmail(e.target.value)} type="email" required maxLength={254}/></label>
+      <button className={button} value="enable" disabled={saving}>会員に登録</button>{" "}<button className={button} value="disable" disabled={saving}>メールでの閲覧を停止</button>
       {note && <p role="status">{note}</p>}</form></details>;
 }

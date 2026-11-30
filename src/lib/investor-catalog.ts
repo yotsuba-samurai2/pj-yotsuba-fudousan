@@ -11,10 +11,19 @@ type SnapshotRow = {
 };
 const uninitializedRevision = BigInt(0);
 
-/** Call only after proving membership. null is an authorized shared-overview session. */
+/** Read the old audience-scoped catalog for maintenance and testing. */
 export async function loadInvestorCatalog(memberId: string | null): Promise<InvestorCatalogItem[]> {
+  return readInvestorCatalog(items=>scopeInvestorCatalog(items,memberId));
+}
+
+/** Call only after authorizing a registered-email session. All live listings use one catalog.
+ * Individually assigned external videos are not converted into shared resources. */
+export async function loadClubMemberCatalog(): Promise<InvestorCatalogItem[]> {
+  return readInvestorCatalog(items=>items.map(item=>({...item,videoUrl:undefined,materials:undefined})));
+}
+async function readInvestorCatalog(scope:(items:InvestorCatalogItem[])=>InvestorCatalogItem[]): Promise<InvestorCatalogItem[]> {
   const source = process.env.INVESTOR_CATALOG_SOURCE ?? "env";
-  if (source === "env") return scopeInvestorCatalog(publicItems(), memberId);
+  if (source === "env") return scope(publicItems());
   if (source !== "database" && source !== "database-or-env") return unavailable();
 
   try {
@@ -32,11 +41,11 @@ export async function loadInvestorCatalog(memberId: string | null): Promise<Inve
     // An explicit migration sentinel is the only fallback. A missing/filtered row,
     // permission problem or a published empty [] is never mistaken for this state.
     if (row.revision === uninitializedRevision && row.payload === null && source === "database-or-env") {
-      return scopeInvestorCatalog(publicItems(), memberId);
+      return scope(publicItems());
     }
     if (typeof row.revision !== "bigint" || row.revision <= uninitializedRevision) return unavailable();
     const catalog = parseInvestorCatalogSnapshot(row.payload);
-    return catalog === null ? unavailable() : scopeInvestorCatalog(catalog, memberId);
+    return catalog === null ? unavailable() : scope(catalog);
   } catch {
     return unavailable();
   }

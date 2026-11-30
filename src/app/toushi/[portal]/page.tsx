@@ -1,13 +1,12 @@
 import Image from "next/image";
 import { LINE_URL, OFFICE } from "@/lib/shared/office-public";
-import { investorEmail, investorLocale, investorLanguage, investorHome, investorContact } from "@/lib/investor-locales";
+import { investorEmail, investorLocale, investorLanguage, investorHome } from "@/lib/investor-locales";
 import { investorCopy } from "./copy";
 import { notFound } from "next/navigation";
 import { investorMaterialsPath, isInvestorPortal } from "@/lib/investor-path";
 import { cookies } from "next/headers";
-import { activeFolders, COOKIE, OVERVIEW_COOKIE, getDocument, isInvestorId, investorBudget, investorBudgets, investorKind, investorKindFilters, investorKindGroup, investorPriceBand, investorGallery, investorGrossYield, investorCover, investorRegion, investorRegions, type InvestorBudget, type InvestorCatalogItem, type InvestorKindFilter, type InvestorRegion } from "@/lib/investor-lounge";
-import { loadInvestorCatalog } from "@/lib/investor-catalog";
-import { authorizeInvestorMember } from "@/lib/investor-invite-control";
+import { OVERVIEW_COOKIE, isInvestorId, investorBudget, investorBudgets, investorKind, investorKindFilters, investorKindGroup, investorPriceBand, investorGallery, investorGrossYield, investorCover, investorRegion, investorRegions, type InvestorBudget, type InvestorCatalogItem, type InvestorKindFilter, type InvestorRegion } from "@/lib/investor-lounge";
+import { loadClubMemberCatalog } from "@/lib/investor-catalog";
 import { auditInvestorView, authorizeInvestorOverviewActor } from "@/lib/investor-audit";
 import LanguageNav from "./language-nav";
 import ClubWordmark from "./club-wordmark";
@@ -46,7 +45,7 @@ type Query = Promise<{ lang?: string; status?: string; budget?: string; kind?: s
 export default async function InvestorPage({ searchParams, params }: { searchParams: Query; params: Promise<{portal:string}> }) {
   const path = investorMaterialsPath();
   if (!path || !isInvestorPortal((await params).portal)) notFound();
-  const { lang, status, budget: rawBudget, kind: rawKind, region: rawRegion, view, folder, item } = await searchParams;
+  const { lang, status, budget: rawBudget, kind: rawKind, region: rawRegion, view, item } = await searchParams;
   const budget = investorBudget(rawBudget);
   const kind = investorKind(rawKind);
   const region = investorRegion(rawRegion);
@@ -54,24 +53,14 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
   const t = (key: Parameters<typeof investorCopy>[1]) => investorCopy(locale, key);
   const jar = await cookies();
   const overviewActor = view === "members" ? await authorizeInvestorOverviewActor(jar.get(OVERVIEW_COOKIE)?.value) : null;
-  const commonMember = !!overviewActor;
-  const member = view === "private" ? await authorizeInvestorMember(jar.get(COOKIE)?.value) : null;
-  if (!commonMember && !member) return <InvestorLogin path={path} locale={locale}
+  if (!overviewActor) return <InvestorLogin path={path} locale={locale}
     item={isInvestorId(item) ? item : undefined} budget={budget} kind={kind} region={region} status={status}/>;
-  const folders = activeFolders(member);
-  const selected = !item && folder ? folders.find(entry => entry.id === folder) : undefined;
-  const ready = !!member;
-  const privateUrl = (folderId?: string) => path + "?" + new URLSearchParams({
-    view: "private", ...(locale !== "ja" ? {lang: locale} : {}), ...(folderId ? {folder: folderId} : {}),
-  }).toString();
   const base = (criteria: { budget?: InvestorBudget; kind?: InvestorKindFilter; region?: InvestorRegion } = { budget, kind, region }) => path + "?" + new URLSearchParams({
-    view: commonMember ? "members" : "private", ...(locale !== "ja" ? {lang: locale} : {}), ...(criteria.budget ? {budget: criteria.budget} : {}), ...(criteria.kind ? {kind: criteria.kind} : {}), ...(criteria.region ? {region: criteria.region} : {}),
+    view: "members", ...(locale !== "ja" ? {lang: locale} : {}), ...(criteria.budget ? {budget: criteria.budget} : {}), ...(criteria.kind ? {kind: criteria.kind} : {}), ...(criteria.region ? {region: criteria.region} : {}),
   }).toString();
-  const showOverview = !!ready || commonMember;
-  const listings = ready && member ? await loadInvestorCatalog(member.id) : commonMember ? await loadInvestorCatalog(null) : [];
+  const listings = await loadClubMemberCatalog();
   const selectedItem = isInvestorId(item) ? listings.find(listing=>listing.id === item) : undefined;
-  const actor = member?.id ?? overviewActor;
-  if (!actor || !(await auditInvestorView(actor, selected?.id, selectedItem?.id))) {
+  if (!(await auditInvestorView(overviewActor, undefined, selectedItem?.id))) {
     return <InvestorLogin path={path} locale={locale} budget={budget} kind={kind} region={region} status="unavailable"/>;
   }
   const itemUrl = (value: string) => base() + "&item=" + encodeURIComponent(value);
@@ -80,7 +69,7 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
   const gallery = media.filter(asset => asset.kind !== "map" && asset.kind !== "rentRoll");
   const cover = selectedItem ? investorCover(selectedItem) : null;
   const comment = selectedItem?.editorComment?.[locale];
-  const wechat = showOverview ? wechatLink() : null;
+  const wechat = wechatLink();
   const demo = process.env.NODE_ENV === "development" && process.env.INVESTOR_LOCAL_DEMO === "1";
   type Listing = InvestorCatalogItem;
   const cardAction = (entry: Listing, preview: ReturnType<typeof investorCover>) => {
@@ -125,40 +114,22 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
   const mailHref = "mailto:" + investorEmail + "?subject=" + encodeURIComponent(subject) +
     (selectedItem ? "&body=" + encodeURIComponent(t("number") + "\n" + selectedItem.id) : "");
   const backToList = base() + (selectedItem ? "#listing-" + selectedItem.id : "");
-  const dock = showOverview && <aside className={s.contactDock} aria-label={t("ctaTitle")}>
+  const dock = <aside className={s.contactDock} aria-label={t("ctaTitle")}>
     {selectedItem && <span className={s.contactRef}>{selectedItem.id}</span>}
     <div className={s.contactDockActions}>
       <a href={demo ? "#request-heading" : mailHref}>{t("emailCta")}</a>
       <a href={demo || !contactChat ? "#request-heading" : contactChat} rel="noreferrer">{chatName}</a>
     </div>
   </aside>;
-  return <div className={s.site + (showOverview ? " " + s.withDock : "")} lang={investorLanguage[locale]}>
-    <header className={s.header}><a className={s.clubBrand} href={investorHome[locale]}><span className={s.clubSeal} aria-hidden="true"/><ClubWordmark locale={locale}/></a><LanguageNav path={path} locale={locale} view={member ? "private" : commonMember ? "members" : undefined} item={isInvestorId(item) ? item : undefined} folder={selected?.id} budget={budget} kind={kind} region={region}/></header>
+  return <div className={s.site + " " + s.withDock} lang={investorLanguage[locale]}>
+    <header className={s.header}><a className={s.clubBrand} href={investorHome[locale]}><span className={s.clubSeal} aria-hidden="true"/><ClubWordmark locale={locale}/></a><LanguageNav path={path} locale={locale} view="members" item={isInvestorId(item) ? item : undefined} budget={budget} kind={kind} region={region}/></header>
     <main id="main" className={s.main}>
       {demo && <p className={s.notice}>{t("demo")}</p>}
-      {!commonMember && !selectedItem && <section className={s.hero}>
-        <p className={s.eyebrow}>YOTSUBA REAL ESTATE</p>
-        <h1>{t(ready ? "privateTitle" : commonMember ? "memberTitle" : "title")}</h1>
-        <p>{t("intro")}</p>
-        <a href={investorContact[locale]} className={s.contact}>{t("contact")} →</a>
-      </section>}
       <PropertySearchRequest locale={locale}/>
-      <div className={s.content + (commonMember || selectedItem ? " " + s.catalogContent : "")}>
-        {member && !selectedItem ? <section className={s.panel} aria-labelledby="private-title">
-          <div className={s.row}><div><p className={s.eyebrow}>PRIVATE ACCESS</p><h2 id="private-title">{t("assignments")}</h2></div>
-          </div>
-          {!ready ? <p role="alert">{t("unavailableDocs")}</p> : folder && !selected ? <p>{t("folderMissing")} <a href={privateUrl()}>{t("back")}</a></p> : folders.length === 0
-          ? <p>{t("noDocs")}</p>
-          : selected ? <><p><a href={privateUrl()}>{t("folders")}</a></p>
-            <h3>{selected.title[locale]}</h3><ul className={s.list}>{selected.files.map(file => <li key={file.id}>
-              <a href={path + "/doc/" + file.id} target="_blank" rel="noopener noreferrer"><span>{file.title[locale]}</span><span>{t("openDoc")} ↗</span></a>
-            </li>)}</ul></> : <ul className={s.list}>{folders.map(entry => <li key={entry.id}>
-              <a href={privateUrl(entry.id)}><span>{entry.title[locale]}</span><span>{t("openFolder")} →</span></a>
-            </li>)}</ul>}
-        </section> : null}
-        {showOverview && <section className={s.panel} aria-labelledby="overview-title">
+      <div className={s.content + " " + s.catalogContent}>
+        <section className={s.panel} aria-labelledby="overview-title">
           {selectedItem ? <p id="overview-title" className={s.eyebrow}>{t("detail")}</p> : <h2 id="overview-title">{t("overview")}</h2>}
-          {!item && !folder && <p className={s.note}>{listingPolicy[locale]}</p>}
+          {!item && <p className={s.note}>{listingPolicy[locale]}</p>}
           {item ? <p><a className={s.returnToList} href={backToList}>{t("backOverview")}</a></p> :           <div className={s.filterGroups}><fieldset><legend>{t("budget")}</legend><div className={s.filters}>
             <a href={base({kind, region})} aria-current={!budget ? "page" : undefined}>{t("all")}</a>
             {investorBudgets.map(band => <a key={band} href={base({budget: band, kind, region})} aria-current={budget === band ? "page" : undefined}>{t(band)}</a>)}
@@ -209,7 +180,7 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
               <PropertyMaterials locale={locale} kind={selectedItem.kind} demo={demo} path={path}
                 images={{drawing:media.filter(a=>a.kind==="floorplan" || a.kind==="siteplan"),rentRoll:media.filter(a=>a.kind==="rentRoll"),map:media.filter(a=>a.kind==="map")}}
                 itemId={selectedItem.id} requiresNameUp={selectedItem.requiresNameUp} requiresNda={selectedItem.requiresNda}
-                documents={{drawing:getDocument(member,selectedItem.materials?.drawing ?? ""),rentRoll:getDocument(member,selectedItem.materials?.rentRoll ?? ""),map:getDocument(member,selectedItem.materials?.map ?? "")}}/>
+                documents={{drawing:null,rentRoll:null,map:null}}/>
               <p className={s.detailActions}><a className={s.returnToList} href={backToList}>{t("backOverview")}</a><a className={s.propertyRequest} href="#request-heading">{t("ctaTitle")} →</a></p>
             </article> : <ul className={s.propertyGrid}>
               {entries.map(entry => {
@@ -231,8 +202,8 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
               })}
             </ul>}
 
-        </section>}
-        {commonMember && !item && <section className={s.panel} aria-labelledby="details-process">
+        </section>
+        {!item && <section className={s.panel} aria-labelledby="details-process">
           <div className={s.row}><div><p className={s.eyebrow}>REQUEST DETAILS</p><h2 id="details-process">{t("detailsProcess")}</h2></div>
           </div>
           <ol className={s.process}>
@@ -242,13 +213,13 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
           </ol>
         </section>}
       </div>
-      {showOverview && <section className={s.panel} aria-labelledby="request-heading">
+      <section className={s.panel} aria-labelledby="request-heading">
         <h2 id="request-heading">{t("ctaTitle")}</h2><p>{t("ctaCopy")}</p>
         {demo ? <p>{t("demoContact")}</p> : <div className={s.actions}><div className={s.requestEmail}><a href={mailHref}>{t("emailCta")}</a><CopyEmail locale={locale}/></div><a href={OFFICE.telHref}>{t("phoneCta")} {OFFICE.tel}</a>
           {contactChat ? <a href={contactChat} rel="noreferrer">{chatName}</a> : <a href={mailHref}>{t("wechatFallback")}</a>}</div>}
         <p className={s.notice}>{t("confidentiality")}</p>
-      </section>}
-      {showOverview && !item && <section className={s.guides} aria-labelledby="guide-title">
+      </section>
+      {!item && <section className={s.guides} aria-labelledby="guide-title">
         <p className={s.eyebrow}>INVESTOR NOTES</p>
         <h2 id="guide-title">{t("notes")}</h2>
         <div className={s.guideGrid}>{guides.map(guide => <article className={s.panel} key={guide.tag}>

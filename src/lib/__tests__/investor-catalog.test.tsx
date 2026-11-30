@@ -130,7 +130,7 @@ describe("catalog source", () => {
   });
 });
 
-describe("private catalog integration with page and thumbnail routes", () => {
+describe("shared catalog integration with page and thumbnail routes", () => {
   it("does not read the catalog or storage before a valid sign-in", async () => {
     state.token = "invalid";
     const html = await page(path+"?view=private&item="+restricted.id);
@@ -146,50 +146,50 @@ describe("private catalog integration with page and thumbnail routes", () => {
     expect((await image(restricted.id)).status).toBe(404);
     expect(state.query).not.toHaveBeenCalled(); expect(state.image).not.toHaveBeenCalled(); expect(state.auditView).not.toHaveBeenCalled();
   });
-  it("only records an item view after resolving the database item for this member", async () => {
-    expect(await page(path+"?view=private&item="+restricted.id+"&folder=not-a-folder")).toContain(restricted.title.ja);
-    expect(state.auditView).toHaveBeenLastCalledWith("test-member-a",undefined,restricted.id);
-    state.token=cookie(1);
+  it("only records shared item views and never opens old personal sessions", async () => {
     expect(await page(path+"?view=private&item="+restricted.id)).not.toContain(restricted.title.ja);
-    expect(state.auditView).toHaveBeenLastCalledWith("test-member-b",undefined,undefined);
+    expect(state.auditView).not.toHaveBeenCalled();
+    state.overview = true;
+    expect(await page(path+"?view=members&item="+shared.id)).toContain(shared.title.ja);
+    expect(state.auditView).toHaveBeenLastCalledWith("overview-fixture",undefined,shared.id);
+    expect(await page(path+"?view=members&item="+restricted.id)).toContain(restricted.title.ja);
+    expect(state.auditView).toHaveBeenLastCalledWith("overview-fixture",undefined,restricted.id);
   });
-  it("follows a real card href into its detail and protects photo, thumbnail and audience", async () => {
-    const cards = await page(path+"?view=private&lang=zh-tw");
-    expect(cards).toContain(restricted.title.ja);
+  it("follows a shared card and protects photo, thumbnail and audience", async () => {
+    state.overview = true;
+    const cards = await page(path+"?view=members&lang=zh-tw");
+    expect(cards).toContain(shared.title.ja);
     expect(cards).not.toMatch(/legacy-fixture|withdrawn-fixture|member-(?:gallery|thumbnails)\//);
-    const match = cards.match(/href="([^"]*\bitem=restricted-fixture)"/);
+    const match = cards.match(/href="([^"]*item=shared-fixture)"/);
     expect(match).not.toBeNull();
-    const href = match![1].replaceAll("&amp;", "&");
-    expect(await page(href)).toContain(restricted.summary.ja);
-    const img = await image(restricted.id, restricted.photos[0].id);
+    expect(await page(match![1].replaceAll("&amp;", "&"))).toContain(shared.summary.ja);
+    const img = await image(shared.id,shared.photos[0].id);
     expect(img.status).toBe(200);
     expect(img.headers.get("Cache-Control")).toBe("private, no-store");
     expect(img.headers.get("X-Robots-Tag")).toContain("noimageindex");
     expect(await img.text()).toBe("FIXTURE");
-    expect(state.image).toHaveBeenCalledExactlyOnceWith(restricted.photos[0].storageKey);
-    state.image.mockClear();
-    state.token = cookie(1);
-    expect(await page(path+"?view=private")).not.toContain(restricted.title.ja);
-    expect(await page(href)).not.toContain(restricted.summary.ja);
-    expect((await image(restricted.id)).status).toBe(404);
-    expect((await image(restricted.id, restricted.photos[0].id)).status).toBe(404);
-    expect((await image(withdrawn.id)).status).toBe(404);
-    expect(state.image).not.toHaveBeenCalled();
+    expect(state.image).toHaveBeenCalledExactlyOnceWith(shared.photos[0].storageKey);
   });
 
-  it("restricts an authorized overview to shared listings, including on the image route", async () => {
+  it("shows all live properties to a registered member, but never assigned video or individual files", async () => {
     state.token = ""; state.overview = true;
+    state.query.mockResolvedValue([snapshotRow([shared, {...restricted, videoUrl:"https://youtu.be/FAKE1234567"},withdrawn])]);
     const cards = await page(path+"?view=members");
     expect(cards).toContain(shared.title.ja);
-    expect(cards).not.toContain(restricted.title.ja);
-    expect(await page(path+"?view=members&item="+restricted.id)).not.toContain(restricted.summary.ja);
+    expect(cards).toContain(restricted.title.ja);
+    expect(cards).not.toContain(withdrawn.title.ja);
+    const detail=await page(path+"?view=members&item="+restricted.id);
+    expect(detail).toContain(restricted.summary.ja);
+    expect(detail).not.toContain("FAKE1234567");
+    expect(detail).not.toContain("/doc/");
     expect((await image(shared.id)).status).toBe(200);
-    expect((await image(restricted.id)).status).toBe(404);
+    expect((await image(restricted.id)).status).toBe(200);
   });
 
   it("does not revive an env listing after the DB catalog is withdrawn, missing or goes down", async () => {
     vi.stubEnv(source, "database-or-env");
-    const oldLink = path+"?view=private&item="+legacy.id;
+    state.overview = true;
+    const oldLink = path+"?view=members&item="+legacy.id;
     state.query.mockResolvedValueOnce([sentinel]).mockResolvedValueOnce([sentinel]);
     expect(await page(oldLink)).toContain(legacy.summary.ja);
     expect((await image(legacy.id)).status).toBe(200);

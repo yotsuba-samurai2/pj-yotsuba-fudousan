@@ -1,9 +1,8 @@
 import { investorAbout, investorLocale } from "@/lib/investor-locales";
 import { investorMaterialsPath, isInvestorPortal } from "@/lib/investor-path";
 import { NextRequest, NextResponse } from "next/server";
-import { COOKIE, OVERVIEW_COOKIE, SESSION_SECONDS, allowsDemoOverview, commonAttemptScope, findInvite, investorBudget, investorEmailDigest, investorKind, investorRegion, isInvestorId, issueMemberOverview, signIn } from "@/lib/investor-lounge";
+import { COOKIE, OVERVIEW_COOKIE, commonAttemptScope, investorBudget, investorEmailDigest, investorKind, investorRegion, isInvestorId, issueMemberOverview } from "@/lib/investor-lounge";
 
-import { inviteCanAccess } from "@/lib/investor-invite-control";
 import { auditInvestor, investorOverviewRegistered, reserveInvestorAttempt } from "@/lib/investor-audit";
 
 export async function POST(request: NextRequest, {params}: {params: Promise<{portal:string}>}) {
@@ -63,10 +62,6 @@ async function submit(request: NextRequest, origin: string, path: string) {
     sameSite: "strict" as const,
   };
   if (form.get("intent") === "members" && !form.has("invite")) {
-    if (!allowsDemoOverview()) {
-      next.searchParams.set("status", "invite-required");
-      return NextResponse.redirect(next, 303);
-    }
     try {
       const scope = commonAttemptScope(request.headers.get("x-vercel-forwarded-for")?.split(",")[0]?.trim() || "unknown");
       const address = form.get("email") || "";
@@ -90,27 +85,9 @@ async function submit(request: NextRequest, origin: string, path: string) {
     }
   }
   const logout = form.get("intent") === "logout";
-  const member = logout ? null : findInvite(form.get("invite") || "");
-  let token = null;
-  if (member) {
-    try {
-      if (await reserveInvestorAttempt(member.id) && await inviteCanAccess(member)) {
-        token = signIn(member, form.get("email") || "");
-        if (token && !(await auditInvestor(member.id, "sign_in"))) throw new Error();
-      }
-    } catch {
-      next.searchParams.set("status", "unavailable");
-      return NextResponse.redirect(next, 303);
-    }
-  }
-  if (token) {
-    next.searchParams.set("view", "private");
-  }
-  if (!logout && !token) {
-    next.searchParams.set("status", "retry");
-  }
-  const response = NextResponse.redirect(logout ? investorAbout[locale] : next, 303);
-  response.cookies.set(COOKIE, token || "", {...cookieOptions, maxAge: token ? SESSION_SECONDS : 0});
-  if (logout) response.cookies.set(OVERVIEW_COOKIE, "", {...cookieOptions, maxAge: 0});
+  if (!logout) next.searchParams.set("status", "members-retry");
+  const response = NextResponse.redirect(logout ? investorAbout[locale] : next,303);
+  response.cookies.set(COOKIE,"",{...cookieOptions,maxAge:0});
+  if (logout) response.cookies.set(OVERVIEW_COOKIE,"",{...cookieOptions,maxAge:0});
   return response;
 }

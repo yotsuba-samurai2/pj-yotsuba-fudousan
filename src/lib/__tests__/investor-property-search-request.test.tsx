@@ -3,7 +3,7 @@ import { afterEach, beforeEach, expect, it, vi } from "vitest";
 import InvestorPage from "../../app/toushi/[portal]/page";
 import { investorCopy } from "../../app/toushi/[portal]/copy";
 import { investorEmail, investorLocales, type InvestorLocale } from "../investor-locales";
-import { COOKIE, OVERVIEW_COOKIE, grants, hashCode, signIn } from "../investor-lounge";
+import { COOKIE, OVERVIEW_COOKIE, hashCode } from "../investor-lounge";
 
 const state = vi.hoisted(() => ({ token: "", shared: false }));
 vi.mock("next/headers", () => ({ cookies: async () => ({
@@ -70,7 +70,7 @@ beforeEach(() => {
 });
 afterEach(() => vi.unstubAllEnvs());
 
-it.each(investorLocales)("%s: sign-in, shared and private catalogs, and a card’s detail share a generic request, not a materials request", async lang => {
+it.each(investorLocales)("%s: sign-in and shared catalog, and a card’s detail share a generic request, not a materials request", async lang => {
   const query = { lang };
   const login = await visit({ ...query, view: "private", item: listing.id });
   const href = checkDraft(login, lang);
@@ -81,9 +81,7 @@ it.each(investorLocales)("%s: sign-in, shared and private catalogs, and a card�
   const shared = await visit({ ...query, view: "members" });
   expect(checkDraft(shared, lang)).toBe(href);
   expect(shared).toContain(expected[lang].policy);
-  state.shared = false;
-  state.token = signIn(grants()[0], member.email)!;
-  const list = await visit({ ...query, view: "private" });
+  const list = shared;
   expect(checkDraft(list, lang)).toBe(href);
   expect(list).toContain(expected[lang].policy);
   expect(list.indexOf('id="property-search-title"')).toBeLessThan(list.indexOf('id="overview-title"'));
@@ -115,4 +113,7 @@ it("orders the entrance as motto, login, property request and information handli
  expect(html).not.toContain("いつもお世話になっております。四葉不動産の浦松です。");
  expect(html).not.toContain("不正利用防止のため、識別ID");
  expect(html).not.toContain('value="email-start"');
+ const login=html.match(/<form[^>]*action="[^"]+\/session"[^>]*>([\s\S]*?)<\/form>/)?.[1]??"";
+ expect(login.match(/name="email"/g)).toHaveLength(1);
+ expect(login).not.toMatch(/name="invite"|name="code"/);
 });
