@@ -154,10 +154,10 @@ try {
   const cards=await page(a.cookie,"?view=private");
   assert.match(cards,/SYNTHETIC_ITEM_0/);assert.doesNotMatch(cards,/LEGACY_ENV_ONLY/);
   assert.match(cards,/id="property-search-title"/);assert.match(cards,/YOTSUBA-REQUEST/);
-  assert.match(cards,/表面利回り（満室想定）/);assert.match(cards,/5\.79%/);
+  assert.match(cards,/表面利回り（満室想定）/);assert.match(cards,/5\.79(?:<!-- -->)?%/);
   assert.match(cards,/ネームアップ必須/);
   const material=await page(a.cookie,"?view=private&item=item-0000");
-  assert.match(material,/表面利回り（満室想定）/);assert.match(material,/5\.79%/);
+  assert.match(material,/表面利回り（満室想定）/);assert.match(material,/5\.79(?:<!-- -->)?%/);
   assert.match(material,/区画図・測量図/);assert.match(material,/material-map/);assert.match(material,/photo=map-0001/);
   assert.match(material,/ネームアップと秘密保持契約の締結後/);assert.doesNotMatch(material,/photo=rent-0001/);
   for (let i=0;i<5;i++) {const html=await page(a.cookie,"?view=private&item=item-000"+i);assert.ok(html.includes("SYNTHETIC_ITEM_"+i));assert.ok(!html.includes("/admin/investor-access"));}
