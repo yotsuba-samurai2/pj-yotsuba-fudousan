@@ -85,6 +85,24 @@ afterEach(() => {
 });
 
 describe("catalog source", () => {
+  it("accepts up to 50,000 characters for English summaries without changing other fields", async () => {
+    const long = (n: number) => ({ ...shared, summary: { ...shared.summary, en: "a".repeat(n) } });
+    for (const n of [590, 50_000]) {
+      state.query.mockResolvedValueOnce([snapshotRow([legacy, long(n)])]);
+      const rows = await loadInvestorCatalog(null);
+      expect(rows).toHaveLength(2);
+      expect(rows.find(x => x.id === shared.id)?.summary.en).toHaveLength(n);
+    }
+    for (const invalid of [
+      long(50_001),
+      { ...shared, summary: { ...shared.summary, ja: "あ".repeat(501) } },
+      { ...shared, title: { ...shared.title, en: "a".repeat(501) } },
+    ]) {
+      state.query.mockResolvedValueOnce([snapshotRow([legacy, invalid])]);
+      await expect(loadInvestorCatalog(null)).resolves.toEqual([]);
+    }
+  });
+
   it.each([undefined,"env"])("keeps env mode compatible without any catalog DB I/O (%s)", async value => {
     vi.stubEnv(source, value);
     expect((await loadInvestorCatalog("test-member-a")).map(item => item.id)).toEqual([legacy.id]);

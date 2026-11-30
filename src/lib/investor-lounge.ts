@@ -40,7 +40,7 @@ export function investorRegion(value: unknown): InvestorRegion | undefined {
 }
 
 const publicItem = z.object({
-  id, title: text, summary: text,
+  id, title: text, summary: text.extend({ en: z.string().trim().min(1).max(50_000) }),
   // Only owner-supplied, member-facing copy; no fallback into another language.
   editorComment: z.partialRecord(text.keyof(), z.string().trim().max(500)).optional(),
   area: text.optional(),
