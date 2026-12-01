@@ -83,7 +83,7 @@ export default async function InvestorPage({ searchParams, params }: { searchPar
   const number = (n: number) => n.toLocaleString(investorLanguage[locale]);
   const price = (listing: Listing) => {
     if (listing.priceYen === null) return t("priceOnRequest");
-    if (!listing.showExactPrice) return t(investorPriceBand(listing.priceYen));
+    if (!listing.showExactPrice) return listing.priceDisplay?.[locale] ?? t(investorPriceBand(listing.priceYen));
     if (locale === "en") return new Intl.NumberFormat("en", {style:"currency",currency:"JPY",maximumFractionDigits:0}).format(listing.priceYen);
     if (listing.priceYen % 100_000_000 !== 0 && listing.priceYen < 100_000_000) return number(listing.priceYen / 10_000) + (locale === "zh" ? "万日元" : locale === "zh-tw" ? "萬日圓" : "万円");
     return number(listing.priceYen / 100_000_000) + (locale === "zh" ? "亿日元" : locale === "zh-tw" ? "億日圓" : "億円");

@@ -50,6 +50,7 @@ const publicItem = z.object({
   occupancy: text.optional(),
   grossYield: z.object({ percent: z.number().positive().max(100), basis: z.enum(["current","projected","source"]) }).strict().optional(),
   showExactPrice: z.boolean().optional(),
+  priceDisplay: text.optional(),
   builtYear: z.number().int().min(1800).max(2200).optional(),
   buildingCoverage: z.number().min(0).max(100).optional(),
   floorAreaRatio: z.number().min(0).max(5000).optional(),
