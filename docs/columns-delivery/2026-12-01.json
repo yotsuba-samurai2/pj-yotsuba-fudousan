@@ -1,0 +1,109 @@
+{
+  "todayJst": "2026-12-01",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46554398022",
+  "generationStatus": "validated",
+  "generatedCount": 6,
+  "reviewResult": "success",
+  "reviewReportAvailable": true,
+  "reviewPass": false,
+  "findings": {
+    "blocker": 0,
+    "major": 1,
+    "minor": 0
+  },
+  "reviewFindings": [
+    {
+      "file": "src/lib/data/souzoku-legal-columns-seed.ts / scripts/legal-columns/199-kashikingyo-touroku-junshisan-5000man-shunin-shinsei.md",
+      "severity": "major",
+      "issue": "新規記事『貸金業の登録は何が要るのか──純資産5000万円・貸金業務取扱主任者・登録先の順番』(slug: kashikingyo-touroku-junshisan-5000man-shunin-shinsei) が、2026-11-17公開済みの既存記事『貸金業の登録を受けるには――純資産5000万円・貸金業務取扱主任者・営業所要件の全体像』(slug: kashikin-gyo-touroku-yoken-shunin-junshisan) と主題・タイトル型・条文引用(貸金業法3条/6条14号・3項/12条の3、施行令3条の2、弁護士法72条、サービサー法)・表(登録先/純資産の法人個人区分/主任者)・FAQ(純資産は登録時だけか/主任者は1人で足りるか/登録すれば取立て自由か の3問はほぼ逐語一致)まで重複し、同一business(legal)で検索意図がカニバリする。plan.jsonのcannibalization欄は質屋営業記事のみを比較対象にしており、この近接する既存記事に触れていないため、カニバリ回避の理由が本文で成立していない。本文冒頭も既存記事へ『要件の詳細はそちら』とリンクし重複を自認。",
+      "fix": "公開前に有資格者レビューで判断。選択肢:(1)新規記事を『登録先の決め方・段取りの順番』という差別化軸に限定し、純資産/主任者/欠格の要件解説と重複FAQを削って既存記事へ委譲する、(2)既存記事と統合する、(3)公開を保留。いずれにせよ本文・指紋・承認記録は変更せず、生成担当の自己承認では通さない。"
+    }
+  ],
+  "registeredCount": 0,
+  "qualityEligibleCount": 0,
+  "heldCount": 6,
+  "scheduledCount": 0,
+  "unverifiedSourceCount": 0,
+  "publishedCount": null,
+  "articles": [
+    {
+      "key": "realestate:juku-yobiko-bukken-youto-chiiki-tokutei-boka-hinan",
+      "fingerprint": "dd7faba2d8c67e031571d64b4a45db299b0ae69ed106b9a6ce95cfd1850de40e",
+      "title": "学習塾・予備校の物件は、契約前に何を確認するのか──用途地域・消防の用途区分・採光と避難",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:kashikingyo-touroku-junshisan-5000man-shunin-shinsei",
+      "fingerprint": "6297124ab3141717b895164bdbbd7977aea7dd5be1f707d8f73fc4fbe97a3d0d",
+      "title": "貸金業の登録は何が要るのか——純資産5000万円・貸金業務取扱主任者・登録先の順番",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "候補指紋と修正後原稿が一致しません",
+        "独立レビューの証跡不足、重複、またはレビュー後の原稿変更"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:keieikanri-zairyu-fudosan-chintaigyo-nomi-kahi-jigyo-kibo-chuka-taiwan",
+      "fingerprint": "ed19c3367cf30149fdd570c848b399ec2241ec8054c95b0358173eb85844a39f",
+      "title": "不動産賃貸業だけで『経営・管理』の在留資格は取れるのか——事業規模と常勤性の壁（中国・台湾の方向け）",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:yobiteki-yuigon-hojuu-juisha-senshibou-994jo-995jo",
+      "fingerprint": "15619fd918e6e4cbe895897f08e896a2b97528d92b8dcda68b255ea2c938a32c",
+      "title": "受遺者が自分より先に亡くなったら、遺言はどうなるのか——予備的遺言（補充遺言）の書き方",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:teiki-junkai-zuiji-taio-kango-24ji-oncall-shift-roumu",
+      "fingerprint": "710d87391414426fcc0f2a516cd4bce7cd47263e229b5bcb55c6cf905287e7a0",
+      "title": "定期巡回・随時対応型訪問介護看護の24時間体制は、労務でどう組むのか──オンコール・夜間シフトの設計",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:cleaning-ten-kaigyo-yukiyouzai-tokutei-kagaku-kenshin-part-roumu",
+      "fingerprint": "fa35633313abd3ad1fccff64fd3113932c1bf276ee80facf11942f05ec8ee824",
+      "title": "クリーニング店を開くとき、労務で何を整えるのか──有機溶剤健診・短時間パート・シフトの基本",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    }
+  ]
+}

@@ -82,6 +82,30 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "kashikingyo-touroku-junshisan-5000man-shunin-shinsei": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/kashikin-gyo-touroku-yoken-shunin-junshisan",
+    "/legal/column/shichiya-eigyo-kyoka-koan-iinkai-youken",
+  ],
+  "keieikanri-zairyu-fudosan-chintaigyo-nomi-kahi-jigyo-kibo-chuka-taiwan": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/services/visa",
+    "/legal/column/keieikanri-koshin-jigyo-keizokusei-rissho-chuka-taiwan",
+    "/legal/column/keieikanri-zairyu-chuka-kigyousha-kaisha-setsuritsu",
+  ],
+  "yobiteki-yuigon-hojuu-juisha-senshibou-994jo-995jo": [
+    "/legal/services",
+    "/legal/services/inheritance",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/souzoku",
+    "/legal/column/jihitsu-kosei-yuigon",
+    "/legal/column/kosei-shosho-yuigon-koshonin-shonin-hiyo",
+  ],
   "nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken": [
     "/legal/services",
     "/legal/nagare",
@@ -1708,6 +1732,38 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "kashikingyo-touroku-junshisan-5000man-shunin-shinsei": [
+    "貸金業法第3条",
+    "貸金業法第12条の3",
+    "貸金業法施行令第3条の2",
+    "5,000万円",
+    "貸金業務取扱主任者",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "keieikanri-zairyu-fudosan-chintaigyo-nomi-kahi-jigyo-kibo-chuka-taiwan": [
+    "出入国管理及び難民認定法",
+    "別表第一の二",
+    "3,000万円",
+    "常勤の職員",
+    "2025年10月16日",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "yobiteki-yuigon-hojuu-juisha-senshibou-994jo-995jo": [
+    "民法第994条",
+    "民法第995条",
+    "予備的遺言",
+    "平成23年2月22日",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken": [
     "認定日本語教育機関",
     "令和5年文部科学省令第40号",
@@ -4897,6 +4953,9 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "kashikingyo-touroku-junshisan-5000man-shunin-shinsei": [],
+  "keieikanri-zairyu-fudosan-chintaigyo-nomi-kahi-jigyo-kibo-chuka-taiwan": [],
+  "yobiteki-yuigon-hojuu-juisha-senshibou-994jo-995jo": [],
   "nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken": [],
   "kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo": [],
   "shuro-sentaku-shien-shitei-shinsei-2025-youken": [],
@@ -5158,6 +5217,87 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "199-kashikingyo-touroku-junshisan-5000man-shunin-shinsei.md",
+    slug: "kashikingyo-touroku-junshisan-5000man-shunin-shinsei",
+    date: "2026-12-01",
+    title:
+      "貸金業の登録は何が要るのか——純資産5000万円・貸金業務取扱主任者・登録先の順番",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "不動産担保ローンや事業者向け融資など、金銭の貸付け又はその媒介を業として行うなら、貸金業の登録が必要です（貸金業法第3条第1項）。準備の段取りには順番があり、先に決めるのは登録先です。営業所等を二以上の都道府県に置くなら内閣総理大臣（財務局長に委任）、一の都道府県だけなら都道府県知事です。次の二本柱が、純資産額5,000万円以上の財産的基礎（貸金業法第6条第1項第14号・第3項、貸金業法施行令第3条の2）と、営業所ごとの貸金業務取扱主任者の常勤設置（貸金業法第12条の3）です。登録の有効期間は3年で、更新しないと失効します（貸金業法第3条第2項）。登録先の判断、財産的基礎、主任者の確保、拒否事由、更新の順に、登録申請支援を行政書士の視点で整理しました。登録申請書類の作成は行政書士、決算書・純資産額の算定や税務は税理士、登録後の債権回収のうち交渉・訴訟は弁護士、法人設立の登記は司法書士が、それぞれ独立した事業体として別々にご契約のうえ対応する分離受任の枠組みです。",
+    keywords: [
+      "貸金業 登録 要件 流れ 財務局 都道府県知事",
+      "貸金業法第3条 登録先 内閣総理大臣 財務局長 都道府県知事 有効期間3年",
+      "貸金業 純資産5000万円 財産的基礎 第6条第1項第14号 施行令第3条の2",
+      "貸金業務取扱主任者 設置 50分の1 常勤 第12条の3 日本貸金業協会",
+      "貸金業 登録拒否事由 欠格 更新 3年 行政書士",
+      "不動産担保ローン 事業者向け融資 貸金業登録 順番 行政書士",
+    ],
+    tags: [
+      "貸金業法",
+      "貸金業登録",
+      "貸金業務取扱主任者",
+      "純資産5000万円",
+      "財産的基礎",
+      "許認可",
+      "行政書士",
+    ],
+  },
+  {
+    file: "200-keieikanri-zairyu-fudosan-chintaigyo-nomi-kahi-jigyo-kibo-chuka-taiwan.md",
+    slug: "keieikanri-zairyu-fudosan-chintaigyo-nomi-kahi-jigyo-kibo-chuka-taiwan",
+    date: "2026-12-01",
+    title:
+      "不動産賃貸業だけで『経営・管理』の在留資格は取れるのか——事業規模と常勤性の壁（中国・台湾の方向け）",
+    category: "外国人関連の手続き（行政書士の実務から）",
+    excerpt:
+      "日本で収益不動産を持ち、賃貸経営だけを理由に「経営・管理」の在留資格を取ることは、2025年（令和7年）10月16日施行の基準省令改正でハードルが上がりました。改正後は、事業の用に供される財産の総額（資本金・出資の総額を含む）が3,000万円以上であること、経営・管理に従事する者以外に本邦に居住する常勤の職員が従事して営まれること、本邦に事業所があること、関係者に日本語能力や博士・修士・専門職学位又は経営・管理3年以上の経験が求められることが「いずれにも該当」すべき基準です（出入国管理及び難民認定法第7条第1項第2号の基準を定める省令、別表第一の二）。賃貸業のみでは事業の継続性・安定性や経営従事の実態の立証が厳しくなりがちで、経過措置（施行後3年・令和10年10月16日まで）もあわせて整理しました。在留資格申請・事業計画書作成の支援は行政書士、物件取得や会社設立の登記は司法書士、賃料収入の確定申告や不動産所得の税務は税理士、賃貸借や立退きの紛争は弁護士が、それぞれ独立した事業体として別々にご契約のうえ対応する分離受任の枠組みです。",
+    keywords: [
+      "経営管理 在留資格 不動産賃貸業 のみ 取れるか 事業規模",
+      "経営管理ビザ 2025年改正 令和7年10月16日 資本金 3000万円 常勤職員",
+      "出入国管理及び難民認定法 別表第一の二 第7条第1項第2号 基準省令",
+      "経営管理 事業の継続性 安定性 立証 事業計画書 賃貸経営",
+      "経営管理 更新 経過措置 令和10年10月16日 3年 中国 台湾",
+      "資産管理会社 個人名義 不動産 経営管理 在留資格 行政書士",
+    ],
+    tags: [
+      "出入国管理及び難民認定法",
+      "経営・管理",
+      "在留資格",
+      "2025年改正",
+      "不動産賃貸業",
+      "業際",
+      "行政書士",
+    ],
+  },
+  {
+    file: "201-yobiteki-yuigon-hojuu-juisha-senshibou-994jo-995jo.md",
+    slug: "yobiteki-yuigon-hojuu-juisha-senshibou-994jo-995jo",
+    date: "2026-12-01",
+    title:
+      "受遺者が自分より先に亡くなったら、遺言はどうなるのか——予備的遺言（補充遺言）の書き方",
+    category: "相続の手続き（行政書士の実務から）",
+    excerpt:
+      "遺贈しようとする相手（受遺者）が遺言者より先に亡くなると、その遺贈は原則として効力を生じません（民法第994条）。効力を生じなかった分は、別段の意思表示がない限り相続人に帰属します（民法第995条）。代襲相続（民法第887条第2項）は相続人の制度で、遺贈には当然には及びません（第965条は代襲の第887条を準用していません）。せっかくの遺言の一部が無駄にならないよう、「もし○○が先に亡くなっていたら、代わりに△△へ」と定めておくのが予備的遺言（補充遺言）です。『相続させる』旨の遺言でも、推定相続人の先死亡に特段の事情がなければ効力を生じないとした最高裁平成23年2月22日判決を踏まえ、文言の備え方を条文に基づき整理しました。遺言書の文案作成支援は行政書士、公正証書遺言の作成・証人は公証人、相続登記は司法書士、相続税の試算は税理士、遺留分や遺言の効力をめぐる紛争は弁護士が、それぞれ独立した事業体として別々にご契約のうえ対応する分離受任の枠組みです。",
+    keywords: [
+      "予備的遺言 補充遺言 書き方 受遺者 先に死亡 民法994条",
+      "民法第994条 遺贈 遺言者の死亡以前 受遺者 死亡 効力を生じない",
+      "民法第995条 遺贈 失効 相続人に帰属 別段の意思",
+      "受遺者 先死亡 代襲 遺贈 民法887条 965条 準用なし",
+      "相続させる 遺言 推定相続人 先死亡 最高裁 平成23年2月22日",
+      "予備的遺言 文案 遺言執行 相続登記 行政書士",
+    ],
+    tags: [
+      "民法",
+      "予備的遺言",
+      "補充遺言",
+      "遺贈",
+      "受遺者の先死亡",
+      "相続",
+      "行政書士",
+    ],
+  },
   {
     file: "198-shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer.md",
     slug: "shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer",

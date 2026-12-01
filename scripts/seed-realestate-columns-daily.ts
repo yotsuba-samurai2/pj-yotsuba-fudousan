@@ -4248,6 +4248,26 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/toushi"],
   },
+  {
+    file: "228-juku-yobiko-bukken-youto-chiiki-tokutei-boka-hinan.md",
+    slug: "juku-yobiko-bukken-youto-chiiki-tokutei-boka-hinan",
+    title: "学習塾・予備校の物件は、契約前に何を確認するのか──用途地域・消防の用途区分・採光と避難",
+    publishedAt: "2026-12-01",
+    category: "投資・事業用不動産",
+    excerpt:
+      "学習塾・予備校のテナントで契約前に効くのは、①用途地域（学習塾は建築基準法別表第二で「学習塾、華道教室、囲碁教室その他これらに類する」用途として扱われ、第一種低層住居専用地域では独立店舗は原則不可〈兼用住宅50㎡以下〉・第二種低層住居専用地域と田園住居地域は150㎡以下、工業専用地域は不可）②消防法施行令別表第一の用途区分（認可された各種学校・専修学校の予備校は(7)項、認可のない学習塾や個人指導は原則(15)項。いずれも特定防火対象物ではない非特定防火対象物）③収容人員と延べ面積で決まる防火管理者・自動火災報知設備の要否、の3点です。東京都文京区の宅地建物取引士兼行政書士が、契約前に確認できることを条文から整理します。",
+    keywords: [
+      "学習塾 予備校 物件 用途地域",
+      "学習塾 消防法 施行令別表第一 7項 15項",
+      "学習塾 特定防火対象物 非特定",
+      "予備校 用途変更 確認申請 200㎡",
+      "学習塾 自動火災報知設備 延べ面積",
+    ],
+    tags: ["事業用不動産", "用途地域", "消防法", "建築基準法"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi", "/office"],
+  },
 ];
 
 function toPlainText(md: string): string {

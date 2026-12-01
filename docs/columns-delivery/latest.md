@@ -1,41 +1,41 @@
-# コラム生成・レビュー・公開判定（2026-11-30）
+# コラム生成・レビュー・公開判定（2026-12-01）
 
-- 生成・機械検証：成功 5本
+- 生成・機械検証：成功 6本
 - レビュー処理：success ／ 判定：false
-- レビュー指摘：blocker 0／major 1／minor 2
+- レビュー指摘：blocker 0／major 1／minor 0
 - 今回の候補指紋に対応する公開証跡登録：0本
 - 自動公開の品質候補：0本
-- 品質保留：5本 ／ 公開日待ち：0本
-- 未確認の一次資料：1件
+- 品質保留：6本 ／ 公開日待ち：0本
+- 未確認の一次資料：0件
 - 本番公開：この処理では実行していません。公開済み件数は未照会です。
 
-正午の自動公開に渡せる品質候補は0本です。5本は保留、0本は公開日待ちです。
+正午の自動公開に渡せる品質候補は0本です。6本は保留、0本は公開日待ちです。
 未確認記事の品質保留はforceでも解除しません。
 
 ## 記事別の判定
 
-- 時間貸駐車場（コインパーキング）の用地を探す：駐車場法の路外駐車場届出と都市計画法で見る物件の可否：held（realestate:jikan-kashi-chushajo-yochi-chushajoho-rogai-todokede）
+- 学習塾・予備校の物件は、契約前に何を確認するのか──用途地域・消防の用途区分・採光と避難：held（realestate:juku-yobiko-bukken-youto-chiiki-tokutei-boka-hinan）
   - 公開レビュー記録が未登録です
   - 独立レビューに未解決の重大な指摘があります
-- 相続した土地が地図混乱地域で公図と現況が合わない：売る前にやること、頼む先の順番：held（realestate:souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku）
-  - 公開レビュー記録が未登録です
-  - 独立レビューに未解決の重大な指摘があります
-- 中古住宅を買う中国語の買主へ：既存住宅状況調査（インスペクション）と瑕疵保険をデューデリに組み込む：held（realestate:chugokugo-buyer-chuko-jutaku-inspection-kashi-hoken-dd）
-  - 公開レビュー記録が未登録です
-  - 独立レビューに未解決の重大な指摘があります
-- 酒類製造免許のとり方——酒税法の最低製造数量基準と、クラフトビール・果実酒（ワイナリー）の申請実務：held（legal:shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer）
+- 貸金業の登録は何が要るのか——純資産5000万円・貸金業務取扱主任者・登録先の順番：held（legal:kashikingyo-touroku-junshisan-5000man-shunin-shinsei）
   - 公開レビュー記録が未登録です
   - 候補指紋と修正後原稿が一致しません
   - 独立レビューの証跡不足、重複、またはレビュー後の原稿変更
-  - 未確認一次資料：https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/sake/annai/23600069.htm — 酒類製造免許の標準処理期間は『申請書提出日の翌日から2か月』（税務署長処理分）。本文は結論・表・FAQ・出典で一貫して『原則4か月』と記載しており一次資料と不一致。
-- 中国・台湾の親会社から日本子会社へ出向する外国人──給与較差補填の労務と社会保険の算定：held（labor:chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu）
+- 不動産賃貸業だけで『経営・管理』の在留資格は取れるのか——事業規模と常勤性の壁（中国・台湾の方向け）：held（legal:keieikanri-zairyu-fudosan-chintaigyo-nomi-kahi-jigyo-kibo-chuka-taiwan）
+  - 公開レビュー記録が未登録です
+  - 独立レビューに未解決の重大な指摘があります
+- 受遺者が自分より先に亡くなったら、遺言はどうなるのか——予備的遺言（補充遺言）の書き方：held（legal:yobiteki-yuigon-hojuu-juisha-senshibou-994jo-995jo）
+  - 公開レビュー記録が未登録です
+  - 独立レビューに未解決の重大な指摘があります
+- 定期巡回・随時対応型訪問介護看護の24時間体制は、労務でどう組むのか──オンコール・夜間シフトの設計：held（labor:teiki-junkai-zuiji-taio-kango-24ji-oncall-shift-roumu）
+  - 公開レビュー記録が未登録です
+  - 独立レビューに未解決の重大な指摘があります
+- クリーニング店を開くとき、労務で何を整えるのか──有機溶剤健診・短時間パート・シフトの基本：held（labor:cleaning-ten-kaigyo-yukiyouzai-tokutei-kagaku-kenshin-part-roumu）
   - 公開レビュー記録が未登録です
   - 独立レビューに未解決の重大な指摘があります
 
 ## レビューの指摘
 
-- [major] scripts/legal-columns/198-shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer.md：標準処理期間を「申請書を提出した日の翌日から原則4か月」と記載（結論・本文表・FAQ・出典の4か所、および en/zh-tw/zh の全訳）。国税庁の酒類製造免許 申請案内ページでは、製造免許の標準処理期間は『申請書提出日の翌日から2か月』であり、一次資料と不一致。 ／ 修正案：「原則4か月」→「原則2か月（税務署長が処理する製造免許の標準処理期間）」に修正し、4言語すべてに反映する。確認先：国税庁 申請案内 https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/sake/annai/23600069.htm
-- [minor] scripts/realestate-columns/226-souzoku-chizu-konran-chiiki-hikkai-tokutei-tochi-baikyaku.md：「法務局が標準処理期間を6か月と定めています」が全国一律の印象を与える。実際は各法務局が個別に設定し、横浜地方法務局は令和7年10月受付分から9か月に変更。本文に『管轄で異なる』注記はある。 ／ 修正案：「多くの法務局で6か月程度（例：横浜は9か月など管轄差あり）」と、6か月が代表値である旨を明確化する。
-- [minor] scripts/labor-columns/236-chuka-taiwan-shukko-gaikokujin-kyuyo-kakusa-hoten-santei-roumu.md：基発932号の取扱いは、出向先事業主が当該金銭給付を自らの賃金として徴収法11条2項の賃金総額に含め保険料を納付する旨を『申し出た場合』に出向先の賃金とみなす条件付きだが、本文はこの条件を省いてやや断定的に記述。 ／ 修正案：「出向先事業主が賃金総額に含めて納付する旨を申し出た場合」という条件を補記する。
+- [major] src/lib/data/souzoku-legal-columns-seed.ts / scripts/legal-columns/199-kashikingyo-touroku-junshisan-5000man-shunin-shinsei.md：新規記事『貸金業の登録は何が要るのか──純資産5000万円・貸金業務取扱主任者・登録先の順番』(slug: kashikingyo-touroku-junshisan-5000man-shunin-shinsei) が、2026-11-17公開済みの既存記事『貸金業の登録を受けるには――純資産5000万円・貸金業務取扱主任者・営業所要件の全体像』(slug: kashikin-gyo-touroku-yoken-shunin-junshisan) と主題・タイトル型・条文引用(貸金業法3条/6条14号・3項/12条の3、施行令3条の2、弁護士法72条、サービサー法)・表(登録先/純資産の法人個人区分/主任者)・FAQ(純資産は登録時だけか/主任者は1人で足りるか/登録すれば取立て自由か の3問はほぼ逐語一致)まで重複し、同一business(legal)で検索意図がカニバリする。plan.jsonのcannibalization欄は質屋営業記事のみを比較対象にしており、この近接する既存記事に触れていないため、カニバリ回避の理由が本文で成立していない。本文冒頭も既存記事へ『要件の詳細はそちら』とリンクし重複を自認。 ／ 修正案：公開前に有資格者レビューで判断。選択肢:(1)新規記事を『登録先の決め方・段取りの順番』という差別化軸に限定し、純資産/主任者/欠格の要件解説と重複FAQを削って既存記事へ委譲する、(2)既存記事と統合する、(3)公開を保留。いずれにせよ本文・指紋・承認記録は変更せず、生成担当の自己承認では通さない。
 
-実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46305276290
+実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46554398022
