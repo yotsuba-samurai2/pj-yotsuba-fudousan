@@ -1,7 +1,7 @@
 import { investorAbout, investorLocale } from "@/lib/investor-locales";
 import { investorMaterialsPath, isInvestorPortal } from "@/lib/investor-path";
 import { NextRequest, NextResponse } from "next/server";
-import { COOKIE, OVERVIEW_COOKIE, commonAttemptScope, investorBudget, investorEmailDigest, investorKind, investorRegion, isInvestorId, issueMemberOverview } from "@/lib/investor-lounge";
+import { COOKIE, OVERVIEW_COOKIE, commonAttemptScope, investorBudget, investorEmailDigest, investorGuestDigest, investorGuestEnd, investorKind, investorRegion, isInvestorId, issueMemberOverview } from "@/lib/investor-lounge";
 
 import { auditInvestor, investorOverviewRegistered, reserveInvestorAttempt } from "@/lib/investor-audit";
 
@@ -63,13 +63,26 @@ async function submit(request: NextRequest, origin: string, path: string) {
   };
   if (form.get("intent") === "members" && !form.has("invite")) {
     try {
-      const scope = commonAttemptScope(request.headers.get("x-vercel-forwarded-for")?.split(",")[0]?.trim() || "unknown");
       const address = form.get("email") || "";
+      const candidate = address.trim();
+      const guest = /^[0-9]{8}$/.test(candidate);
+      const ip = request.headers.get("x-vercel-forwarded-for")?.split(",")[0]?.trim() || "unknown";
+      const scope = commonAttemptScope(guest ? "lunch-guest:" + ip : ip);
       let access = null;
       if (scope && await reserveInvestorAttempt(scope)) {
-        const enrolled = await investorOverviewRegistered(address);
-        const digest = investorEmailDigest(address);
-        access = enrolled && digest ? issueMemberOverview(digest) : null;
+        let digest: string | null = null;
+        if (guest) {
+          const now = Date.now();
+          // A shared limiter bounds attempts across IP addresses. It does not
+          // affect the regular email path. Unconfigured/expired guests fail closed.
+          if (investorGuestDigest(undefined, now) && await reserveInvestorAttempt("lunch-guest-2026-12-02")) {
+            digest = investorGuestDigest(candidate, now);
+            if (digest) access = issueMemberOverview(digest, undefined, now, investorGuestEnd);
+          }
+        } else if (await investorOverviewRegistered(address)) {
+          digest = investorEmailDigest(address);
+          if (digest) access = issueMemberOverview(digest);
+        }
         if (access && digest && !(await auditInvestor("overview-"+digest,"sign_in"))) throw new Error();
       }
       if (!access) next.searchParams.set("status", "members-retry");

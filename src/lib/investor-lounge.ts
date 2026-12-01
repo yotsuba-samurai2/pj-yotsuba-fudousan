@@ -243,9 +243,19 @@ export function investorEmailDigest(address: string, key = process.env.INVESTOR_
   const email = normalizeEmail(address);
   return email && keyIsValid(key) ? createHmac("sha256",key).update("overview-directory:" + email).digest("hex") : null;
 }
-export function issueMemberOverview(digest: string, key = process.env.INVESTOR_SESSION_KEY, now = Date.now()) {
-  if (!keyIsValid(key) || !hash.safeParse(digest).success) return null;
-  const payload = String(now + 2 * 60 * 60 * 1_000) + "." + digest;
+// One guest, on 2 December 2026 (JST). Outside this window both new
+// sign-ins and existing guest sessions fail closed, even if the secret remains.
+const guestStart = Date.parse("2026-12-02T00:00:00+09:00");
+export const investorGuestEnd = Date.parse("2026-12-03T00:00:00+09:00");
+export function investorGuestDigest(code?: string, now = Date.now(), secret = process.env.INVESTOR_LUNCH_GUEST_CODE, key = process.env.INVESTOR_SESSION_KEY) {
+  if (now < guestStart || now >= investorGuestEnd || !keyIsValid(key) || !secret || !/^[0-9]{8}$/.test(secret)) return null;
+  if (code !== undefined && (!/^[0-9]{8}$/.test(code) || !equal(code, secret))) return null;
+  return createHmac("sha256", key).update("lunch-guest:2026-12-02:" + secret).digest("hex");
+}
+
+export function issueMemberOverview(digest: string, key = process.env.INVESTOR_SESSION_KEY, now = Date.now(), endsAt = Infinity) {
+  if (!keyIsValid(key) || !hash.safeParse(digest).success || endsAt <= now) return null;
+  const payload = String(Math.min(endsAt, now + 2 * 60 * 60 * 1_000)) + "." + digest;
   return payload + "." + createHmac("sha256", key).update("member-overview:" + payload).digest("hex");
 }
 

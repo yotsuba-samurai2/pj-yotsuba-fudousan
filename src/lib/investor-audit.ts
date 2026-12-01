@@ -1,6 +1,6 @@
 import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
-import { grants, investorEmailDigest, overviewSessionDigest } from "@/lib/investor-lounge";
+import { grants, investorEmailDigest, investorGuestDigest, overviewSessionDigest } from "@/lib/investor-lounge";
 import { inviteCanAccess, inviteControlMode, watchedInvites } from "@/lib/investor-invite-control";
 import { investorAuditScope } from "@/lib/investor-audit-scope";
 import { opaqueId, watchEvents, watchPageSize, watchThreshold, type Entry, type InvestorEvent, type WatchFilter, type WatchSnapshot } from "@/lib/investor-watch-shared";
@@ -120,7 +120,7 @@ export async function setInvestorOverviewMember(address: string, enabled: boolea
 export async function authorizeInvestorOverviewActor(token?: string) {
   const digest = overviewSessionDigest(token);
   if (!digest) return null;
-  try { return await overviewEnabled(digest) ? "overview-" + digest : null; }
+  try { return (digest === investorGuestDigest() || await overviewEnabled(digest)) ? "overview-" + digest : null; }
   catch { return null; }
 }
 export async function authorizeInvestorOverview(token?: string) {
