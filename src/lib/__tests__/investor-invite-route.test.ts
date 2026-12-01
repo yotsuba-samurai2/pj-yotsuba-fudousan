@@ -33,7 +33,7 @@ function request(fields:Record<string,string>) {
     body:new URLSearchParams(fields).toString(),
   }),{params:Promise.resolve({portal:path.slice(1)})});
 }
-afterEach(() => { vi.unstubAllEnvs();vi.resetAllMocks(); });
+afterEach(() => { vi.useRealTimers();vi.unstubAllEnvs();vi.resetAllMocks(); });
 
 it("rejects obsolete code forms without sending email, even with the old settings", async () => {
   setup();
@@ -62,4 +62,24 @@ it("retires individual file delivery without a redirect or a file body", async (
   expect(res.status).toBe(404);
   expect(res.headers.get("Cache-Control")).toBe("private, no-store");
   expect(await res.text()).toBe("");
+});
+
+it("admits only the configured lunch guest number and applies a shared guest-only limiter", async () => {
+  setup();
+  vi.useFakeTimers();
+  vi.setSystemTime(new Date("2026-12-02T11:30:00+09:00"));
+  vi.stubEnv("INVESTOR_LUNCH_GUEST_CODE", "57263190");
+  const success = await request({email:"57263190", intent:"members", lang:"zh"});
+  expect(success.headers.get("location")).toContain("lang=zh&view=members");
+  expect(success.cookies.get(OVERVIEW_COOKIE)?.value).toBeTruthy();
+  expect(mocks.registered).not.toHaveBeenCalled();
+  expect(mocks.reserve).toHaveBeenCalledWith("lunch-guest-2026-12-02");
+  expect((await request({email:"57263191", intent:"members"})).cookies.get(OVERVIEW_COOKIE)).toBeUndefined();
+  mocks.reserve.mockImplementation(async (scope:string) => scope !== "lunch-guest-2026-12-02");
+  expect((await request({email:"57263190", intent:"members"})).cookies.get(OVERVIEW_COOKIE)).toBeUndefined();
+  mocks.registered.mockResolvedValueOnce(true);
+  expect((await request({email,intent:"members"})).cookies.get(OVERVIEW_COOKIE)?.value).toBeTruthy();
+  mocks.reserve.mockResolvedValue(true);
+  vi.setSystemTime(new Date("2026-12-03T00:00:00+09:00"));
+  expect((await request({email:"57263190", intent:"members"})).cookies.get(OVERVIEW_COOKIE)).toBeUndefined();
 });
