@@ -99,3 +99,15 @@ it("uses only the approved cover and never promotes guessed, withdrawn or inacce
   session.audit=true;
   session.token=""; expect(await render(href)).not.toMatch(/JA_NOTE|fixture-photo|検証項目|editor-note/);
 });
+
+it("shows the same approved range on the card and detail, never the internal sorting amount", async () => {
+  const priceDisplay = {ja:"45億円以上50億円未満",en:"JPY 4.5 billion to under JPY 5 billion",zh:"45亿日元以上、不足50亿日元","zh-tw":"45億日圓以上、未滿50億日圓"};
+  vi.stubEnv("INVESTOR_QR_ITEMS",JSON.stringify([{...listing,priceYen:4500000000,showExactPrice:false,priceDisplay}]));
+  for (const locale of investorLocales) {
+    const cards = await render(base+"&lang="+locale);
+    const detail = await render(detailHref(cards));
+    const price = new RegExp('<p class="[^"]*cardBudget[^"]*">([^<]+)</p>');
+    expect(cards.match(price)?.[1]).toBe(priceDisplay[locale]);
+    expect(detail.match(price)?.[1]).toBe(priceDisplay[locale]);
+  }
+});
