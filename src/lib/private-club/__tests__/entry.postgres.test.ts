@@ -63,6 +63,17 @@ describe.skipIf(!enabled)("isolated real PostgreSQL, synthetic data, real routes
   await prisma.$executeRaw`UPDATE public.investor_overview_members SET enabled=false WHERE email_digest=${holder}`;
   expect((await post(["redeem"],owner,{proof:t2})).status).toBe(404);
  });
+ it("issues and displays the permitted reference band without an invented exact price",async()=>{
+  const bandId="20000000-0000-4000-8000-000000000003";
+  const c=JSON.stringify({ja:{title:"Band fixture",summary:"",detail:""}});
+  await prisma.$executeRaw`INSERT INTO investor_private.premium_item(id,price_jpy,price_band,content,published)
+    VALUES(${bandId}::uuid,NULL,'upper_two_hundred_oku',${c}::jsonb,true)`;
+  const token=fresh();expect(await issueLink(other,[bandId],token)).toBeTruthy();
+  const cookie=OVERVIEW_COOKIE+"="+issueMemberOverview(other)+"; "+SESSION+"="+token;
+  const body=await (await read(["item",bandId],cookie)).text();
+  expect(body).toContain("参考価格：200億円台後半");
+  expect(body).not.toContain("250億円");
+ });
  it("retires the old standalone email endpoints",async()=>{
   for(const endpoint of ["request","confirm","redeem"]){
    expect(oldPost().status).toBe(404);expect((await oldGet(req([endpoint]),ctx([endpoint]))).status).toBe(404);

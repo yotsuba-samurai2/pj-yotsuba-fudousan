@@ -10,7 +10,7 @@ export async function issueLink(member:string, items:string[], raw:string) {
  const [row]=await prisma.$queryRaw<{expires:Date}[]>`
  INSERT INTO investor_private.premium_link (member_digest,token_digest,item_ids,expires_at)
  SELECT ${member},${digest("link",raw)},${ids},now()+interval '168 hours'
- WHERE (SELECT count(*) FROM investor_private.premium_item WHERE published AND price_jpy>=5500000000 AND id=ANY(${ids}))=${items.length}
+ WHERE (SELECT count(*) FROM investor_private.premium_item WHERE published AND (price_jpy>=5500000000 OR price_band='upper_two_hundred_oku') AND id=ANY(${ids}))=${items.length}
  ON CONFLICT(member_digest) DO UPDATE SET token_digest=excluded.token_digest,item_ids=excluded.item_ids,expires_at=excluded.expires_at,revoked_at=NULL
  RETURNING expires_at AS expires`;
  return row?.expires??null;
@@ -22,13 +22,13 @@ export async function revokeLink(member:string) {
 function allowed(raw:string,member:string) {
  return Prisma.sql`FROM investor_private.premium_link s JOIN investor_private.premium_item i ON i.id=ANY(s.item_ids)
  WHERE s.token_digest=${digest("link",raw)} AND s.member_digest=${member} AND s.expires_at>now()
- AND s.revoked_at IS NULL AND i.published AND i.price_jpy>=5500000000`;
+ AND s.revoked_at IS NULL AND i.published AND (i.price_jpy>=5500000000 OR i.price_band='upper_two_hundred_oku')`;
 }
 export async function cards(raw:string,member:string,lang:Lang,id?:string) {
  if(!TOKEN.test(raw)||!emailDigest.test(member)||(id!==undefined&&!UUID.test(id)))return [];
- const rows=await prisma.$queryRaw<{id:string;price:string;content:unknown}[]>`SELECT i.id::text,i.price_jpy::text AS price,i.content
- ${allowed(raw,member)} ${id===undefined?Prisma.empty:Prisma.sql`AND i.id=${id}::uuid`} ORDER BY i.price_jpy DESC,i.id`;
- return rows.flatMap(r=>{const c=content(r.content,lang);return c?[{id:r.id,price:r.price,...c}]:[];});
+ const rows=await prisma.$queryRaw<{id:string;price:string|null;band:string|null;content:unknown}[]>`SELECT i.id::text,i.price_jpy::text AS price,i.price_band AS band,i.content
+ ${allowed(raw,member)} ${id===undefined?Prisma.empty:Prisma.sql`AND i.id=${id}::uuid`} ORDER BY i.price_jpy DESC NULLS FIRST,i.id`;
+ return rows.flatMap(r=>{const c=content(r.content,lang);return c?[{id:r.id,price:r.price,band:r.band,...c}]:[];});
 }
 export async function assets(raw:string,member:string,item:string) {
  if(!TOKEN.test(raw)||!emailDigest.test(member)||!UUID.test(item))return [];
@@ -43,6 +43,6 @@ export async function asset(raw:string,member:string,id:string){
 }
 export async function ownerItems() {
  const rows=await prisma.$queryRaw<{id:string;content:unknown;published:boolean}[]>`SELECT id::text,content,published
-   FROM investor_private.premium_item ORDER BY price_jpy DESC,id`;
+   FROM investor_private.premium_item ORDER BY price_jpy DESC NULLS FIRST,id`;
  return rows.flatMap(r=>{const c=content(r.content,"ja");return c?[{id:r.id,title:c.title,published:r.published}]:[];});
 }

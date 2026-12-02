@@ -15,6 +15,7 @@ it("limits visible fields, safely escapes names and forbids unsupported files",(
  expect(safeMime("image/svg+xml",Buffer.from("<svg/>"))).toBe(false);
  expect(safeMime("application/pdf",Buffer.from("<html>"))).toBe(false);
  expect(safeMime("application/pdf",Buffer.from("%PDF-1.4"))).toBe(true);
+ expect(price(null,"ja","upper_two_hundred_oku")).toBe("参考価格：200億円台後半");
  expect(price("5500000000","ja")).toBe("55億円");expect(price("8036000000","zh")).toBe("80.36亿日元");
 });
 it("does not grant script execution or allow caching",()=>{
