@@ -1,10 +1,11 @@
 ---
 title: "Selling an inherited two-household home: partitioned registration or co-ownership, the small-scale residential land relief and a merger registration"
-excerpt: "When you inherit and sell a two-household home built by a parent and child household, the first fork is whether the building is registered as 'partitioned (condominium-type) ownership' or as 'co-ownership (or sole ownership).' With partitioned registration the building splits into two buildings—a parent part and a child part—each owner selling their own part, with the land rights also entangled. The 'living together' test for the small-scale residential land relief (specified residential land = 330 sqm, 80% reduction) turns, since the FY2013 reform, not on the building's structure but on whether partitioned ownership is registered; where it is registered, in principle only the land matching the decedent's living part qualifies. A merger registration into one building is an option but needs the right party and timing. The sale practice and simultaneous-sale arrangement are handled by real estate (us); the registration of description such as partition and merger by a land and house surveyor; the inheritance (ownership) registration by a judicial scrivener; the relief judgment and capital-gains calculation by a tax accountant; a dispute that will not settle by a lawyer; each engaged separately as an independent entity."
+excerpt: "For a two-household home, identify title to each unit, land shares and the parties selling. Japanese inheritance-tax relief depends on use and condominium status at death and on the person acquiring the land. A later registration merger does not change the facts at death."
 category: Inheritance
 faqHeading: Frequently asked questions
 ---
-**In short:** When you inherit and sell a two-household home built by a parent and child household, the first fork is whether the building is registered as "partitioned (condominium-type) ownership" or as "co-ownership (or sole ownership)." With partitioned registration the building splits into two buildings—a parent part and a child part—each owner selling their own part, with the land rights also entangled. The "living together" test for the small-scale residential land relief (specified residential land = 330 sqm, 80% reduction) turns, since the FY2013 reform, not on the building's structure but on whether partitioned ownership is registered; where it is registered, in principle only the land matching the decedent's living part qualifies. A merger registration into one building is an option but needs the right party and timing. The sale practice and simultaneous-sale arrangement are handled by real estate (us); the registration of description such as partition and merger by a land and house surveyor; the inheritance (ownership) registration by a judicial scrivener; the relief judgment and capital-gains calculation by a tax accountant; a dispute that will not settle by a lawyer; each engaged separately as an independent entity.
+
+**In brief:** For a two-household home, identify title to each unit, land shares and the parties selling. Japanese inheritance-tax relief depends on use and condominium status at death and on the person acquiring the land. A later registration merger does not change the facts at death.
 
 A two-household home built with a parent and child household sharing the cost changes greatly, in both how it is sold and how it is taxed, by "how it is registered." Even if it looks like one building, in the register it may be one building (co-ownership or sole ownership) or two separate buildings—a parent part and a child part (partitioned registration). Proceed with a sale not knowing this difference and the relief you expected may not apply, or the sale may stall because one registered owner's consent cannot be obtained. This article organises the inheritance and sale of a two-household home from the real estate side, as general information. Yotsuba Real Estate Co., Ltd. (四葉不動産株式会社), based in Kohinata, Bunkyo-ku, Tokyo, handles the survey and brokerage of inherited real estate. For the consent to gather when selling a co-owned share, see [consent when selling inherited co-owned real estate](https://luck428.com/en/column/souzoku-kyoyu-fudosan-uru-doui); for how to sell an inherited older-earthquake-standard condominium, see [selling an inherited older-earthquake-standard condominium](https://luck428.com/en/column/souzoku-kyutaishin-mansion-baikyaku). For inherited real estate, see [consultations on inherited real estate](https://luck428.com/en/souzoku).
 
@@ -34,26 +35,15 @@ From the buyer's view, buying only one part is limited in use and tends to fetch
 
 ## Does the small-scale residential land relief become unusable with partitioned registration?
 
-The small-scale residential land relief for inheritance tax (Article 69-4 of the Act on Special Measures Concerning Taxation) lets a qualifying heir who acquires land that was the decedent's residence reduce the assessed value by 80% up to 330 sqm as specified residential land. In a two-household home, whether "the child lived together with the decedent" bears on the living-together-relative requirement, but this living-together test was revised in the FY2013 tax reform, and from inheritances on or after 1 January 2014 it turns not on "the building's structure" but on "whether partitioned ownership is registered."
+Qualifying residential land can receive an 80% reduction up to 330 m². The limit is not a promise of eligibility. Document occupation, condominium titles, use of the land and the identity of the acquirer at death.
 
-As a result, even a fully separated type with separate entrances and no internal passage may, if partitioned ownership is not registered, be treated as the decedent's residence as a whole building, leaving room to make the entire lot subject to the relief. Conversely, where partitioned ownership is registered, in principle only the land matching the unit the decedent lived in qualifies, and the land matching the child part tends to fall outside. How much relief applies to which land is an individual judgment that varies with the acquirer, living together, shared livelihood and the state of the register, and the final relief judgment and capital-gains calculation are a tax accountant's field. This article does not assert any individual eligibility or tax amount and leaves them as unverified.
-
-| State of the two-household home | Living-together test (inheritances on/after 1 Jan 2014) | Reach of the relief (general) |
-| --- | --- | --- |
-| No partitioned ownership (co-owned/sole) | Room to treat the whole building as residential even if structurally separated | The whole lot tends to qualify |
-| Partitioned ownership registered | Judged per unit as separate buildings | Tends to be limited to the land matching the decedent's unit |
+Requirements to retain the property or occupy it through the filing deadline differ for a spouse, co-resident relative or other qualifying person. Separate entrances are not decisive. Before setting a sale date, give the tax accountant the title documents, layout, actual occupation and proposed acquirer and timing.
 
 ## Should you do a merger registration, and when and who does it?
 
-A way to dissolve partitioned registration into one (a single, non-partitioned building) is a building merger registration. Article 54 of the Real Property Registration Act provides for a registration that merges a partitioned building into another adjoining partitioned building and the like to make it one building. If the partitioned owners of the parent and child parts become the same person and the structural and functional requirements are met, the two units can be merged into one building and thereafter treated as a single building. This simplifies the rights at sale and, for the small-scale residential land living-together test, moves closer to a "no partitioned ownership registered" state.
+A merger can simplify a future sale or management but cannot retrospectively change residence, separate ownership or the landholding at an inheritance that has already opened. Do not register a merger after death merely to claim the tax relief.
 
-However, a merger has constraints. It may be impossible where a right other than ownership, such as a mortgage, is registered (Real Property Registration Act Art. 56), and it cannot be done while the owners remain separate. Whether to do it before or after the inheritance, and who bears the cost, changes the tax and procedural arrangement. The registration of description—partition, merger, division—is a land and house surveyor's work, and the transfer of ownership (inheritance registration) a judicial scrivener's; we do not act for them. Whether a merger is needed is an individual judgment weighing "sale policy, tax relief, cost," so this article does not uniformly recommend it and assumes confirmation with each qualified professional.
-
-| Judgment factor | Merits of a merger registration | Points to note |
-| --- | --- | --- |
-| Ease of sale | Rights become simple as one building; easier to attract a buyer | A merger has structural and functional requirements |
-| Small-scale residential land relief | Moves closer to a "no partitioned ownership" state | Treatment differs by whether done before or after inheritance |
-| Rights and cost | Future procedures are simplified | A mortgage may make a merger impossible (Reg. Act Art. 56) |
+Different owners or ownership shares, mortgages or physically unconnected buildings can prevent merger. A land and house investigator checks descriptive registration against plans and title records. Rights registration and tax are separate matters for a judicial scrivener and tax accountant.
 
 ## When the parent and child shares differ, how is the sale proceeds split? (separate engagement)
 
@@ -89,12 +79,14 @@ A. Check with the building's certificate of recorded matters (all recorded matte
 A. For inheritances on or after 1 January 2014, where partitioned ownership is registered, in principle only the land matching the unit the decedent lived in tends to qualify as specified residential land; where it is not registered, even a fully separated type leaves room for the whole lot to qualify. It is an individual judgment depending on the acquirer, living together and shared livelihood, and the final judgment is a tax accountant's. This article is general information.
 
 **Q. Should I do a merger registration into one building before selling?**
-A. Not uniformly. A merger simplifies the rights and attracts buyers and moves closer to a "no partitioned ownership" state, but a merger has structural and functional requirements and may be impossible with a mortgage (Real Property Registration Act Art. 56). Whether done before or after inheritance also changes the tax and procedure. Consult a land and house surveyor for partition/merger and a judicial scrivener for the inheritance registration, and weigh the need with a tax accountant.
+A. Not automatically. Consult a land and house investigator on the merger and a tax accountant on eligibility. A post-death merger cannot rewrite the facts at death.
 
 **Q. When the parent and child bore different construction costs, how is the sale proceeds split?**
 A. With partitioned registration the market value of each unit, and with co-ownership the registered share ratio, is the starting point. Inheritance property is co-owned until division (Civil Code Art. 898), and the division is made considering all circumstances (Art. 906). How to reflect the record of the construction-cost burden is for the heirs' consultation. Failing agreement, it is the field of a lawyer and the family court; we organise the property's market-value information and the sale arrangement.
 
 ## Primary sources
+
+[Official reference 1](https://www.moj.go.jp/MINJI/minji05_00590.html)
 
 The following are published materials that serve as a starting point for confirmation. Laws and circulars are amended, so check the text, enforcement date and last amendment on e-Gov Law Search and the treatment on the National Tax Agency's latest information.
 

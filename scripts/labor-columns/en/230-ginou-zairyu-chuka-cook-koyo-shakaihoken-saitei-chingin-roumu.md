@@ -9,6 +9,8 @@ tags: Employment of foreign nationals | Residence status | Social insurance | Mi
 
 **Bottom line first**: An employer hiring a foreign cook with the "Skilled Labor" residence status must give written notice of working conditions (Article 15, paragraph 1 of the Labor Standards Act and Article 5 of its Enforcement Ordinance), enroll them in social and employment insurance as the eligibility requires, pay at or above the regional minimum wage, and provide equal treatment without discrimination by nationality (Article 3 of the Labor Standards Act). These are the same labor laws as for Japanese and do not relax by nationality. Whether the "Skilled Labor" status applies, and its application and renewal, are the realm of the administrative scrivener.
 
+Minimum wage and the Skilled Labor residence status requirement for pay at least equal to a Japanese worker doing the same work are separate. Electronic notice of terms is permitted when the worker wants it and the document can be printed.
+
 ## What kind of person is a cook with the "Skilled Labor" status?
 
 "Skilled Labor" is a residence status for a foreign national engaging in work that requires mature skills belonging to a special field of industry (Appended Table I-2 of the Immigration Control and Refugee Recognition Act). A cook of Chinese or Taiwanese cuisine can fall within this category, but not just anyone qualifies: the landing-criteria ministerial ordinance (the Ministerial Ordinance Setting the Criteria under Article 7, paragraph 1, item 2 of the Immigration Control and Refugee Recognition Act) sets the years of practical experience.
@@ -88,6 +90,8 @@ A. No. Article 3 of the Labor Standards Act prohibits discriminatory treatment r
 A. Yes, the same. For health insurance and employees' pension, where a person is employed at a covered workplace with scheduled hours/days three-quarters or more of a regular worker's (short-time: the coverage-expansion requirements), they become insured regardless of nationality, and eligibility is acquired on the day the employment relationship begins. For employment insurance they are insured at 20 or more weekly hours and employment expected for 31 days or more, and workers' accident compensation insurance applies to every worker employed. In addition, a notification of the employment status of the foreign national to the Hello Work office is required on hiring and separation.
 
 ## Basis for this article
+
+Official references for these rules: [Immigration Services Agency 1](https://www.moj.go.jp/isa/applications/status/skilledlabor01.html) / [Ministry of Health, Labour and Welfare 2](https://www.mhlw.go.jp/bunya/roudoukijun/faq_kijyunhou_4.html).
 
 - Immigration Control and Refugee Recognition Act (Cabinet Order No. 319 of 1951), Appended Table I-2 — the "Skilled Labor" residence status (work requiring mature skills belonging to a special field of industry)
 - Ministerial Ordinance Setting the Criteria under Article 7, paragraph 1, item 2 of the Immigration Control and Refugee Recognition Act (Ministry of Justice Ordinance No. 16 of 1990), "Skilled Labor" provision, item 1 — in principle 10 years or more of practical experience (including majoring in that cuisine at an educational institution abroad) in cooking cuisine devised abroad that requires special treatment in Japan, and remuneration at or above what a Japanese would receive; separate standards under Economic Partnership Agreements (such as 5 years or more for Thai cuisine)

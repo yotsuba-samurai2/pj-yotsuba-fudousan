@@ -11,6 +11,8 @@ tags: Premium wages | 60 hours a month | Substitute leave | Labour-management ag
 
 This page focuses on the wage and labour-management-agreement design a Shakai Hoken Roumushi handles: the premium rate for over-60-hours monthly overtime and substitute leave. It is aimed at SME owners and labour staff with heavy overtime.
 
+The conversion rate is the difference between the premiums paid without and with substitute leave. Fifty and 25 percent give a 25-point difference; higher contractual rates may give a different result. Even under an agreement the worker decides whether to take the leave.
+
 ## When did the 50% premium for over-60-hours overtime apply to SMEs?
 
 The rule setting the premium for the part of monthly overtime exceeding 60 hours at 50% or more applied to large firms from 1 April 2010, but a deferral "for the time being" was placed on SMEs. This deferral was abolished, and the 50%-or-more rate has applied to SMEs too since 1 April 2023 (Labour Standards Act Article 37(1) proviso).
@@ -116,6 +118,8 @@ A. It becomes 75% or more — the 50% for over-60-hours plus the 25% for late-ni
 A. Preparing the wage rules, agreement and work rules for the over-60-hours premium and substitute leave, and designing payroll that reflects each premium overlap, are the labour area of a Shakai Hoken Roumushi. Claims, disputes and litigation over unpaid premium wages are the area of an attorney. 四葉社会保険労務士事務所 accepts labour work as an independent business entity, and where another professional is needed, we introduce them under a contract you conclude directly, separately.
 
 ## Basis for this article
+
+Official references for these rules: [Ministry of Health, Labour and Welfare 1](https://www.mhlw.go.jp/content/11200000/tp1216-1k.pdf) / [Labour Standards Act 2](https://www.mhlw.go.jp/web/t_doc?dataId=73022000).
 
 - Labour Standards Act (Act No. 49 of 1947) Article 37(1) — a premium of 25% or more (35% or more for holidays) is paid for overtime and holiday work; by the proviso, overtime exceeding 60 hours in a month must be paid a premium calculated at 50% or more
 - Labour Standards Act Article 37(3) — where, by a written agreement with the majority union (or, if none, a representative of the majority of workers), it is provided to give leave for which the ordinary wage is paid (excluding annual paid leave under Article 39) to a worker made to work beyond the time in the Article 37(1) proviso, and the worker takes that leave, the premium under the proviso need not be paid for the hours set by Ordinance (substitute leave)

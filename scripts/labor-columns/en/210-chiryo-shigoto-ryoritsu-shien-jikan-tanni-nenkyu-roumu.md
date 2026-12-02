@@ -1,21 +1,23 @@
 ---
 title: How do you support an employee working through cancer treatment? Work-treatment balance, hourly annual leave, and injury-and-sickness allowance
-excerpt: When supporting an employee who works while treating cancer or an intractable disease, combine workplace measures such as shorter hours and hourly annual leave with economic support such as the injury-and-sickness allowance — before reducing it to a "leave or resign" choice. The Ministry of Health, Labour and Welfare's guidelines (revised March 2024) set out a flow for drawing up and running a balance-support plan based on the attending physician's opinion. Hourly annual leave can be introduced within 5 days a year under a labour-management agreement (Labor Standards Act, Article 39, paragraph 4), and the injury-and-sickness allowance is paid, counted up to a total of 1 year and 6 months, while the person cannot work (Health Insurance Act, Article 99). This page sets out where to start, how to build the work rules, combining with the allowance, coordinating with the attending physician, and who does what.
+excerpt: Since 1 April 2026 employers have a statutory duty to endeavour to support employees combining medical treatment and work (Article 27-3 of the Comprehensive Promotion of Labour Policies Act). Discuss the worker’s request, the treating physician’s opinion and actual job demands before agreeing adjustments.
 category: Labour management by sector
 faqHeading: Frequently asked questions
-keywords: work treatment balance support cancer | hourly annual leave Article 39 paragraph 4 | injury sickness allowance total 1 year 6 months | shorter hours work rules treatment | attending physician opinion workplace measures | balance support plan guidelines 2024
+keywords: work treatment balance support cancer | hourly annual leave Article 39 paragraph 4 | injury sickness allowance total 1 year 6 months | shorter hours work rules treatment | attending physician opinion workplace measures | balance support plan guidelines 2026
 tags: work-treatment balance | cancer treatment | hourly annual leave | injury-and-sickness allowance | work rules | Shakai Hoken Roumushi
 ---
 
-**In short:** When supporting an employee who works while treating cancer or an intractable disease, **before reducing it to a "leave or resign" choice, combine workplace measures such as shorter hours and hourly annual leave with economic support such as the injury-and-sickness allowance.** The Ministry of Health, Labour and Welfare's "Guidelines for Supporting the Balance between Treatment and Work at the Workplace" (revised March 2024) set out a flow in which the employer considers workplace measures based on the attending physician's opinion and draws up and runs a balance-support plan. Hourly annual leave can be introduced within 5 days a year under a labour-management agreement (Labor Standards Act, Article 39, paragraph 4), and the injury-and-sickness allowance is paid, counted up to a total of 1 year and 6 months, while the person cannot work because of a non-work injury or illness (Health Insurance Act, Article 99). This page sets out where the company starts, how to set up the work rules, combining with the allowance, coordinating with the attending physician, and the division of roles.
+**In brief:** Since 1 April 2026 employers have a statutory duty to endeavour to support employees combining medical treatment and work (Article 27-3 of the Comprehensive Promotion of Labour Policies Act). Discuss the worker’s request, the treating physician’s opinion and actual job demands before agreeing adjustments.
 
 This page is for the HR staff and managers of small and medium-sized enterprises where an employee wishes to keep working while treating cancer or an intractable disease. From the viewpoint of a shakai hoken roumushi's labour management, it sets out the practice of balance support. Medical judgments are the domain of the attending physician and the industrial physician; what the company does is put workplace measures and systems in place.
+
+Sickness allowance is not an automatic top-up for reduced hours. For days the insurer accepts the insured could not perform their usual work, the waiting period and other conditions must be met; if remuneration is below the benefit, the difference may be paid.
 
 ## Where does the company start to balance cancer treatment and work?
 
 Start by **receiving the employee's request and confirming the attending physician's opinion (whether work can continue and the desirable workplace measures) in writing.** The company does not judge the medical condition directly; rather, it obtains medical information from the attending physician and considers workplace measures in light of it.
 
-The Ministry of Health, Labour and Welfare's "Guidelines for Supporting the Balance between Treatment and Work at the Workplace" (revised March 2024) set out roughly the following flow.
+The following sequence follows the current MHLW guideline on combining treatment and employment (2026 Notice No. 28).
 
 | Stage | What the company does |
 |---|---|
@@ -24,7 +26,7 @@ The Ministry of Health, Labour and Welfare's "Guidelines for Supporting the Bala
 | 3. Drawing up a balance-support plan | Makes concrete, with the employee's consent, measures such as shorter hours, hourly annual leave, or reassignment, and their period |
 | 4. Implementation and follow-up | Runs the plan and reviews it as treatment progresses |
 
-These guidelines are not a legal obligation in themselves but a guide; still, the employer has a duty to endeavour to take measures necessary to maintain and promote workers' health (Industrial Safety and Health Act, Article 69, paragraph 1). Running it as "leave first, to concentrate on treatment" alone can mean putting on leave someone who could have kept working. **The starting point is to have, as a system, the option of working while being treated.** For how to handle leave and return from mental-health problems, see also [When you receive a medical certificate for mental-health problems](/en/labor/column/mental-fucho-kyushoku-fukushoku).
+The duty is to endeavour to consider measures suited to the worker’s wishes, health and actual job, rather than impose leave automatically. Share necessary health information with the worker’s consent. Related: [When you receive a medical certificate for mental-health problems](/en/labor/column/mental-fucho-kyushoku-fukushoku)
 
 ## How do you put hourly annual leave and shorter hours into the work rules?
 
@@ -47,7 +49,7 @@ The injury-and-sickness allowance is a Health Insurance benefit paid, after 3 co
 
 With the amendment effective January 1, 2022 (Reiwa 4), the payment period became "**a total of** 1 year and 6 months from the start date of payment." Any period during which no payment was made because the person worked can be carried over and counted up. It is an amendment that made the allowance easier to use for illnesses such as cancer, where treatment and work go back and forth.
 
-Combining with shorter hours involves an adjustment against remuneration.
+Remuneration is offset only after the day is found eligible for sickness allowance.
 
 | State | Treatment of the injury-and-sickness allowance |
 |---|---|
@@ -55,7 +57,7 @@ Combining with shorter hours involves an adjustment against remuneration.
 | Able to receive all or part of remuneration | In principle not paid; but if the remuneration is less than the allowance, the difference is paid (Health Insurance Act, Article 108, paragraph 1) |
 | Returns once, then becomes unable to work again | May be paid again within the total of 1 year and 6 months from the start date |
 
-In other words, working on shorter hours and earning remuneration triggers an adjustment, with a difference paid where the remuneration is less than the allowance amount. You cannot "work and also receive the full allowance," but the totalling and the difference payment make it easier to design a combination of treatment and work. For the payment requirements and the idea of totalling, see [The requirements and totalling of the injury-and-sickness allowance](/en/labor/column/shobyo-teate-kin-shikyu-yoken-tsusan).
+A fall in pay caused by shorter hours alone does not qualify. If the status of a day worked is unclear, give the insurer the actual duties and the doctor’s opinion. Related: [The requirements and totalling of the injury-and-sickness allowance](/en/labor/column/shobyo-teate-kin-shikyu-yoken-tsusan)
 
 ## How do the attending physician's opinion and the company's workplace measures connect?
 
@@ -92,21 +94,23 @@ For medical judgments that need the attending physician's or industrial physicia
 ## Frequently asked questions
 
 **Q. Can we put an employee on leave for cancer treatment without asking their wishes?**
-A. Rather than immediately forcing a "leave or resign" choice, the flow set out in the Ministry of Health, Labour and Welfare's guidelines (revised March 2024) is to first confirm whether work can continue and the desirable consideration based on the attending physician's opinion, and to consider workplace measures such as shorter hours and hourly annual leave. Uniformly putting on leave someone who can keep working does not fit the purpose of balance support. The final legal judgment on the validity of dismissal or leave is the domain of an attorney.
+A. Do not impose leave as a blanket rule. Consider the employee’s wishes, medical opinion and possible changes to hours or tasks. The duty to endeavour since April 2026 is not an unconditional right to any requested adjustment.
 
 **Q. How many days of hourly annual leave can be used?**
 A. By concluding a labour-management agreement, up to 5 days a year of annual paid leave can be given by the hour (Labor Standards Act, Article 39, paragraph 4). It suits situations where you want to step out for just a few hours, such as a hospital visit or medication. The part beyond 5 days cannot be made hourly, so it is designed in combination with other systems such as shorter hours or special leave.
 
 **Q. Can an employee receive the injury-and-sickness allowance while working shorter hours?**
-A. The injury-and-sickness allowance is a benefit for when a person cannot work. While they can receive remuneration it is in principle not paid, but if that remuneration is less than the allowance, the difference is paid (Health Insurance Act, Article 108, paragraph 1). The payment period is a total of 1 year and 6 months from the start date, and any period with no payment because of work can be carried over and counted up (same Act, Article 99; amendment effective January 1, 2022). Whether it is paid in an individual case is the insurer's decision.
+A. Shorter hours alone do not qualify. For days the insurer considers the worker unable to perform their usual work, after waiting and other conditions are met, the difference may be payable if remuneration is below the benefit.
 
 **Q. If the attending physician writes "fit to work," can the company have them work accordingly?**
 A. The attending physician's opinion is important information for knowing whether work can continue and the desirable consideration, but the company decides workplace measures against the reality of the job. It is a split of roles: medical judgment of the condition to the attending physician and the industrial physician, decisions on workplace measures to the company. The company handles health information with the person's consent, and reviews the plan as treatment progresses.
 
 ## Sources for this article
 
+Official references for these rules: [MHLW: supporting treatment and employment 1](https://www.mhlw.go.jp/web/t_doc?dataId=75ac0780) / [Japan Health Insurance Association: sickness allowance 2](https://www.kyoukaikenpo.or.jp/benefit/injury_and_sickness_allowance/).
+
 - Industrial Safety and Health Act (労働安全衛生法, Act No. 57 of 1972), Article 69, paragraph 1 (the employer shall endeavour to take, continuously and in a planned manner, health education, health counselling, and other measures necessary to maintain and promote workers' health = a duty of effort)
-- Ministry of Health, Labour and Welfare, "Guidelines for Supporting the Balance between Treatment and Work at the Workplace" (revised March 2024). The flow of the employee's request → collecting the attending physician's opinion → considering workplace measures in light of the industrial physician's and others' opinions → drawing up, implementing, and following up a balance-support plan; handling of health information. Not a legal obligation in itself but a guide (confirmed via the Ministry's "Treatment and Work Balance Support" navigation site, referenced November 2026)
+- MHLW Guidelines on Supporting the Balance Between Treatment and Employment, Notice No. 28 of 2026, applicable from 1 April 2026.
 - Labor Standards Act (労働基準法, Act No. 49 of 1947), Article 39, paragraph 4 (under a labour-management agreement, annual paid leave may be given by the hour within 5 days a year), Article 89 (obligation to draw up and file work rules)
 - Health Insurance Act (健康保険法, Act No. 70 of 1922), Article 99 (injury-and-sickness allowance = when the person cannot work because of a non-work injury or illness, after 3 waiting days, for a total of 1 year and 6 months from the start date of payment; the amendment effective January 1, 2022 made it a "total"), Article 108, paragraph 1 (not paid while remuneration can be received; but if the remuneration is less than the allowance, the difference is paid)
 

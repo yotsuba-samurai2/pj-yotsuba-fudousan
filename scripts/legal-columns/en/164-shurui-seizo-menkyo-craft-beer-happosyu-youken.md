@@ -48,17 +48,9 @@ The Act on Special Zones for Structural Reform includes special provisions on li
 
 Both presuppose that the area has received the Prime Minister's authorisation of a special-zone plan for structural reform, and that the requirements for eligible persons, products and ingredients are met. If you make the same product outside the special zone, the ordinary minimum production volume standard applies. Whether your plan falls within the special zone is confirmed against the content of the special-zone plan and the guidance of the competent tax office and local government.
 
-## Where and with what documents do you apply, and how long does review take?
+## What should you take to the tax office before committing to a site?
 
-The application goes to the tax office with jurisdiction over the manufacturing site (the competent tax office). In addition to the application, you are asked for attachments showing the business/production plan, manufacturing method, equipment, funding plan, the site's situation and so on. Confirm the specific forms and attachments against the National Tax Agency's "Guide to Applying for a Liquor Manufacturing Licence" and the competent tax office's guidance.
-
-| Point | Content (confirm with the tax office/guide before applying) |
-|---|---|
-| Where to apply | The tax office with jurisdiction over the manufacturing site |
-| Licence unit | By product category and per manufacturing site |
-| Main attachments | Business/production plan, method statement, outline of equipment, site drawings/contract relations, revenue-and-expense forecast, the applicant's background, etc. |
-| Review viewpoints | Personal, location, management-base, supply-demand and technical/facility requirements (Article 10), and the prospect of reaching the minimum production volume standard (Article 7(2)) |
-| Standard processing period | Confirm against the standard processing period the tax office publishes (it varies with the application) |
+For each candidate site, write down the intended liquor category, annual output, ingredients and process. Mark the equipment and storage on a floor plan. Before taking a lease, discuss the ordinary production threshold and any certified-zone exception with the tax office for that site. Location in a special zone or a small business size is not enough on its own.
 
 The time review takes varies with the application and any corrections. The standard processing period is not a fixed statutory deadline, so confirm the schedule with the competent tax office. The final decision on whether to grant a licence is made by the competent tax office. The administrative scrivener handles preparing and organising the application documents and supporting the progress of the procedure, and does not guarantee the outcome or the product classification. For the flow of engagement see [Engagement Flow](https://luck428.com/en/legal/nagare), for fees see [Fee Schedule](https://luck428.com/en/legal/ryokin), and for the services handled see [Permits and Licensing Services](https://luck428.com/en/legal/services).
 
@@ -91,6 +83,8 @@ A. Only where, within an authorised special zone, you meet the requirements for 
 A. It varies with the application and any corrections. Use the standard processing period the competent tax office publishes as a guide. The standard processing period is not a fixed statutory deadline, and the final decision on whether to grant a licence is made by the competent tax office.
 
 ## Sources (Primary Information)
+
+Official Japanese sources: [Liquor Tax Act](https://laws.e-gov.go.jp/law/328AC0000000006) / [National Tax Agency](https://www.nta.go.jp/law/tsutatsu/kihon/sake/2-04.htm) / [Special Zones Act](https://laws.e-gov.go.jp/law/414AC0000000189)
 
 - e-Gov Law Search, "Liquor Tax Act" (Act No. 6 of 1953), Article 7(1) (manufacturing licence by product category and per site), Article 7(2) (minimum production volume by category), Article 9 (liquor sales business licence), and Article 10 (requirements for manufacturing licence, etc.; item 10 management base, item 11 supply-demand, item 12 technical/facility) (accessed 2026-11-12)
 - e-Gov Law Search, "Liquor Tax Act," Article 3 (definitions of product categories) (accessed 2026-11-12)

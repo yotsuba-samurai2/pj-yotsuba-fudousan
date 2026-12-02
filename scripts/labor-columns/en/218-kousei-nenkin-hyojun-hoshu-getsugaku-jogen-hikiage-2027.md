@@ -1,15 +1,17 @@
 ---
 title: How the rise in the employees' pension standard monthly remuneration cap (from September 2027) affects payroll
-excerpt: Under the 2025 pension reform law (enacted 13 June 2025, promulgated 20 June 2025), the cap on the employees' pension standard monthly remuneration is scheduled to rise in three stages from the current grade 32 of 650,000 yen to 680,000 yen in September 2027, 710,000 yen in September 2028 and 750,000 yen in September 2029. New grades 33 to 35 are expected to be added, and only high earners with monthly remuneration of roughly 665,000 yen or more are affected; others' premiums do not change. In payroll, you must swap the premium table at each effective date, identify affected people and change system settings. The figures and effective dates are organised on the premise of confirmation in the Ministry's official materials and enforcement orders.
+excerpt: The current monthly pay ceiling for Employees’ Pension Insurance is ¥650,000. The enacted reform raises it to ¥680,000 in September 2027, ¥710,000 in September 2028, and ¥750,000 in September 2029. The health insurance ceiling is not being changed by this measure.
 category: Social insurance
 faqHeading: FAQ
 keywords: employees pension standard monthly remuneration cap rise September 2027 | standard monthly remuneration 680000 710000 750000 grade 33 34 35 | 2025 pension reform law standard monthly remuneration cap | who pays more premiums standard monthly remuneration cap | payroll system standard monthly remuneration cap change | standard monthly remuneration vs standard bonus cap
 tags: employees pension | standard monthly remuneration | social insurance | legal reform | payroll
 ---
 
-**In short:** Under the 2025 pension reform law (the Act to Partially Amend the National Pension Act and others for strengthening the pension system in light of socio-economic change; enacted 13 June 2025, promulgated 20 June 2025), the cap on the employees' pension standard monthly remuneration is scheduled to rise in three stages from the current grade 32 of 650,000 yen to 680,000 yen in September 2027, 710,000 yen in September 2028 and 750,000 yen in September 2029. New grades 33 (680,000), 34 (710,000) and 35 (750,000) are expected to be added, and the impact is limited to high earners with monthly remuneration of roughly 665,000 yen or more; others' premiums do not change. In payroll practice, this requires swapping the premium table at each effective date and identifying affected people and changing system settings. The figures and effective dates are organised on the premise of being fixed in the Ministry of Health, Labour and Welfare's official materials and enforcement orders. The outlook for an individual's pension is for the pension office; tax such as reflecting the premium in profit and loss is for a tax accountant.
+**In brief:** The current monthly pay ceiling for Employees’ Pension Insurance is ¥650,000. The enacted reform raises it to ¥680,000 in September 2027, ¥710,000 in September 2028, and ¥750,000 in September 2029. The health insurance ceiling is not being changed by this measure.
 
 "We pay high executive remuneration — how much will the company and the person pay once the cap rises?" and "When should we swap the grade table in the payroll software?" — these are questions from payroll and labour staff at companies with high earners that will grow from here. This page organises the content of the standard monthly remuneration cap rise under the 2025 pension reform and the payroll preparation. Confirm the final figures, effective dates and provisions in the Ministry's official materials and the official gazette and orders.
+
+Do not apply future caps to December 2026 payroll. The ceilings set by law are distinct from the pay grade assigned to an employee and the premium table applicable to a pay period.
 
 ## When and to how much does the standard monthly remuneration cap rise?
 
@@ -22,7 +24,7 @@ The employees' pension standard monthly remuneration is currently divided into 3
 | September 2028 | 710,000 yen | New grade 34 (710,000) |
 | September 2029 | 750,000 yen | New grade 35 (750,000) |
 
-The health insurance standard monthly remuneration cap (grade 50, 1,390,000 yen) is not subject to this reform; **what rises is the employees' pension cap.** The reform law is also expected to introduce a rule allowing the cap to be revised according to the proportion of insured persons in the top grade, so the cap may move further by this mechanism in future. Confirm the grade table and effective dates in the premium table and enforcement orders the Ministry presents (as of November 2026, promulgated and with staged enforcement planned).
+The change concerns the pension cap, not health insurance. Calculate actual deductions from the applicable month’s table using the worker’s own grade.
 
 ## When a new grade is added, whose premiums rise?
 
@@ -85,7 +87,7 @@ Social-insurance procedures and payroll are a Shakai Hoken Roumushi's work. Othe
 ## FAQ
 
 **Q. When does the standard monthly remuneration cap become 750,000 yen?**
-A. Under the 2025 pension reform law, it is scheduled to rise in three stages from the current 650,000 to 680,000 in September 2027, 710,000 in September 2028 and 750,000 in September 2029. New grades 33, 34 and 35 are expected to be added respectively. Confirm the fixed figures and effective dates in the Ministry's revised premium table and enforcement orders.
+A. The current monthly pay ceiling for Employees’ Pension Insurance is ¥650,000. The enacted reform raises it to ¥680,000 in September 2027, ¥710,000 in September 2028, and ¥750,000 in September 2029. The health insurance ceiling is not being changed by this measure.
 
 **Q. When the cap rises, do everyone's premiums rise?**
 A. No. Only some high earners whose remuneration is high and pinned at the current cap (grade 32, 650,000) see a rise — as a guide, those with monthly remuneration of roughly 665,000 yen or more; others' premiums do not change. The company's burden also rises, half-and-half, only for affected people.
@@ -98,11 +100,13 @@ A. No. What rises this time is the cap on the standard monthly remuneration that
 
 ## Sources
 
+Official references for these rules: [Ministry of Health, Labour and Welfare 1](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000147284_00024.html).
+
 - The Act to Partially Amend the National Pension Act and others for strengthening the function of the pension system in light of socio-economic change (enacted 13 June 2025 (Reiwa 7); promulgated 20 June 2025). It raises the employees' pension standard monthly remuneration cap (current grade 32, 650,000) in stages to 680,000 in September 2027, 710,000 in September 2028 and 750,000 in September 2029, and adds grades 33–35. It includes the introduction of a rule to revise the cap according to the proportion of insured persons in the top grade. Confirm the law number, the orders setting each effective date and the revised grade table in the Ministry's official materials and the official gazette (referenced November 2026; staged enforcement planned)
 - Employees' Pension Insurance Act (Act No. 115 of 1954), Article 20 (grade division of the standard monthly remuneration — current grade 1 of 88,000 to grade 32 of 650,000), Article 24-4 (standard bonus amount — cap of 1,500,000 yen per month)
 - Health Insurance Act (Act No. 70 of 1922), Article 45 (standard bonus amount — cap of fiscal-year cumulative 5,730,000), grades of the standard monthly remuneration (grade 1 to grade 50)
 - Japan Pension Service "premium amount table" (premiums based on the standard monthly remuneration and standard bonus amount; refer to the latest edition; referenced November 2026)
-- The exact effective dates of each stage (September 2027, September 2028, September 2029), the lower-bound remuneration of the new grades, and the amount of the premium increase are fixed by the enforcement orders and the Ministry's revised materials, so this article treats them as planned/approximate and as points to confirm in official materials (unverified)
+- The reform schedule and caps are stated in the MHLW overview. Use the premium table for the relevant month to determine actual payroll deductions.
 
 This article does not decide whom to consult. Changing payroll settings, estimating premiums, and the regular-determination, occasional-revision and bonus-payment reports are a Shakai Hoken Roumushi's work. The outlook and award of an individual pension amount are for the pension office; reflecting the company's burden in profit and loss and tax on executive remuneration are for a tax accountant.
 

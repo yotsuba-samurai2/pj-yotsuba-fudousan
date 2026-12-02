@@ -1,13 +1,15 @@
 ---
 title: Opening a printing business: organic-solvent and night-shift health & safety and working-hour management
-excerpt: The first things to set up when opening a printing company are a safety and health management structure scaled to your size, and the work-chief, environment measurement and special health examinations for processes that handle organic solvents. Where offset-printing inks and cleaning agents contain organic solvents, you must appoint an organic-solvent work chief (Article 19 of the Ordinance on Prevention of Organic Solvent Poisoning), measure the work environment once every six months (Article 28) and give the organic-solvent health examination on hiring, on reassignment and once every six months (Article 29). Night and shift work carries the night premium under Article 37, paragraph 4 of the Labor Standards Act, and the authoritative record lives in the work rules, the Article 36 agreement and the wage rules.
+excerpt: For each printing process, identify ink and cleaning-agent ingredients from safety data sheets. Check the substances, tasks and workplaces covered by the solvent rules before deciding whether a supervisor, exposure measurements or medical examinations are required.
 category: Industry-specific labor
 faqHeading: Frequently asked questions
 keywords: printing company opening Japan labor | organic solvent work chief Article 19 | work environment measurement six months | organic solvent health examination Article 29 | night premium shift work printing | safety health management structure size
 tags: Industry-specific labor | Industrial safety and health | Organic solvents | Night work | Premium wages | Work rules
 ---
 
-**Bottom line first**: The first things to set up when opening a printing company are a safety and health management structure scaled to your size, and the work chief, environment measurement and special health examinations for processes that handle organic solvents. Where offset-printing inks and cleaning agents contain organic solvents, you must appoint an organic-solvent work chief (Article 19 of the Ordinance on Prevention of Organic Solvent Poisoning), measure the work environment once every six months (Article 28) and give the organic-solvent health examination on hiring, on reassignment and once every six months (Article 29). Night and shift work carries the night premium under Article 37, paragraph 4 of the Labor Standards Act, and the authoritative record lives in the work rules, the Article 36 agreement and the wage rules.
+**In brief:** For each printing process, identify ink and cleaning-agent ingredients from safety data sheets. Check the substances, tasks and workplaces covered by the solvent rules before deciding whether a supervisor, exposure measurements or medical examinations are required.
+
+In ordinary printing businesses a safety committee is also required from 100 regularly employed workers. Periodic checks for workers regularly engaged in covered solvent work are normally required at least every six months. Under Article 29(6) the interval may extend to one year only if all the specified conditions are met.
 
 ## What labor structure do you set up first when opening a printing business?
 
@@ -31,7 +33,7 @@ Offset-printing inks, the additives in dampening water, and the cleaning agents 
 |---|---|---|
 | Appointing a work chief | Appoint an organic-solvent work chief from those who have completed the organic-solvent work chief skill training, to direct the work, inspect the local exhaust ventilation, and monitor the use of protective equipment | Organic Solvent Ordinance Articles 19 and 19-2 (Enforcement Order Article 6, item 22) |
 | Work environment measurement | For the prescribed indoor workplaces where organic-solvent work is done, measure the organic-solvent concentration once every six months and keep the records for three years | Organic Solvent Ordinance Article 28 |
-| Organic-solvent health examination | For workers constantly engaged in the covered organic-solvent work, give a physician's examination on hiring, on reassignment to that work, and once every six months thereafter | Organic Solvent Ordinance Article 29 |
+| Solvent health examinations | At hiring or reassignment to covered regular work and normally at least every six months; up to one year only if all paragraph 6 criteria are met | Organic Solvent Regulation, Art. 29 |
 
 The work chief is chosen from those who have completed the organic-solvent work chief skill training (Organic Solvent Ordinance, Article 19, paragraph 2). You evaluate the measured work environment to judge the control class and, where needed, move to measures such as installing or improving local exhaust ventilation (Article 28-2). To do the measurement in-house, at a designated workplace under the Working Environment Measurement Act the measurement must be done by a working environment measurement expert or a measurement institution, and it is often outsourced to an external institution.
 
@@ -80,6 +82,8 @@ A. For an indoor workplace handling organic solvents or specified chemicals that
 A. Even with fewer than 10, if yours is a workplace handling organic solvents, the appointment of an organic-solvent work chief, the work environment measurement and the organic-solvent health examination are required regardless of size. These apply by the content of the work and the substances handled, not by the number of employees. On the other hand, appointing a safety and health promoter (10 to under 50) and the duty to prepare and file work rules (10 or more regular) are divided by number. It is a mistake to think that fewer than 10 employees means no safety and health duties at all.
 
 ## Basis for this article
+
+Official references for these rules: [Organic Solvent Poisoning Prevention Ordinance 1](https://www.mhlw.go.jp/web/t_doc?dataId=74090000) / [Industrial Safety and Health Act Enforcement Order 2](https://www.mhlw.go.jp/web/t_doc?dataId=74002000).
 
 - Industrial Safety and Health Act (Act No. 57 of 1972), Article 10 — general safety and health manager; Article 11 — safety manager; Article 12 — health manager; Article 12-2 — safety and health promoter, etc.; Article 13 — industrial physician; Article 18 — health committee; Article 59, paragraph 1 — safety and health education on hiring and on a change of work content; Article 66 — health examinations
 - Enforcement Order of the Industrial Safety and Health Act, Article 2, item 2 — a general safety and health manager for manufacturing (including processing of goods) etc. is required from 300 regular workers (item 1, forestry, mining, construction, transport and cleaning, from 100); Article 6, item 22 — work that must have an organic-solvent work chief

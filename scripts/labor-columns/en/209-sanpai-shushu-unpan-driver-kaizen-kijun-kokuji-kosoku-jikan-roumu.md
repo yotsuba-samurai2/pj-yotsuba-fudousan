@@ -11,6 +11,8 @@ tags: Improvement Standards Notice | industrial waste | on-duty hours | waste co
 
 The view that "we don't hold a transport licence, so the rules on drivers' working hours don't concern us" is dangerous. This page is for operators who employ truck drivers under an industrial-waste collection-and-transport licence, and for those who haul their own waste in their own vehicles. From the viewpoint of a shakai hoken roumushi's labour management, it sets out the scope of the Improvement Standards Notice, on-duty hours and rest periods, and where to fix the work rules and the 36 Agreement.
 
+The overnight long-distance exception requires every run that week to be at least 450 km and a rest period away from home. If rest drops below nine hours under the twice-weekly exception, at least twelve continuous hours of rest are required after the run.
+
 ## Does the Improvement Standards Notice apply even without a transport licence?
 
 It does. Whether the Improvement Standards Notice applies turns **not on "what licence you hold" but on "whether the employee mainly engages in the work of driving a motor vehicle."**
@@ -34,13 +36,13 @@ The Improvement Standards Notice was amended by Ministry of Health, Labour and W
 
 | Item | Principle | Exception / limit |
 |---|---|---|
-| On-duty hours per year | 3,300 hours | Up to 3,400 hours for up to 6 months a year under a labour-management agreement |
-| On-duty hours per month | 284 hours | Up to 310 hours for up to 6 months a year under a labour-management agreement (over 284 hours for no more than 3 consecutive months; strive to keep monthly overtime and holiday work under 100 hours) |
-| On-duty hours per day | 13 hours | Up to 15 hours (long-distance freight: up to 16 hours twice a week) |
-| Rest period | Based on a continuous 11 hours or more after duty | Not below a continuous 9 hours |
-| Continuous driving time | Within 4 hours | May be extended by up to 30 minutes where unavoidable |
+| Annual duty time | Up to 3,300 hours | Up to 3,400 hours per year under a labour-management agreement |
+| Monthly duty time | Up to 284 hours | By agreement, up to 310 hours; no more than six months a year above 284, and no more than three consecutive months |
+| Daily duty time | Normally up to 13 hours | Maximum 15 hours; only qualifying overnight long-distance haulage can reach 16 hours, at most twice a week |
+| Rest | Aim for at least 11 continuous hours; normally never below 9 | Only for qualifying overnight long-distance runs, at least 8 hours up to twice a week; if below 9, at least 12 hours after the run |
+| Continuous driving | Up to 4 hours | Up to 4 h 30 min only if a place to stop cannot unavoidably be secured, for example because service areas are full |
 
-On-duty hours means the time from start to finish of duty, being working hours plus break time (including standby time). The Improvement Standards Notice is not the Labor Standards Act itself but a notice of the Minister; still, a breach is subject to corrective guidance from the Labor Standards Inspection Office. It is also a different yardstick from the overtime cap (for motor-vehicle driving, up to 960 hours a year even under a special clause; Labor Standards Act, Supplementary Provisions, Article 140, paragraph 1), and **both must be satisfied at the same time**.
+Duty time is working time plus breaks, from start to finish. Waiting under the employer’s control is working time; do not count it again as a break. Both the improvement standards and statutory overtime cap apply.
 
 ## Does a waste driver's "loading and waiting at the collection site" count as on-duty time?
 
@@ -100,14 +102,16 @@ A. Yes. The Improvement Standards Notice applies based not on holding a transpor
 A. It depends on how you haul. Hauling another party's industrial waste as a business needs an industrial-waste collection-and-transport licence (Waste Management Act, Article 14, paragraph 1), but hauling your own waste yourself needs no licence (same paragraph, proviso). A transport (general trucking) licence is needed when hauling freight "for another party for a fee"; just hauling your own cargo in your own vehicles does not need one. Whether a licence is required is a separate issue from the working-hour rules.
 
 **Q. Does time waiting to be received at the disposal site count as on-duty time?**
-A. If it is under the employer's command and cannot be freely used, it counts as standby time within on-duty hours. On-duty hours are the time from start to finish of duty — working hours plus breaks and standby — and include waiting time when not driving. Where waiting is long, grasping the reality through records is the starting point for management.
+A. Waiting for a load under the employer’s direction counts as work and is included in duty time. Record it separately from genuine breaks the driver can use freely.
 
 **Q. Can you handle the driver's licence and labour together?**
 A. Labour management is the work of a shakai hoken roumushi, and the papers for a waste-collection or transport licence are the work of a gyoseishoshi. On the premise that each is an independent business entity contracted separately, we can connect you to 四葉行政書士事務所. We do not take these on together under a single contract.
 
 ## Sources for this article
 
-- "Standards for Improving the Working Hours, etc., of Motor Vehicle Drivers" (the Improvement Standards Notice; Labour Ministry Notice No. 7 of 1989, amended by Ministry of Health, Labour and Welfare Notice No. 367 of December 23, 2022, applied from April 1, 2024), Article 1 (scope = a worker under Article 9 of the Labor Standards Act who mainly engages in the work of driving a four-wheel-or-larger vehicle). Truck drivers' on-duty hours (3,300 a year / 284 a month / 13 a day; up to 3,400 a year, 310 a month, 15 a day under a labour-management agreement; 16 hours twice a week for long-distance), rest periods (based on a continuous 11 hours or more, not below 9), continuous driving time (within 4 hours). Figures checked against the Ministry of Health, Labour and Welfare's portal site on improving long working hours of motor vehicle drivers, the page on the Improvement Standards Notice for truck drivers (referenced November 2026)
+Official references for these rules: [MHLW: truck-driver standards 1](https://hatarakikatasusume.mhlw.go.jp/truck.html) / [Ministry of Health, Labour and Welfare 2](https://www.mhlw.go.jp/content/001492702.pdf).
+
+- Improvement Standards Notice as amended by MHLW Notice No. 367 of 2022, effective April 2024. See the ministry’s truck-driver table for limits and exceptions.
 - Labor Standards Act (労働基準法, Act No. 49 of 1947), Article 32, Article 36 (paragraphs 4, 5 and 6), Article 37, and Supplementary Provisions Article 140, paragraph 1 (application of the overtime cap to motor-vehicle driving / up to 960 hours a year even under a special clause, non-application of the under-100-hours-a-single-month rule, etc.)
 - Ordinance for Enforcement of the Labor Standards Act (労働基準法施行規則, Ordinance No. 23 of 1947), Article 6-2 (requirements for the majority representative)
 - Waste Management and Public Cleansing Act (廃棄物の処理及び清掃に関する法律, Act No. 137 of 1970), Article 14, paragraph 1 (industrial-waste collection-and-transport licence; proviso = no licence is required where the operator itself transports its own industrial waste)

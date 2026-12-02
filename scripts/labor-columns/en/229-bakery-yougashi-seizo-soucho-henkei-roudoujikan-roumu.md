@@ -9,6 +9,8 @@ tags: Working hours | Variable working hours | Fixed overtime pay | Night premiu
 
 **Bottom line first**: Early-morning prep carries no premium by itself. A premium applies to the night band from 10 p.m. to 5 a.m. (Article 37, paragraph 4 of the Labor Standards Act, 25% or more) and to overtime beyond 8 hours a day and 40 hours a week (Article 37, paragraph 1, 25% or more). Absorb peaks and troughs with a monthly (Article 32-2) or yearly (Article 32-4) variable working-hour system; fixed overtime pay is valid only where it can be distinguished from the ordinary wage. The authoritative record lives in the work rules, wage rules and labor-management agreement.
 
+On a shift from 4 a.m. to noon, 4–5 a.m. earns the night premium even if regularly scheduled. A 5 a.m. start does not earn it merely for being early. Statutory overtime is assessed separately.
+
 ## From what time does early-morning prep become premium pay?
 
 "Early start" does not mean "premium." Whether a premium applies is decided not by the clock time itself but by two things: whether it falls in the night band, and whether it exceeds statutory working hours.
@@ -96,6 +98,8 @@ A. No. Fixed overtime pay requires that the ordinary wage and the premium-wage p
 A. In principle, no. Because a Article 36 agreement is concluded per workplace, one agreement suffices for the same store as one workplace even if production and sales are on separate shifts. However, the overtime cap (in principle 45 hours a month and 360 hours a year, within 720 hours a year even with a special clause) applies per worker, so where one person does both production and sales, that person's hours are managed on a combined basis. Where workplaces are physically separate, in principle an agreement and filing are needed per workplace.
 
 ## Basis for this article
+
+Official references for these rules: [Official source 1](https://www.check-roudou.mhlw.go.jp/qa/roudousya/roudoujikan/q4.html) / [Regional Labour Bureau / Hello Work 2](https://jsite.mhlw.go.jp/shiga-roudoukyoku/content/contents/002139323.pdf) / [Labour Standards Act 3](https://www.mhlw.go.jp/web/t_doc?dataId=73022000).
 
 - Labor Standards Act (Act No. 49 of 1947), Article 32 — statutory working hours of 40 hours a week and 8 hours a day
 - Article 32-2 — the monthly variable working-hour system (set by work rules or a labor-management agreement; averaging within 40 hours a week over up to one month)

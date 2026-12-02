@@ -1,37 +1,17 @@
 ---
-title: From what size does the duty to publish male child-care-leave uptake apply? Expanded to over 300 workers in April 2025
-excerpt: Under the amended Child Care and Family Care Leave Act effective 1 April 2025, the duty to publish male workers' child-care-leave uptake expanded from employers with more than 1,000 regularly employed workers to those with more than 300 (Article 22-2). What is published is the male child-care-leave uptake rate, at least once a year, within roughly three months after the end of the preceding business year, by a method such as the internet that the general public can view. For both methods the denominator is the number of male workers whose spouses gave birth in the preceding business year. The combined method includes qualifying childcare-purpose leave, but counts a worker only once for the same child. An employer who ignores a recommendation can be named publicly (Articles 56 and 56-2), and failing to report or reporting falsely carries a civil fine of up to 200,000 yen (Article 66).
+title: Publishing men’s childcare-leave take-up: counting employees, split leave and fiscal year-end
+excerpt: To disclose men’s childcare-leave take-up, tally births and leave separately for the preceding business year and identify the denominator and numerator for the chosen indicator. This guide covers split leave, leave across year-end and deduplication.
 category: Childcare and family care
 faqHeading: Frequently asked questions
 keywords: male child-care-leave uptake publication duty over 300 workers | Child Care Leave Act Article 22-2 publication | uptake rate calculation preceding business year | within three months internet publication | 1000 to 300 workers April 2025 expansion
 tags: Childcare and family care | Child Care and Family Care Leave Act | Male child-care leave | Publication duty | Legal amendment
 ---
 
-**Bottom line first**: Under the amended Child Care and Family Care Leave Act effective 1 April 2025, the duty to publish male workers' child-care-leave uptake expanded from employers with more than 1,000 regularly employed workers to those with more than 300 (Article 22-2). What is published is the male child-care-leave uptake rate, within roughly three months after the end of the preceding business year, by a method such as the internet that the general public can view.
+**In brief:** To disclose men’s childcare-leave take-up, tally births and leave separately for the preceding business year and identify the denominator and numerator for the chosen indicator. This guide covers split leave, leave across year-end and deduplication.
 
-## From what company size does the duty to publish male child-care-leave uptake apply?
+For company-size thresholds and how to count a business’s workforce, see [which employers must disclose](/en/labor/column/ikukyu-shutoku-koumu-2025-300nin-kakudai).
 
-Article 22-2 of the Child Care and Family Care Leave Act (Act No. 76 of 1991) provides that "an employer with more than 300 regularly employed workers must, as provided by Ordinance of the Ministry of Health, Labour and Welfare, publish at least once a year the status of its workers' child-care-leave uptake as prescribed by Ordinance." The employer is covered if its number of "regularly employed workers," the basis figure, exceeds 300.
-
-| Period | Employers covered | Basis |
-|---|---|---|
-| From 1 April 2023 | More than 1,000 regularly employed workers | Amendment by Act No. 58 of 2021 |
-| From 1 April 2025 | More than 300 regularly employed workers (newly adding over 300 up to 1,000) | Amendment by Act No. 42 of 2024 |
-
-"Regularly employed workers" include not only those employed without a fixed term, but also part-time and fixed-term workers who have been continuously employed for at least a year (or are expected to be employed for over a year from hiring). Note that this is judged per employer (not per workplace). The publication duty is one part of the overall amendment of the Child Care and Family Care Leave Act. For the whole picture by effective date, see [what changed in the Child Care and Family Care Leave Act in 2025](/en/labor/column/ikuji-kaigo-kyugyo-ho-2025-kaisei).
-
-## What changed in April 2025 (from over 1,000 to over 300)?
-
-Previously the publication of child-care-leave uptake was a duty on employers with more than 1,000 regularly employed workers (effective 1 April 2023). By the amendment through Act No. 42 of 2024 (promulgated 31 May 2024), from 1 April 2025 this threshold was lowered to over 300. This newly obliged employers with over 300 up to 1,000 regularly employed workers to publish every year.
-
-What is published did not change. The employer chooses and publishes one of the following.
-
-| Rate published | Numerator | Denominator |
-|---|---|---|
-| (1) Child-care-leave uptake rate | Number of male workers who took child-care leave in the preceding business year | Number of male workers whose spouse gave birth in the preceding business year |
-| (2) Rate of child-care leave plus childcare-purpose leave | Male workers who took qualifying parental leave or employer-provided childcare-purpose leave in the preceding business year; do not count the same worker twice for the same child | Number of male workers whose spouse gave birth in the preceding business year |
-
-The "preceding business year" means the business year immediately before the one in which the publication date falls. Whether (1) or (2) was used must be stated together with the rate. Only the scope widened; the approach to calculation and the method of publication are the same framework as for employers over 1,000.
+Example: 20 male employees had a child born to their spouse during the preceding business year and 15 male employees took qualifying leave during it. The rate is 15 ÷ 20 = 75.0%. Splitting leave for the same child does not create a second person; use the business year of the first take-up.
 
 ## For what period and by what formula do you calculate the uptake rate?
 
@@ -73,7 +53,7 @@ If the publication duty is not performed, first the Minister of Health, Labour a
 | Publication | If the recommendation is not followed, the fact can be published | Article 56-2 |
 | Civil fine | A person who fails to report, or reports falsely, up to 200,000 yen | Article 66 |
 
-If a published figure or the calculation method is wrong, check the underlying records, recalculate and correct the published figure. A counting error can undermine confidence in the figures, but is distinct from giving a false response to a request for a report under Article 66. Legal assessment of published figures and disputes over calculation belong to a lawyer, and tax judgments to a tax accountant; each is separate from the labor-and-social-security attorney's work and is contracted separately as an independent business. There is no referral fee. The expansion to 300 of the environment for public officials' child-care leave is a separate framework from the private "publication" duty; see [the expansion to 300 of environment-building for public officials' child-care leave](/en/labor/column/ikukyu-shutoku-koumu-2025-300nin-kakudai).
+If a published figure or the calculation method is wrong, check the underlying records, recalculate and correct the published figure. A counting error can undermine confidence in the figures, but is distinct from giving a false response to a request for a report under Article 66. Legal assessment of published figures and disputes over calculation belong to a lawyer, and tax judgments to a tax accountant; each is separate from the labor-and-social-security attorney's work and is contracted separately as an independent business. There is no referral fee.
 
 ## Frequently asked questions
 
@@ -90,6 +70,8 @@ A. The calculation period is the "preceding business year," meaning the business
 A. There is no immediate penalty. First the Minister (Prefectural Labour Bureau head) requires a report, or gives advice, guidance or a recommendation (Article 56), and if the recommendation is not followed, can publish that fact (Article 56-2). However, failing to make the report under Article 56, or making a false report, is subject to a civil fine of up to 200,000 yen (Article 66). The basic course is to put publication in order promptly in response to a request for correction. Whether a particular case qualifies and how to proceed with calculation must be judged after checking the company's own situation.
 
 ## Basis for this article
+
+Official references for these rules: [Ministry of Health, Labour and Welfare 1](https://www.mhlw.go.jp/content/11900000/001407488.pdf).
 
 - [Child Care and Family Care Leave Act, MHLW (Japanese)](https://www.mhlw.go.jp/web/t_doc?dataId=73084100&dataType=0&pageNo=1), Article 22-2: employers with more than 300 regularly employed workers must publish the figures at least once a year; expanded coverage under Act No. 42 of 2024 took effect on 1 April 2025 (verified 22 November 2026)
 - Same Act, Article 56 — "the Minister of Health, Labour and Welfare may, where it finds it necessary for enforcing this Act, require a report from an employer, or give advice, guidance or a recommendation"; Article 56-2 — publication where a recommended party does not comply; Article 66 — a person who fails to report under Article 56 or reports falsely, a civil fine of up to 200,000 yen

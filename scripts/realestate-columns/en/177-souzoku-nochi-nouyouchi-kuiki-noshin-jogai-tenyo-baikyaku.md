@@ -41,6 +41,8 @@ Agri-zone removal is a procedure in which the municipality amends the agricultur
 
 How the items are numbered and the operating criteria are presented differ by municipality, and some organise them as "six requirements." In particular, "eight years since completion of works" makes it hard to remove farmland right after public money was invested in base development, and applying it makes removal difficult. These requirements summarise the purport of the provision; the individual judgment of whether removal is possible rests with the municipality and the agricultural committee. We do not conclude whether removal is possible; we help, as general information, with reading the provision against the operating criteria.
 
+Check all six exclusion tests: need and no alternative outside the zone; no impediment to the regional plan; no harm to consolidation or farming efficiency; no harm to concentrating land use in efficient, stable farms; no impairment of land-improvement works; and expiry of the applicable period for land improved with public programmes. Ask the municipal agricultural office for the current plan and works history. Exclusion does not itself authorise residential conversion.
+
 ## How long does it take from the agri-zone removal petition to the farmland-conversion permit?
 
 Selling blue land takes longer than white land or farmland within an urbanisation-promotion area because it passes through two stages: agri-zone removal → farmland-conversion permit. Moreover, agri-zone removal is not necessarily accepted at any time.
@@ -105,7 +107,9 @@ A. It differs greatly by municipality. Many municipalities accept petitions for 
 **Q. Can I ask the real-estate company to handle agri-zone removal and inheritance registration together?**
 A. No. What we (real estate) handle is the sale (brokerage) and checking the property's condition. The agri-zone removal petition and the farmland-conversion-permit application are for an administrative scrivener, inheritance registration for a judicial scrivener, inheritance tax / capital-gains tax for a tax accountant, boundary determination for a land and house surveyor, and estate-division disputes for a lawyer. These cannot be combined into one contract; each is contracted with separately as an independent business, and we connect you to them (no referral fees are exchanged). We guide a flow of fixing the sale premises on the real-estate side and sending each procedure to each professional.
 
-## この記事の出典（一次情報）
+## Primary sources
+
+[Official reference 1](https://www.maff.go.jp/j/keiei/koukai/attach/pdf/nouchihousei-4.pdf) · [Official reference 2](https://www.maff.go.jp/j/nousin/noukei/totiriyo/t_sinko/sinko_01.html)
 
 The following are public materials that are starting points for confirmation. Laws are amended, so check article, paragraph, item, enforcement date and latest amendment at e-Gov Law Search. Confirm the acceptance period and operating criteria of agri-zone removal, the blue/white distinction and the siting criteria of a farmland-conversion permit with the property's municipality, agricultural committee and prefecture; confirm inheritance tax / capital-gains tax with a tax accountant and the tax office — all noting the reference date. The final judgment on individual agri-zone removal or a farmland-conversion permit, and on tax amounts, is the field of the municipality, the agricultural committee, the prefecture and an administrative scrivener, a judicial scrivener, a tax accountant, a land and house surveyor and a lawyer. The reference date for the public materials is all 15 November 2026.
 

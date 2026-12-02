@@ -42,18 +42,18 @@ An establishment in the hospitality/entertainment business constantly using fewe
 
 ## To introduce the one-year variable, what labor-management agreement, work rules, and filing are needed?
 
-The one-year variable working hours system is not enough if only set in the work rules; it applies only when the labor-management agreement and the filing with the Labour Standards Inspection Office are both in place. Mistaking the procedure can void the system, so busy-season long hours become overtime subject to premium wages as they stand.
+Work rules alone are insufficient. Conclude a written labour–management agreement at the workplace and file Form 4 with the competent Labour Standards Inspection Office. Identify the employees, period, working days and hours as required, and put the relevant work rules in place and communicate them.
 
-The agreement is concluded with the labor union organized by a majority of the establishment's workers, or, failing that, with a person representing a majority of the workers. The agreement sets ① the scope of covered workers, ② the target period (including the start date), ③ a designated period of especially busy work, ④ the working days and the hours for each day in the target period, and ⑤ the valid term of the agreement (Labour Standards Act Article 32-4(1)). In practice, it is also allowed to set only the total working days and total hours of each segment in the agreement, and to specify the concrete days and hours in writing with the majority representative's consent by 30 days before the first day of each segment. The agreement is filed on Form No. 4 with the competent Labour Standards Inspection Office head (Enforcement Regulation Article 12-4(6)). Together, set the adoption of the variable system and the start/end times in the work rules (a duty to prepare and file work rules at constantly 10 or more workers; Article 89). The practice of the 36 Agreement is set out in [36 Agreement and overtime — Consultant or attorney](/en/labor/column/36-kyotei-zangyo-sharoushi-doko-made).
+Make the agreement with the majority union or, absent one, a properly chosen majority representative. Specify covered staff, starting date and reference period, special busy periods, workdays and hours, and term. If divided into blocks of at least one month, set the **first block’s actual workdays and hours for each day in the original agreement**. For each later block, agree its day and hour totals initially; at least 30 days before it begins, set its dates and daily hours in writing, within those totals and with majority consent. A busy spell does not permit unilateral rescheduling. [36 Agreement and overtime — Consultant or attorney](/en/labor/column/36-kyotei-zangyo-sharoushi-doko-made)
 
 | Needed item | Content |
 |---|---|
 | Labor-management agreement | Covered workers, target period, designated period, days and hours, valid term (Article 32-4(1)) |
 | Filing | Form No. 4 to the competent Labour Standards Inspection Office head (Enforcement Regulation Article 12-4(6)) |
 | Work rules | Provision for the variable system, start/end times (duty to prepare/file at 10+ workers; Article 89) |
-| Shift schedule | Specify days and hours by the target period (or before the first day of a segment) |
+| Roster when using blocks | First block: individual dates and hours in original agreement. Later blocks: written daily plan with representative consent at least 30 days before each begins |
 
-Only when the agreement, filing, work rules, and shift are all in place can busy-season long hours be arranged lawfully. Making the annual calendar first, and placing the ceremony-concentrated weeks as the busy season, is the core of the practice.
+Use the calendar to cross-check days off, workdays, scheduled hours and individual rosters. Keep the signed agreement, filing record, work rules and schedules together so actual work can be checked against the agreed plan.
 
 ## With busy-season long hours and slack-season shortening, how are premium wages and holidays sorted out?
 
@@ -69,7 +69,7 @@ Under the one-year variable, overtime is: ① for a day, the hours over the hour
 | Night (22:00–05:00) work | Add 25% or more (Article 37(4)) |
 | Mid-period leaving/joining | Settle the portion over an average of 40 hours a week for the actual period (Article 32-4-2) |
 
-When arranging ceremonies running late into the night or consecutive weekend work, design by separating the part the variable system can absorb from the part handled by the 36 Agreement and premium wages. Whether working hours can actually be shortened in the slack season is the dividing line of whether the system becomes "pie in the sky."
+When arranging ceremonies running late into the night or consecutive weekend work, design by separating the part the variable system can absorb from the part handled by the 36 Agreement and premium wages. Whether working hours can actually be shortened in the slack season is the dividing line of whether the system becomes "pie in the sky." For employees on an annual variable-hours arrangement with a reference period over three months, the ordinary Article 36 overtime limits are 42 hours per month and 320 per year (Art. 36(4)). A special clause has separate requirements; routine peak business does not automatically qualify.
 
 ## Designing and filing are for the Consultant; to whom are contracts and disputes assigned?
 
@@ -95,19 +95,22 @@ A. No. Even under the one-year variable, there are caps of 10 hours a day and 52
 A. If the bias is complete within a day or week, the one-month variable system (Article 32-2) is often enough; if you want to even out the seasonal swing of spring/autumn concentration and midsummer/midwinter slack, the one-year unit (Article 32-4) fits. The two cannot be used together; which to adopt is judged from the annual swing of ceremony counts and how far you can shrink hours in the slack season. We recommend making an annual calendar in figures first.
 
 **Q. If we write the one-year variable into the work rules, are the agreement and filing unnecessary?**
-A. They are necessary. The one-year variable working hours system applies only when the labor-management agreement and the Form No. 4 filing with the competent Labour Standards Inspection Office head are both in place (Labour Standards Act Article 32-4(1); Enforcement Regulation Article 12-4(6)). A statement in the work rules alone is not enough. Lacking the procedure voids the system, and busy-season long hours risk becoming overtime subject to premium wages as they stand.
+A. No. A written agreement setting out the employees, period, working days and hours is required, and Form 4 must be filed with the competent Labour Standards Inspection Office. Establishments regularly employing 10 or more workers also have a separate work-rules filing obligation.
 
 **Q. If a worker set under the one-year variable leaves mid-target-period, how are wages settled?**
 A. For a worker who joins or leaves mid-target-period, you must settle and pay premium wages for the portion of work over an average of 40 hours a week during the period actually worked (Labour Standards Act Article 32-4-2). Settlement tends to be needed when, for example, a worker leaves right after working long in the busy season, so operating to check actual hours at each joining and leaving prevents trouble.
 
 ## The basis for this article
 
+- [MHLW: Labour Standards Act, Arts. 32-4 and 36(4)](https://www.mhlw.go.jp/web/t_doc?dataId=73022000&dataType=0&pageNo=1)
+- [Tochigi Labour Bureau: annual variable working hours](https://jsite.mhlw.go.jp/tochigi-roudoukyoku/hourei_seido_tetsuzuki/roudoukijun_keiyaku/roukijou/roukihou_point/_79129/transformation32-4-2.html)
+
 The following are primary materials consulted on 2 December 2026. Effective and amendment dates note the relevant change and do not mean the last-amendment date of every statute has been confirmed.
 
 - Labour Standards Act (Act No. 49 of 1947) Article 32 = statutory working time (8 hours a day, 40 a week); Article 32-2 = one-month variable; Article 32-4 = one-year variable (average to within 40 hours a week over a target period of 1 month to 1 year; the agreement sets covered workers, target period, designated period, days and hours, valid term); Article 32-4-2 = settlement of wages for a worker joining/leaving mid-target-period. Confirmed via the e-Gov law search (322AC0000000049) on 2 December 2026
 - Labour Standards Act Article 35 = holidays (one day a week or four in four weeks); Article 36 = the overtime/holiday labor-management agreement (36 Agreement); Article 37 = premium wages for overtime/holiday/night (overtime in principle 25%+, 50%+ for the part over 60 hours a month; holiday 35%+; night 25%+); Article 89 = duty to prepare and file work rules (at constantly 10+ workers)
 - Labour Standards Act Enforcement Regulation (Ordinance No. 23 of 1947) Article 12-4 = limits for the one-year variable (10 hours a day, 52 a week), the restriction on weeks over 48 hours when the target period exceeds three months (3 consecutive weeks, 3 times per 3-month segment) and the 280-working-day-a-year cap, and the Form No. 4 filing (paragraph 6); Article 25-2 = special-measure establishment (hospitality/entertainment, etc., constantly under 10 workers, at 44 hours a week), but 40 hours a week applies when adopting the one-year variable
-- Ministry of Health, Labour and Welfare / Prefectural Labour Bureau explanatory materials on the "one-year variable working hours system" and the sample of the agreement filing (Form No. 4) = consecutive working days in principle up to 6 (12 in a designated period), and annual scheduled hours within the statutory total (2,085 hours a year) (consulted 2 December 2026)
+- The limit for the full reference period is 40 hours × calendar days in the period ÷ 7 (about 2,085.7 hours for 365 days or 2,091.4 for 366 days). Do not use rounding to schedule above the calculated limit.
 - Whether the one-year or one-month unit fits your company, how long the busy season can be set, and how to set the designated period must be checked against the annual swing of ceremony counts and the latest primary materials; this article is general information
 
 This article does not conclude on whether a particular shift is lawful or on the content of a specific agreement. Designing the variable working hours system, preparing and filing the work rules and labor-management agreement, and setting the base for premium wages is the work of the Certified Social Insurance and Labor Consultant. Wedding subcontracts and contracts with outside vendors are outside the labor scope; disputes or litigation over unpaid wages or dismissal are the work of an attorney, contracted separately from the Consultant's work as an independent entity. Fees for consulting 四葉社会保険労務士事務所 are in the [fee schedule](/en/labor/ryokin), and common questions in the [FAQ](/en/labor/faq). There is no referral fee.

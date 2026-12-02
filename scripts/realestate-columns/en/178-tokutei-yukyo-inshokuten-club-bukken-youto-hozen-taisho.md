@@ -43,6 +43,8 @@ Article 22 of the Enforcement Order sets the standard for areas that may be desi
 
 Permitted areas are drawn concretely by prefectural ordinance, and even within the same city one street can divide inside from outside. Whether a property is inside that designated area should be confirmed with the police station with jurisdiction (public safety commission) or the prefecture's division (we do not conclude applicability at the lot level here). We match the published permitted-area maps against the property's location for a first read, and organise the flow of confirming the final applicability and licence prospect with an administrative scrivener / the police station.
 
+Describe proposed hours, alcohol service, what the operator actively does to entertain guests (rather than background music), and any personal entertainment service. Night hours (midnight to 6 a.m.), active entertainment and drinking are separate facts; other regulated entertainment categories remain distinct. In Tokyo check both the approved-area map and protected facilities on site. Refer parcels at a boundary to the local police before signing.
+
 ## How is the distance from protected facilities (schools, hospitals, etc.) measured?
 
 Among the elements that exclude an area from being permitted, the one that bites at the lot level is the distance from protected facilities. Article 22 of the Enforcement Order provides that, in designating a permitted area, areas within a zone of up to roughly 100 metres around the site of a protected facility are, in principle, excluded from the permitted area.
@@ -125,7 +127,9 @@ A. Article 22 of the Enforcement Order provides that, in designating a permitted
 **Q. Can I ask the real-estate company to handle the licence application and the restaurant-business licence together?**
 A. No. What we (real estate) handle is a first read of whether the property is inside the permitted area, checking zoning and room size, and brokerage. Confirming the requirements for and applying for a specified-entertainment-restaurant licence, and applying for the restaurant-business licence (public-health centre) also required at the same time, are for an administrative scrivener; the use change / building confirmation and interior-renovation design for an architect and designated confirmation body; and the important-matters explanation for a licensed real estate transaction specialist. These cannot be combined into one contract; each is contracted with separately as an independent business, and we connect you to them (no referral fees are exchanged). We guide a flow of fixing the property premises on the real-estate side and sending each procedure to each professional.
 
-## この記事の出典（一次情報）
+## Primary sources
+
+[Official reference 1](https://www.npa.go.jp/laws/notification/seian/hoan/250530kaisyakuunyokijyun.pdf) · [Official reference 2](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/keiyaku_horei_kohyo/horei_jorei/fuei_jorei.files/tokutei_area1.pdf)
 
 The following are public materials that are starting points for confirmation. Laws are amended, so check article, paragraph, item, enforcement date and latest amendment at e-Gov Law Search. Because the specific designation of the permitted area for business premises, protected facilities, operating hours and noise is set by prefectural ordinance and differs by locality, confirm with the police station with jurisdiction (public safety commission) and the prefecture's division of the property's location, noting the reference date. The final judgment on whether a property falls inside the permitted area, whether a licence can be obtained, and whether structure and equipment meet the standards is the field of the public safety commission (the police station), the specified administrative agency and an administrative scrivener, an architect, a licensed real estate transaction specialist and a tax accountant. The reference date for the public materials is all 16 November 2026.
 
