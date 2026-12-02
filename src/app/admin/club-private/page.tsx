@@ -31,7 +31,7 @@ export default function PrivateGrantConsole(){
   finally{setPending(false);}
  }
  return <section className="mx-auto max-w-2xl space-y-4 p-6"><h1 className="text-2xl font-bold">四葉倶楽部｜高額物件の個別開示</h1>
- <p>通常会員のアクセスには影響しません。売主側の開示条件を確認し、メールアドレスと物件を一組ずつ承認します。</p>
+ <p>個別開示室の新規ログインは停止中です。通常会員のアクセスには影響しません。売主側の開示条件を確認し、メールアドレスと物件を一組ずつ承認します。</p>
  <p role="status">{message}</p>{rows.length>0&&<form className="grid gap-4" onSubmit={submit}>
  <label>物件 <select className="w-full rounded border p-2" name="item" required defaultValue=""><option value="" disabled>対象の物件を選択</option>
  {rows.map(r=><option key={r.id} value={r.id}>{r.title}{!r.published?"（未掲載）":""}</option>)}</select></label>
