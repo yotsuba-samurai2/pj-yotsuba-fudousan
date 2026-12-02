@@ -27,7 +27,12 @@ export function page(l:Lang,body:string,status=200,options:{base?:string; form?:
  // referrer across origins.
  return new NextResponse(`<!doctype html><html lang="${l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>${v.brand} | ${v.head}</title><style>${css}</style></head><body><main><header><small>YOTSUBA CLUB · PRIVATE</small><h1>${v.brand}　${v.head}</h1>${nav}</header>${body}<footer>${v.privacy}</footer></main></body></html>`,{status,headers:{...headers,...(options.form?{"Referrer-Policy":"same-origin"}:{}),...(options.open?{"Content-Security-Policy":headers["Content-Security-Policy"].replace("script-src 'none'", "script-src 'sha256-"+inviteScriptHash+"'")}:{}),"Content-Type":"text/html; charset=utf-8"}});
 }
-export function price(yen:string,l:Lang){const n=BigInt(yen);if(l==="en")return "JPY "+new Intl.NumberFormat("en").format(n);const u=BigInt(100000000),unit=l==="ja"?"億円":l==="zh"?"亿日元":"億日圓";if(n%BigInt(10000)===BigInt(0)){const frac=(n%u).toString().padStart(8,"0").replace(/0+$/,"");return (n/u).toString()+(frac?"."+frac:"")+unit;}return new Intl.NumberFormat(l).format(n)+t(l).yen;}
+export function price(yen:string|null,l:Lang,band?:string|null){
+if(yen===null){
+ if(band==="upper_two_hundred_oku")return {ja:"参考価格：200億円台後半",en:"Indicative: high JPY 20 billions",zh:"参考价：200多亿日元（偏高区间）","zh-tw":"參考價：200多億日圓（偏高區間）"}[l];
+ return {ja:"価格は個別にご案内",en:"Price available upon request",zh:"价格请单独咨询","zh-tw":"價格請另行洽詢"}[l];
+}
+const n=BigInt(yen);if(l==="en")return "JPY "+new Intl.NumberFormat("en").format(n);const u=BigInt(100000000),unit=l==="ja"?"億円":l==="zh"?"亿日元":"億日圓";if(n%BigInt(10000)===BigInt(0)){const frac=(n%u).toString().padStart(8,"0").replace(/0+$/,"");return (n/u).toString()+(frac?"."+frac:"")+unit;}return new Intl.NumberFormat(l).format(n)+t(l).yen;}
 const instructions={
  ja:"四葉倶楽部に、案内を受けたメールアドレスでログインし、お手元の専用リンクから入り直してください。",
  en:"Sign in to Yotsuba Club with the registered email used for your invitation, then reopen your personal link.",
@@ -38,7 +43,7 @@ export function login(l:Lang,entry?:string){return page(l,`<p>${instructions[l]}
 export function opening(l:Lang,base:string){return page(l,`<p>${instructions[l]}</p><form action="${base}/redeem" method="post">${inputLang(l)}<input type="hidden" name="proof"></form><script>${inviteScript}</script>`,200,{form:true,open:true});}
 export const denied=(l:Lang,entry?:string)=>page(l,`<p>${instructions[l]}</p>${entry?`<p><a href="${entry}?lang=${l}">四葉倶楽部 / Yotsuba Club</a></p>`:""}`,404);
 export const unavailable=(l:Lang)=>page(l,`<p>${t(l).service}</p>`,503);
-export function listing(l:Lang,base:string,rows:{id:string;title:string;summary:string;price:string}[]){const v=t(l);
- return page(l,`<h2>${v.list}</h2>${rows.map(c=>`<article><h3><a href="${url(base,"item/"+c.id,l)}">${e(c.title)}</a></h3><strong>${price(c.price,l)}</strong><p>${e(c.summary)}</p></article>`).join("")}<form action="${base}/logout" method="post">${inputLang(l)}<button>${v.exit}</button></form>`,200,{base,form:true});}
-export function detail(l:Lang,base:string,c:{title:string;summary:string;detail:string;price:string},assets:{id:string;mime:string;title:string}[]){const v=t(l);
- return page(l,`<h2>${e(c.title)}</h2><p>${v.price}：<strong>${price(c.price,l)}</strong></p><p>${e(c.summary)}</p><p>${e(c.detail)}</p><h3>${v.docs}</h3>${assets.length?assets.map(a=>a.mime==="application/pdf"?`<p><a href="${url(base,"asset/"+a.id,l)}">${e(a.title)} (PDF)</a></p>`:`<figure><img loading="lazy" src="${url(base,"asset/"+a.id,l)}" alt="${e(a.title)}"><figcaption>${e(a.title)}</figcaption></figure>`).join(""):`<p>${v.blank}</p>`}<p><a href="${url(base,"",l)}">${v.back}</a></p>`);}
+export function listing(l:Lang,base:string,rows:{id:string;title:string;summary:string;price:string|null;band?:string|null}[]){const v=t(l);
+ return page(l,`<h2>${v.list}</h2>${rows.map(c=>`<article><h3><a href="${url(base,"item/"+c.id,l)}">${e(c.title)}</a></h3><strong>${price(c.price,l,c.band)}</strong><p>${e(c.summary)}</p></article>`).join("")}<form action="${base}/logout" method="post">${inputLang(l)}<button>${v.exit}</button></form>`,200,{base,form:true});}
+export function detail(l:Lang,base:string,c:{title:string;summary:string;detail:string;price:string|null;band?:string|null},assets:{id:string;mime:string;title:string}[]){const v=t(l);
+ return page(l,`<h2>${e(c.title)}</h2><p>${c.price!==null?v.price+"：":""}<strong>${price(c.price,l,c.band)}</strong></p><p>${e(c.summary)}</p><p>${e(c.detail)}</p><h3>${v.docs}</h3>${assets.length?assets.map(a=>a.mime==="application/pdf"?`<p><a href="${url(base,"asset/"+a.id,l)}">${e(a.title)} (PDF)</a></p>`:`<figure><img loading="lazy" src="${url(base,"asset/"+a.id,l)}" alt="${e(a.title)}"><figcaption>${e(a.title)}</figcaption></figure>`).join(""):`<p>${v.blank}</p>`}<p><a href="${url(base,"",l)}">${v.back}</a></p>`);}
