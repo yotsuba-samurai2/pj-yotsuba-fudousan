@@ -40,18 +40,9 @@ Note that until the new notification is accepted and the heir becomes the operat
 
 ## By when is inheritance registration required, and how do you align it with the notification holder?
 
-Separately from the minpaku notification, the name on the property itself (registration) must also be transferred to the heir. Because inheritance registration became a duty on 1 April 2024, there is a deadline here too.
+Inheritance registration of the building and notification by a new operator are distinct. When an individual notifier dies, the heir must report within 30 days of learning of the death. An heir intending to operate must file anew before resuming. Death of the representative of a company is not death of the notifier; check corporate change procedures instead.
 
-Article 76-2(1) of the Real Property Registration Act provides that when an inheritance begins for a registered owner, a person who acquires ownership by inheritance must apply to register the transfer of ownership within 3 years of learning both that the inheritance has begun for themselves and that they have acquired the ownership. Failing to apply without justifiable grounds is subject to a non-penal fine of up to 100,000 yen under art. 164(1). This registration duty arises from the fact of inheriting the property, regardless of whether you file a minpaku notification or keep operating.
-
-| Item | Content | Basis |
-|---|---|---|
-| Registration deadline | Within 3 years of learning of acquisition | Real Property Registration Act art. 76-2(1) |
-| If neglected | Non-penal fine up to 100,000 yen without justifiable grounds | Real Property Registration Act art. 164(1) |
-| Effective date | From 1 April 2024 (with transitional measures applying to past inheritances) | Mandatory inheritance registration |
-| Alignment with the notification holder | Clearer when the new notification's operator = the property's rights holder | Housing Accommodation Business Act art. 3 |
-
-Filing the new minpaku notification in the heir's name and transferring the property's registration to the heir aligns the operator and the property's rights holder, smoothing later management and sale. The application for inheritance registration is a judicial scrivener's exclusive work, including collecting registration records and family registers. If there are several heirs and who takes the property is undecided, both the registration and the notification holder change with the content of the estate-division agreement, so fixing the acquirer first is the order. We do not carry out registration; we connect the organising of the property's rights relations to a judicial scrivener and, where needed, coordination among heirs to a lawyer.
+The operator need not invariably be the registered owner. Verify consent to this use for a lease or sublease, condominium rules and, for joint heirs, the evidence of authority to operate. Ask the local office what it will accept. Property-rights registration and notification documents are separate professional engagements.
 
 ## If you continue operating, how does the need to entrust management (a residential-lodging management operator) change?
 
@@ -116,7 +107,9 @@ A. You may be able to, but depending on the operating structure, entrustment to 
 **Q. Will a house that was used as a minpaku sell higher than an ordinary second-hand home?**
 A. The minpaku earnings track record does not necessarily push up the sale price of a second-hand home. Price is basically viewed on the usual axes of location, age and management state. Whether a buyer can continue the minpaku depends, since the notification is tied to the person, on whether the buyer re-files a new notification in their own name, and in a condominium the management rules may prohibit minpaku. The heir needs the closure notification even when selling, and calculating transfer-income tax and the availability of specials is a tax accountant's field. We organise the sale exit and property-valuation picture, and connect tax to a tax accountant and registration to a judicial scrivener. We do not conclude price or tax amounts.
 
-## この記事の出典（一次情報）
+## Primary sources
+
+[Official reference 1](https://www.pref.fukuoka.lg.jp/contents/juutakusyukuhakujigyounotodokedehouhou.html)
 
 The following are public materials that are starting points for confirmation. Laws are amended, so check article, paragraph, item, enforcement date and latest amendment at e-Gov Law Search. The operation of the deadline's start date, attached documents, the need for management entrustment, and the 180-day calculation should be confirmed with the prefecture (or public-health-centre-establishing city) where you notify, noting the reference date. The final judgment on whether the notification is succeeded, on inheritance registration, and on tax amounts, is the field of the prefecture's division and an administrative scrivener, a judicial scrivener, a tax accountant and a lawyer. The reference date for the public materials is all 16 November 2026.
 

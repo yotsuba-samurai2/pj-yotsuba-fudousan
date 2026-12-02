@@ -1,13 +1,15 @@
 ---
 title: Disguised contracting and worker status in contract development and SES — the line the client and the contractor should draw
-excerpt: Contract development and SES (system engineering service) amount in reality to worker dispatch if the client gives direct orders to the engineer, even when the contract is named a "contract for work" or "quasi-mandate"; without a license this becomes "disguised contracting." The dividing line is set by Ministry of Labour Notice No. 37 of 1986: to be a contract for work or services, the contractor must itself direct its own workers (managing their working hours and the conduct of the work) and process the work independently as its own business. Where both are not met, dispatch is found even if the form is a contract. Preparing the text of the contract itself is for the lawyer and administrative scrivener, and corrective guidance is for the Labour Bureau; this article is general information.
+excerpt: In an IT services or software project, actual supervision, control of hours and operational independence determine whether it is outsourced work or worker dispatch. Explaining deliverable specifications is different from personally assigning tasks or overtime to the supplier’s staff.
 category: Worker dispatch
 faqHeading: Frequently asked questions
 keywords: SES disguised contracting worker status | client site stationing direct orders dispatch | Notice No 37 criteria contract dispatch distinction | quasi-mandate contract for work civil code | labor contract offer deemed Article 40-6 | contract development chain of command working hours management
 tags: Worker dispatch | Disguised contracting | Worker status | SES | Contract for work | Certified Social Insurance and Labor Consultant
 ---
 
-**Bottom line first**: Contract development and SES (system engineering service) amount in reality to worker dispatch if the client gives direct orders to the engineer, even when the contract is named a "contract for work" or "quasi-mandate"; without a license this becomes "disguised contracting." The dividing line is set by Ministry of Labour Notice No. 37 of 1986: to be a contract for work (or quasi-mandate), the contractor must itself direct its own workers (managing their working hours and the conduct of the work) and process the work independently as its own business. Where both are not met, the party is treated as running a worker dispatch business even if the form is a contract. Preparing the text of the contract itself is for the lawyer and administrative scrivener, and corrective guidance is for the Labour Bureau; this article is general information.
+**In brief:** In an IT services or software project, actual supervision, control of hours and operational independence determine whether it is outsourced work or worker dispatch. Explaining deliverable specifications is different from personally assigning tasks or overtime to the supplier’s staff.
+
+Even a licensed dispatch agency can engage in disguised contracting if an ostensibly contracted service is actually worker dispatch. Operating without a required licence is a separate matter.
 
 ## What is the difference between SES (quasi-mandate), worker dispatch, and a contract for work?
 
@@ -15,7 +17,7 @@ Even in the same form of "an engineer working at a client's site," the legal fra
 
 SES is generally a quasi-mandate under the Civil Code (Articles 656 and 643): performing certain work (provision of services) with the care of a good manager. A contract for work (Civil Code Article 632) pays remuneration for the completion of work (the deliverable). In both, the one who directs the workers is the contractor (the employer), not the client. By contrast, worker dispatch means having one's own employed workers work for another, under the employment relationship, receiving that other's orders (Worker Dispatch Act Article 2, item 1). In other words, only in worker dispatch may the client give direct orders, and for that the dispatching agency needs a license.
 
-| Framework | Who gives orders | Main basis | License of the client |
+| Arrangement | Who directs staff | Main legal basis | Dispatch business licence |
 |---|---|---|---|
 | Quasi-mandate (SES) | The contractor (your own company) | Civil Code Articles 656 and 643 | Not needed (but giving orders is disguised contracting) |
 | Contract for work | The contractor (your own company) | Civil Code Article 632 | Not needed (same as above) |
@@ -27,7 +29,7 @@ For the client to give orders lawfully as a worker dispatch, the dispatching age
 
 Being stationed at a client's site is not in itself illegal. The problem is whether the client at the destination directly instructs the engineer on how to do the work and on working hours.
 
-Even where the contract is named a contract for work or a quasi-mandate, if there is a command relationship between the client and the worker, the reality amounts to worker dispatch, and without the agency's license it becomes unlicensed worker dispatch (disguised contracting). For example, the client's staff directly instructing the engineer on the allocation and steps of the work, the client deciding start/end times and overtime, or folding the engineer into morning meetings or shifts, are signs that the command has shifted to the client. Conversely, if the contractor places a responsible person (a manager) at the site and instructions flow through that person, and the contractor manages the working hours and the conduct of the work, it can stand as a quasi-mandate or contract for work.
+Direct instructions to an individual engineer about work sequence or overtime point towards dispatch, unlike communicating output specifications and deadlines to the supplier.
 
 | Sign | Operation leaning to disguised contracting | Operation that stands as quasi-mandate / contract |
 |---|---|---|
@@ -67,7 +69,7 @@ Preparing the text of the contract itself is the work of the lawyer and administ
 
 ## What happens if you are flagged for disguised contracting?
 
-Disguised contracting is subject to corrective guidance as unlicensed worker dispatch, and an unexpected effect reaches the client side too. Simply switching the contract may not settle it.
+A contracting label does not make actual dispatch lawful, even if the supplier is licensed. Absence of a required licence creates an additional issue.
 
 If the Labour Bureau judges that the reality amounts to worker dispatch, it gives corrective guidance to both the client and the contractor. Carrying out worker dispatch as a business without a license violates the Worker Dispatch Act and can be subject to penalties (Article 59 and so on). Further, where dispatched workers were received in a state of disguised contracting and the like, the labor-contract-offer-deemed system (Article 40-6 of that Act) may deem the client (dispatch destination) to have offered a labor contract to that dispatched worker on the same working conditions. This is a heavy effect for the client.
 
@@ -82,10 +84,10 @@ Corrective guidance itself is the Labour Bureau's authority, and individual disp
 ## Frequently asked questions
 
 **Q. If I name the contract a "quasi-mandate," is it not disguised contracting even with site stationing?**
-A. You cannot say it is not. Whether it is disguised contracting is judged not by the contract's name but by the reality of the operation. Ministry of Labour Notice No. 37 of 1986 provides that even in the form of a contract for work, a party is treated as running a worker dispatch business unless the contractor itself directs its own workers (managing the conduct of the work and working hours) and processes the work independently as its own business. Even with a quasi-mandate contract, if the client directly gives the engineer work or overtime instructions, the reality can be judged to be worker dispatch (disguised contracting if unlicensed).
+A. The title is not decisive. Check who directs the work and hours, and whether the supplier carries on the work as an independent business.
 
 **Q. What is the problem if the client gives direct instructions to the engineer?**
-A. Direct instruction is a sign that command has shifted to the client, leaning toward worker dispatch rather than a contract for work or quasi-mandate. If it is a worker dispatch received from a licensed agency, the command is lawful, but giving direct orders in the form of a contract for work or quasi-mandate can become unlicensed worker dispatch (disguised contracting). Route requests through the contractor's site responsible person, or, if direct command is needed, receive the worker as a licensed dispatch.
+A. Supervision of the individual’s work points towards dispatch. If direct instructions are needed, check the dispatch contract and statutory procedures as well as the licence.
 
 **Q. What effect does a finding of disguised contracting have on the client?**
 A. Besides corrective guidance from the Labour Bureau, the labor-contract-offer-deemed system (Worker Dispatch Act Article 40-6) may deem the client (dispatch destination) to have offered a labor contract on the same working conditions to a dispatched worker received in a state of disguised contracting and the like. Unlicensed dispatch can also be subject to penalties (Article 59 and so on). Switching the contract may not settle it, and you may need to review the operation during receipt.
@@ -94,6 +96,8 @@ A. Besides corrective guidance from the Labour Bureau, the labor-contract-offer-
 A. The roles are divided. Preparing the text of the business consignment contract or quasi-mandate contract itself is the realm of the lawyer and administrative scrivener. Building the work rules, working-hours management, and employment-management system is the realm of the Certified Social Insurance and Labor Consultant. Corrective guidance by the Labour Bureau is an administrative power, and individual disputes are handled by the lawyer. Where these cross business entities, each is contracted separately as an independent entity, and there is no referral fee.
 
 ## Basis for this article
+
+Official references for these rules: [Regional Labour Bureau / Hello Work 1](https://jsite.mhlw.go.jp/tokyo-roudoukyoku/hourei_seido_tetsuzuki/roudousha_haken/001.html) / [Ministry of Health, Labour and Welfare 2](https://www.mhlw.go.jp/web/t_doc?dataId=75024000&dataType=0&pageNo=1) / [Ministry of Health, Labour and Welfare 3](https://www.mhlw.go.jp/bunya/koyou/gigi_outou01.html).
 
 - Act on Securing the Proper Operation of Worker Dispatching Businesses and Protecting Dispatched Workers (Act No. 88 of 1985), Article 2, item 1 — the definition of worker dispatch (having one's own employed workers work for another, under the employment relationship, receiving that other's orders)
 - Same Act, Article 40-6 — the deemed labor-contract offer (in cases of disguised contracting and the like, the dispatch destination is deemed to have offered a labor contract to the dispatched worker). Article 59 and so on — penalties for carrying out worker dispatch without a license

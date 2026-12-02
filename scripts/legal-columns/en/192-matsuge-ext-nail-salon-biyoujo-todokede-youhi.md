@@ -5,6 +5,8 @@ category: "Licensing and Permits (From the Practice of an Administrative Scriven
 ---
 **In short:** Eyelash extension work is treated as "biyo" (beauty) under the Beauty Culturists Act, so a licensed beautician performs it at a beauty shop (biyojo) that has been notified in advance to the public health center (the beauty-shop notification under Article 11 of the Act, per Ministry of Health, Labour and Welfare notices). A nail-only salon does not clearly fall within the Act's definition of "biyo" (Article 2(1): permanent waving, hairdressing, make-up and the like), so a beautician's license and a beauty-shop opening notification are, in principle, read as not required — but the public health center and the prefecture make the final call. Artmake, which injects pigment into the skin with a needle, is the field of a physician: no one but a doctor may do it as a business (Medical Practitioners Act, Article 17).
 
+Filing a beauty-establishment notice does not by itself authorise opening for eyelash extensions. Use may begin only after inspection and confirmation that the premises comply (Cosmetologists Act, Art. 12).
+
 ## Do eyelash extensions require a "beauty shop" notification?
 
 Eyelash extension work is treated by the Ministry of Health, Labour and Welfare (MHLW) as "biyo" under the Beauty Culturists Act. Article 2(1) of the Act defines "biyo" as "making a person's appearance beautiful by methods such as permanent waving, hairdressing and make-up"; paragraph (2) defines a "beautician" as a person licensed by the Minister who practices biyo as a business, and paragraph (3) defines a "beauty shop" (biyojo) as a facility set up to carry on the business of biyo.
@@ -77,6 +79,8 @@ A. Treatments amounting to "biyo," such as a lash lift, are a matter of the beau
 A. No. Each professional takes the matter as an independent business, and the client signs a separate engagement with each. Yotsuba Administrative Scrivener Office handles support for the beauty-shop opening notification; a real estate agent handles the premises, a labor and social security attorney handles labor and a tax accountant handles tax, under separate engagements — a divided-engagement arrangement. We receive no referral fees.
 
 ## Primary sources
+
+Official Japanese sources: [Ministry of Health, Labour and Welfare](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000124874.html) / [Ministry of Health, Labour and Welfare](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000124086.html)
 
 - [e-Gov: Beauty Culturists Act (Act No. 163 of 1957)](https://laws.e-gov.go.jp/law/332AC1000000163/20250601_504AC0000000068), Articles 2, 6, 7, 8, 11, 12, 12-3, 13, 14 and 15 (version effective 1 June 2025 under Act No. 68 of 2022).
 - [e-Gov: Medical Practitioners Act (Act No. 201 of 1948)](https://laws.e-gov.go.jp/law/323AC0000000201/20260521_505AC0000000063), Article 17 (version effective 21 May 2026 under Act No. 63 of 2023).

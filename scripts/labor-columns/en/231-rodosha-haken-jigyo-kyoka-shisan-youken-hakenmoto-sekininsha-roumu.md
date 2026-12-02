@@ -9,6 +9,8 @@ tags: Worker dispatch | License | Asset requirements | Margin rate | Certified S
 
 **Bottom line first**: To run a worker dispatch business you must obtain the license of the Minister of Health, Labour and Welfare (Article 5, paragraph 1 of the Act on Securing the Proper Operation of Worker Dispatching Businesses and Protecting Dispatched Workers). The license criteria (Article 7, paragraph 1) require not dispatching solely to a specific party, the ability to manage employment properly, proper management of personal information, and the ability to carry out the business accurately; of these, the asset requirements and the appointment of a responsible person at the dispatching agency are specified in the administrative guidelines. Per workplace, the base assets must be at least 20 million yen, cash and deposits at least 15 million yen, and the base assets at least one-seventh of total liabilities. Preparing and submitting the license application is the work of the Certified Social Insurance and Labor Consultant, not of the administrative scrivener (Appended Table I, item 20-11 of the Certified Social Insurance and Labor Consultant Act).
 
+For an ordinary new licence all three financial tests apply together. Multiply ¥20m in qualifying net assets and ¥15m in cash/deposits by the number of dispatch offices. The test comparing qualifying net assets with one seventh of liabilities is separate.
+
 ## What requirements does a worker dispatch license have?
 
 Since the 2015 amendment removed the former distinction between the "general" (licensed) and "specified" (notification) categories, a worker dispatch business is now entirely under a licensing system. There is no form of the business for which mere notification suffices.
@@ -98,6 +100,8 @@ A. Yes. Under Article 23, paragraph 5 of the Worker Dispatch Act, a dispatching 
 A. The Worker Dispatch Act is listed in Appended Table I (item 20-11) of the Certified Social Insurance and Labor Consultant Act, so preparing and submitting the license application under that Act is the work of the Certified Social Insurance and Labor Consultant. A non-consultant performing this as a business for remuneration is prohibited by Article 27 of that Act. An administrative scrivener may not prepare, as a business, documents restricted by another law (Administrative Scrivener Act Article 1-2, paragraph 2). The articles of incorporation are for the administrative scrivener, the registration for the judicial scrivener, and the settlement and capital-increase certification for the tax accountant — the surrounding procedures are divided.
 
 ## Basis for this article
+
+Official references for these rules: [Ministry of Health, Labour and Welfare 1](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/haken-shoukai/hakenyouryou_00003.html) / [Ministry of Health, Labour and Welfare 2](https://www.mhlw.go.jp/content/11650000/001387897.pdf).
 
 - Act on Securing the Proper Operation of Worker Dispatching Businesses and Protecting Dispatched Workers (Act No. 88 of 1985), Article 5, paragraph 1 — a person who intends to run a worker dispatch business must obtain the license of the Minister of Health, Labour and Welfare. The 2015 amendment removed the specified (notification) / general (license) distinction and unified it into a license system
 - Same Act, Article 6 — grounds for disqualification (a person for whom a set period has not elapsed since an imprisonment sentence or a fine for violating labor-related laws, and so on)

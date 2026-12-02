@@ -1,9 +1,9 @@
 ---
 title: "Telecommunications business: notification or registration? (Procedures for launching an online service or ISP)"
-excerpt: "When you launch a web service, app, ISP, or MVNO, if you operate a 'telecommunications business' under the Telecommunications Business Act, you need either registration by the Minister for Internal Affairs and Communications (Article 9) or a notification (Article 16). This article organises how the two differ and the flow of the procedure."
+excerpt: "Assess who receives the service and how it works, rather than relying on its name. If no exemption applies, the facilities and their footprint help determine whether registration (Art. 9) or notification (Art. 16) is required."
 category: "Licensing Procedures (From the Practice of an Administrative Scrivener)"
 ---
-**In short:** when you launch a web service, app, ISP, or MVNO, if you operate a "telecommunications business" under the Telecommunications Business Act, you need either registration by the Minister for Internal Affairs and Communications (Article 9 of the Telecommunications Business Act) or a notification (Article 16). Which one applies turns on whether you yourself install telecommunications line facilities exceeding a certain scale: as a rule, a large-scale business that installs such facilities is registration, and other businesses subject to notification are notification. A "telecommunications service" means intermediating others' communications using telecommunications facilities and the like (Article 2, item 3), and a service that neither intermediates others' communications nor installs line facilities (a so-called category-3 business) is excluded and needs neither registration nor notification (Article 164). After opening, watch obligations such as the external transmission rules (Article 27-12, in force in 2023). This article is general information organising the framework; it does not make specific legal judgements on whether a particular service falls under notification or registration.
+**In brief:** Assess who receives the service and how it works, rather than relying on its name. If no exemption applies, the facilities and their footprint help determine whether registration (Art. 9) or notification (Art. 16) is required.
 
 ## Is my service a "telecommunications business"?
 
@@ -14,7 +14,7 @@ Conversely, providing something for your own demand—such as operating your own
 | The entrance question | Where it leads |
 | --- | --- |
 | Do you provide a service to meet the demand of others? | If not, it is not a telecommunications business |
-| Do you intermediate others' communications / install line facilities? | If neither, it is excluded (category-3 business, Article 164) |
+| Do you intermediate others' communications / install line facilities? | Check network facilities and coverage, third-party communications, and the exceptions to Article 164. |
 | Do you install line facilities exceeding a certain scale? | If yes, registration (Article 9); otherwise notification (Article 16) |
 
 Which box your service finally falls into depends on the content of the service, the range of users, and the configuration of the facilities. The application is judged by the MIC (Regional Bureau of Telecommunications) after its review.
@@ -29,13 +29,13 @@ Broadly, a business that itself installs line facilities exceeding a certain sta
 | --- | --- | --- |
 | Registration | Article 9 of the Telecommunications Business Act | A business that itself installs line facilities exceeding a certain scale |
 | Notification | Article 16, paragraph 1 | A telecommunications business excluding those who must register |
-| Exclusion | Article 164 | A service that neither intermediates others' communications nor installs line facilities (category-3 business) |
+| Exclusion | Article 164 | Check network facilities and coverage, third-party communications, and the exceptions to Article 164. |
 
 ## From what point does it "intermediate others' communications"?
 
 To "intermediate others' communications" means to relay and establish communications between third parties. Fixed-line telephony, mobile telephony, the sending and receiving of e-mail, and internet access services are organised as examples that intermediate others' communications (MIC, "Entry Manual for the Telecommunications Business [Supplement]", accessed 2026-11-22).
 
-On the other hand, services where you yourself are the sender or recipient of information—such as online search services, online provision of information, and SNS in forms that do not intermediate communications between users—are cited as examples that do not intermediate others' communications. A telecommunications service that neither intermediates others' communications nor installs telecommunications line facilities (a so-called category-3 business) is, under Article 164 of the Telecommunications Business Act, outside much of the Act and is treated as needing neither registration nor notification. Still, whether a particular service amounts to intermediation changes with the design of the function: even the same "messaging feature" may amount to intermediation if it is designed to relay exchanges between third parties. For the final judgement of applicability, it is safest to seek confirmation from the MIC (Regional Bureau of Telecommunications).
+Not relaying other people’s communications and not installing transmission lines does not automatically exempt a service. Article 164(1)(iii) makes exceptions for prescribed domain-name services and for search-information or equivalent intermediation services provided by designated operators. Communications secrecy and, for covered services, external-transmission duties can still apply under paragraph (3).
 
 ## What documents are needed for notification/registration and how does the procedure with the MIC proceed?
 
@@ -72,7 +72,7 @@ Consultation on the office or facility-installation premises is handled by Yotsu
 ## FAQ
 
 **Q. Do I need a notification even just to start my own web service?**
-A. Providing something for your own demand—such as operating your own website or running an in-house system—does not amount to provision "to meet the demand of others" and is treated as not falling under a telecommunications business (MIC's Entry Manual). Also, a service that neither intermediates others' communications nor installs line facilities (a category-3 business) needs neither registration nor notification under Article 164 of the Telecommunications Business Act. However, if it has a function that relays exchanges between third parties, it may amount to intermediation. The final judgement of applicability is made by the MIC (Regional Bureau of Telecommunications).
+A. A website that only publishes its own information is different from a service that relays messages between users. Check network facilities and coverage, third-party communications, and the exceptions to Article 164.
 
 **Q. How is it decided whether it is notification or registration?**
 A. A person who intends to operate a telecommunications business, as a rule, obtains registration (Article 9), but a person whose telecommunications line facilities and installation area do not exceed the standards set by MIC ordinance, and the like, is subject to notification (Article 16, paragraph 1). Broadly, a business that itself installs line facilities exceeding a certain scale is registration, and other businesses subject to notification are notification. Because the specific thresholds are set in the Enforcement Regulations and may be amended, confirm with the Regional Bureau of Telecommunications and the Entry Manual once the facility configuration is fixed.
@@ -85,9 +85,10 @@ A. As a rule, the MIC's Regional Bureau of Telecommunications with jurisdiction 
 
 ## Sources (Primary Information)
 
-- e-Gov Law Search, "Telecommunications Business Act" (Act No. 86 of 1984), Article 2 (definitions = item 3 "telecommunications service", item 4 "telecommunications business", item 5 "telecommunications carrier" = a person registered under Article 9 and a person who has notified under Article 16, paragraph 1), Article 4 (secrecy of communications), Article 9 (registration of a telecommunications business), Article 16 (notification of a telecommunications business), Article 27-12 (notification and the like concerning information-transmission-directing communications = external transmission rules), Article 164 (exclusion) (accessed 2026-11-22)
+- Telecommunications Business Act (2, 9, 16, 27-12, 164).
 - The external transmission rules (Article 27-12 of the Telecommunications Business Act) were introduced by the amendment under Act No. 70 of 2022 and came into force on 16 June 2023. MIC, "External Transmission Rules" FAQ and commentary (covered services; the notification / publication / obtaining-consent / opt-out categories; Article 22-2-27 and following of the Telecommunications Business Act Enforcement Regulations) (accessed 2026-11-22)
 - MIC, "Entry Manual for the Telecommunications Business [Supplement]" (applicability of a telecommunications business, the registration / notification categories, the idea of the category-3 business and exclusion, the procedure counter = Regional Bureau of Telecommunications) (accessed 2026-11-22)
 - Telecommunications Business Act Enforcement Regulations (matters to be stated and attached documents for notification and registration; the standards for line-facility installation areas) (accessed 2026-11-22)
 
 This article is general information and does not guarantee or judge whether a particular service falls under a telecommunications business, whether it is notification or registration, whether it is covered by the external transmission rules, or the sufficiency of the attached documents. Because the specific thresholds for line-facility installation areas and the scope of the services covered by the external transmission rules may be amended, this article does not assert unverified figures; always confirm with the latest provisions and the MIC (Regional Bureau of Telecommunications) and the Entry Manual. Work on telecommunications facilities is for a chief telecommunications engineer (the person's own national qualification) and a contractor, formation registration for a judicial scrivener, application-by-proxy for residence status for an administrative scrivener (immigration proxy), post-hiring labour and social insurance for Yotsuba Labour and Social Security Attorney Office, a separate business, selection and brokerage of the office or facility-installation premises for Yotsuba Real Estate Co., Ltd. (licensed real estate broker), a separate business, tax for a tax accountant, and disputes over contracts or the secrecy of communications for a lawyer, each as an independent business under separate contracts and procedures. Our office receives no referral fee. Specific legal judgements are made by a qualified professional such as an administrative scrivener after a meeting. Written by [Joji Uramatsu](https://luck428.com/en/about/uramatsu), administrative scrivener and licensed real estate broker.
+Official Japanese sources: [Telecommunications Business Act](https://laws.e-gov.go.jp/law/359AC0000000086) / [Cabinet Secretariat: legal Q&A](https://security-portal.cyber.go.jp/guidance/law-handbook/v2-07.html)

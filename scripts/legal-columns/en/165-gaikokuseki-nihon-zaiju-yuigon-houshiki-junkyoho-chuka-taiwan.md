@@ -5,6 +5,8 @@ category: "Inheritance Procedures (From the Practice of an Administrative Scrive
 ---
 **In short:** Chinese and Taiwanese nationals living in Japan can also make a will in Japan. The "form" of a will (how to write it so it is formally valid) is valid as to form if it conforms to any of the law of the place of the act, the national law, the law of domicile, the law of habitual residence, or the law of the location of real estate (Article 2 of the Act on the Law Applicable to the Form of Wills), so a will made in the Japanese form can be valid as to form. On the other hand, the formation and effect of a will are governed by the testator's national law (Article 37 of the Act on General Rules for Application of Laws). This article organises drafting support, the required documents and coordination with the notary's office from an administrative scrivener's view, as general information. Making a notarial will is for a notary, inheritance registration after death for a judicial scrivener, inheritance tax and international taxation for a tax accountant, effect in the home country (China/Taiwan) and local procedures for a lawyer there, and inheritance disputes for a lawyer — each handed off on the premise that you contract separately as an independent business. The sale and management of inherited real estate is handled by Yotsuba Real Estate Co., Ltd., a separate business, and our office receives no referral fee.
 
+The law of the location of real estate is an option only for a will concerning that real estate. Nationality, domicile and habitual residence are assessed at execution or death. Formal validity alone does not establish entitlement to registration or payment abroad.
+
 ## Can a foreign national make a will in Japan? Which country's law decides the "form" of a will?
 
 Being a foreign national is no reason you cannot make a will in Japan. What should be considered separately here is the "form" of the will (how to make it so it is formally valid) and the "formation and effect" of the will (whether it stands as a declaration of intent and what effect it has).
@@ -84,6 +86,8 @@ A. Because effect and recognition in the home country depend on the home country
 A. Supporting the drafting of the will, gathering and organising the required documents, coordinating the schedule and papers with the notary's office, and organising materials to pass to each professional. Making a notarial will is for a notary, inheritance registration for a judicial scrivener, tax for a tax accountant, home-country procedures for a lawyer there, and disputes for a lawyer; the administrative scrivener does not make specific legal judgements or represent in disputes.
 
 ## Sources (Primary Information)
+
+Official Japanese sources: [Act on the Law Governing Formalities of Wills](https://laws.e-gov.go.jp/law/339AC0000000100) / [General Rules for Application of Laws](https://laws.e-gov.go.jp/law/418AC0000000078)
 
 - e-Gov Law Search, "Act on the Law Applicable to the Form of Wills" (Act No. 100 of 1964), Article 2 (governing law; selective connection of the law of the place of the act, national law, law of domicile, law of habitual residence, and law of the location of real estate), Article 3, and Article 8 (public policy) (accessed 2026-11-12)
 - e-Gov Law Search, "Act on General Rules for Application of Laws" (Act No. 78 of 2006), Article 37(1) (the formation and effect of a will are governed by the testator's national law) and Article 37(2) (revocation of a will) (accessed 2026-11-12)

@@ -79,6 +79,8 @@ A. No. Each professional takes the matter as an independent business, and the cl
 
 ## Primary sources
 
+Official Japanese sources: [Bunkyo City: treatment establishment notice](https://www.city.bunkyo.lg.jp/b026/p002942.html)
+
 - [e-Gov: Act on Practitioners of Anma, Massage and Shiatsu, Acupuncture, Moxibustion, etc. (Act No. 217 of 1947)](https://laws.e-gov.go.jp/law/322AC0000000217/20250601_504AC0000000068), Articles 7, 9-2, 9-3, 9-5, 10, 11 and 12 (version effective 1 June 2025 under Act No. 68 of 2022).
 - [e-Gov: Enforcement Regulation of that Act (Ministry of Health and Welfare Ordinance No. 19 of 1990)](https://laws.e-gov.go.jp/law/402M50000100019/20261001_508M60000100107), Articles 24, 25 and 26 (version effective 1 October 2026 under Ministry of Health, Labour and Welfare Ordinance No. 107 of 2026).
 - [e-Gov: Judo Therapists Act (Act No. 19 of 1970)](https://laws.e-gov.go.jp/law/345AC1000000019/20250601_504AC0000000068), Articles 17, 19, 20 and 24 (version effective 1 June 2025 under Act No. 68 of 2022). Sources checked 25 November 2026, Japan time.

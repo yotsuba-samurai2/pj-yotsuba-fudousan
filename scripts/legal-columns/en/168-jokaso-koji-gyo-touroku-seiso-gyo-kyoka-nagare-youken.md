@@ -66,7 +66,9 @@ A. A septic-tank construction business must place a construction engineer at eac
 
 ## Sources (Primary Information)
 
-- e-Gov Law Search, "Septic Tank Act" (Act No. 43 of 1983), Article 21 (registration; five-year term), Article 22 (application for registration), Article 23 (implementation of registration), Article 24 (refusal of registration), Article 29 (placement of construction engineers, etc.), Article 33 (special provision on construction business operators), Article 35 (licence for the cleaning business), Article 36 (standards for the licence), Article 42 (construction-engineer licence) (including the content promulgated on 22 May 2026 and in force on 1 July 2026; accessed 2026-11-14)
+Official Japanese sources: [Johkasou Act (July 2026 text)](https://laws.e-gov.go.jp/law/358AC1000000043/20260701_508AC0000000022)
+
+- e-Gov Law Search, "Septic Tank Act" (Act No. 43 of 1983), Article 21 (registration; five-year term), Article 22 (application for registration), Article 23 (implementation of registration), Article 24 (refusal of registration), Article 29 (placement of construction engineers, etc.), Article 33 (special provision on construction business operators), Article 35 (licence for the cleaning business), Article 36 (standards for the licence), Article 42 (construction-engineer licence) (accessed 2026-11-14)
 - e-Gov Law Search, "Construction Business Act" (Act No. 100 of 1949), Article 2(3) (definition of a construction business operator), Appended Table 1 (civil-engineering works, building works, pipework works), Article 27 (technical examination) (accessed 2026-11-14)
 - The application guidance for septic-tank construction-business registration of each prefecture and the screening standards for the septic-tank cleaning-business licence of each municipality (the technical standards, attachments and screening periods differ by local government; confirm on that government's official page before filing; accessed 2026-11-14)
 

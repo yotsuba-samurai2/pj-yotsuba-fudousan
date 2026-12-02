@@ -11,6 +11,8 @@ tags: Condominium manager | Standby time | Intermittent duty | Exemption permiss
 
 This page focuses on the labour side a Shakai Hoken Roumushi handles: whether standby time is working time, the exemption permission for monitoring or intermittent duty, and premium wages. It is aimed at condominium and building management companies and at rental-property owners who employ a manager.
 
+A permit exempts the worker from the rules on hours, breaks and days off, not all of Chapter IV. Paid annual leave and the night-work premium still apply.
+
 ## Is a condominium manager's "standby time" working time?
 
 Standby time spent at the reception or waiting, ready for visitors, phone calls or emergencies, differs from a break and is in principle working time. Standby time is not guaranteed release from the employer's direction and keeps you ready to respond at once. The Ministry of Health, Labour and Welfare's "Guidelines on measures employers should take for the proper grasp of working hours" also treats working time as time under the employer's direction and includes standby time.
@@ -32,7 +34,7 @@ For monitoring or intermittent duty with little actual work and much standby tim
 | Basis | Labour Standards Act Article 41(iii) (a person in monitoring or intermittent duty for whom the employer has obtained administrative permission) |
 | Rules removed by permission | Working hours (Art. 32), breaks (Art. 34), holidays (Art. 35), the overtime/holiday part of premium wages (Art. 37) |
 | Rules that remain even with permission | The late-night (10 p.m.–5 a.m.) premium (Art. 37(4); Art. 41 does not exclude the night-work provisions) |
-| Annual paid leave not removed | Annual paid leave (Art. 39) is not in Chapter 4 and is not exempted |
+| Annual paid leave | Article 39 is in Chapter IV. A permit under Article 41, item (iii), does not exclude annual paid leave. |
 
 The idea that permission lowers all labour costs is wrong; the late-night premium remains (administrative interpretation, Hatsumoto No. 1506 of 14 October 1948). This follows the same reasoning as a manager still needing a late-night premium; the relationship between a nominal title and premium wages is in [Nominal managers and the late-night premium](/en/labor/column/kanri-kantokusha-nabakari-warimashi-shinya). The same issue of naps and standby in the security business is in [Naps and intermittent duty in the security business](/en/labor/column/keibigyo-kamin-dansoku-roudoujikan-roumu), and the working-hour rules for building cleaning in [Working-hour rules for building maintenance and cleaning](/en/labor/column/biru-maintenance-seisou-tsusan-roudoujikan-tekiyo-kakudai-roumu).
 
@@ -105,6 +107,8 @@ A. Not all. Direction does not reach private acts unrelated to work and not inci
 A. The working-time status of standby, the permission for monitoring or intermittent duty (Form No. 14), premium wages, and work rules and working-hour management are the labour area of a Shakai Hoken Roumushi. On the other hand, drafting/interpreting the management-entrustment contract and claims or disputes over unpaid overtime are the area of an attorney or a Gyoseishoshi (四葉行政書士事務所, a business entity independent of this office). 四葉社会保険労務士事務所 accepts labour work as an independent business entity, and where another professional is needed, we introduce them under a contract you conclude directly, separately.
 
 ## Basis for this article
+
+Official references for these rules: [Labour Standards Act 1](https://www.mhlw.go.jp/web/t_doc?dataId=73022000) / [Official source 2](https://kecc.mhlw.go.jp/pdf/point_of_laws_2410.pdf).
 
 - Labour Standards Act (Act No. 49 of 1947) Article 32 (working hours), Article 34 (breaks), Article 35 (holidays), Article 36 (overtime and holiday work), Article 37 (premium wages for overtime, holiday and late-night work; paragraph 1 = 25% or more for overtime, 35% or more for holidays, 50% or more over 60 hours a month applied to SMEs too from 1 April 2023; paragraph 4 = 25% or more for late-night), Article 39 (annual paid leave), Article 41(iii) (a person in monitoring or intermittent duty for whom the employer has obtained administrative permission is excluded from the working-hours, break and holiday rules)
 - Labour Standards Act Enforcement Regulations (Ordinance of the Ministry of Welfare No. 23 of 1947) Article 34 — the Article 41(iii) permission is obtained by submitting an application in Form No. 14 to the head of the competent Labour Standards Inspection Office

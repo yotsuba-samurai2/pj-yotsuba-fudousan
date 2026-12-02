@@ -9,6 +9,8 @@ tags: Reasonable accommodation | Disability employment | Undue burden | Employme
 
 **Bottom line first**: "Reasonable accommodation" when hiring a person with a disability means the individual measures an employer takes to remove the workplace obstacles caused by the disability. The basis is the Act on Employment Promotion etc. of Persons with Disabilities (Act No. 123 of 1960), with a duty to provide it at two stages — recruitment and hiring (Article 36-2) and after hiring (Article 36-3) — both in force since 1 April 2016. At the recruitment and hiring stage it is triggered by a request from the person with a disability; after hiring the employer confirms whether obstacles exist in the workplace. The limit of the duty is "undue burden," which the reasonable-accommodation guideline (MHLW Notice No. 117 of 2015) judges case by case by weighing six factors: the degree of impact on business, difficulty of realization, cost and burden, business size, financial condition, and availability of public support. The core of the procedure is a discussion with the person: the employer must give full consideration to the person's wishes (Article 36-4, paragraph 1) and set up a system to respond to consultations (paragraph 2). Designing the procedure, work rules, and consultation system is for the Certified Social Insurance and Labor Consultant. The employment-rate report goes to Hello Work and the levy to JEED, while disputes over hiring discrimination or failure to accommodate are referred to a lawyer, each contracted separately as an independent entity. This article is general information.
 
+At recruitment, discuss accommodations when the applicant requests them. After hiring, if the employer knows of the disability, ask about workplace obstacles rather than waiting for the employee to propose a solution. If a requested measure is unduly burdensome, explore feasible alternatives together.
+
 ## What does "reasonable accommodation" mean at the recruitment stage and after hiring?
 
 Reasonable accommodation is an individual measure that removes, in a way tailored to each person's situation, the obstacles a person with a disability faces at work. The law imposes the duty in two separate scenes: "recruitment and hiring" and "after hiring."
@@ -89,6 +91,8 @@ A. They are separate systems. Reasonable accommodation is an individual duty to 
 A. The basics are to first confirm the facts internally in line with the work rules and consultation system and to discuss with the person. Where it is not resolved between the parties, there are administrative mechanisms — assistance and conciliation by the director of the Prefectural Labour Bureau (Articles 74-6 and 74-7 of the Act). Representation and final judgment in legal disputes such as litigation are the work of a lawyer, contracted separately as an independent entity from the Certified Social Insurance and Labor Consultant work. Arranging the procedure and the consultation system can be discussed with the Certified Social Insurance and Labor Consultant.
 
 ## Basis for this article
+
+Official references for these rules: [Ministry of Health, Labour and Welfare 1](https://www.mhlw.go.jp/web/t_doc?dataId=00009600&dataType=0&pageNo=1).
 
 The following are primary sources checked on 28 November 2026. Dates of enforcement and amendment describe the relevant change and do not mean the last amendment date of every law has been confirmed.
 

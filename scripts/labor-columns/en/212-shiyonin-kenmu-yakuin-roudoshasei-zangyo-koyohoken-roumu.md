@@ -11,6 +11,8 @@ tags: employee-director | worker status | overtime pay | employment insurance | 
 
 This page is for managers and labour staff of family companies and SMEs where directors also do frontline work, and companies that made a relative a director through business succession. It sets out the labour management of employee-directors from a shakai hoken roumushi's viewpoint. The final judgment of worker status and insured status is made on the reality by the Labour Standards Inspection Office, Hello Work, and the insurer.
 
+Coverage of a director who also works as an employee is distinct from managerial status under the Labour Standards Act. Check reporting lines and wage records, not just titles; qualifying managers still receive the night premium.
+
 ## What is an employee-director, and how does it differ from a director, an executive officer, and a worker?
 
 An employee-director is a state in which **the same person holds both the position of a director and an employee (staff) post such as department, branch, or factory manager.** Its feature is that managerial duties as a director and labour duties as an employee coexist in one person.
@@ -109,6 +111,8 @@ A. Under Health Insurance and Employees' Pension, the standard monthly remunerat
 A. Make it so the existence, as a reality, of the employee duties, working hours, and wages can be backed up by work rules, the wage ledger, and attendance records, and manage the director remuneration and employee salary separately. This makes explanation in the employee-director employment-reality certificate easier. For a live-in relative, a separate worker-status check in employment insurance may overlap, so confirm with the competent Hello Work. Director registration is the work of a judicial scrivener, and the tax of director remuneration that of a tax accountant.
 
 ## Sources for this article
+
+Official references for these rules: [Regional Labour Bureau / Hello Work 1](https://jsite.mhlw.go.jp/tokyo-hellowork/content/contents/002483976.pdf) / [Ministry of Health, Labour and Welfare 2](https://www.mhlw.go.jp/content/11201250/000944727.pdf).
 
 - Labor Standards Act (労働基準法, Act No. 49 of 1947), Article 9 (a worker = a person used in a business and paid wages), Article 37 (premium wages for overtime, holiday, and late-night work; paragraph 4 = the late-night premium applies even to a manager/supervisor), Article 41, item 2 (a person in a supervisory or managing position = a manager/supervisor, to whom the provisions on working hours, breaks, and holidays do not apply)
 - Companies Act (会社法, Act No. 86 of 2005), Article 330 (the relationship between a stock company and its officers and accounting auditors follows the provisions on mandate), Civil Code (民法, Act No. 89 of 1896), Article 644 (the mandatary's duty of care of a good manager). Basis for the director position being a mandate relationship

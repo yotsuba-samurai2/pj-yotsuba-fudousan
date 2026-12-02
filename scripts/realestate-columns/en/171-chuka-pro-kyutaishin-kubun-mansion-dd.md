@@ -42,19 +42,11 @@ An old-seismic property that has not had a seismic diagnosis is in a state of "s
 
 ## For a rebuild or large-scale repair, what share of owners must agree under the Unit Ownership Act? (resolution requirements and the rebuild facilitation act)
 
-The core of appraising an old-seismic property is whether the necessary work can be advanced by the owners' agreement. The basis of the resolution requirements is the Act on Building Unit Ownership (Unit Ownership Act = Act No. 69 of 1962).
+The amended Condominium Ownership Act took effect on 1 April 2026. **Rebuilding** generally needs at least four fifths of *all* owners and four fifths of *all* voting rights. Both thresholds fall to three quarters only where a statutory condition, such as qualifying structural vulnerability, is met. Age alone does not qualify.
 
-A rebuild resolution needs, in principle, agreement of four-fifths or more of both the sectional owners and the voting rights (Unit Ownership Act art. 62). Under the amended Unit Ownership Act enforced on 1 April 2026, where there are certain objective grounds such as insufficient seismic performance, this share was eased to three-quarters or more. On the other hand, a substantial change to common elements (a substantial large-scale repair) needs, in principle, three-quarters or more of both the sectional owners and the voting rights (Unit Ownership Act art. 17(1)).
+**A material alteration to common property** uses a different denominator. Normally a majority of all owners representing a majority of all voting rights must attend; at least three quarters of the owners present and three quarters of their votes must then approve. Certain safety corrections or accessibility alterations qualify for two thirds. Routine repairs are not all special resolutions.
 
-| Type of resolution | Required share of agreement (in principle) | Basis |
-|---|---|---|
-| Rebuild resolution | Four-fifths or more of both sectional owners and voting rights. Eased to three-quarters or more where certain objective grounds such as insufficient seismic performance exist (amendment enforced 1 April 2026) | Unit Ownership Act art. 62 etc. |
-| Substantial change to common elements (substantial large-scale repair) | Three-quarters or more of both sectional owners and voting rights | Unit Ownership Act art. 17(1) |
-| Demolition resolution | Eased by the amendment enforced 1 April 2026 from unanimity to four-fifths or more | Amended Unit Ownership Act |
-
-The grounds given for easing are roughly five categories: (1) insufficient seismic performance, (2) insufficient fire safety, (3) risk of harm to surroundings from falling exterior walls etc., (4) risk of serious insanitary harm from corroded water-supply/drainage pipes etc., and (5) non-conformity with barrier-free standards. In addition, under the Act on Facilitation of Reconstruction of Condominiums (the Condominium Reconstruction Facilitation Act), for a condominium that has received a "removal-required certification" from the competent authority for insufficient seismic performance etc., there is a mechanism to resolve on sale of the site by four-fifths or more of the sectional owners, the voting rights, and the shares in the site-use right.
-
-These are areas where the article, enforcement date and latest amendment move with amendments, so for a particular matter confirm the articles on e-Gov Law Search and the operation in MLIT / Ministry of Justice materials, noting the date consulted. Whether a resolution succeeds, legal judgment under the Unit Ownership Act, and disputes are the field of a lawyer; we do not judge whether a resolution passes.
+Ask for the proposal, applicable date, bylaws and minutes. Compare both headcount and voting rights, not just the percentage quoted in the sales sheet.
 
 ## In which documents do the shortfall or arrears of the repair reserve show? (long-term repair plan and reserve balance)
 
@@ -113,17 +105,19 @@ A. No. The basis is not the completion date but the date building confirmation w
 A. No. The inspection certificate is a document showing conformity with the Building Standards Act when built; it does not prove conformity with the current seismic standard. An old-seismic building, even with an inspection certificate, may fall short of the current standard in seismic performance. Seismic performance against the current standard is evaluated by a seismic diagnosis by an architect / seismic-diagnosis engineer. Check whether the management association has carried out a seismic diagnosis and its result (score/judgment).
 
 **Q. What share of owners is needed to rebuild an old-seismic condominium?**
-A. A rebuild resolution needs, in principle, four-fifths or more of both the sectional owners and the voting rights (Unit Ownership Act art. 62). Under the amended Unit Ownership Act enforced on 1 April 2026, it was eased to three-quarters or more where there are certain objective grounds such as insufficient seismic performance. A substantial change to common elements (substantial large-scale repair) needs, in principle, three-quarters or more (art. 17(1)). As the article, enforcement date and latest amendment move with amendments, confirm on e-Gov Law Search and in MLIT / Ministry of Justice materials, noting the date consulted. Whether a resolution succeeds and legal judgment are the field of a lawyer.
+A. Normally four fifths each of all owners and all votes. A qualifying statutory condition can reduce both to three quarters. Do not substitute the meeting-attendance denominator used for common-property alterations.
 
 **Q. Where can I tell whether the repair reserve is sufficient?**
 A. Confirm the timing and estimated cost of large-scale repair / seismic retrofit in the long-term repair plan, and match the reserve balance and arrears in the report on matters of importance and the general-meeting financial statements. A property whose balance is short against the plan and whose arrears are high may, even if the resolution for necessary work passes, lack funds, so a lump-sum burden can fall to the buyer. MLIT's long-term-repair-plan guideline shows a yardstick for the reserve, but whether it is sufficient is an individual appraisal.
 
 ## Sources
 
+[Official reference 1](https://www.moj.go.jp/MINJI/minji07_00375.html)
+
 The following public materials are starting points. Laws are amended, so check the current article, paragraph, item, enforcement date and latest amendment on e-Gov Law Search. In particular, the Unit Ownership Act changed its resolution requirements by the amendment enforced on 1 April 2026, so confirm the articles on e-Gov and the operation in MLIT / Ministry of Justice materials, noting the date consulted. The final judgment on a property's seismic performance, whether a resolution passes, the appraisal value and tax is the field of an architect, a seismic-diagnosis engineer, a lawyer, a tax accountant and a judicial scrivener, and the respective expert bodies. Public materials were all consulted on 12 November 2026. The sources below are in Japanese.
 
 - e-Gov Law Search: [Act on Building Unit Ownership](https://laws.e-gov.go.jp/law/337AC0000000069) (Act No. 69 of 1962; art. 62 = rebuild resolution, art. 17 = resolution requirement for changing common elements. The amendment enforced 1 April 2026 arranged the easing grounds for rebuild, the demolition resolution, etc. Confirm the latest article, enforcement date and latest amendment)
-- e-Gov Law Search: Act on Facilitation of Reconstruction of Condominiums (removal-required certification; a site-sale resolution by four-fifths or more of the sectional owners, voting rights and shares in the site-use right, etc. Confirm the latest articles)
+- [MLIT: condominium regeneration legislation](https://www.mlit.go.jp/jutakukentiku/house/mansionlaw.html): current regeneration legislation and commencement dates.
 - e-Gov Law Search: Act on Promotion of Seismic Retrofitting of Buildings (Act No. 123 of 1995; best-effort duties of seismic diagnosis and retrofitting, etc.)
 - MLIT / Ministry of Justice explanatory materials on the amended Unit Ownership Act (enforced 1 April 2026) (the five easing-ground categories for a rebuild resolution, the demolition resolution, and excluding owners of unknown whereabouts from the resolution denominator. Consulted 12 November 2026)
 - MLIT "Guideline for Preparing a Long-Term Repair Plan for Condominiums" (the idea of the plan period and the setting of the repair reserve. Consulted 12 November 2026)

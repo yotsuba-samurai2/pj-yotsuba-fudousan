@@ -11,6 +11,8 @@ tags: Annual paid leave | Planned grant | Labour-management agreement | 5-day du
 
 This page focuses on the labour-design side a Shakai Hoken Roumushi handles: the mechanism of planned grant and how it links to the 5-day acquisition duty. It is aimed at SME owners and labour staff who want to raise the take-up of paid leave.
 
+Assess the five-day obligation for each worker granted ten or more days. Article 39(8), not a proviso to paragraph 7, credits days actually taken at the worker’s request or under a planned-leave agreement.
+
 ## What is planned grant, and how does it differ from ordinary paid leave?
 
 Planned grant fixes in advance, by a labour-management agreement, when annual paid leave is taken, and leave is then used up according to that schedule (Labour Standards Act Article 39(6)). Ordinary paid leave is, in principle, taken on a date the worker designates (Article 39(5)), but for days made subject to planned grant, neither side may exercise the right to designate or change the date, and leave is taken on the day set in the agreement.
@@ -22,7 +24,7 @@ Planned grant fixes in advance, by a labour-management agreement, when annual pa
 | Range that can be covered | All held days | Only the part exceeding 5 days |
 | Labour-management agreement | Not needed | Needed (no filing with the Inspection Office) |
 
-The methods of planned grant are a workplace-wide closure, a rotating grant by group, and an individual grant (Ministry of Health, Labour and Welfare, "Planned grant system for annual paid leave" leaflet, accessed 14 November 2026). Which method to use turns on the ebb and flow of work and the duty roster, so we do not give one conclusion here (**unverified**). The 5-day duty itself is in [What happens if the 5-day duty is not met](/en/labor/column/nenji-yukyu-5nichi-torikirenai), and leave taken in hourly units in [Introducing hourly paid leave and the labour-management agreement](/en/labor/column/jikantan-nenkyu-dounyu-roushi-kyotei-shugyokisoku).
+The methods of planned grant are a workplace-wide closure, a rotating grant by group, and an individual grant (Ministry of Health, Labour and Welfare, "Planned grant system for annual paid leave" leaflet, accessed 14 November 2026). Which method to use turns on the ebb and flow of work and the duty roster, so we do not give one conclusion here. The 5-day duty itself is in [What happens if the 5-day duty is not met](/en/labor/column/nenji-yukyu-5nichi-torikirenai), and leave taken in hourly units in [Introducing hourly paid leave and the labour-management agreement](/en/labor/column/jikantan-nenkyu-dounyu-roushi-kyotei-shugyokisoku).
 
 ## Which part of the leave can be covered by planned grant?
 
@@ -34,7 +36,7 @@ Planned grant can cover the "part exceeding 5 days" of each worker's held paid l
 | 15 days | 10 days | 5 days |
 | 20 days | 15 days | 5 days |
 
-The "5 days" here is counted against the total leave the worker can actually take, including days carried over from the previous year. Where there is a carry-over, the part exceeding 5 days including the carry-over may be subject to planned grant (**unverified**; the concrete application of the carry-over turns on held days and take-up, so we do not conclude on the individual case). A work-rules provision for planned grant is usual; the duty to prepare work rules is in [From how many employees are work rules mandatory](/en/labor/column/shugyokisoku-10nin-gimu-nani-ga-hitsuyo).
+For planned leave, unused days carried forward count in the balance from which five days are reserved. Eight newly granted days plus four carried forward leave up to seven days for planned leave. In contrast, the employer’s five-day duty is triggered only by a new annual grant of at least ten days, excluding carryover. [MHLW: planned leave and carried-over days](https://work-holiday.mhlw.go.jp/planned-granting/) / [MHLW: workers covered by the five-day obligation](https://www.startup-roudou.mhlw.go.jp/qa/zigyonushi/yukyu/q1.html) [From how many employees are work rules mandatory](/en/labor/column/shugyokisoku-10nin-gimu-nani-ga-hitsuyo)
 
 ## What must the labour-management agreement set out?
 
@@ -72,7 +74,7 @@ Because only the "part exceeding 5 days" can be put to planned grant, a worker w
 | Pay a leave allowance | For a closure, pay a leave allowance (Labour Standards Act Article 26; at least 60% of average wage) |
 | Grant leave earlier | Provide in the work rules for granting leave before the statutory base date |
 
-These are the general responses in the Ministry's leaflet (accessed 14 November 2026); which to use differs by workplace circumstances. We do not conclude on the individual design here (**unverified**). Prompting individual date designation without planned grant is also possible, and the design that evens out peaks in duty is the labour area of a Shakai Hoken Roumushi.
+These are the general responses in the Ministry's leaflet (accessed 14 November 2026); which to use differs by workplace circumstances. We do not conclude on the individual design here. Prompting individual date designation without planned grant is also possible, and the design that evens out peaks in duty is the labour area of a Shakai Hoken Roumushi.
 
 ## Who should you consult about design and disputes over leave?
 
@@ -115,6 +117,8 @@ A. Preparing the planned-grant agreement and work rules, designing the credit ag
 
 ## Basis for this article
 
+Official references for these rules: [MHLW: planned annual leave 1](https://work-holiday.mhlw.go.jp/planned-granting/procedure.html) / [Labour Standards Act 2](https://www.mhlw.go.jp/web/t_doc?dataId=73022000).
+
 - Labour Standards Act (Act No. 49 of 1947) Article 39(5) — the employer must grant annual paid leave on a date the worker requests, and may move it to another date where granting on the requested date would hinder normal business operation (right to designate / change the date)
 - Labour Standards Act Article 39(6) — where, by a written agreement with the majority union (or, if none, a representative of the majority of workers), a provision is made on the date to grant paid leave, the part exceeding 5 days of the paid-leave days may be granted by that provision (planned grant)
 - Labour Standards Act Article 39(7) — for a worker given 10 or more working days of paid leave, the employer must grant 5 days by designating the date within a year of the base date (5-day designation duty)
@@ -122,6 +126,6 @@ A. Preparing the planned-grant agreement and work rules, designing the credit ag
 - Labour Standards Act Article 26 — for a closure due to a cause attributable to the employer, a leave allowance of at least 60/100 of the average wage must be paid (basis for the response of not making workers who lack planned days work during a workplace-wide closure)
 - Labour Standards Act Enforcement Regulations (Ordinance of the Ministry of Welfare No. 23 of 1947) Articles 24-5 and 24-7 — details of the 5-day designation duty, and creating and keeping the annual-paid-leave management ledger
 - Ministry of Health, Labour and Welfare, "Planned grant system for annual paid leave" leaflet — the general view of the methods (workplace-wide / by group / individual), the items set in the agreement, and responses (special leave / leave allowance) for workers with little leave (accessed 14 November 2026)
-- Confirmed on e-Gov on 14 November 2026: Labour Standards Act Articles 26 and 39, and Enforcement Regulations Article 24-5. The choice of planned-grant method, the concrete application of the 5 days including carry-over, and the final response for workers with little leave turn on workplace circumstances, and this article does not conclude on the individual case (**unverified**)
+- Confirmed on e-Gov on 14 November 2026: Labour Standards Act Articles 26 and 39, and Enforcement Regulations Article 24-5. The choice of planned-grant method, the concrete application of the 5 days including carry-over, and the final response for workers with little leave turn on workplace circumstances, and this article does not conclude on the individual case
 
 This article is general information. Individual determinations are made by a qualified professional after a consultation, in light of individual circumstances. 四葉社会保険労務士事務所 can advise on choosing the planned-grant method and preparing the agreement and work rules, designing the credit against the 5-day duty, preparing the annual-paid-leave management ledger, and responses for workers with little leave. Negotiation and litigation when unused leave or disadvantageous treatment becomes a labour dispute are handled by an attorney, and tax by a tax accountant. 四葉社会保険労務士事務所 accepts work as an independent business entity, and where another professional is needed, we introduce them under a contract you conclude directly, separately; there is no referral fee. Frequently asked questions are collected in the [FAQ](/en/labor/faq). Written by [Joji Uramatsu](/en/about/uramatsu) (Shakai Hoken Roumushi, Gyoseishoshi, Registered Real Estate Transaction Specialist).

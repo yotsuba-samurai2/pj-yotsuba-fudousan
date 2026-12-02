@@ -1,13 +1,15 @@
 ---
 title: Labor management for a midwife opening a birth center — on-call allowance, night-duty permission, and labor insurance for a solo practice
-excerpt: Because no one can tell when a birth will start, a birth center's labor issues come down to three: on-call standby, night duty, and moving from a solo practice to hiring. Whether on-call standby counts as working time is fixed objectively by how often calls come and how restricted the midwife is, and there is case law holding that at-home standby where one may spend time freely is not working time. To have staff do night or day duty at a birth center, permission from the head of the Labour Standards Inspection Office is required (Labour Standards Act Article 41, item 3, and Enforcement Regulation Article 23). A midwife in solo practice is in principle outside labor insurance and prepares with National Health Insurance and the National Pension. Once midwives or part-timers are hired, workers' accident insurance applies from the first worker, and social insurance is compulsory in a covered industry with five or more regular workers. Designing work rules, night-duty permission, and the on-call allowance is for the Certified Social Insurance and Labor Consultant; the opening notification and matters on the contracted doctor and partner hospital under the Medical Care Act are for the administrative scrivener and the medical institution, each contracted separately as an independent entity. Medical judgment in midwifery is left to the qualified professional. This article is general information.
+excerpt: Ordinary night shifts in a midwifery facility are working time and do not require special permission just because they occur at night. Treating an assignment as exempt intermittent duty does require the inspector’s permit. Record active calls separately from home standby and assess actual restrictions and call frequency.
 category: Working hours
 faqHeading: Frequently asked questions
 keywords: birth center midwife labor management | on-call standby working time case law | night duty day duty permission Article 41 item 3 | solo midwife labor insurance National Health Insurance | hiring staff social insurance employment insurance | medical care act opening notification birth center
 tags: Working hours | On-call | Night duty | Social insurance | Midwife | Certified Social Insurance and Labor Consultant
 ---
 
-**Bottom line first**: Because no one can tell when a birth will start, a birth center's labor issues come down to three: on-call standby, night duty, and moving from a solo practice to hiring. Whether on-call standby counts as working time is fixed objectively by how often calls come and how restricted the midwife is, and there is case law holding that at-home standby where one may spend time freely is not working time. To have staff do night or day duty at a birth center, permission from the head of the Labour Standards Inspection Office is required (Labour Standards Act Article 41, item 3, and Enforcement Regulation Article 23). A midwife in solo practice is in principle outside labor insurance and prepares with National Health Insurance and the National Pension. Once midwives or part-timers are hired, workers' accident insurance applies from the first worker, and social insurance is compulsory in a covered industry with five or more regular workers. Designing work rules, night-duty permission, and the on-call allowance is for the Certified Social Insurance and Labor Consultant; the opening notification and matters on the contracted doctor and partner hospital under the Medical Care Act are for the administrative scrivener and the medical institution, each contracted separately as an independent entity. Medical judgment in midwifery is left to the qualified professional. This article is general information.
+**In brief:** Ordinary night shifts in a midwifery facility are working time and do not require special permission just because they occur at night. Treating an assignment as exempt intermittent duty does require the inspector’s permit. Record active calls separately from home standby and assess actual restrictions and call frequency.
+
+Even during permitted intermittent duty, time spent on ordinary duties counts as work and attracts any applicable premiums. Ordinary scheduled night shifts and specially permitted intermittent duty are different arrangements.
 
 ## Does on-call (call standby) time count as working time, and how do you design the allowance?
 
@@ -35,6 +37,7 @@ Labour Standards Act Article 41, item 3 provides that the provisions on working 
 | Degree of work | Limited to light or short-time work |
 | Securing sleep | Night duty allows sufficient sleep at night |
 | Frequency guide | Night duty once a week, day duty once a month |
+| Special duty allowance | In principle at least one third of the average daily wage per person of workers of the same type at that establishment expected to perform the duty |
 | Application | Form No. 10 to the head of the Inspection Office |
 
 The thinking on night- and day-duty permission in medical and care settings is set out in [the criteria for medical and care night- and day-duty permission](/en/labor/column/iryo-kaigo-shukujitchoku-kyoka-kijun). Where the reality comes to exceed the scope of the permission, fresh permission may be required.
@@ -96,6 +99,8 @@ A. While employing no workers in solo practice, the owner is a business owner, n
 A. The entry point differs by insurance. Workers' accident insurance applies compulsorily regardless of industry once even one worker is hired; employment insurance makes a worker insured where requirements such as 20+ scheduled weekly hours are met. Health insurance and employees' pension, because the medical business is one of the 17 statutory industries, apply compulsorily to an individual birth center too at five or more regular workers, and under five is voluntary (a corporation is covered regardless of number). The industry classification and number of regular workers are best confirmed with the competent Pension Office and Labour Standards Inspection Office.
 
 ## Basis for this article
+
+Official references for these rules: [Ministry of Health, Labour and Welfare 1](https://www.mhlw.go.jp/web/t_doc?dataId=00tc6286&dataType=1&pageNo=1) / [Ministry of Health, Labour and Welfare 2](https://www.mhlw.go.jp/content/11200000/20240806_iryou-syukunittyokukyoka-faq.pdf).
 
 The following are primary sources checked on 27 November 2026. Dates of enforcement and amendment describe the relevant change and do not mean the last amendment date of every law has been confirmed.
 
