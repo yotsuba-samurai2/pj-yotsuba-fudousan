@@ -149,6 +149,8 @@ export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
   // 恒久廃止URL（旧WordPress）は 410 Gone（ロケール/テナント判定より前に確定させる）
+  // Separate, per-investor portal; authentication is enforced in the route handler.
+  if (pathname === "/club-private" || pathname.startsWith("/club-private/")) return NextResponse.next();
   if (isGone(pathname)) {
     return new NextResponse("Gone", { status: 410 });
   }
