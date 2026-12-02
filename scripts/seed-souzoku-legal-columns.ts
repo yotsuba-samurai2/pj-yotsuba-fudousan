@@ -82,6 +82,20 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/homon-kango-station-shitei-shinsei-jinin",
+    "/legal/column/houkago-day-jido-hattatsu-shitei-shinsei-nagare",
+  ],
+  "eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/services/visa",
+    "/legal/column/eiju-kyoka-shinsei-chuka-taiwan-senmonshoku",
+  ],
   "kashikingyo-touroku-junshisan-5000man-shunin-shinsei": [
     "/legal/services",
     "/legal/nagare",
@@ -1732,6 +1746,27 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin": [
+    "介護保険法第79条",
+    "指定居宅介護支援等の事業の人員及び運営に関する基準",
+    "主任介護支援専門員",
+    "令和9年3月31日",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan": [
+    "出入国管理及び難民認定法第22条の4",
+    "令和6年法律第60号",
+    "2027年4月1日",
+    "公租公課",
+    "意見聴取",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "kashikingyo-touroku-junshisan-5000man-shunin-shinsei": [
     "貸金業法第3条",
     "貸金業法第12条の3",
@@ -4953,6 +4988,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin": [],
+  "eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan": [],
   "kashikingyo-touroku-junshisan-5000man-shunin-shinsei": [],
   "keieikanri-zairyu-fudosan-chintaigyo-nomi-kahi-jigyo-kibo-chuka-taiwan": [],
   "yobiteki-yuigon-hojuu-juisha-senshibou-994jo-995jo": [],
@@ -5217,6 +5254,60 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "202-kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin.md",
+    slug: "kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin",
+    date: "2026-12-02",
+    title:
+      "居宅介護支援事業所（ケアマネ）の指定申請は？人員・設備要件と流れ",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "居宅介護支援（ケアマネジメント）事業所の指定は、介護保険法第79条に基づき市町村長が行います。要になるのは人員で、事業所ごとに常勤の介護支援専門員を1人以上置き（指定居宅介護支援等の事業の人員及び運営に関する基準第2条。利用者44又はその端数ごとに1、ケアプランデータ連携システム利用時は49）、管理者は原則として主任介護支援専門員であること（同基準第3条）が求められます。主任ケアマネの管理者要件には令和9年3月31日までの経過措置があります。法人格は介護保険法第79条第2項第1号で市町村の条例に委ねられ、多くの市町村が法人を要件とします。設備は同基準第20条が「必要な広さの区画」と「必要な設備及び備品等」を求めるにとどまります。提出先は市町村で、指定は6年ごとの更新（介護保険法第79条の2）、変更は10日以内・廃止休止は1月前の届出（同第82条）です。指定申請書類の作成・提出支援は行政書士、就業規則・社会保険・労働保険は社会保険労務士、法人設立の登記は司法書士、介護報酬の国保連請求や税務は税理士が、それぞれ独立した事業体として別々にご契約のうえ対応する分離受任の枠組みです。",
+    keywords: [
+      "居宅介護支援 指定申請 要件 流れ ケアマネ 市町村",
+      "居宅介護支援 人員基準 常勤 介護支援専門員 44人 49人 ケアプランデータ連携システム",
+      "居宅介護支援 管理者 主任介護支援専門員 経過措置 令和9年3月31日",
+      "介護保険法第79条 指定 市町村長 法人 条例 第79条の2 更新6年",
+      "指定居宅介護支援等基準 第2条 第3条 第20条 設備 区画",
+      "居宅介護支援 変更届 10日 廃止休止 1月前 加算 届出 行政書士",
+    ],
+    tags: [
+      "介護保険法",
+      "居宅介護支援",
+      "ケアマネジャー",
+      "主任介護支援専門員",
+      "指定申請",
+      "許認可",
+      "行政書士",
+    ],
+  },
+  {
+    file: "203-eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan.md",
+    slug: "eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan",
+    date: "2026-12-02",
+    title:
+      "永住許可の取消し（2024年改正入管法）とは？税・社会保険料の未納で何が起きるか【中国・台湾】",
+    category: "外国人関連の手続き（行政書士の実務から）",
+    excerpt:
+      "2024年（令和6年）の入管法改正（令和6年法律第60号、公布2024年6月21日）により、永住者に固有の在留資格取消事由が新設されました。永住者が入管法上の義務を遵守しないこと、又は故意に公租公課の支払をしないこと（出入国管理及び難民認定法第22条の4第1項第8号）、一定の罪により拘禁刑に処せられたこと（同項第9号）が取消しの対象になり得ます。施行日は2027年4月1日です。条文は「故意に」を限定としており、資力不足や単なる遅延がそのまま取消しに直結する書き方ではありません。取消しの前には意見聴取の手続があり（同条第2項）、意見聴取通知書の送達を受けて本人・代理人が意見を述べ証拠を提出できます。在留資格・永住の手続と資料整理は行政書士、税の未納の解消や申告は税理士、社会保険料・年金の遡及や相談は社会保険労務士、取消処分への不服申立て・訴訟は弁護士が、それぞれ独立した事業体として別々にご契約のうえ対応する分離受任の枠組みです。",
+    keywords: [
+      "永住許可 取消し 2024年 改正入管法 公租公課 未納 中国 台湾",
+      "出入国管理及び難民認定法第22条の4 第1項第8号 第9号 永住者 取消事由",
+      "令和6年法律第60号 施行 2027年4月1日 永住 取消し 故意 公租公課",
+      "永住者 税 社会保険料 未納 取消し 故意 意見聴取 出入国在留管理庁",
+      "在留資格 取消し 意見聴取通知書 在留資格取消通知書 手続 予防",
+      "永住 取消し 不服申立て 税理士 社労士 弁護士 行政書士",
+    ],
+    tags: [
+      "出入国管理及び難民認定法",
+      "永住許可の取消し",
+      "2024年改正",
+      "公租公課",
+      "在留資格の取消し",
+      "外国人関連",
+      "行政書士",
+    ],
+  },
   {
     file: "199-kashikingyo-touroku-junshisan-5000man-shunin-shinsei.md",
     slug: "kashikingyo-touroku-junshisan-5000man-shunin-shinsei",

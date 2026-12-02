@@ -4268,6 +4268,46 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/toushi", "/office"],
   },
+  {
+    file: "229-lpgas-hanbai-chozo-bukken-hoan-kyori-youken.md",
+    slug: "lpgas-hanbai-chozo-bukken-hoan-kyori-youken",
+    title: "LPガス（液化石油ガス）販売所・貯蔵施設の物件要件は？保安距離と立地の見方",
+    publishedAt: "2026-12-02",
+    category: "投資・事業用不動産",
+    excerpt:
+      "LPガスの販売所・貯蔵施設に使えるかは、物件段階で三つを見ます。①貯蔵設備と敷地境界・火気・建物・保安物件（学校・病院など）の間に、貯蔵能力に応じた保安距離を確保できる敷地の広さ・形状があるか②貯蔵能力が経済産業省令で定める量（3,000kg＝3トン）以上かで、液化石油ガス法の設置許可（法第36条）が要るか登録申請時の記載で足りるか③用途地域（危険物の建築物は建築基準法別表第二で制限され、第一種低層住居専用地域などでは原則不可）。許認可は行政書士、高圧ガス保安法の貯蔵所は提出先の都道府県、消防は消防署、保安業務は指定保安機関に振り分けます。東京都文京区の宅地建物取引士兼行政書士が、契約前に確認できることを条文から整理します。",
+    keywords: [
+      "LPガス 販売所 物件",
+      "液化石油ガス 貯蔵施設 設置許可",
+      "LPガス 保安距離",
+      "高圧ガス保安法 第一種貯蔵所 第二種貯蔵所 LPガス",
+      "LPガス 貯蔵 用途地域",
+    ],
+    tags: ["事業用不動産", "許認可", "液化石油ガス法", "高圧ガス保安法"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi", "/office"],
+  },
+  {
+    file: "230-souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku.md",
+    slug: "souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku",
+    title: "相続した「管理不全」の古い分譲マンション、どう売る？管理計画認定制度との関係",
+    publishedAt: "2026-12-02",
+    category: "相続",
+    excerpt:
+      "相続した築古の分譲マンションが「管理不全」かは、管理規約・総会議事録・修繕積立金の残高と滞納・長期修繕計画・管理会社の有無で物件段階に見当がつきます。近年はこれに、マンション管理適正化法の管理計画認定制度（第5条の3以下、令和4年4月1日施行）の認定の有無という目盛りが加わりました。認定は推進計画を作成した自治体が行い有効期間は5年で、買主のローンや売却の訴求に影響し得ます。滞納管理費は相続人が承継するほか買主（特定承継人）も区分所有法第8条で引き継ぎます。相続登記は司法書士、相続税は税理士、管理組合の立て直しはマンション管理士に振り分けます。東京都文京区の宅地建物取引士兼行政書士が、条文から整理します。",
+    keywords: [
+      "相続 管理不全 マンション 売却",
+      "管理計画認定制度 マンション管理適正化法",
+      "管理計画 認定 有効期間 5年",
+      "区分所有法 第8条 特定承継人 滞納管理費",
+      "相続登記 義務化 マンション",
+    ],
+    tags: ["相続", "区分所有", "マンション管理適正化法", "売却"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/souzoku"],
+  },
 ];
 
 function toPlainText(md: string): string {

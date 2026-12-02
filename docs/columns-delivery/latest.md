@@ -1,12 +1,12 @@
-# コラム生成・レビュー・公開判定（2026-12-01）
+# コラム生成・レビュー・公開判定（2026-12-02）
 
 - 生成・機械検証：成功 6本
 - レビュー処理：success ／ 判定：false
-- レビュー指摘：blocker 0／major 1／minor 0
+- レビュー指摘：blocker 0／major 1／minor 1
 - 今回の候補指紋に対応する公開証跡登録：0本
 - 自動公開の品質候補：0本
 - 品質保留：6本 ／ 公開日待ち：0本
-- 未確認の一次資料：0件
+- 未確認の一次資料：2件
 - 本番公開：この処理では実行していません。公開済み件数は未照会です。
 
 正午の自動公開に渡せる品質候補は0本です。6本は保留、0本は公開日待ちです。
@@ -14,28 +14,31 @@
 
 ## 記事別の判定
 
-- 学習塾・予備校の物件は、契約前に何を確認するのか──用途地域・消防の用途区分・採光と避難：held（realestate:juku-yobiko-bukken-youto-chiiki-tokutei-boka-hinan）
+- LPガス（液化石油ガス）販売所・貯蔵施設の物件要件は？保安距離と立地の見方：held（realestate:lpgas-hanbai-chozo-bukken-hoan-kyori-youken）
   - 公開レビュー記録が未登録です
   - 独立レビューに未解決の重大な指摘があります
-- 貸金業の登録は何が要るのか——純資産5000万円・貸金業務取扱主任者・登録先の順番：held（legal:kashikingyo-touroku-junshisan-5000man-shunin-shinsei）
+  - 未確認一次資料：https://laws.e-gov.go.jp/law/325AC0000000201 — 建築基準法第48条・別表第二の用途地域内危険物建築物制限。近隣商業地域の扱いが本文表と不一致（本文は原則不可だが、近隣商業は令130条の9の数量以下で建築可）
+- 相続した「管理不全」の古い分譲マンション、どう売る？管理計画認定制度との関係：held（realestate:souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku）
   - 公開レビュー記録が未登録です
   - 候補指紋と修正後原稿が一致しません
   - 独立レビューの証跡不足、重複、またはレビュー後の原稿変更
-- 不動産賃貸業だけで『経営・管理』の在留資格は取れるのか——事業規模と常勤性の壁（中国・台湾の方向け）：held（legal:keieikanri-zairyu-fudosan-chintaigyo-nomi-kahi-jigyo-kibo-chuka-taiwan）
+- 居宅介護支援事業所（ケアマネ）の指定申請は？人員・設備要件と流れ：held（legal:kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin）
   - 公開レビュー記録が未登録です
   - 独立レビューに未解決の重大な指摘があります
-- 受遺者が自分より先に亡くなったら、遺言はどうなるのか——予備的遺言（補充遺言）の書き方：held（legal:yobiteki-yuigon-hojuu-juisha-senshibou-994jo-995jo）
+- 永住許可の取消し（2024年改正入管法）とは？税・社会保険料の未納で何が起きるか【中国・台湾】：held（legal:eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan）
   - 公開レビュー記録が未登録です
   - 独立レビューに未解決の重大な指摘があります
-- 定期巡回・随時対応型訪問介護看護の24時間体制は、労務でどう組むのか──オンコール・夜間シフトの設計：held（labor:teiki-junkai-zuiji-taio-kango-24ji-oncall-shift-roumu）
+  - 未確認一次資料：https://www.moj.go.jp/isa/05_00045.html — 令和6年入管法等改正法（令和6年法律第60号・公布2024年6月21日）の永住許可適正化の施行日2027年4月1日。法務省ページはWebFetchが403のため直接取得不可。政令第340号（令和7年政令第340号）および複数のgo.jp系資料で2027年4月1日を確認
+- ブライダル・結婚式場の労務は？土日集中と1年単位の変形労働時間制：held（labor:bridal-shikijo-dosha-shuchu-1nen-henkei-roumu）
   - 公開レビュー記録が未登録です
   - 独立レビューに未解決の重大な指摘があります
-- クリーニング店を開くとき、労務で何を整えるのか──有機溶剤健診・短時間パート・シフトの基本：held（labor:cleaning-ten-kaigyo-yukiyouzai-tokutei-kagaku-kenshin-part-roumu）
+- 社会保障協定の「期間通算」で年金受給資格は満たせる？中国は通算なし・台湾は協定なしに注意：held（labor:shakaihosho-kyotei-nenkin-kikan-tsusan-jukyu-shikaku-chugoku-taiwan）
   - 公開レビュー記録が未登録です
   - 独立レビューに未解決の重大な指摘があります
 
 ## レビューの指摘
 
-- [major] src/lib/data/souzoku-legal-columns-seed.ts / scripts/legal-columns/199-kashikingyo-touroku-junshisan-5000man-shunin-shinsei.md：新規記事『貸金業の登録は何が要るのか──純資産5000万円・貸金業務取扱主任者・登録先の順番』(slug: kashikingyo-touroku-junshisan-5000man-shunin-shinsei) が、2026-11-17公開済みの既存記事『貸金業の登録を受けるには――純資産5000万円・貸金業務取扱主任者・営業所要件の全体像』(slug: kashikin-gyo-touroku-yoken-shunin-junshisan) と主題・タイトル型・条文引用(貸金業法3条/6条14号・3項/12条の3、施行令3条の2、弁護士法72条、サービサー法)・表(登録先/純資産の法人個人区分/主任者)・FAQ(純資産は登録時だけか/主任者は1人で足りるか/登録すれば取立て自由か の3問はほぼ逐語一致)まで重複し、同一business(legal)で検索意図がカニバリする。plan.jsonのcannibalization欄は質屋営業記事のみを比較対象にしており、この近接する既存記事に触れていないため、カニバリ回避の理由が本文で成立していない。本文冒頭も既存記事へ『要件の詳細はそちら』とリンクし重複を自認。 ／ 修正案：公開前に有資格者レビューで判断。選択肢:(1)新規記事を『登録先の決め方・段取りの順番』という差別化軸に限定し、純資産/主任者/欠格の要件解説と重複FAQを削って既存記事へ委譲する、(2)既存記事と統合する、(3)公開を保留。いずれにせよ本文・指紋・承認記録は変更せず、生成担当の自己承認では通さない。
+- [major] scripts/realestate-columns/230-souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku.md：マンション管理適正化法の管理計画認定制度の条番号が全体で+10ずれている。本文・表・FAQ・『この記事の出典』で第5条の13（認定申請）/第5条の14（基準）/第5条の16（5年更新）/第5条の18〜第5条の20（報告徴収・改善命令・取消し）と記載するが、正しくは第5条の3/第5条の4/第5条の6/第5条の8〜第5条の10。国交省事務ガイドライン表題『第5条の3に基づく』、広島県・埼玉県 lg.jp、管業解説で確認。制度の実体（認定・5年・令和2年改正で令和4年4月1日施行・特定承継人承継）は正しいが、一次情報の条番号が誤り。en/zh-tw/zh の全訳と生成物 src/lib/data/realestate-columns-daily-seed.ts にも同じ誤りが波及。 ／ 修正案：条番号を第5条の3（認定申請）/第5条の4（認定基準）/第5条の6（認定の更新＝5年）/第5条の8（報告徴収）・第5条の9（改善命令）・第5条の10（認定取消し）へ修正し、4言語と seed 生成物を再 emit する。
+- [minor] scripts/realestate-columns/229-lpgas-hanbai-chozo-bukken-hoan-kyori-youken.md：用途地域の目安表および同旨のFAQで、近隣商業地域を『原則として建てられない』グループに分類している。建築基準法別表第二上、近隣商業地域は商業地域と同じく危険物の貯蔵・処理に供する建築物を令第130条の9の数量以下なら建築でき（近隣商業地域には令130条の9の『商業地域』欄が適用。富山市等 lg.jp 資料）、『原則不可』ではない。表は『目安』と明示し特定行政庁での確認を促しているが、法分類として不正確。 ／ 修正案：近隣商業地域を『準住居地域・商業地域・準工業地域（令130条の9の数量以下に限り可）』の行へ移す。
 
-実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46554398022
+実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/46861932120
