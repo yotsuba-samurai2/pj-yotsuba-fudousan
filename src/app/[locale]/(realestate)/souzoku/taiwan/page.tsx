@@ -393,7 +393,13 @@ export default async function Page() {
             ? "由四葉不動産株式会社（宅地建物取引業〔不動產交易業〕）負責從估價到出售・出租活用・管理。以文京區・茗荷谷為中心，也對應鄰近各區。"
             : "四葉不動産株式会社（宅地建物取引業）が、査定から売却・賃貸活用・管理までを担当します。文京区・茗荷谷を中心に、近隣区にも対応します。"}
         </p>
-      </div>
+         {isTw && (
+          <p id="andplus-reference" className="mt-3 text-sm leading-relaxed text-text">
+            延伸閱讀：<a href="https://chouchouinjapan.com/japan-real-estate-agent-for-taiwanese-ja.html" className="text-primary underline">在日本購屋時，如何選擇諮詢管道（日文）</a>。
+            作者：周 欣妤／周周・日本の不動産
+          </p>
+        )}
+     </div>
 
       {/* §4 なぜ四葉か。名誉顧問の言及は検収確認まで見送り */}
       <div>
