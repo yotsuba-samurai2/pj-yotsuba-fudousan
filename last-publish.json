@@ -1,6 +1,6 @@
 {
-  "dryRun": true,
-  "runAt": "2026-12-03T23:29:49.567Z",
+  "dryRun": false,
+  "runAt": "2026-12-03T23:31:23.763Z",
   "todayJst": "2026-12-04",
   "targets": [
     {
@@ -919,7 +919,54 @@
   ],
   "scheduled": [],
   "ok": false,
-  "published": [],
+  "published": [
+    {
+      "key": "labor:muryo-teigaku-shukuhakujo-roumu-seikatsu-shienin-shukuchoku",
+      "business": "labor",
+      "slug": "muryo-teigaku-shukuhakujo-roumu-seikatsu-shienin-shukuchoku",
+      "title": "無料低額宿泊所の労務──生活支援員の配置と夜間の宿直をどう整えるか",
+      "date": "2026-12-03",
+      "category": "労働時間",
+      "path": "/labor/column/muryo-teigaku-shukuhakujo-roumu-seikatsu-shienin-shukuchoku"
+    },
+    {
+      "key": "legal:muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi",
+      "business": "legal",
+      "slug": "muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi",
+      "title": "無料低額宿泊所を始めるときの届出は？第2種社会福祉事業の開始届と事前届出の違い",
+      "date": "2026-12-03",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi"
+    },
+    {
+      "key": "legal:shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken",
+      "business": "legal",
+      "slug": "shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken",
+      "title": "指定特定相談支援事業の指定を受けるには？相談支援専門員・設備・運営の要件を整理する",
+      "date": "2026-12-03",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken"
+    },
+    {
+      "key": "realestate:chugokugo-pro-nichiei-shasen-seigen-biru-volume-dd",
+      "business": "realestate",
+      "slug": "chugokugo-pro-nichiei-shasen-seigen-biru-volume-dd",
+      "title": "日影規制・斜線制限で収益ビルの階数とボリュームはどう削られるか（中国語圏の実務者向け）",
+      "date": "2026-12-03",
+      "category": "投資・事業用不動産",
+      "path": "/column/chugokugo-pro-nichiei-shasen-seigen-biru-volume-dd"
+    },
+    {
+      "key": "realestate:muryo-teigaku-shukuhakujo-bukken-youken-shakaifukushiho",
+      "business": "realestate",
+      "slug": "muryo-teigaku-shukuhakujo-bukken-youken-shakaifukushiho",
+      "title": "無料低額宿泊所を開くための物件要件：床面積・用途地域・防火はどう見るか",
+      "date": "2026-12-03",
+      "category": "投資・事業用不動産",
+      "path": "/column/muryo-teigaku-shukuhakujo-bukken-youken-shakaifukushiho"
+    }
+  ],
+  "skipped": [],
   "errors": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1211,6 +1258,6 @@
     }
   ],
   "blocked": "72本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "dry-run",
+  "outcome": "partial",
   "httpStatus": "409"
 }
