@@ -82,6 +82,20 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/shakai-fukushi-hojin-setsuritsu-ninka-nagare-shisan-youken",
+    "/legal/column/shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken",
+  ],
+  "shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/seikatsu-kaigo-shitei-bukken-yoken",
+    "/legal/column/houkago-day-jido-hattatsu-shitei-shinsei-nagare",
+  ],
   "kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin": [
     "/legal/services",
     "/legal/nagare",
@@ -1746,6 +1760,29 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi": [
+    "社会福祉法第2条第3項第8号",
+    "社会福祉法第68条の2",
+    "無料低額宿泊所の設備及び運営に関する基準",
+    "令和元年厚生労働省令第34号",
+    "7.43平方メートル",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken": [
+    "障害者総合支援法第5条第19項",
+    "障害者総合支援法第51条の14",
+    "障害者総合支援法第51条の17",
+    "相談支援専門員",
+    "相談支援従事者初任者研修",
+    "指定計画相談支援の事業の人員及び運営に関する基準",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin": [
     "介護保険法第79条",
     "指定居宅介護支援等の事業の人員及び運営に関する基準",
@@ -4988,6 +5025,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi": [],
+  "shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken": [],
   "kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin": [],
   "eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan": [],
   "kashikingyo-touroku-junshisan-5000man-shunin-shinsei": [],
@@ -5254,6 +5293,60 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "204-muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi.md",
+    slug: "muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi",
+    date: "2026-12-03",
+    title:
+      "無料低額宿泊所を始めるときの届出は？第2種社会福祉事業の開始届と事前届出の違い",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "生活困窮者向けの無料低額宿泊所（生計困難者のために無料又は低額な料金で簡易住宅を貸し付け、又は宿泊所その他の施設を利用させる事業。社会福祉法第2条第3項第8号＝第2種社会福祉事業）は、住居の用に供する施設（社会福祉住居施設）として、社会福祉法第68条の2の届出の対象になります。要点は届出の時期で、国・都道府県・市町村・社会福祉法人以外の民間事業者（NPO法人・一般社団法人・株式会社など）は事業開始の前に届け出なければならず（同条第2項）、市町村・社会福祉法人は事業開始の日から一月以内です（同条第1項）。これは施設を必要としない一般の第2種社会福祉事業が開始後一月以内の届出でよい（同法第69条）のと異なります。運営の基準は都道府県の条例（同法第68条の5）が国の基準＝無料低額宿泊所の設備及び運営に関する基準（令和元年厚生労働省令第34号・2020年4月1日施行）に従い、居室の床面積は収納設備を除き原則7.43平方メートル以上等とされます。届出書類の作成・提出支援は行政書士、建築確認は建築士、職員の労務は社会保険労務士、物件の適合調査・媒介は宅地建物取引業者、法人設立の登記は司法書士、税務は税理士、紛争は弁護士が、それぞれ独立した事業体として別々にご契約のうえ対応する分離受任の枠組みです。",
+    keywords: [
+      "無料低額宿泊所 届出 社会福祉法 第2種社会福祉事業 事前届出",
+      "社会福祉法第68条の2 社会福祉住居施設 事業開始前 一月以内 都道府県知事",
+      "社会福祉法第2条第3項第8号 無料低額宿泊所 第69条 開始届 違い",
+      "無料低額宿泊所の設備及び運営に関する基準 令和元年厚生労働省令第34号 2020年4月1日 7.43平方メートル",
+      "社会福祉法第70条 第71条 改善命令 報告徴収 第68条の5 条例 基準",
+      "無料低額宿泊所 届出 書類 行政書士 建築士 社会保険労務士 分離受任",
+    ],
+    tags: [
+      "社会福祉法",
+      "無料低額宿泊所",
+      "社会福祉住居施設",
+      "第2種社会福祉事業",
+      "届出",
+      "許認可",
+      "行政書士",
+    ],
+  },
+  {
+    file: "205-shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken.md",
+    slug: "shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken",
+    date: "2026-12-03",
+    title:
+      "指定特定相談支援事業の指定を受けるには？相談支援専門員・設備・運営の要件を整理する",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "障害福祉サービスの利用計画（サービス等利用計画）を作る「計画相談支援」を担うのが指定特定相談支援事業で、その指定は障害者総合支援法第51条の17に基づき市町村長が行います。地域移行・地域定着を担う「地域相談支援」の指定一般相談支援事業は、同法第51条の14により都道府県知事が指定する別類型で、指定権者と対象サービスが異なります。要になるのは人員で、事業所ごとに専従の相談支援専門員を置くこと（指定計画相談支援の事業の人員及び運営に関する基準第3条）と、専従の管理者を置くこと（同基準第4条）が求められます。相談支援専門員になるには、保有資格に応じたおおむね3年・5年・10年の実務経験を満たしたうえで相談支援従事者初任者研修を修了し、5年ごとに現任研修を受ける必要があります（年数区分・対象業務は告示・通知で定まるため最新の都道府県案内で確認）。障害児の計画は児童福祉法第24条の26に基づき市町村長が指定します。指定申請書類の作成・提出支援は行政書士、職員の就業規則・社会保険は社会保険労務士、事業所物件の調査・媒介は宅地建物取引業者、法人設立の登記は司法書士、報酬請求のうち税務は税理士、紛争は弁護士が、それぞれ独立した事業体として別々にご契約のうえ対応する分離受任の枠組みです。",
+    keywords: [
+      "指定特定相談支援 指定 要件 流れ 相談支援専門員 市町村長",
+      "障害者総合支援法第51条の17 計画相談支援 市町村長 第51条の14 地域相談支援 都道府県知事",
+      "相談支援専門員 実務経験 3年 5年 10年 相談支援従事者初任者研修 現任研修",
+      "指定計画相談支援の事業の人員及び運営に関する基準 第3条 第4条 管理者 専従 兼務",
+      "障害者総合支援法第5条第19項 計画相談支援 地域相談支援 サービス利用支援 継続サービス利用支援",
+      "指定特定相談支援 設備 運営 法人 児童福祉法第24条の26 障害児相談支援 行政書士",
+    ],
+    tags: [
+      "障害者総合支援法",
+      "指定特定相談支援",
+      "計画相談支援",
+      "相談支援専門員",
+      "指定申請",
+      "許認可",
+      "行政書士",
+    ],
+  },
   {
     file: "202-kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin.md",
     slug: "kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin",
