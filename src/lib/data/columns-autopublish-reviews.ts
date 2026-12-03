@@ -4270,5 +4270,278 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-11-30",
     "validThrough": "2026-12-02"
+  },
+  {
+    "key": "realestate:muryo-teigaku-shukuhakujo-bukken-youken-shakaifukushiho",
+    "fingerprint": "060f768b24f9edef11b38b2341cae18ae5f47183eabf24d8901f2ddb875206d5",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82001000&dataType=0&pageNo=2",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "社会福祉法第68条の5。条例、標準と参酌の区別。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab7151&dataType=0&pageNo=1",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "省令第1・10・12条。居室の原則、地域例外、サテライト。",
+        "verified": true
+      },
+      {
+        "url": "https://www.fdma.go.jp/laws/tutatsu/items/191227_yobou_01.pdf",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "厚労省通知。寄宿舎または共同住宅、消防用途、壁芯、同室での1人当たり面積、地階・設備共用の扱い。",
+        "verified": true
+      },
+      {
+        "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00005085.html",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "東京都施行規則第3条第1号。例外と経過措置の区別。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/325AC0000000201",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "建築基準法第6・29・87条。用途変更部分と既存建物適合性。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "OpenAI GPT-6.2 Astra (independent editorial review)",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/579"
+    },
+    "reviewedAt": "2026-12-04",
+    "validThrough": "2026-12-06"
+  },
+  {
+    "key": "realestate:chugokugo-pro-nichiei-shasen-seigen-biru-volume-dd",
+    "fingerprint": "6b258b87c5b33366b65c4e5e1a675d13ef95b573328767f61f30e4c783c7de13",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/law/325AC0000000201",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "第52・55・56・56条の2及び別表第4。容積率の幅員、真北、冬至真太陽時、越境日影。",
+        "verified": true
+      },
+      {
+        "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00001307.html",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "東京都条例第3条。区域・測定面・規制値。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.bunkyo.lg.jp/documents/4535/202361153113_1.pdf",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "文京区の用途別斜線、幅員と容積、日影指定例。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000244/244711/yokuarusitumonn.pdf",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "大阪市の地域指定例。他地域への一律適用ではない。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "OpenAI GPT-6.2 Astra (independent editorial review)",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/579"
+    },
+    "reviewedAt": "2026-12-04",
+    "validThrough": "2026-12-06"
+  },
+  {
+    "key": "legal:muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi",
+    "fingerprint": "3b9da80edf954cb630e5c48c9a3edba6f4c5f4d23ed046acd44f6cd1b614d3ec",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82001000&dataType=0&pageNo=2",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "社会福祉法第68条の2の主体別届出期限・7事項・行政への通知努力義務、第68条の3の変更の区分、4の廃止、5の標準と参酌、69～72条。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab7151&dataType=0&pageNo=1",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "省令34号第1・2・6・12・13条および附則第1・3条。職員数・施設長、7.43/4.95㎡、2015年6月30日時点の限定経過措置、2020年4月1日施行。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/12002000/000554635.pdf",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "厚生労働省の解釈通知。低額宿泊所の対象、基準省令・経過措置の位置づけ。",
+        "verified": true
+      },
+      {
+        "url": "https://www.pref.saitama.lg.jp/a0602/homeless/mutei.html",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "無料低額宿泊所が社会福祉法第2条第3項第8号の事業であること、届出対象者と政令市・中核市の場合の届出先。",
+        "verified": true
+      },
+      {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250613065.htm",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "令和7年法律第65号本文・附則第1条により行政書士法第1条の3・第1条の4への条番号変更が2026年1月1日に施行。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/326AC1000000004?occasion_date=20261001",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "現行行政書士法第1条の3・第1条の4第1項第1・4号、他法令の制限留保の下で官公署提出書類の作成・提出代理・作成相談。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "OpenAI GPT-6.2 Astra (independent editorial review)",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/579"
+    },
+    "reviewedAt": "2026-12-04",
+    "validThrough": "2026-12-06"
+  },
+  {
+    "key": "legal:shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken",
+    "fingerprint": "f76b45fa7fc31ce5e66ad121b658c87dc3078c76901f53c91e23f9dfe588dbdc",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=83aa7574",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "障害者総合支援法第5条第19・23・24項、第36条第3項、第51条の14・17・19～21。特定・一般の役割、事業所単位と指定主体、法人要件、6年更新。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=83ab2665",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "平成24年厚生労働省令第28号第3・4・21・24条。相談支援専門員と管理者の専従と兼務、35人又は端数／6か月平均、設備・秘密保持。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=83ab2791&dataType=0&pageNo=1",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "告示227号。業務別の実務経験と所定の初任者研修、翌年度を初年度とした5年度ごとの現任又は主任研修。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82060000&dataType=0&pageNo=3",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "児童福祉法第24条の26・28の児童相談支援の別の指定。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/12200000/000307943.pdf#page=81",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "指定特定相談支援の市区町村指定と、指定一般相談支援の都道府県・指定都市・中核市指定の相違。",
+        "verified": true
+      },
+      {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250613065.htm",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "令和7年法律第65号本文・附則第1条により行政書士法第1条の3・第1条の4への条番号変更が2026年1月1日に施行。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/326AC1000000004?occasion_date=20261001",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "現行行政書士法第1条の3・第1条の4第1項第1・4号、他法令の制限留保の下で官公署提出書類の作成・提出代理・作成相談。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "OpenAI GPT-6.2 Astra (independent editorial review)",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/579"
+    },
+    "reviewedAt": "2026-12-04",
+    "validThrough": "2026-12-06"
+  },
+  {
+    "key": "labor:muryo-teigaku-shukuhakujo-roumu-seikatsu-shienin-shukuchoku",
+    "fingerprint": "91a06d8c7d7c89aa068b042fb503c5ab60bcd7e9249969a6ee627567ba0623b7",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://jsite.mhlw.go.jp/iwate-roudoukyoku/content/contents/shukunittyoku.pdf",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "福祉施設の軽度かつ短時間、手当・回数・様式。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab7435&dataType=0&pageNo=1",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "第10条の認定施設の常勤換算と責任者。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab7151&dataType=0&pageNo=1",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "第13条の一般施設の人員と施設長。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82001000&dataType=0&pageNo=2",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "第68条の2の運営主体別の届出。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000140565.html",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "雇用保険の20時間・31日。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/stf/nenkin_shikumi_009.html",
+        "checkedAt": "2026-12-04",
+        "relevantClaim": "法定業種、常時5人、2029年10月の経過措置。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "OpenAI GPT-6.2 Astra (independent editorial review)",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/579"
+    },
+    "reviewedAt": "2026-12-04",
+    "validThrough": "2026-12-06"
   }
 ];
