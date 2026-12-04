@@ -21,7 +21,9 @@ export async function POST(req:NextRequest){try{
  const entry=investorMaterialsPath();
  if(action!=="issue"||!entry)return json({ok:false},400);
  if(!await investorOverviewRegistered(email))return json({ok:false,code:"not_registered"},409);
- const proof=fresh(),expires=await issueLink(m,f.getAll("item"),proof);
+ const validity=f.get("validity")??"weekly";
+ if(validity!=="weekly"&&validity!=="monthly")return json({ok:false},400);
+ const proof=fresh(),expires=await issueLink(m,f.getAll("item"),proof,validity);
  if(!expires)return json({ok:false},409);
  return json({ok:true,url:ORIGIN+entry+"/annex/open?lang="+language(f.get("lang"))+"#"+proof,expires:expires.toISOString()});
 }catch(e){return fail(e);}}

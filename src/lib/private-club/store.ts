@@ -3,13 +3,13 @@ import { prisma } from "@/lib/prisma";
 import { TOKEN, UUID, content, digest, type Lang } from "./policy";
 
 const emailDigest = /^[a-f0-9]{64}$/;
-export async function issueLink(member:string, items:string[], raw:string) {
+export async function issueLink(member:string, items:string[], raw:string, validity:"weekly"|"monthly"="weekly") {
  if(!emailDigest.test(member)||!TOKEN.test(raw)||items.length<1||items.length>25||
     items.some(x=>!UUID.test(x))||new Set(items).size!==items.length)return null;
  const ids=Prisma.sql`ARRAY[${Prisma.join(items)}]::uuid[]`;
  const [row]=await prisma.$queryRaw<{expires:Date}[]>`
  INSERT INTO investor_private.premium_link (member_digest,token_digest,item_ids,expires_at)
- SELECT ${member},${digest("link",raw)},${ids},now()+interval '168 hours'
+ SELECT ${member},${digest("link",raw)},${ids},CASE WHEN ${validity}='monthly' THEN now()+interval '30 days' ELSE now()+interval '168 hours' END
  WHERE (SELECT count(*) FROM investor_private.premium_item WHERE published AND (price_jpy>=5500000000 OR price_band='upper_two_hundred_oku') AND id=ANY(${ids}))=${items.length}
  ON CONFLICT(member_digest) DO UPDATE SET token_digest=excluded.token_digest,item_ids=excluded.item_ids,expires_at=excluded.expires_at,revoked_at=NULL
  RETURNING expires_at AS expires`;

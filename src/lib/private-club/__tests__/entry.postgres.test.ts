@@ -74,6 +74,17 @@ describe.skipIf(!enabled)("isolated real PostgreSQL, synthetic data, real routes
   expect(body).toContain("参考価格：200億円台後半");
   expect(body).not.toContain("250億円");
  });
+ it("keeps monthly renewal scoped to the approved recipient and expires the replaced URL",async()=>{
+  const previous=fresh(), renewal=fresh();
+  const owner=OVERVIEW_COOKIE+"="+issueMemberOverview(other);
+  expect(await issueLink(other,[ids[1]],previous,"monthly")).toBeTruthy();
+  const expiry=await issueLink(other,[ids[1]],renewal,"monthly");
+  expect(expiry).toBeTruthy();
+  expect(Math.abs(+expiry!-Date.now()-30*24*3600000)).toBeLessThan(10000);
+  expect((await read(["item",ids[1]],owner+"; "+SESSION+"="+previous)).status).toBe(404);
+  expect((await read(["item",ids[1]],owner+"; "+SESSION+"="+renewal)).status).toBe(200);
+  expect((await read(["item",ids[0]],owner+"; "+SESSION+"="+renewal)).status).toBe(404);
+ });
  it("retires the old standalone email endpoints",async()=>{
   for(const endpoint of ["request","confirm","redeem"]){
    expect(oldPost().status).toBe(404);expect((await oldGet(req([endpoint]),ctx([endpoint]))).status).toBe(404);
