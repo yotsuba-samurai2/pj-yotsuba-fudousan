@@ -103,6 +103,9 @@ describe("overview-only Club Annex", () => {
     const form = await first.text();
     expect(form).toContain('name="annex_invite" value="'+invitation+'"');
     expect(form).toContain('name="email"');
+    expect(form).toContain('class="language-form" action="'+base+'/redeem" method="post"');
+    expect(form).toContain('name="lang" value="en" lang="en"');
+    expect(form).not.toContain('href="'+base+'?lang=');
     expect(first.headers.get("location")).toBeNull();
     expect(cards).not.toHaveBeenCalled();
     vi.mocked(authorizeInvestorOverviewActor).mockResolvedValue("overview-" + "a".repeat(64));
