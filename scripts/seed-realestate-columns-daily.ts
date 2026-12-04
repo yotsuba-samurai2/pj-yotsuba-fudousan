@@ -4348,6 +4348,46 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/toushi"],
   },
+  {
+    file: "233-kougyoujou-livehouse-gekijo-bukken-youto-boon-shoubou.md",
+    slug: "kougyoujou-livehouse-gekijo-bukken-youto-boon-shoubou",
+    title: "ライブハウスや小劇場を開くための物件要件——興行場の用途地域・特殊建築物・防音・消防",
+    publishedAt: "2026-12-04",
+    category: "投資・事業用不動産",
+    excerpt:
+      "ライブハウスや小劇場に使う物件は、契約前に用途地域・特殊建築物としての避難と内装・防音と近隣・消防区分を別々に確認します。多くは興行場法上の「興行場」に当たり、営業には都道府県知事等の許可が要ります。東京都文京区の宅地建物取引士兼行政書士が、契約前に確認できることを条文から順に整理します。",
+    keywords: [
+      "ライブハウス 物件 要件",
+      "小劇場 興行場 許可",
+      "興行場法 第2条 都道府県知事 許可",
+      "劇場 用途地域 準住居 200平方メートル",
+      "ライブハウス 防音 消防 用途変更",
+    ],
+    tags: ["投資・事業用不動産", "許認可", "興行場法", "用途地域"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi", "/office"],
+  },
+  {
+    file: "234-souzoku-sendensenka-chi-kubunchijoken-sensen-hosho-baikyaku.md",
+    slug: "souzoku-sendensenka-chi-kubunchijoken-sensen-hosho-baikyaku",
+    title: "送電線の下の土地（線下地）を相続したら——区分地上権・線下補償と売却の進め方",
+    publishedAt: "2026-12-04",
+    category: "相続",
+    excerpt:
+      "送電線が上空を通る線下地を相続したら、まず登記簿で区分地上権や地役権の有無を確認し、建築制限と線下補償契約の内容を別々に押さえます。制限は買主に承継され、相続税評価も下がり得ます。東京都文京区の宅地建物取引士兼行政書士が、売却・活用の前に確認できることを条文と財産評価基本通達から整理します。",
+    keywords: [
+      "線下地 相続 売却",
+      "送電線 区分地上権 地役権",
+      "線下補償 相続 承継",
+      "財産評価基本通達 27-5 区分地上権に準ずる地役権",
+      "送電線 建築制限 相続税評価",
+    ],
+    tags: ["相続", "区分地上権", "地役権", "売却"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/souzoku"],
+  },
 ];
 
 function toPlainText(md: string): string {

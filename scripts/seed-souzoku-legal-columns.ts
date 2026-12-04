@@ -82,6 +82,21 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "seijutsujo-kaisetsu-todokede-ahaki-judoseifuku": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/shinryojo-kaisetsu-todokede-iryoho-8jo",
+    "/legal/column/harikyu-massage-sejutsujo-kaisetsu-todokede-kozo-setsubi",
+  ],
+  "youshi-engumi-souzoku-futsu-tokubetsu-daishu": [
+    "/legal/services/inheritance",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/souzoku",
+    "/legal/column/houtei-souzoku-bun",
+    "/legal/column/daishu-saidaishu-souzokunin-hani-koseki-kakutei",
+  ],
   "muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi": [
     "/legal/services",
     "/legal/nagare",
@@ -1760,6 +1775,28 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "seijutsujo-kaisetsu-todokede-ahaki-judoseifuku": [
+    "あん摩マツサージ指圧師、はり師、きゆう師等に関する法律",
+    "第9条の2",
+    "第9条の5",
+    "柔道整復師法",
+    "第19条",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "youshi-engumi-souzoku-futsu-tokubetsu-daishu": [
+    "民法第727条",
+    "民法第809条",
+    "民法第817条の9",
+    "民法第887条",
+    "相続税法第15条",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi": [
     "社会福祉法第2条第3項第8号",
     "社会福祉法第68条の2",
@@ -5025,6 +5062,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "seijutsujo-kaisetsu-todokede-ahaki-judoseifuku": [],
+  "youshi-engumi-souzoku-futsu-tokubetsu-daishu": [],
   "muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi": [],
   "shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken": [],
   "kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin": [],
@@ -5293,6 +5332,59 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "206-seijutsujo-kaisetsu-todokede-ahaki-judoseifuku.md",
+    slug: "seijutsujo-kaisetsu-todokede-ahaki-judoseifuku",
+    date: "2026-12-04",
+    title:
+      "接骨院・鍼灸マッサージの施術所を開く：あはき・柔整の開設届と開設者資格・施術管理者",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "接骨院（柔道整復）も鍼灸マッサージ（あはき）の施術所も、開設後10日以内に施術所の所在地を管轄する保健所（都道府県知事。保健所設置市・特別区は市長・区長）へ開設届を出す事後届出です。根拠はあはきが「あん摩マツサージ指圧師、はり師、きゆう師等に関する法律」第9条の2、柔整が柔道整復師法第19条で、法律が別建てです。開設者自身は有資格者である必要がなく（施術は免許者のみ。あはき法第1条・柔道整復師法第15条）、構造設備は専用施術室6.6平方メートル以上・待合室3.3平方メートル以上などの省令基準（施行規則第25条）に適合させます。移転や開設者の変更は多くの自治体で「廃止届＋開設届」として扱われ、承継者は新たに開設届を出すのが基本です。受領委任の施術管理者は地方厚生局への別建ての届出で、物件は不動産、労務は社会保険労務士、税務は税理士へ、それぞれ独立した事業体として別々にご契約のうえ振る分離受任の枠組みを整理しました。",
+    keywords: [
+      "施術所 開設届 10日以内 あはき法9条の2 柔道整復師法19条 保健所",
+      "接骨院 柔道整復 開設者 無資格 可 施術 柔道整復師法15条 あはき法1条",
+      "鍼灸 接骨院 同じ店舗 両方 あはき法9条の2 柔道整復師法19条 届出",
+      "施術所 移転 開設者変更 廃止届 開設届 承継 柔道整復師法19条",
+      "施術管理者 受領委任 地方厚生局 届出 保健所 開設届 別建て",
+      "施術所 開設 業際 行政書士 不動産 社労士 税理士 分離受任",
+    ],
+    tags: [
+      "あん摩マツサージ指圧師、はり師、きゆう師等に関する法律",
+      "柔道整復師法",
+      "施術所開設届",
+      "構造設備基準",
+      "業際",
+      "行政書士",
+    ],
+  },
+  {
+    file: "207-youshi-engumi-souzoku-futsu-tokubetsu-daishu.md",
+    slug: "youshi-engumi-souzoku-futsu-tokubetsu-daishu",
+    date: "2026-12-04",
+    title:
+      "養子がいる相続：普通養子・特別養子・連れ子の相続権と代襲、相続税の養子の数の制限",
+    category: "相続の手続き（行政書士の実務から）",
+    excerpt:
+      "普通養子は、縁組の日から養親の嫡出子の身分を取得し（民法第809条）、養親との血族関係が生じる一方（民法第727条）、実親との親子関係も続くため、実親・養親の双方の相続人になります。特別養子は実方の父母との親族関係が終了するため（民法第817条の9）、養親だけの相続人です。配偶者の連れ子は養子縁組をしなければ相続人になりません。養子の子の代襲相続は縁組の前後で結論が変わり（縁組後に生まれた子は養親の直系卑属として代襲可、縁組前の子は不可。民法第887条第2項）、相続税の基礎控除で数える養子の数には相続税法第15条第2項の制限（実子ありは1人・実子なしは2人まで）があります。戸籍調査と遺産分割協議書の作成は行政書士、縁組届・審判は家庭裁判所、紛争は弁護士、相続税は税理士、相続登記は司法書士へ、それぞれ独立した事業体として別々にご契約のうえ振る分離受任で整理しました。",
+    keywords: [
+      "養子 相続 普通養子 特別養子 実親 養親 民法727条 809条 817条の9",
+      "連れ子 相続人 養子縁組 民法798条 配偶者の直系卑属 家庭裁判所 許可不要",
+      "養子の子 代襲相続 縁組前 縁組後 直系卑属 民法887条2項 国税庁",
+      "相続税 養子の数 制限 相続税法15条2項 実子 1人 2人 基礎控除",
+      "特別養子 連れ子養子 実子とみなす 相続税法15条3項 制限なし",
+      "養子 相続 戸籍 広域交付 遺産分割協議書 行政書士 税理士 司法書士",
+    ],
+    tags: [
+      "民法",
+      "相続税法",
+      "普通養子",
+      "特別養子",
+      "代襲相続",
+      "戸籍",
+      "行政書士",
+    ],
+  },
   {
     file: "204-muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi.md",
     slug: "muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi",

@@ -22425,5 +22425,255 @@ export const REALESTATE_COLUMNS_DAILY_SEED: RealestateSeedColumnDaily[] = [
         ]
       }
     }
+  },
+  {
+    "business": "realestate",
+    "slug": "kougyoujou-livehouse-gekijo-bukken-youto-boon-shoubou",
+    "title": "ライブハウスや小劇場を開くための物件要件——興行場の用途地域・特殊建築物・防音・消防",
+    "date": "2026-12-04",
+    "category": "投資・事業用不動産",
+    "excerpt": "ライブハウスや小劇場に使う物件は、契約前に用途地域・特殊建築物としての避難と内装・防音と近隣・消防区分を別々に確認します。多くは興行場法上の「興行場」に当たり、営業には都道府県知事等の許可が要ります。東京都文京区の宅地建物取引士兼行政書士が、契約前に確認できることを条文から順に整理します。",
+    "content": "**結論（先に要点）**：ライブハウスや小劇場に使う物件は、契約前に用途地域・特殊建築物としての避難と内装・防音と近隣・消防区分を別々に確認します。多くは興行場法上の「興行場」に当たり、営業には都道府県知事等の許可が要ります。物件の見た目や現況だけで開けるとは判断できません。\n\n## ライブハウスや劇場は「興行場」に当たり、どんな物件なら開けるのか？\n\n興行場法は「興行場」を、映画、演劇、音楽、スポーツ、演芸又は観せ物を公衆に見せ、又は聞かせる施設と定義します（興行場法第1条第1項）。音楽を公衆に聞かせるライブハウスや、演劇を見せる小劇場・ミニシアターは、通常この定義に当たります。業として経営するには都道府県知事（保健所を設置する市・特別区では市長・区長）の許可が必要で、設置場所や構造設備が条例で定める公衆衛生上の基準に適合しないと認められるときは許可されません（同法第2条）。営業者は換気・照明・防湿・清潔その他入場者の衛生に必要な措置を講じ、その基準は都道府県が条例で定めます（同法第3条）。\n\n物件側で先に効くのは、建築基準法です。劇場・映画館・演芸場・観覧場は別表第一（い）欄の特殊建築物で、用途・階・規模に応じて耐火等の構造が求められます（建築基準法第27条・別表第一）。現況が店舗や事務所のままなら、使い方を変えるだけで基準を満たすとは限りません。\n\n## 用途地域で興行場の規模はどこまで制限されるのか？\n\n用途地域ごとの建築制限は建築基準法第48条と別表第二で決まります。劇場・映画館・演芸場・観覧場は、地域によって建てられる規模が次のように分かれます。\n\n| 用途地域 | 劇場・映画館・演芸場・観覧場（興行場の多く） |\n|---|---|\n| 低層・中高層住居専用、田園住居、第一種・第二種住居地域 | 原則として建てられない |\n| 準住居地域 | 客席の部分の床面積の合計が200㎡未満のものに限り建てられる |\n| 近隣商業・商業・準工業地域 | 客席面積の制限なく建てられる |\n| 工業地域・工業専用地域 | 建てられない |\n\n「客席の部分の床面積」を基準にする準住居地域では、立見を含む客席の取り方で可否が変わります。物件の所在地の用途地域は自治体の都市計画情報で確認し、客席面積は図面で押さえます。防火地域・準防火地域や地区計画の上乗せが残る点も別に見ます。\n\n## 特殊建築物としての避難・排煙・内装制限は物件選びでどう効くのか？\n\n興行場は不特定多数が集まり、暗所で音と映像に集中する用途です。建築基準法施行令の避難関係規定（屋内避難階段や二方向避難などの避難施設、排煙設備、内装の制限）が、客席の規模や階に応じて重く掛かります。既存建物を興行場に転用する場合、別表第一（い）欄の特殊建築物の用途に変え、変更に係る部分の床面積の合計が200㎡を超えるときは、原則として用途変更の建築確認が必要です（建築基準法第6条第1項第1号・第87条第1項。政令で定める類似用途相互間の変更等を除く）。\n\n200㎡以下で用途変更だけを理由とする確認が不要でも、必要な防火・避難・内装の実体基準に適合することとは別です。どの規定がどこまで掛かるか、既存不適格の扱いや改修の要否は、図面と現地を見た建築士・特定行政庁の判断事項です。地下やビルの中間階に客席を置く計画ほど、避難と排煙の確認が重くなります。\n\n## 防音・振動と近隣対策は契約前に何を確認すべきか？\n\n音を出すことが事業の中核なので、防音・遮音・低周波を含む振動対策は、物件選びの時点で確認します。確認の視点は、建物の構造（界壁・床・天井の遮音性能、スラブ厚、他テナントとの接し方）、既存の防音工事の有無と性能、そして地域の環境確保に関する条例や騒音規制法に基づく規制値です。規制値や時間帯の基準は自治体ごとに異なるため、物件所在地の基準を書く直前に確認します。\n\n賃貸であれば、賃貸借契約や管理規約で深夜営業・音出し・内装工事がどこまで許されるかを契約前に確かめます。近隣との音をめぐる受忍限度や差止め・損害賠償の判断は、個別の事実に基づく法的判断であり、弁護士の領域です。本記事は物件側で確認できる情報の整理にとどめ、具体的な法的評価は行いません。\n\n## 消防法令適合通知書・興行場許可・建築確認の順番と振り先はどう整理するのか？\n\n消防法施行令別表第一では、劇場・映画館・演芸場・観覧場は(1)項イ、公会堂・集会場は(1)項ロに区分され、遊技場・ダンスホール等は(2)項に入ります。ライブハウスがどの項に当たるかは、名称ではなく使用実態（固定客席か立見か、飲食提供や遊興の度合い）で判断され、最終的な区分と必要な消防用設備は所轄消防署が決めます。多くの自治体で、興行場の営業許可申請には消防署が発行する消防法令適合通知書の添付を求めます。\n\n順番の整理と振り先は次のとおりです。各専門家は独立した事業体で、それぞれ直接ご契約いただきます。紹介料のやり取りはありません。\n\n- 物件調査・用途地域の確認・媒介：四葉不動産株式会社\n- 興行場営業許可の申請書類の作成・提出：四葉行政書士事務所\n- 用途変更・建築確認の設計と要否の検討：建築士、審査は建築主事等または指定確認検査機関\n- 消防用設備・消防法令適合通知書：所轄消防署\n- 賃貸借・売買の登記：司法書士\n- 従業員の労働時間・深夜割増の労務：社会保険労務士\n- 防音・振動をめぐる近隣との紛争や契約紛争：弁護士\n\n物件探しの入口は[投資用・事業用不動産](/toushi)、法人としての拠点選びは[会社設立とオフィス選び](/office)をご参照ください。\n\n## よくある質問\n\n**Q. 小さなライブハウスでも興行場の許可は要りますか？**\nA. 規模の大小ではなく、音楽等を公衆に聞かせ・見せる施設を業として経営するかで判断されます。該当すれば許可が必要です。まず所在地の保健所・自治体で興行場に当たるかを確認してください。\n\n**Q. 準住居地域の物件でライブハウスは開けますか？**\nA. 劇場・映画館・演芸場・観覧場は、準住居地域では客席の部分の床面積の合計が200㎡未満のものに限り建てられます。立見を含む客席の取り方と実際の用途区分を、図面と自治体で確認してください。\n\n**Q. 店舗だった物件をそのまま使えば用途変更は不要ですか？**\nA. 特殊建築物の用途に変え、変更に係る部分が200㎡を超えると原則として用途変更の確認が必要です。200㎡以下でも、防火・避難・内装の実体基準への適合は別に求められます。\n\n**Q. 防音さえすれば近隣トラブルは防げますか？**\nA. 遮音性能は重要ですが、受忍限度や差止めの可否は個別事情による法的判断で、弁護士の領域です。物件側では構造・既存防音・条例の規制値を契約前に確認します。\n\n## この記事の出典（一次情報）\n\n- [興行場法](https://laws.e-gov.go.jp/law/323AC0000000137)（昭和23年法律第137号、最終改正 平成23年法律第122号）第1条（定義）・第2条（営業の許可）・第3条（衛生措置と条例）。\n- [建築基準法](https://laws.e-gov.go.jp/law/325AC0000000201) 第27条（特殊建築物の構造）・第48条・別表第二（用途地域の建築制限）・別表第一（特殊建築物）・第6条第1項第1号・第87条第1項（用途変更の確認）。\n- [建築基準法施行令](https://laws.e-gov.go.jp/law/325CO0000000338)（避難施設・排煙設備・内装制限の各規定）。\n- [消防法施行令 別表第一](https://laws.e-gov.go.jp/law/336CO0000000037)（(1)項＝劇場・映画館・演芸場・観覧場・公会堂・集会場、(2)項＝遊技場・ダンスホール等の防火対象物区分）。\n- [厚生労働省：興行場法の概要](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/seikatsu-eisei/seikatsu-eisei04/02.html)（参照日 2026年12月4日）。\n\n参照・更新：2026年12月4日。本記事は一般的な情報提供です。個別物件の適合性・許可の取得や受理を保証するものではありません。\n\n## この記事の執筆者\n\n浦松 丈二（うらまつ・じょうじ）。宅地建物取引士（東京都知事登録 第293544号）、行政書士（登録番号 第25087022号）。四葉不動産株式会社 代表取締役（宅地建物取引業 東京都知事(1)第113304号）、四葉行政書士事務所 代表。[著者プロフィール](/about/uramatsu)。",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "ライブハウス 物件 要件",
+      "小劇場 興行場 許可",
+      "興行場法 第2条 都道府県知事 許可",
+      "劇場 用途地域 準住居 200平方メートル",
+      "ライブハウス 防音 消防 用途変更"
+    ],
+    "tags": [
+      "投資・事業用不動産",
+      "許認可",
+      "興行場法",
+      "用途地域"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "小さなライブハウスでも興行場の許可は要りますか？",
+        "answer": "規模の大小ではなく、音楽等を公衆に聞かせ・見せる施設を業として経営するかで判断されます。該当すれば許可が必要です。まず所在地の保健所・自治体で興行場に当たるかを確認してください。"
+      },
+      {
+        "question": "準住居地域の物件でライブハウスは開けますか？",
+        "answer": "劇場・映画館・演芸場・観覧場は、準住居地域では客席の部分の床面積の合計が200㎡未満のものに限り建てられます。立見を含む客席の取り方と実際の用途区分を、図面と自治体で確認してください。"
+      },
+      {
+        "question": "店舗だった物件をそのまま使えば用途変更は不要ですか？",
+        "answer": "特殊建築物の用途に変え、変更に係る部分が200㎡を超えると原則として用途変更の確認が必要です。200㎡以下でも、防火・避難・内装の実体基準への適合は別に求められます。"
+      },
+      {
+        "question": "防音さえすれば近隣トラブルは防げますか？",
+        "answer": "遮音性能は重要ですが、受忍限度や差止めの可否は個別事情による法的判断で、弁護士の領域です。物件側では構造・既存防音・条例の規制値を契約前に確認します。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Premises for a live music venue or small theatre in Japan: zoning, special-building rules, soundproofing and fire safety",
+        "excerpt": "Before signing, check zoning, the escape and interior-finish rules for a special building, soundproofing and neighbours, and the fire classification separately. Most venues are places of entertainment that need a licence.",
+        "category": "Business & investment real estate",
+        "content": "**In short:** Before leasing or buying premises for a live music venue or small theatre, check the zoning, the escape and interior-finish rules that apply to a special building, soundproofing and neighbour issues, and the fire classification separately. Most such venues are a “place of entertainment” and need a prefectural licence. Current appearance alone cannot establish that a venue may open.\n\n## Is a live venue or theatre a “place of entertainment”?\n\nThe Places of Entertainment Act (興行場法) defines a place of entertainment as a facility that shows or lets the public hear films, plays, music, sport, performances or shows (Art. 1(1)). A live music venue or a small theatre usually falls within this definition. Running one as a business requires a licence from the prefectural governor (or the mayor where a city or special ward operates a public health centre), and the licence may be refused where the site or structure does not meet the public-health standards set by local ordinance (Art. 2). The operator must provide ventilation, lighting, damp-proofing and cleanliness measures, with the standards set by prefectural ordinance (Art. 3).\n\nOn the property side, the Building Standards Act applies first. Theatres, cinemas and performance halls are special buildings under Appended Table 1, item (い), and their structure must meet fire-resistance and other requirements according to use, floor and scale (Arts. 27, Appended Table 1). A building now used as a shop or office does not automatically comply once the use changes.\n\n## How does zoning limit the size of a venue?\n\nRestrictions by zoning are set by Article 48 and Appended Table 2 of the Building Standards Act. For theatres, cinemas, performance halls and auditoriums, the permitted size differs by zone.\n\n| Zone | Theatre, cinema, performance hall, auditorium |\n|---|---|\n| Low- and mid-rise residential, agricultural residential, Category I and II residential zones | Generally not permitted |\n| Quasi-residential zone | Permitted only if the total floor area of the audience area is under 200 m² |\n| Neighbourhood commercial, commercial and quasi-industrial zones | Permitted with no audience-area limit |\n| Industrial and exclusive industrial zones | Not permitted |\n\nBecause the quasi-residential zone measures the “audience area,” how you lay out seating, including standing room, affects whether a venue is allowed. Confirm the zone from municipal city-planning information and fix the audience area on the drawings. Fire-prevention districts, quasi-fire districts and district plans may add further limits.\n\n## How do escape, smoke-exhaust and interior-finish rules affect the choice of premises?\n\nA venue gathers many unspecified people who focus on sound and images in a darkened space. The escape-related provisions of the Building Standards Act Enforcement Order (escape facilities such as interior escape stairs and two-direction escape, smoke-exhaust equipment and interior-finish limits) apply more heavily according to the audience scale and floor. When converting an existing building, if you change it to a special-building use in Appended Table 1, item (い), and the floor area subject to the change totals **more than 200 m²**, confirmation for the change of use is generally required (Arts. 6(1)(i) and 87(1); certain changes between similar uses designated by order are excluded).\n\nEven where confirmation for the change of use alone is unnecessary at 200 m² or below, that is separate from meeting the substantive fire-prevention, escape and interior-finish standards. How far each rule applies, how any existing-non-conforming status is treated and whether works are needed are matters for an architect and the competent building authority who have seen the drawings and the site. Plans that put the audience below ground or on an intermediate floor carry heavier escape and smoke-exhaust checks.\n\n## What should I check about soundproofing, vibration and neighbours before signing?\n\nBecause making sound is the core of the business, soundproofing, sound insulation and vibration measures, including low-frequency, are checked at the premises-selection stage. Look at the building structure (the sound insulation of party walls, floors and ceilings, slab thickness, how it adjoins other tenants), any existing soundproofing and its performance, and the regulated values under local environmental ordinances or the Noise Regulation Act. Because regulated values and time bands differ by municipality, confirm the standards for the specific site immediately before you write.\n\nIf leasing, confirm before signing how far late-night operation, sound and fit-out works are allowed under the lease and management rules. Whether noise exceeds the tolerable limit, and any injunction or damages, are legal judgments based on specific facts and belong with a lawyer. This article stays with information you can check on the property side and makes no specific legal assessment.\n\n## How do I order the fire notice, the entertainment licence and building confirmation?\n\nUnder Appended Table 1 to the Fire Service Act Enforcement Order, theatres, cinemas, performance halls and auditoriums are item (1)(a); public halls and assembly halls are item (1)(b); amusement arcades and dance halls fall under item (2). Which item a live venue falls under is judged on actual use (fixed seating or standing, the degree of food service or entertainment), not the name, and the local fire department makes the final classification and sets the required fire equipment. Many municipalities require, with the entertainment-licence application, a fire-law conformity notice issued by the fire department.\n\nThe order and the referrals are as follows. Each professional is a separate, independent business, engaged directly by you. No referral fees are exchanged.\n\n- Premises research, zoning checks and brokerage: Yotsuba Real Estate Co., Ltd.\n- Preparing and filing the entertainment-licence application: the separate Yotsuba Administrative Scrivener Office\n- Design and the need for change-of-use or building confirmation: an architect; review by a building official or a designated inspection body\n- Fire equipment and the fire-law conformity notice: the local fire department\n- Registration of the lease or sale: a judicial scrivener\n- Working hours and late-night premium pay: a labour and social security attorney\n- Disputes with neighbours over noise and vibration, or contract disputes: a lawyer\n\nSee [investment and business property](https://luck428.com/en/toushi) or [choosing an office when setting up a company](https://luck428.com/en/office).\n\n## Frequently asked questions\n\n**Q. Does even a small live venue need an entertainment licence?**\nA. It turns on whether you run, as a business, a facility that lets the public hear or see music and the like — not on size. If it does, a licence is required. First confirm with the public health centre or municipality for the site whether it is a place of entertainment.\n\n**Q. Can I open a live venue in a quasi-residential zone?**\nA. Theatres, cinemas, performance halls and auditoriums are permitted in a quasi-residential zone only if the total floor area of the audience area is under 200 m². Confirm the seating layout, including standing room, and the actual use classification with the drawings and the municipality.\n\n**Q. Can I use a former shop without a change-of-use confirmation?**\nA. If you change it to a special-building use and the part being changed exceeds 200 m², change-of-use confirmation is generally required. At 200 m² or below, you must still meet the substantive fire, escape and interior-finish standards.\n\n**Q. Does soundproofing alone prevent neighbour disputes?**\nA. Insulation performance matters, but whether noise exceeds the tolerable limit or an injunction applies is a legal judgment on the specific facts and belongs with a lawyer. On the property side, check structure, existing soundproofing and ordinance values before signing.\n\n## Sources\n\n- [Places of Entertainment Act (興行場法)](https://laws.e-gov.go.jp/law/323AC0000000137) (Act No. 137 of 1948, last amended by Act No. 122 of 2011), Arts. 1 (definition), 2 (licence) and 3 (hygiene measures and ordinances).\n- [Building Standards Act](https://laws.e-gov.go.jp/law/325AC0000000201), Arts. 27, 48, 6(1)(i) and 87(1); Appended Tables 1 and 2.\n- [Building Standards Act Enforcement Order](https://laws.e-gov.go.jp/law/325CO0000000338) (escape facilities, smoke-exhaust equipment and interior-finish limits).\n- [Fire Service Act Enforcement Order, Appended Table 1](https://laws.e-gov.go.jp/law/336CO0000000037) (item (1): theatres, cinemas, performance halls, auditoriums, public halls and assembly halls; item (2): amusement arcades and dance halls).\n- [MHLW overview of the Places of Entertainment Act](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/seikatsu-eisei/seikatsu-eisei04/02.html) (accessed 4 December 2026).\n\nReviewed 4 December 2026. This is general information, not a finding of compliance or a guarantee that a licence will be granted or accepted.\n\n## About the author\n\nJoji Uramatsu is a licensed real estate transaction specialist (Tokyo registration No. 293544) and administrative scrivener (registration No. 25087022). He represents Yotsuba Real Estate Co., Ltd. (Tokyo Governor licence (1) No. 113304) and heads Yotsuba Administrative Scrivener Office. [Author profile](https://luck428.com/en/about/uramatsu).",
+        "faq": [
+          {
+            "question": "Does even a small live venue need an entertainment licence?",
+            "answer": "It turns on whether you run, as a business, a facility that lets the public hear or see music and the like — not on size. If it does, a licence is required. First confirm with the public health centre or municipality for the site whether it is a place of entertainment."
+          },
+          {
+            "question": "Can I open a live venue in a quasi-residential zone?",
+            "answer": "Theatres, cinemas, performance halls and auditoriums are permitted in a quasi-residential zone only if the total floor area of the audience area is under 200 m². Confirm the seating layout, including standing room, and the actual use classification with the drawings and the municipality."
+          },
+          {
+            "question": "Can I use a former shop without a change-of-use confirmation?",
+            "answer": "If you change it to a special-building use and the part being changed exceeds 200 m², change-of-use confirmation is generally required. At 200 m² or below, you must still meet the substantive fire, escape and interior-finish standards."
+          },
+          {
+            "question": "Does soundproofing alone prevent neighbour disputes?",
+            "answer": "Insulation performance matters, but whether noise exceeds the tolerable limit or an injunction applies is a legal judgment on the specific facts and belongs with a lawyer. On the property side, check structure, existing soundproofing and ordinance values before signing."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "在日本開設展演空間或小劇場的物件條件：用途地域、特殊建築物、隔音與消防",
+        "excerpt": "簽約前應分別核對用途地域、特殊建築物的避難與內裝規定、隔音與鄰里問題，以及消防分類。多數場所屬於日本《興行場法》上的「興行場」，營業須取得許可。",
+        "category": "事業・投資用不動產",
+        "content": "**結論：** 在日本承租或買下房屋作為展演空間（Live House）或小劇場前，請分別核對用途地域、作為特殊建築物的避難與內裝規定、隔音與鄰里問題，以及消防分類。多數此類場所屬於日本《興行場法》上的「興行場」，營業須取得都道府縣知事等的許可。僅憑物件現況不能認定可以開辦。\n\n## 展演空間或劇場是否屬於「興行場」？\n\n《興行場法》將「興行場」定義為向公眾放映或讓公眾觀聽電影、戲劇、音樂、運動、演藝或展演的設施（第1條第1項）。讓公眾聽音樂的展演空間，或演出戲劇的小劇場，通常屬於此定義。以營業方式經營須取得都道府縣知事（設有保健所的市或特別區為市長、區長）的許可；若設置地點或構造設備不符合地方條例所定公共衛生基準，知事可不予許可（第2條）。營業者應採取通風、照明、防潮、清潔等入場者衛生所需措施，其基準由都道府縣以條例訂定（第3條）。\n\n在物件方面，《建築基準法》先行適用。劇場、電影院、演藝場、觀覽場屬於附表一（い）欄的特殊建築物，須依用途、樓層與規模滿足防火等構造要求（第27條、附表一）。原本作為店鋪或辦公室的建築，不會因為改變用途就自動合規。\n\n## 用途地域如何限制場所的規模？\n\n依用途地域的建築限制由《建築基準法》第48條與附表二訂定。劇場、電影院、演藝場、觀覽場可興建的規模因地域而異。\n\n| 用途地域 | 劇場・電影院・演藝場・觀覽場 |\n|---|---|\n| 低層、中高層住居專用、田園住居、第一種與第二種住居地域 | 原則上不得興建 |\n| 準住居地域 | 僅限觀眾席部分樓地板面積合計未滿200平方公尺者 |\n| 鄰里商業、商業、準工業地域 | 不限觀眾席面積均可興建 |\n| 工業地域、工業專用地域 | 不得興建 |\n\n準住居地域以「觀眾席部分的樓地板面積」為基準，因此含站席在內的座位配置會影響能否興建。請以市政府的都市計畫資訊確認用途地域，並以圖面確定觀眾席面積。防火地域、準防火地域及地區計畫仍可能有附加限制。\n\n## 避難、排煙與內裝限制如何影響物件選擇？\n\n展演場所聚集眾多不特定公眾，在昏暗空間中專注於聲音與影像。《建築基準法施行令》的避難相關規定（屋內避難樓梯與雙方向避難等避難設施、排煙設備、內裝限制）會依觀眾席規模與樓層更重地適用。將既有建築轉用時，若變更為附表一（い）欄的特殊建築物用途，且變更部分的樓地板面積合計**超過200平方公尺**，原則上須辦理用途變更的建築確認（第6條第1項第1款、第87條第1項；政令指定的類似用途相互間變更等除外）。\n\n即使在200平方公尺以下、僅因用途變更而無須確認，仍與滿足防火、避難、內裝的實體基準是兩回事。各規定適用到何種程度、既存不合格如何處理、是否需要改修，均屬看過圖面與現場的建築師與特定行政廳的判斷事項。愈是把觀眾席設於地下或大樓中間樓層的計畫，避難與排煙的查核愈重。\n\n## 簽約前應確認哪些隔音、振動與鄰里事項？\n\n由於發出聲音是事業核心，隔音、遮音與含低頻的振動對策，應在選物件階段即確認。檢視的重點包括建築構造（界牆、地板、天花板的遮音性能、樓板厚度、與其他承租戶的相鄰方式）、既有隔音工程的有無與性能，以及地方環境條例或《噪音規制法》所定的管制值。管制值與時段基準因自治體而異，請在撰寫前確認物件所在地的基準。\n\n若為承租，請在簽約前確認租賃契約與管理規約中，深夜營業、發出聲音及內裝工程獲准到何種程度。噪音是否超過忍受限度，以及禁止請求或損害賠償，屬基於個別事實的法律判斷，為律師的領域。本文僅止於物件端可確認的資訊整理，不作具體法律評斷。\n\n## 消防法令適合通知書、興行場許可與建築確認的順序與分工為何？\n\n依《消防法施行令》附表一，劇場、電影院、演藝場、觀覽場為(1)項イ；公會堂、集會場為(1)項ロ；遊技場、舞廳等屬(2)項。展演空間屬於哪一項，依實際使用情形（固定座席或站席、餐飲提供或遊興程度）判斷，而非名稱，最終分類與所需消防設備由轄區消防署決定。許多自治體要求興行場營業許可申請須附消防署核發的消防法令適合通知書。\n\n順序與分工如下。各專業人士均為獨立的事業體，由您分別直接簽約委任，彼此不收取介紹費。\n\n- 物件調查、用途地域確認與仲介：四葉不動產株式會社\n- 興行場營業許可申請書類的製作與提交：另一事業體四葉行政書士事務所\n- 用途變更、建築確認的設計與必要性檢討：建築師，審查由建築主事等或指定確認檢查機關\n- 消防設備與消防法令適合通知書：轄區消防署\n- 租賃、買賣的登記：司法書士\n- 員工工時與深夜加成的勞務：社會保險勞務士\n- 與鄰里的噪音、振動糾紛或契約糾紛：律師\n\n物件查找的入口請見[投資用・事業用不動產](https://luck428.com/zh-tw/toushi)，法人據點選擇請見[公司設立與辦公室選擇](https://luck428.com/zh-tw/office)。\n\n## 常見問題\n\n**Q. 小型展演空間也需要興行場許可嗎？**\nA. 判斷標準不在規模大小，而在是否以營業方式經營讓公眾觀聽音樂等的設施。若屬之即需許可。請先向所在地的保健所或自治體確認是否屬於興行場。\n\n**Q. 準住居地域的物件可以開展演空間嗎？**\nA. 劇場、電影院、演藝場、觀覽場在準住居地域僅限觀眾席部分樓地板面積合計未滿200平方公尺者可興建。請以圖面與自治體確認含站席的座位配置與實際用途分類。\n\n**Q. 原本是店鋪的物件可直接使用而不必辦用途變更嗎？**\nA. 若變更為特殊建築物用途且變更部分超過200平方公尺，原則上須辦用途變更確認。即使在200平方公尺以下，仍須另行滿足防火、避難、內裝的實體基準。\n\n**Q. 只要做好隔音就能避免鄰里糾紛嗎？**\nA. 遮音性能很重要，但噪音是否超過忍受限度、能否請求禁止，屬基於個別事實的法律判斷，為律師的領域。物件端應於簽約前確認構造、既有隔音與條例管制值。\n\n## 本文出處（官方資料）\n\n- [《興行場法》](https://laws.e-gov.go.jp/law/323AC0000000137)（昭和23年法律第137號，最後修正：平成23年法律第122號）：第1條（定義）、第2條（營業許可）、第3條（衛生措施與條例）。\n- [《建築基準法》](https://laws.e-gov.go.jp/law/325AC0000000201)：第27、48、6條第1項第1款及第87條第1項；附表一、二。\n- [《建築基準法施行令》](https://laws.e-gov.go.jp/law/325CO0000000338)：避難設施、排煙設備及內裝限制等規定。\n- [《消防法施行令》附表一](https://laws.e-gov.go.jp/law/336CO0000000037)：(1)項為劇場、電影院、演藝場、觀覽場、公會堂、集會場；(2)項為遊技場、舞廳等。\n- [厚生勞動省：興行場法概要](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/seikatsu-eisei/seikatsu-eisei04/02.html)（查核日期：2026年12月4日）。\n\n查核日期：2026年12月4日。本文提供一般資訊，不認定個別物件合規，也不保證取得許可或申報受理。\n\n## 本文作者\n\n浦松丈二，日本宅地建物交易士（東京都登錄第293544號）、行政書士（登錄第25087022號）。四葉不動產株式會社代表董事（宅建業執照：東京都知事(1)第113304號），兼任四葉行政書士事務所代表。[作者簡介](https://luck428.com/zh-tw/about/uramatsu)。",
+        "faq": [
+          {
+            "question": "小型展演空間也需要興行場許可嗎？",
+            "answer": "判斷標準不在規模大小，而在是否以營業方式經營讓公眾觀聽音樂等的設施。若屬之即需許可。請先向所在地的保健所或自治體確認是否屬於興行場。"
+          },
+          {
+            "question": "準住居地域的物件可以開展演空間嗎？",
+            "answer": "劇場、電影院、演藝場、觀覽場在準住居地域僅限觀眾席部分樓地板面積合計未滿200平方公尺者可興建。請以圖面與自治體確認含站席的座位配置與實際用途分類。"
+          },
+          {
+            "question": "原本是店鋪的物件可直接使用而不必辦用途變更嗎？",
+            "answer": "若變更為特殊建築物用途且變更部分超過200平方公尺，原則上須辦用途變更確認。即使在200平方公尺以下，仍須另行滿足防火、避難、內裝的實體基準。"
+          },
+          {
+            "question": "只要做好隔音就能避免鄰里糾紛嗎？",
+            "answer": "遮音性能很重要，但噪音是否超過忍受限度、能否請求禁止，屬基於個別事實的法律判斷，為律師的領域。物件端應於簽約前確認構造、既有隔音與條例管制值。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "在日本开办展演空间或小剧场的物件条件：用途地域、特殊建筑物、隔音与消防",
+        "excerpt": "签约前应分别核对用途地域、特殊建筑物的避难与内装规定、隔音与邻里问题，以及消防分类。多数场所属于日本《兴行场法》上的「兴行场」，营业须取得许可。",
+        "category": "事业・投资用不动产",
+        "content": "**结论：** 在日本承租或买下房屋作为展演空间（Live House）或小剧场前，请分别核对用途地域、作为特殊建筑物的避难与内装规定、隔音与邻里问题，以及消防分类。多数此类场所属于日本《兴行场法》上的「兴行场」，营业须取得都道府县知事等的许可。仅凭物件现况不能认定可以开办。\n\n## 展演空间或剧场是否属于「兴行场」？\n\n《兴行场法》将「兴行场」定义为向公众放映或让公众观听电影、戏剧、音乐、运动、演艺或展演的设施（第1条第1项）。让公众听音乐的展演空间，或演出戏剧的小剧场，通常属于此定义。以营业方式经营须取得都道府县知事（设有保健所的市或特别区为市长、区长）的许可；若设置地点或构造设备不符合地方条例所定公共卫生基准，知事可不予许可（第2条）。营业者应采取通风、照明、防潮、清洁等入场者卫生所需措施，其基准由都道府县以条例订定（第3条）。\n\n在物件方面，《建筑基准法》先行适用。剧场、电影院、演艺场、观览场属于附表一（い）栏的特殊建筑物，须依用途、楼层与规模满足防火等构造要求（第27条、附表一）。原本作为店铺或办公室的建筑，不会因为改变用途就自动合规。\n\n## 用途地域如何限制场所的规模？\n\n依用途地域的建筑限制由《建筑基准法》第48条与附表二订定。剧场、电影院、演艺场、观览场可兴建的规模因地域而异。\n\n| 用途地域 | 剧场・电影院・演艺场・观览场 |\n|---|---|\n| 低层、中高层住居专用、田园住居、第一种与第二种住居地域 | 原则上不得兴建 |\n| 准住居地域 | 仅限观众席部分楼地板面积合计未满200平方米者 |\n| 邻里商业、商业、准工业地域 | 不限观众席面积均可兴建 |\n| 工业地域、工业专用地域 | 不得兴建 |\n\n准住居地域以「观众席部分的楼地板面积」为基准，因此含站席在内的座位配置会影响能否兴建。请以市政府的城市规划信息确认用途地域，并以图纸确定观众席面积。防火地域、准防火地域及地区计划仍可能有附加限制。\n\n## 避难、排烟与内装限制如何影响物件选择？\n\n展演场所聚集众多不特定公众，在昏暗空间中专注于声音与影像。《建筑基准法施行令》的避难相关规定（屋内避难楼梯与双方向避难等避难设施、排烟设备、内装限制）会依观众席规模与楼层更重地适用。将既有建筑转用时，若变更为附表一（い）栏的特殊建筑物用途，且变更部分的楼地板面积合计**超过200平方米**，原则上须办理用途变更的建筑确认（第6条第1项第1款、第87条第1项；政令指定的类似用途相互间变更等除外）。\n\n即使在200平方米以下、仅因用途变更而无须确认，仍与满足防火、避难、内装的实体基准是两回事。各规定适用到何种程度、既存不合格如何处理、是否需要改修，均属看过图纸与现场的建筑师与特定行政厅的判断事项。越是把观众席设于地下或大楼中间楼层的计划，避难与排烟的核查越重。\n\n## 签约前应确认哪些隔音、振动与邻里事项？\n\n由于发出声音是事业核心，隔音、遮音与含低频的振动对策，应在选物件阶段即确认。查看的重点包括建筑构造（界墙、地板、天花板的遮音性能、楼板厚度、与其他承租户的相邻方式）、既有隔音工程的有无与性能，以及地方环境条例或《噪音规制法》所定的管制值。管制值与时段基准因自治体而异，请在撰写前确认物件所在地的基准。\n\n若为承租，请在签约前确认租赁合同与管理规约中，深夜营业、发出声音及内装工程获准到何种程度。噪音是否超过忍受限度，以及禁止请求或损害赔偿，属基于个别事实的法律判断，为律师的领域。本文仅止于物件端可确认的信息整理，不作具体法律评断。\n\n## 消防法令适合通知书、兴行场许可与建筑确认的顺序与分工为何？\n\n依《消防法施行令》附表一，剧场、电影院、演艺场、观览场为(1)项イ；公会堂、集会场为(1)项ロ；游技场、舞厅等属(2)项。展演空间属于哪一项，依实际使用情形（固定座席或站席、餐饮提供或游兴程度）判断，而非名称，最终分类与所需消防设备由辖区消防署决定。许多自治体要求兴行场营业许可申请须附消防署核发的消防法令适合通知书。\n\n顺序与分工如下。各专业人士均为独立的事业体，由您分别直接签约委任，彼此不收取介绍费。\n\n- 物件调查、用途地域确认与中介：四叶不动产株式会社\n- 兴行场营业许可申请书类的制作与提交：另一事业体四叶行政书士事务所\n- 用途变更、建筑确认的设计与必要性检讨：建筑师，审查由建筑主事等或指定确认检查机关\n- 消防设备与消防法令适合通知书：辖区消防署\n- 租赁、买卖的登记：司法书士\n- 员工工时与深夜加成的劳务：社会保险劳务士\n- 与邻里的噪音、振动纠纷或合同纠纷：律师\n\n物件查找的入口请见[投资用・事业用不动产](https://luck428.com/zh/toushi)，法人据点选择请见[公司设立与办公室选择](https://luck428.com/zh/office)。\n\n## 常见问题\n\n**Q. 小型展演空间也需要兴行场许可吗？**\nA. 判断标准不在规模大小，而在是否以营业方式经营让公众观听音乐等的设施。若属之即需许可。请先向所在地的保健所或自治体确认是否属于兴行场。\n\n**Q. 准住居地域的物件可以开展演空间吗？**\nA. 剧场、电影院、演艺场、观览场在准住居地域仅限观众席部分楼地板面积合计未满200平方米者可兴建。请以图纸与自治体确认含站席的座位配置与实际用途分类。\n\n**Q. 原本是店铺的物件可直接使用而不必办用途变更吗？**\nA. 若变更为特殊建筑物用途且变更部分超过200平方米，原则上须办用途变更确认。即使在200平方米以下，仍须另行满足防火、避难、内装的实体基准。\n\n**Q. 只要做好隔音就能避免邻里纠纷吗？**\nA. 遮音性能很重要，但噪音是否超过忍受限度、能否请求禁止，属基于个别事实的法律判断，为律师的领域。物件端应于签约前确认构造、既有隔音与条例管制值。\n\n## 本文出处（官方资料）\n\n- [《兴行场法》](https://laws.e-gov.go.jp/law/323AC0000000137)（昭和23年法律第137号，最后修正：平成23年法律第122号）：第1条（定义）、第2条（营业许可）、第3条（卫生措施与条例）。\n- [《建筑基准法》](https://laws.e-gov.go.jp/law/325AC0000000201)：第27、48、6条第1项第1款及第87条第1项；附表一、二。\n- [《建筑基准法施行令》](https://laws.e-gov.go.jp/law/325CO0000000338)：避难设施、排烟设备及内装限制等规定。\n- [《消防法施行令》附表一](https://laws.e-gov.go.jp/law/336CO0000000037)：(1)项为剧场、电影院、演艺场、观览场、公会堂、集会场；(2)项为游技场、舞厅等。\n- [厚生劳动省：兴行场法概要](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/seikatsu-eisei/seikatsu-eisei04/02.html)（查核日期：2026年12月4日）。\n\n核对日期：2026年12月4日。本文提供一般资讯，不认定个别房产合规，也不保证取得许可或申报受理。\n\n## 本文作者\n\n浦松丈二，日本宅地建物交易士（东京都注册第293544号）、行政书士（注册号25087022）。四叶不动产株式会社代表董事（房地产经纪业务许可证：东京都知事(1)第113304号），兼任四叶行政书士事务所代表。[作者简介](https://luck428.com/zh/about/uramatsu)。",
+        "faq": [
+          {
+            "question": "小型展演空间也需要兴行场许可吗？",
+            "answer": "判断标准不在规模大小，而在是否以营业方式经营让公众观听音乐等的设施。若属之即需许可。请先向所在地的保健所或自治体确认是否属于兴行场。"
+          },
+          {
+            "question": "准住居地域的物件可以开展演空间吗？",
+            "answer": "剧场、电影院、演艺场、观览场在准住居地域仅限观众席部分楼地板面积合计未满200平方米者可兴建。请以图纸与自治体确认含站席的座位配置与实际用途分类。"
+          },
+          {
+            "question": "原本是店铺的物件可直接使用而不必办用途变更吗？",
+            "answer": "若变更为特殊建筑物用途且变更部分超过200平方米，原则上须办用途变更确认。即使在200平方米以下，仍须另行满足防火、避难、内装的实体基准。"
+          },
+          {
+            "question": "只要做好隔音就能避免邻里纠纷吗？",
+            "answer": "遮音性能很重要，但噪音是否超过忍受限度、能否请求禁止，属基于个别事实的法律判断，为律师的领域。物件端应于签约前确认构造、既有隔音与条例管制值。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "realestate",
+    "slug": "souzoku-sendensenka-chi-kubunchijoken-sensen-hosho-baikyaku",
+    "title": "送電線の下の土地（線下地）を相続したら——区分地上権・線下補償と売却の進め方",
+    "date": "2026-12-04",
+    "category": "相続",
+    "excerpt": "送電線が上空を通る線下地を相続したら、まず登記簿で区分地上権や地役権の有無を確認し、建築制限と線下補償契約の内容を別々に押さえます。制限は買主に承継され、相続税評価も下がり得ます。東京都文京区の宅地建物取引士兼行政書士が、売却・活用の前に確認できることを条文と財産評価基本通達から整理します。",
+    "content": "**結論（先に要点）**：送電線の下の土地（線下地）を相続したら、まず登記簿で区分地上権や地役権の有無を確認し、建築制限と補償契約の内容を別々に押さえます。制限は買主に承継され、相続税評価も下がり得ます。登記や税額の最終判断は司法書士・税理士の領域です。\n\n## 線下地とは何で、登記簿のどこを見れば制限がわかるのか？\n\n線下地は、高圧・特別高圧の架空送電線が上空を通る土地です。電線との安全な離隔を保つため、建物の高さや建築そのものが制限されていることが多く、電力会社がその対価として土地所有者と契約を結んでいます。\n\n制限が物権として登記されている場合、確認するのは登記事項証明書の権利部（乙区）です。ここに区分地上権や地役権の設定が載っていれば、目的・範囲・存続期間・設定者（電力会社等）がわかります。一方、古い契約では物権を登記せず、電力会社との私法上の線下補償契約（覚書）だけで済ませている土地もあります。乙区に何も出てこないからといって制限がないとは限らないため、登記簿・契約書・現地の鉄塔や電線の位置を合わせて確認します。\n\n## 区分地上権と地役権はどう違い、売却時に買主へ何が承継されるのか？\n\n送電線の制限を支える権利には、主に区分地上権と地役権があります。\n\n| 権利 | 根拠と内容 |\n|---|---|\n| 区分地上権 | 地下又は空間について、上下の範囲を定めて設定する地上権。設定行為で土地の使用に制限を加えられる（民法第269条の2）。送電線のための空間利用を物権として設定する形。 |\n| 地役権（建築制限） | 設定行為で定めた目的に従い、他人の土地を自己の土地等の便益に供する権利（民法第280条）。送電線下では「一定の高さを超える建造物を築造しない」等を内容とする、いわゆる区分地上権に準ずる地役権として設定されることが多い。 |\n\nいずれも物権で、登記されていれば土地に付いて回ります。売買で所有権が移っても制限は消えず、買主がその制限付きの土地を引き継ぎます。したがって重要事項として買主へ説明し、契約書で範囲と補償の扱いを明確にします。登記された権利の抹消・変更・移転の登記手続は司法書士の領域です。\n\n## 電力会社から受け取る線下補償は、相続後も続くのか・誰に払われるのか？\n\n線下補償には、設定時に一括で受け取る対価（一時金）と、毎年受け取る年額補償とがあります。一時金型はすでに支払いが完了しているのが通常で、相続後に新たな入金は生じません。年額補償型は、土地の所有が続く限り支払いが続き、相続後は新たな所有者（相続人）に対して払われるのが原則です。\n\n実務では、相続による所有者の変更を電力会社に届け出て、補償の支払先や振込口座を切り替える手続が要ります。金額そのものや契約内容の見直し・増額をめぐる交渉は、個別の契約と事実に基づく判断であり、紛争になれば弁護士の領域です。本記事は補償の仕組みの整理にとどめ、具体的な金額や交渉方針の判断は行いません。\n\n## 建築制限で評価はどれだけ下がり、相続税の計算にどう反映されるのか？\n\n建築制限が付いた土地は、相続税の財産評価でも減額され得ます。評価は、承役地（制限を受ける側の土地）の自用地価額から、設定された権利の価額を差し引く形です。\n\n| 設定された権利 | 評価の考え方（財産評価基本通達） |\n|---|---|\n| 区分地上権 | その土地利用制限率を基に区分地上権の価額を評価し、自用地価額から控除する（通達27-4）。 |\n| 区分地上権に準ずる地役権 | 承役地の自用地価額に地役権の割合を乗じて評価。家屋の建築が全くできない場合は100分の50と借地権割合のいずれか高い割合、家屋の構造・用途等に制限を受ける場合は100分の30（通達27-5）。 |\n| 承役地である宅地 | 自用地価額から上記の権利の価額を控除して評価する（通達27-6）。 |\n\nどの割合に当たるか、借地権割合との競合をどう調整するかは、制限の具体的な内容と契約・登記の確認が前提です。相続税の具体的な税額計算と申告は税理士の独占業務であり、本記事では一般的な評価の枠組みを示すにとどめます。\n\n## 線下地を売る・活用するとき、誰に何を頼めば進むのか？\n\n線下地の売却・活用は、登記簿で権利関係を確認し、補償の承継手続を整え、制限の範囲を踏まえた用途を検討する順で進みます。各専門家は独立した事業体で、それぞれ直接ご契約いただきます。紹介料のやり取りはありません。\n\n- 売却・活用の流れと市場での評価、重要事項説明：四葉不動産株式会社\n- 相続人確定の戸籍調査と遺産分割協議書の作成支援：四葉行政書士事務所\n- 区分地上権・地役権の抹消・移転など権利の登記：司法書士\n- 線下地の相続税評価と譲渡所得の計算・申告：税理士\n- 補償額の交渉・増額や既設設備をめぐる紛争：弁護士\n\n相続した不動産の売却・活用の全体像は[相続した不動産の売却・活用](/souzoku)をご参照ください。\n\n## よくある質問\n\n**Q. 登記簿の乙区に何も載っていなければ建築制限はないのですか？**\nA. 限りません。古い送電線では物権を登記せず、電力会社との私法上の契約だけの土地があります。登記簿・補償契約書・現地の電線位置を合わせて確認してください。\n\n**Q. 送電線下の建物の高さ制限は全国一律ですか？**\nA. 一律ではありません。電線の電圧や架線の高さ、設定された地役権・区分地上権の内容で変わります。具体的な制限は電力会社と契約書で確認します。\n\n**Q. 線下地を売ると、買主が制限を引き継ぐのですか？**\nA. 登記された区分地上権・地役権は土地に付いて回るため、所有者が変わっても制限は残り、買主が引き継ぎます。重要事項として説明し、契約書で範囲を明確にします。\n\n**Q. 線下補償があると相続税評価は必ず下がりますか？**\nA. 建築制限の内容によります。区分地上権に準ずる地役権では、建築が全くできない場合と構造・用途の制限にとどまる場合で割合が異なります。具体的な評価と申告は税理士にご確認ください。\n\n## この記事の出典（一次情報）\n\n- [民法](https://laws.e-gov.go.jp/law/129AC0000000089) 第269条の2（地下又は空間を目的とする地上権＝区分地上権）・第280条（地役権の内容）。\n- [不動産登記法](https://laws.e-gov.go.jp/law/416AC0000000123)（権利に関する登記。区分地上権・地役権の登記事項）。\n- [国税庁 財産評価基本通達](https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/02/02.htm)（27-4 区分地上権の評価、27-5 区分地上権に準ずる地役権の評価、27-6 承役地である宅地の評価。参照日 2026年12月4日）。\n- [国税庁 質疑応答事例（土地及び土地の上に存する権利の評価）](https://www.nta.go.jp/law/shitsugi/hyoka/04/42.htm)（参照日 2026年12月4日）。\n- [電気事業法](https://laws.e-gov.go.jp/law/339AC0000000170)（電気工作物と架空電線に関する規律の根拠法）。\n\n参照・更新：2026年12月4日。本記事は一般的な情報提供です。個別の権利関係・評価額・補償の継続を保証するものではありません。\n\n## この記事の執筆者\n\n浦松 丈二（うらまつ・じょうじ）。宅地建物取引士（東京都知事登録 第293544号）、行政書士（登録番号 第25087022号）。四葉不動産株式会社 代表取締役（宅地建物取引業 東京都知事(1)第113304号）、四葉行政書士事務所 代表。[著者プロフィール](/about/uramatsu)。",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "線下地 相続 売却",
+      "送電線 区分地上権 地役権",
+      "線下補償 相続 承継",
+      "財産評価基本通達 27-5 区分地上権に準ずる地役権",
+      "送電線 建築制限 相続税評価"
+    ],
+    "tags": [
+      "相続",
+      "区分地上権",
+      "地役権",
+      "売却"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "登記簿の乙区に何も載っていなければ建築制限はないのですか？",
+        "answer": "限りません。古い送電線では物権を登記せず、電力会社との私法上の契約だけの土地があります。登記簿・補償契約書・現地の電線位置を合わせて確認してください。"
+      },
+      {
+        "question": "送電線下の建物の高さ制限は全国一律ですか？",
+        "answer": "一律ではありません。電線の電圧や架線の高さ、設定された地役権・区分地上権の内容で変わります。具体的な制限は電力会社と契約書で確認します。"
+      },
+      {
+        "question": "線下地を売ると、買主が制限を引き継ぐのですか？",
+        "answer": "登記された区分地上権・地役権は土地に付いて回るため、所有者が変わっても制限は残り、買主が引き継ぎます。重要事項として説明し、契約書で範囲を明確にします。"
+      },
+      {
+        "question": "線下補償があると相続税評価は必ず下がりますか？",
+        "answer": "建築制限の内容によります。区分地上権に準ずる地役権では、建築が全くできない場合と構造・用途の制限にとどまる場合で割合が異なります。具体的な評価と申告は税理士にご確認ください。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Inheriting land beneath a power line in Japan: sectional superficies, line-under compensation and how to sell",
+        "excerpt": "Check the register first for a sectional superficies or easement, then the building restriction and the compensation contract separately. The restriction passes to a buyer and may reduce the inheritance-tax valuation.",
+        "category": "Inheritance",
+        "content": "**In short:** If you inherit land beneath a power line, check the register first for a sectional superficies or easement, then confirm the building restriction and the compensation contract separately. The restriction passes to a buyer, and the inheritance-tax valuation may fall. Registration and the final tax figure belong with a judicial scrivener and a tax accountant respectively.\n\n## What is land beneath a power line, and where in the register does the restriction show?\n\nThis is land over which a high-voltage or extra-high-voltage overhead transmission line passes. To keep a safe clearance from the line, the height of buildings — or building itself — is often restricted, and the power company has a contract with the landowner as consideration for that restriction.\n\nWhere the restriction is registered as a real right, check Section B (the rights section) of the certificate of registered matters. A sectional superficies or an easement recorded there shows the purpose, extent, duration and the grantor (the power company). With older contracts, however, some land carries no registered real right, only a private line-under compensation contract (a memorandum) with the power company. An empty Section B does not mean there is no restriction, so check the register, the contract and the position of the pylons and lines on site together.\n\n## How do a sectional superficies and an easement differ, and what does a buyer inherit on sale?\n\nThe restriction for a transmission line is supported mainly by a sectional superficies or an easement.\n\n| Right | Basis and content |\n|---|---|\n| Sectional superficies | A superficies set over an underground or aerial layer, with an upper and lower range, to own a structure; the grant may add limits on use of the land (Civil Code, Art. 269-2). It sets the aerial use for the line as a real right. |\n| Easement (building restriction) | A right to use another’s land for the benefit of one’s own land, following the purpose fixed in the grant (Civil Code, Art. 280). Beneath a line it is often set as a so-called easement equivalent to a sectional superficies, e.g. not to build a structure above a certain height. |\n\nBoth are real rights and, once registered, run with the land. A sale that transfers ownership does not extinguish the restriction; the buyer takes the restricted land. So it must be explained to the buyer as a material matter, and the contract should make the extent and the treatment of compensation clear. Procedures to cancel, change or transfer a registered right belong with a judicial scrivener.\n\n## Does line-under compensation continue after inheritance, and who is paid?\n\nLine-under compensation comes either as a lump sum paid when the right is set, or as an annual payment. A lump-sum arrangement is usually already paid, so no new sum arises after inheritance. An annual arrangement continues for as long as the land is owned, and after inheritance it is, in principle, paid to the new owner (the heir).\n\nIn practice, you must notify the power company of the change of owner by inheritance and switch the payee and bank account for the compensation. Negotiating the amount itself or revising or increasing the contract is a judgment based on the specific contract and facts, and if it becomes a dispute it belongs with a lawyer. This article stays with how the compensation works and makes no judgment on specific figures or negotiating strategy.\n\n## How much does the building restriction reduce the valuation, and how does it enter the inheritance-tax calculation?\n\nLand with a building restriction may also be reduced in the inheritance-tax property valuation. The valuation deducts the value of the right from the self-use value of the servient land (the restricted land).\n\n| Right set | Approach under the Property Valuation Basic Circular |\n|---|---|\n| Sectional superficies | Value the sectional superficies from the land-use-restriction rate and deduct it from the self-use value (Circular 27-4). |\n| Easement equivalent to a sectional superficies | Multiply the servient land’s self-use value by the easement ratio. Where no building at all is possible, the higher of 50% and the leasehold ratio; where building structure or use is restricted, 30% (Circular 27-5). |\n| Servient residential land | Value by deducting the value of the above right from the self-use value (Circular 27-6). |\n\nWhich ratio applies, and how it is adjusted against the leasehold ratio, depends on the precise restriction and on checking the contract and the register. Calculating and filing the actual inheritance tax is the exclusive work of a tax accountant; this article only sets out the general valuation framework.\n\n## When selling or using line-under land, who should handle what?\n\nSelling or using this land proceeds by checking the rights on the register, arranging the inheritance of the compensation, and considering uses that respect the restriction. Each professional is a separate, independent business, engaged directly by you. No referral fees are exchanged.\n\n- The sale-and-use process, market valuation and material-matter disclosure: Yotsuba Real Estate Co., Ltd.\n- The family-register survey to identify heirs and support for the estate-division agreement: the separate Yotsuba Administrative Scrivener Office\n- Registration of rights such as cancelling or transferring the sectional superficies or easement: a judicial scrivener\n- The inheritance-tax valuation of the land and the capital-gains calculation and filing: a tax accountant\n- Negotiating or increasing the compensation, and disputes over existing equipment: a lawyer\n\nFor the overall picture of selling or using inherited real estate, see [selling and using inherited property](https://luck428.com/en/souzoku).\n\n## Frequently asked questions\n\n**Q. If Section B of the register is blank, is there no building restriction?**\nA. Not necessarily. Older lines may have no registered real right, only a private contract with the power company. Check the register, the compensation contract and the position of the lines on site together.\n\n**Q. Is the height limit for buildings under a power line uniform nationwide?**\nA. No. It varies with the voltage, the height of the line, and the content of the easement or sectional superficies that is set. Confirm the specific restriction with the power company and the contract.\n\n**Q. When I sell line-under land, does the buyer inherit the restriction?**\nA. A registered sectional superficies or easement runs with the land, so the restriction remains when the owner changes and the buyer takes it. Explain it as a material matter and make the extent clear in the contract.\n\n**Q. Does line-under compensation always lower the inheritance-tax valuation?**\nA. It depends on the restriction. For an easement equivalent to a sectional superficies, the ratio differs between no building being possible at all and only a restriction on structure or use. Confirm the actual valuation and filing with a tax accountant.\n\n## Sources\n\n- [Civil Code](https://laws.e-gov.go.jp/law/129AC0000000089), Art. 269-2 (superficies over an underground or aerial layer, i.e. sectional superficies) and Art. 280 (content of an easement).\n- [Real Property Registration Act](https://laws.e-gov.go.jp/law/416AC0000000123) (registration of rights; registered matters for a sectional superficies and an easement).\n- [NTA Property Valuation Basic Circular](https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/02/02.htm) (27-4 sectional superficies, 27-5 easement equivalent to a sectional superficies, 27-6 servient residential land; accessed 4 December 2026).\n- [NTA Q&A on valuing land and land rights](https://www.nta.go.jp/law/shitsugi/hyoka/04/42.htm) (accessed 4 December 2026).\n- [Electricity Business Act](https://laws.e-gov.go.jp/law/339AC0000000170) (the basis for rules on electrical facilities and overhead lines).\n\nReviewed 4 December 2026. This is general information, not a guarantee of specific rights, valuations or the continuation of compensation.\n\n## About the author\n\nJoji Uramatsu is a licensed real estate transaction specialist (Tokyo registration No. 293544) and administrative scrivener (registration No. 25087022). He represents Yotsuba Real Estate Co., Ltd. (Tokyo Governor licence (1) No. 113304) and heads Yotsuba Administrative Scrivener Office. [Author profile](https://luck428.com/en/about/uramatsu).",
+        "faq": [
+          {
+            "question": "If Section B of the register is blank, is there no building restriction?",
+            "answer": "Not necessarily. Older lines may have no registered real right, only a private contract with the power company. Check the register, the compensation contract and the position of the lines on site together."
+          },
+          {
+            "question": "Is the height limit for buildings under a power line uniform nationwide?",
+            "answer": "No. It varies with the voltage, the height of the line, and the content of the easement or sectional superficies that is set. Confirm the specific restriction with the power company and the contract."
+          },
+          {
+            "question": "When I sell line-under land, does the buyer inherit the restriction?",
+            "answer": "A registered sectional superficies or easement runs with the land, so the restriction remains when the owner changes and the buyer takes it. Explain it as a material matter and make the extent clear in the contract."
+          },
+          {
+            "question": "Does line-under compensation always lower the inheritance-tax valuation?",
+            "answer": "It depends on the restriction. For an easement equivalent to a sectional superficies, the ratio differs between no building being possible at all and only a restriction on structure or use. Confirm the actual valuation and filing with a tax accountant."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "在日本繼承高壓電線下的土地（線下地）：區分地上權、線下補償與出售的進行方式",
+        "excerpt": "先查登記簿是否設有區分地上權或地役權，再分別掌握建築限制與補償契約內容。限制會由買方承繼，遺產稅評價也可能因此下降。",
+        "category": "繼承",
+        "content": "**結論：** 繼承到高壓電線下的土地（日本稱「線下地」）時，請先查登記簿是否設有區分地上權或地役權，再分別掌握建築限制與線下補償契約的內容。限制會由買方承繼，遺產稅評價也可能因此下降。登記與最終稅額，分屬司法書士與稅理士的領域。\n\n## 線下地是什麼，看登記簿何處可知限制？\n\n線下地是高壓、特別高壓架空輸電線通過上空的土地。為與電線保持安全間隔，建物高度甚至建築本身常受限制，電力公司並就該限制與土地所有人簽約作為對價。\n\n限制若以物權登記，應查登記事項證明書的權利部（乙區）。此處若載有區分地上權或地役權的設定，即可知其目的、範圍、存續期間與設定人（電力公司等）。但在較舊的契約中，有些土地未登記物權，僅以與電力公司的私法上線下補償契約（備忘錄）處理。乙區空白不代表沒有限制，故應將登記簿、契約書與現場的鐵塔及電線位置一併確認。\n\n## 區分地上權與地役權有何不同，出售時買方承繼什麼？\n\n支撐輸電線限制的權利，主要有區分地上權與地役權。\n\n| 權利 | 依據與內容 |\n|---|---|\n| 區分地上權 | 就地下或空間，定上下範圍而設定的地上權，為所有工作物之用；設定行為可對土地使用加以限制（民法第269條之2）。即把輸電線的空間利用設為物權。 |\n| 地役權（建築限制） | 依設定行為所定目的，以他人土地供自己土地等便益之權利（民法第280條）。線下常以「不築造超過一定高度之建造物」等為內容，設定為所謂準區分地上權的地役權。 |\n\n兩者皆為物權，已登記者隨土地而行。買賣移轉所有權後限制不消滅，由買方承繼此受限制的土地。故應作為重要事項向買方說明，並於契約中明確範圍與補償的處理。已登記權利的塗銷、變更、移轉登記手續，屬司法書士的領域。\n\n## 線下補償在繼承後是否持續、付給何人？\n\n線下補償分為設定時一次領取的對價（一次金），與每年領取的年額補償。一次金型通常已付訖，繼承後不會有新的入帳。年額補償型只要土地持續持有即持續支付，繼承後原則上付給新所有人（繼承人）。\n\n實務上須向電力公司申報因繼承而生的所有人變更，並切換補償的付款對象與匯款帳戶。至於金額本身或契約內容的重新檢討、增額交涉，屬基於個別契約與事實的判斷，一旦成為糾紛即屬律師的領域。本文僅止於補償機制的整理，不就具體金額或交涉方針作判斷。\n\n## 建築限制使評價下降多少，如何反映到遺產稅計算？\n\n附有建築限制的土地，在遺產稅的財產評價上也可能減額。評價方式是自承役地（受限制一側的土地）自用地價額，扣除所設定權利的價額。\n\n| 所設定的權利 | 評價思路（財產評價基本通達） |\n|---|---|\n| 區分地上權 | 依其土地利用限制率評價區分地上權的價額，並自自用地價額扣除（通達27-4）。 |\n| 準區分地上權的地役權 | 以承役地的自用地價額乘以地役權比例。完全不能建築房屋時，為100分之50與借地權比例中較高者；房屋構造、用途等受限制時，為100分之30（通達27-5）。 |\n| 承役地之宅地 | 自自用地價額扣除上述權利的價額後評價（通達27-6）。 |\n\n適用哪一比例、與借地權比例競合時如何調整，均以確認限制的具體內容與契約、登記為前提。遺產稅的具體稅額計算與申報，是稅理士的獨占業務，本文僅提示一般的評價架構。\n\n## 出售或活用線下地時，該委任何人處理何事？\n\n線下地的出售與活用，依「查登記簿確認權利關係、整備補償的承繼手續、依限制範圍檢討用途」的順序進行。各專業人士均為獨立的事業體，由您分別直接簽約委任，彼此不收取介紹費。\n\n- 出售與活用的流程、市場評價、重要事項說明：四葉不動產株式會社\n- 繼承人確定的戶籍調查與遺產分割協議書製作支援：另一事業體四葉行政書士事務所\n- 區分地上權、地役權的塗銷、移轉等權利登記：司法書士\n- 線下地的遺產稅評價與讓渡所得的計算、申報：稅理士\n- 補償額的交涉、增額或既設設備糾紛：律師\n\n繼承不動產出售與活用的全貌，請見[繼承不動產的出售・活用](https://luck428.com/zh-tw/souzoku)。\n\n## 常見問題\n\n**Q. 登記簿乙區若無記載，就沒有建築限制嗎？**\nA. 不盡然。較舊的輸電線可能未登記物權，僅有與電力公司的私法上契約。請將登記簿、補償契約書與現場電線位置一併確認。\n\n**Q. 輸電線下的建物高度限制是全國一致的嗎？**\nA. 並非一致。會因電線電壓、架線高度，以及所設定的地役權、區分地上權內容而異。具體限制請向電力公司與契約書確認。\n\n**Q. 出售線下地時，買方會承繼限制嗎？**\nA. 已登記的區分地上權、地役權隨土地而行，所有人變更後限制仍在，由買方承繼。應作為重要事項說明，並於契約中明確範圍。\n\n**Q. 有線下補償就一定能降低遺產稅評價嗎？**\nA. 視建築限制的內容而定。準區分地上權的地役權，在完全不能建築與僅構造、用途受限兩種情形下比例不同。具體評價與申報請向稅理士確認。\n\n## 本文出處（官方資料）\n\n- [《民法》](https://laws.e-gov.go.jp/law/129AC0000000089)：第269條之2（就地下或空間設定的地上權＝區分地上權）、第280條（地役權的內容）。\n- [《不動產登記法》](https://laws.e-gov.go.jp/law/416AC0000000123)：權利登記；區分地上權與地役權的登記事項。\n- [國稅廳 財產評價基本通達](https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/02/02.htm)：27-4 區分地上權的評價、27-5 準區分地上權地役權的評價、27-6 承役地宅地的評價（查核日期：2026年12月4日）。\n- [國稅廳 質疑應答事例（土地及土地上權利的評價）](https://www.nta.go.jp/law/shitsugi/hyoka/04/42.htm)（查核日期：2026年12月4日）。\n- [《電氣事業法》](https://laws.e-gov.go.jp/law/339AC0000000170)：電氣工作物與架空電線相關規範的依據法。\n\n查核日期：2026年12月4日。本文提供一般資訊，不保證個別權利關係、評價金額或補償的持續。\n\n## 本文作者\n\n浦松丈二，日本宅地建物交易士（東京都登錄第293544號）、行政書士（登錄第25087022號）。四葉不動產株式會社代表董事（宅建業執照：東京都知事(1)第113304號），兼任四葉行政書士事務所代表。[作者簡介](https://luck428.com/zh-tw/about/uramatsu)。",
+        "faq": [
+          {
+            "question": "登記簿乙區若無記載，就沒有建築限制嗎？",
+            "answer": "不盡然。較舊的輸電線可能未登記物權，僅有與電力公司的私法上契約。請將登記簿、補償契約書與現場電線位置一併確認。"
+          },
+          {
+            "question": "輸電線下的建物高度限制是全國一致的嗎？",
+            "answer": "並非一致。會因電線電壓、架線高度，以及所設定的地役權、區分地上權內容而異。具體限制請向電力公司與契約書確認。"
+          },
+          {
+            "question": "出售線下地時，買方會承繼限制嗎？",
+            "answer": "已登記的區分地上權、地役權隨土地而行，所有人變更後限制仍在，由買方承繼。應作為重要事項說明，並於契約中明確範圍。"
+          },
+          {
+            "question": "有線下補償就一定能降低遺產稅評價嗎？",
+            "answer": "視建築限制的內容而定。準區分地上權的地役權，在完全不能建築與僅構造、用途受限兩種情形下比例不同。具體評價與申報請向稅理士確認。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "在日本继承高压电线下的土地（线下地）：区分地上权、线下补偿与出售的进行方式",
+        "excerpt": "先查登记簿是否设有区分地上权或地役权，再分别掌握建筑限制与补偿合同内容。限制会由买方承继，遗产税评价也可能因此下降。",
+        "category": "继承",
+        "content": "**结论：** 继承到高压电线下的土地（日本称「线下地」）时，请先查登记簿是否设有区分地上权或地役权，再分别掌握建筑限制与线下补偿合同的内容。限制会由买方承继，遗产税评价也可能因此下降。登记与最终税额，分属司法书士与税理士的领域。\n\n## 线下地是什么，看登记簿何处可知限制？\n\n线下地是高压、特别高压架空输电线通过上空的土地。为与电线保持安全间隔，建物高度甚至建筑本身常受限制，电力公司并就该限制与土地所有人签约作为对价。\n\n限制若以物权登记，应查登记事项证明书的权利部（乙区）。此处若载有区分地上权或地役权的设定，即可知其目的、范围、存续期间与设定人（电力公司等）。但在较旧的合同中，有些土地未登记物权，仅以与电力公司的私法上线下补偿合同（备忘录）处理。乙区空白不代表没有限制，故应将登记簿、合同书与现场的铁塔及电线位置一并确认。\n\n## 区分地上权与地役权有何不同，出售时买方承继什么？\n\n支撑输电线限制的权利，主要有区分地上权与地役权。\n\n| 权利 | 依据与内容 |\n|---|---|\n| 区分地上权 | 就地下或空间，定上下范围而设定的地上权，为所有工作物之用；设定行为可对土地使用加以限制（民法第269条之2）。即把输电线的空间利用设为物权。 |\n| 地役权（建筑限制） | 依设定行为所定目的，以他人土地供自己土地等便益之权利（民法第280条）。线下常以「不筑造超过一定高度之建造物」等为内容，设定为所谓准区分地上权的地役权。 |\n\n两者皆为物权，已登记者随土地而行。买卖移转所有权后限制不消灭，由买方承继此受限制的土地。故应作为重要事项向买方说明，并于合同中明确范围与补偿的处理。已登记权利的涂销、变更、移转登记手续，属司法书士的领域。\n\n## 线下补偿在继承后是否持续、付给何人？\n\n线下补偿分为设定时一次领取的对价（一次金），与每年领取的年额补偿。一次金型通常已付讫，继承后不会有新的入账。年额补偿型只要土地持续持有即持续支付，继承后原则上付给新所有人（继承人）。\n\n实务上须向电力公司申报因继承而生的所有人变更，并切换补偿的付款对象与汇款账户。至于金额本身或合同内容的重新检讨、增额交涉，属基于个别合同与事实的判断，一旦成为纠纷即属律师的领域。本文仅止于补偿机制的整理，不就具体金额或交涉方针作判断。\n\n## 建筑限制使评价下降多少，如何反映到遗产税计算？\n\n附有建筑限制的土地，在遗产税的财产评价上也可能减额。评价方式是自承役地（受限制一侧的土地）自用地价额，扣除所设定权利的价额。\n\n| 所设定的权利 | 评价思路（财产评价基本通达） |\n|---|---|\n| 区分地上权 | 依其土地利用限制率评价区分地上权的价额，并自自用地价额扣除（通达27-4）。 |\n| 准区分地上权的地役权 | 以承役地的自用地价额乘以地役权比例。完全不能建筑房屋时，为100分之50与借地权比例中较高者；房屋构造、用途等受限制时，为100分之30（通达27-5）。 |\n| 承役地之宅地 | 自自用地价额扣除上述权利的价额后评价（通达27-6）。 |\n\n适用哪一比例、与借地权比例竞合时如何调整，均以确认限制的具体内容与合同、登记为前提。遗产税的具体税额计算与申报，是税理士的独占业务，本文仅提示一般的评价框架。\n\n## 出售或活用线下地时，该委任何人处理何事？\n\n线下地的出售与活用，依「查登记簿确认权利关系、整备补偿的承继手续、依限制范围检讨用途」的顺序进行。各专业人士均为独立的事业体，由您分别直接签约委任，彼此不收取介绍费。\n\n- 出售与活用的流程、市场评价、重要事项说明：四叶不动产株式会社\n- 继承人确定的户籍调查与遗产分割协议书制作支援：另一事业体四叶行政书士事务所\n- 区分地上权、地役权的涂销、移转等权利登记：司法书士\n- 线下地的遗产税评价与让渡所得的计算、申报：税理士\n- 补偿额的交涉、增额或既设设备纠纷：律师\n\n继承不动产出售与活用的全貌，请见[继承不动产的出售・活用](https://luck428.com/zh/souzoku)。\n\n## 常见问题\n\n**Q. 登记簿乙区若无记载，就没有建筑限制吗？**\nA. 不尽然。较旧的输电线可能未登记物权，仅有与电力公司的私法上合同。请将登记簿、补偿合同书与现场电线位置一并确认。\n\n**Q. 输电线下的建物高度限制是全国一致的吗？**\nA. 并非一致。会因电线电压、架线高度，以及所设定的地役权、区分地上权内容而异。具体限制请向电力公司与合同书确认。\n\n**Q. 出售线下地时，买方会承继限制吗？**\nA. 已登记的区分地上权、地役权随土地而行，所有人变更后限制仍在，由买方承继。应作为重要事项说明，并于合同中明确范围。\n\n**Q. 有线下补偿就一定能降低遗产税评价吗？**\nA. 视建筑限制的内容而定。准区分地上权的地役权，在完全不能建筑与仅构造、用途受限两种情形下比例不同。具体评价与申报请向税理士确认。\n\n## 本文出处（官方资料）\n\n- [《民法》](https://laws.e-gov.go.jp/law/129AC0000000089)：第269条之2（就地下或空间设定的地上权＝区分地上权）、第280条（地役权的内容）。\n- [《不动产登记法》](https://laws.e-gov.go.jp/law/416AC0000000123)：权利登记；区分地上权与地役权的登记事项。\n- [国税厅 财产评价基本通达](https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka_new/02/02.htm)：27-4 区分地上权的评价、27-5 准区分地上权地役权的评价、27-6 承役地宅地的评价（查核日期：2026年12月4日）。\n- [国税厅 质疑应答事例（土地及土地上权利的评价）](https://www.nta.go.jp/law/shitsugi/hyoka/04/42.htm)（查核日期：2026年12月4日）。\n- [《电气事业法》](https://laws.e-gov.go.jp/law/339AC0000000170)：电气工作物与架空电线相关规范的依据法。\n\n核对日期：2026年12月4日。本文提供一般资讯，不保证个别权利关系、评价金额或补偿的持续。\n\n## 本文作者\n\n浦松丈二，日本宅地建物交易士（东京都注册第293544号）、行政书士（注册号25087022）。四叶不动产株式会社代表董事（房地产经纪业务许可证：东京都知事(1)第113304号），兼任四叶行政书士事务所代表。[作者简介](https://luck428.com/zh/about/uramatsu)。",
+        "faq": [
+          {
+            "question": "登记簿乙区若无记载，就没有建筑限制吗？",
+            "answer": "不尽然。较旧的输电线可能未登记物权，仅有与电力公司的私法上合同。请将登记簿、补偿合同书与现场电线位置一并确认。"
+          },
+          {
+            "question": "输电线下的建物高度限制是全国一致的吗？",
+            "answer": "并非一致。会因电线电压、架线高度，以及所设定的地役权、区分地上权内容而异。具体限制请向电力公司与合同书确认。"
+          },
+          {
+            "question": "出售线下地时，买方会承继限制吗？",
+            "answer": "已登记的区分地上权、地役权随土地而行，所有人变更后限制仍在，由买方承继。应作为重要事项说明，并于合同中明确范围。"
+          },
+          {
+            "question": "有线下补偿就一定能降低遗产税评价吗？",
+            "answer": "视建筑限制的内容而定。准区分地上权的地役权，在完全不能建筑与仅构造、用途受限两种情形下比例不同。具体评价与申报请向税理士确认。"
+          }
+        ]
+      }
+    }
   }
 ];
