@@ -32,6 +32,30 @@ describe("overview-only Club Annex", () => {
     expect(r.headers.get("set-cookie")).toBeNull();
   });
 
+  it("renders a common email sign-in in four languages, with no property read before invitation", async () => {
+    vi.stubEnv("INVESTOR_PATH_LABEL", "123");
+    for (const lang of ["ja","en","zh","zh-tw"]) {
+      const r=await GET(request(base+"?lang="+lang), ctx());
+      const html=await r.text();
+      expect(r.headers.get("referrer-policy")).toBe("same-origin");
+      expect(r.headers.get("x-robots-tag")).toContain("noindex");
+      expect(html).toContain('<html lang="'+lang+'">');
+      expect(html).toContain('action="/'+portal+'/session" method="post"');
+      expect(html).toContain('name="destination" value="annex"');
+      expect(html).toContain('name="intent" value="members"');
+      expect(html).toContain('type="email"');
+    }
+    const retry = await (await GET(request(base+"?status=members-retry"),ctx())).text();
+    expect(retry).toContain('role="alert"');
+    expect(retry).toContain("ごく限られたお客様");
+    expect(retry).toContain("第三者への転送はご遠慮ください");
+    vi.mocked(authorizeInvestorOverviewActor).mockResolvedValue("overview-" + "a".repeat(64));
+    const signed=await (await GET(request(base),ctx())).text();
+    expect(signed).toContain("ログイン済み");
+    expect(signed).not.toContain('type="email"');
+    expect(cards).not.toHaveBeenCalled();
+  });
+
   it("never reads property data without a member session and a valid-shaped invitation", async () => {
     vi.stubEnv("INVESTOR_PATH_LABEL", "123");
     const noMember = await GET(request(base + "/item/" + item, cookie), ctx(["item", item]));
@@ -67,6 +91,33 @@ describe("overview-only Club Annex", () => {
     expect((await GET(request(base + "/asset/" + item,cookie),ctx(["asset",item]))).headers.get("content-type")).toBe("image/png");
     vi.mocked(cards).mockResolvedValue([]);
     expect((await GET(request(base + "/item/" + item,cookie),ctx(["item",item]))).status).toBe(404);
+  });
+
+  it("opens the common form directly when the personal invitation is reached before sign-in", async () => {
+    vi.stubEnv("INVESTOR_PATH_LABEL", "123");
+    const request = () => new NextRequest(ORIGIN + base + "/redeem", {
+      method:"POST", headers:{Origin:ORIGIN}, body:new URLSearchParams({proof:invitation, lang:"zh"}),
+    });
+    const first = await POST(request(),ctx(["redeem"]));
+    expect(first.status).toBe(200);
+    const form = await first.text();
+    expect(form).toContain('name="annex_invite" value="'+invitation+'"');
+    expect(form).toContain('name="email"');
+    expect(form).toContain('class="language-form" action="'+base+'/redeem" method="post"');
+    expect(form).toContain('name="lang" value="en" lang="en"');
+    expect(form).not.toContain('href="'+base+'?lang=');
+    expect(first.headers.get("location")).toBeNull();
+    expect(cards).not.toHaveBeenCalled();
+    vi.mocked(authorizeInvestorOverviewActor).mockResolvedValue("overview-" + "a".repeat(64));
+    vi.mocked(cards).mockResolvedValue([]);
+    const mismatch = await POST(request(),ctx(["redeem"]));
+    expect(await mismatch.text()).toContain("无法打开邀请");
+    expect(mismatch.headers.get("set-cookie")).toBeNull();
+    vi.mocked(cards).mockResolvedValue([{id:item,title:"Fixture",price:"5500000000",band:null,summary:"Fixture",detail:""}]);
+    const allowed = await POST(request(),ctx(["redeem"]));
+    expect(allowed.status).toBe(303);
+    expect(allowed.cookies.get(SESSION)?.value).toBe(invitation);
+    expect(allowed.headers.get("location")).toBe(ORIGIN+base+"?lang=zh");
   });
 
   it("uses the existing redemption method without any automatic email", async () => {

@@ -1,6 +1,6 @@
 import {createHash} from "node:crypto";
 import { NextResponse } from "next/server";
-import { escape as e, type Lang } from "./policy";
+import { escape as e, TOKEN, type Lang } from "./policy";
 const text={
  ja:{brand:"四葉倶楽部",head:"別館",intro:"個別開示室の新規ログインは現在受け付けておりません。物件のご案内については、四葉不動産にお問い合わせください。",denied:"閲覧できません。リンクの有効期限またはご利用のブラウザをご確認ください。",again:"入口へ",exit:"ログアウト",list:"ご覧いただける物件",detail:"概要・詳細",docs:"写真・資料",price:"ご案内価格",yen:"円",back:"物件一覧へ",service:"現在ご利用いただけません。しばらくしてからお試しください。",blank:"資料の掲載はありません。",privacy:"資料の転送・転載はご遠慮ください。"},
  en:{brand:"Yotsuba Club",head:"Annex",intro:"New sign-ins are currently closed. Please contact Yotsuba Real Estate for property inquiries.",denied:"Access unavailable. Check that the link has not expired and that you are using the same browser.",again:"Return to entrance",exit:"Sign out",list:"Properties available to you",detail:"Property details",docs:"Photos and documents",price:"Indicative price",yen:" JPY",back:"Back to properties",service:"Temporarily unavailable. Please try again later.",blank:"No documents posted.",privacy:"Do not forward or reproduce these materials."},
@@ -18,10 +18,13 @@ export const headers={
  "Referrer-Policy":"no-referrer","X-Frame-Options":"DENY","X-Content-Type-Options":"nosniff","Permissions-Policy":"camera=(), microphone=(), geolocation=()",
  "Content-Security-Policy":`default-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; style-src 'unsafe-inline'; script-src 'none'; img-src 'self'; object-src 'none'`
 };
-export function page(l:Lang,body:string,status=200,options:{base?:string; form?:boolean; open?:boolean}={}){
+export function page(l:Lang,body:string,status=200,options:{base?:string; form?:boolean; open?:boolean; proof?:string}={}){
  const v=t(l);
- const nav=options.base?`<nav>${(["ja","en","zh","zh-tw"] as const).map((x,i)=>`<a href="${url(options.base!, "",x)}" lang="${x}">${["日本語","English","简体","繁體"][i]}</a>`).join(" · ")}</nav>`:"";
- const css=`*{box-sizing:border-box}html{background:#f6f1e9;color:#2e2828;font:16px/1.65 system-ui,sans-serif}body{max-width:860px;padding:clamp(18px,6vw,64px) 20px;margin:0 auto}main{padding:clamp(20px,5vw,49px);background:#fffdf9;border:1px solid #d6c6af;border-top:4px solid #752b37}header{border-bottom:1px solid #d6c6af;margin-bottom:30px;padding-bottom:20px}small{letter-spacing:.12em;color:#6c5152}h1,h2,h3{font-family:Georgia,"Hiragino Mincho ProN",serif;line-height:1.4}h1{color:#632536;margin:.25em 0}h2{font-size:1.3em}a{color:#732f3f}input,button{font:inherit;max-width:100%}input[type=email]{width:min(100%,30em);display:block;margin:5px 0 1em;padding:10px;border:1px solid #927774}button{color:white;background:#70283b;padding:9px 18px;border:0;border-radius:4px;cursor:pointer}button:disabled{opacity:.4}article{border-top:1px solid #d6c6af;padding-block:12px}p{white-space:pre-line;overflow-wrap:anywhere}footer{margin-top:34px;color:#705e57;font-size:.85em}nav{margin-top:10px}img{max-width:100%;height:auto}label{font-weight:600}`;
+ const locales=["ja","en","zh","zh-tw"] as const,labels=["日本語","English","简体","繁體"];
+ const nav=!options.base?"":options.proof&&TOKEN.test(options.proof)
+  ?`<nav><form class="language-form" action="${e(options.base)}/redeem" method="post"><input type="hidden" name="proof" value="${e(options.proof)}">${locales.map((x,i)=>`<button type="submit" name="lang" value="${x}" lang="${x}"${l===x?' aria-current="true"':""}>${labels[i]}</button>`).join(" · ")}</form></nav>`
+  :`<nav>${locales.map((x,i)=>`<a href="${url(options.base!, "",x)}" lang="${x}">${labels[i]}</a>`).join(" · ")}</nav>`;
+ const css=`*{box-sizing:border-box}html{background:#f6f1e9;color:#2e2828;font:16px/1.65 system-ui,sans-serif}body{max-width:860px;padding:clamp(18px,6vw,64px) 20px;margin:0 auto}main{padding:clamp(20px,5vw,49px);background:#fffdf9;border:1px solid #d6c6af;border-top:4px solid #752b37}header{border-bottom:1px solid #d6c6af;margin-bottom:30px;padding-bottom:20px}small{letter-spacing:.12em;color:#6c5152}h1,h2,h3{font-family:Georgia,"Hiragino Mincho ProN",serif;line-height:1.4}h1{color:#632536;margin:.25em 0}h2{font-size:1.3em}a{color:#732f3f}input,button{font:inherit;max-width:100%}input[type=email]{width:min(100%,30em);display:block;margin:5px 0 1em;padding:10px;border:1px solid #927774}button{color:white;background:#70283b;padding:9px 18px;border:0;border-radius:4px;cursor:pointer}button:disabled{opacity:.4}article{border-top:1px solid #d6c6af;padding-block:12px}p{white-space:pre-line;overflow-wrap:anywhere}footer{margin-top:34px;color:#705e57;font-size:.85em}nav{margin-top:10px}.language-form button{color:#732f3f;background:transparent;padding:4px 6px;text-decoration:underline}.language-form button[aria-current]{font-weight:700}img{max-width:100%;height:auto}label{font-weight:600}`;
  // A no-referrer document makes a browser send Origin: null on form navigation.
  // Preserve the exact Origin for our same-origin POST checks, but never send a
  // referrer across origins.
@@ -40,11 +43,37 @@ const instructions={
  "zh-tw":"請使用收到邀請時登記的電子信箱登入四葉俱樂部，再重新開啟您的專屬連結。"
 };
 export function login(l:Lang,entry?:string){return page(l,`<p>${instructions[l]}</p>${entry?`<p><a href="${entry}?lang=${l}">四葉倶楽部 / Yotsuba Club</a></p>`:""}`);}
+const annexAbout = {
+ ja:"高額物件を集めました。ごく限られたお客様に、物件の概要をご案内します。ご自身の検討用としてご覧いただき、第三者への転送はご遠慮ください。",
+ en:"We have curated a selection of high-value properties. Brief overviews are available to a select group of clients for their own consideration. Please do not forward them to others.",
+ zh:"我们精选了一批高价房源，仅向少数受邀客户提供房源概要。资料仅供您本人参考，请勿转发给他人。",
+ "zh-tw":"我們精選了一批高價物件，僅向少數受邀客戶提供物件概要。資料僅供您本人參考，請勿轉傳給他人。"
+} as const;
+const aboutAnnex=(l:Lang)=>`<p>${annexAbout[l]}</p>`;
+const annexSignIn={
+ ja:["四葉倶楽部と同じ登録メールアドレスでログインできます。", "登録メールアドレス", "ログイン", "ログイン済みです。お手元の別館専用リンクをもう一度開いてください。", "ログインできませんでした。登録メールアドレスを確認し、もう一度お試しください。"],
+ en:["Sign in with the email address registered with Yotsuba Club.", "Registered email address", "Sign in", "You are signed in. Please reopen your personal Annex invitation link.", "Could not sign in. Check your registered email address and try again."],
+ zh:["请使用在四叶俱乐部登记的邮箱登录。", "已登记的邮箱", "登录", "您已登录。请重新打开您的别馆专属邀请链接。", "登录失败。请核对已登记的邮箱后重试。"],
+ "zh-tw":["請使用在四葉俱樂部登記的電子信箱登入。", "已登記的電子信箱", "登入", "您已登入。請重新開啟您的別館專屬邀請連結。", "登入失敗。請確認已登記的電子信箱後再試一次。"]
+} as const;
+const annexInviteCopy={
+ ja:["ご案内を受けた登録メールアドレスでログインすると、別館が開きます。", "招待リンクを開けませんでした。ご案内を受けたメールアドレスか、有効期限をご確認ください。"],
+ en:["Sign in with the registered email address used for this invitation to open the Annex.", "Could not open this invitation. Check the email address it was issued to and whether the link has expired."],
+ zh:["请使用收到此邀请时登记的邮箱登录，即可打开别馆。", "无法打开邀请。请确认收到邀请时使用的邮箱，以及链接是否已过期。"],
+ "zh-tw":["請使用收到此邀請時登記的電子信箱登入，即可開啟別館。", "無法開啟邀請。請確認收到邀請時使用的電子信箱，以及連結是否已過期。"]
+} as const;
+export function annexLogin(l:Lang,entry:string,base:string,signedIn:boolean,status:string|null,proof?:string){
+ const [intro,label,button,signed,retry]=annexSignIn[l];
+ if(signedIn)return page(l,`${aboutAnnex(l)}<p>${signed}</p>`,200,{base});
+ const invite=proof&&TOKEN.test(proof)?proof:null;
+ const error=status==="unavailable"?t(l).service:status==="invite-retry"?annexInviteCopy[l][1]:status==="members-retry"?retry:"";
+ return page(l,`${aboutAnnex(l)}<p>${intro}</p><p>${invite?annexInviteCopy[l][0]:instructions[l]}</p>${error?`<p role="alert">${error}</p>`:""}<form action="${e(entry)}/session" method="post">${inputLang(l)}<input type="hidden" name="intent" value="members"><input type="hidden" name="destination" value="annex">${invite?`<input type="hidden" name="annex_invite" value="${e(invite)}">`:""}<label for="annex-email">${label}</label><input id="annex-email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required><button type="submit">${button}</button></form>`,200,{base,form:true,proof:invite??undefined});
+}
 export function opening(l:Lang,base:string){return page(l,`<p>${instructions[l]}</p><form action="${base}/redeem" method="post">${inputLang(l)}<input type="hidden" name="proof"></form><script>${inviteScript}</script>`,200,{form:true,open:true});}
 export const denied=(l:Lang,entry?:string)=>page(l,`<p>${instructions[l]}</p>${entry?`<p><a href="${entry}?lang=${l}">四葉倶楽部 / Yotsuba Club</a></p>`:""}`,404);
 export const unavailable=(l:Lang)=>page(l,`<p>${t(l).service}</p>`,503);
 export function listing(l:Lang,base:string,rows:{id:string;title:string;summary:string;price:string|null;band?:string|null}[]){const v=t(l);
- return page(l,`<h2>${v.list}</h2>${inquiry(l)}${rows.map(c=>`<article><h3><a href="${url(base,"item/"+c.id,l)}">${e(c.title)}</a></h3><strong>${price(c.price,l,c.band)}</strong><p>${e(c.summary)}</p></article>`).join("")}<form action="${base}/logout" method="post">${inputLang(l)}<button>${v.exit}</button></form>`,200,{base,form:true});}
+ return page(l,`${base.endsWith("/annex")?aboutAnnex(l):""}<h2>${v.list}</h2>${inquiry(l)}${rows.map(c=>`<article><h3><a href="${url(base,"item/"+c.id,l)}">${e(c.title)}</a></h3><strong>${price(c.price,l,c.band)}</strong><p>${e(c.summary)}</p></article>`).join("")}<form action="${base}/logout" method="post">${inputLang(l)}<button>${v.exit}</button></form>`,200,{base,form:true});}
 const inquiryText = {
  ja: ["詳細はお問い合わせください。物件名をお知らせいただければ、提供条件を確認し、詳細PDFを個別にご案内します。", "詳細資料について問い合わせる", "四葉倶楽部別館：物件のお問い合わせ"],
  en: ["The Annex shows property overviews only. To ask for the PDF, contact us with the property name. We will check the disclosure terms and respond to you directly.", "Ask about the property PDF", "Yotsuba Club Annex: property inquiry"],

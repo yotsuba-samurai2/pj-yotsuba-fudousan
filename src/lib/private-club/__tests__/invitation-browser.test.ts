@@ -7,7 +7,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { promisify } from "node:util";
 import { expect, it } from "vitest";
-import { opening } from "../view";
+import { annexLogin, opening } from "../view";
 
 const chrome=process.env.PRIVATE_CLUB_TEST_CHROME;
 it.skipIf(!chrome)("a cross-site click can redeem using the existing Strict and path-scoped ordinary session",async()=>{
@@ -43,3 +43,35 @@ it.skipIf(!chrome)("a cross-site click can redeem using the existing Strict and 
  }
 },24000);
 
+
+it.skipIf(!chrome)("shows the annex email field after opening a personal invitation on a signed-out mobile viewport",async()=>{
+ const entry="/folia-aurea-123",base=entry+"/annex",proof="p".repeat(43);
+ let post:null|{origin:string|undefined,referer:string|undefined,body:string}=null;
+ const server=createServer(async(req,res)=>{
+  const pathname=new URL(req.url??"/","http://localhost").pathname;
+  if(pathname===base+"/open"){const view=opening("zh",base);res.writeHead(200,Object.fromEntries(view.headers.entries())).end(await view.text());return;}
+  if(pathname===base+"/redeem"&&req.method==="POST"){
+    let body="";for await(const chunk of req)body+=chunk;
+    post={origin:req.headers.origin,referer:req.headers.referer,body};
+    const invite=new URLSearchParams(body).get("proof")??undefined;
+    const view=annexLogin("zh",entry,base,false,null,invite);
+    res.writeHead(200,Object.fromEntries(view.headers.entries())).end(await view.text());return;
+  }
+  res.writeHead(404).end();
+ });
+ server.listen(0,"127.0.0.1");await once(server,"listening");
+ const origin="http://127.0.0.1:"+(server.address() as AddressInfo).port;
+ const profile=await mkdtemp(join(tmpdir(),"private-club-mobile-fixture-"));
+ try {
+  const result=await promisify(execFile)(chrome!,["--headless=new","--no-first-run","--no-default-browser-check","--disable-background-networking","--disable-component-update","--disable-sync","--disable-extensions","--window-size=390,844","--dump-dom","--virtual-time-budget=3200","--user-data-dir="+profile,origin+base+"/open#"+proof],{timeout:12000});
+  expect(result.stdout).toContain('id="annex-email"');
+  expect(result.stdout).toContain('action="'+entry+'/session"');
+  expect(result.stdout).toContain('name="annex_invite" value="'+proof+'"');
+  expect(result.stdout).not.toContain("<article>");
+  expect(post).toMatchObject({origin,body:"lang=zh&proof="+proof});
+  expect((post as null|{referer?:string})?.referer).not.toContain(proof);
+ }finally{
+  server.close();server.closeAllConnections();
+  await rm(profile,{recursive:true,force:true});
+ }
+},24000);

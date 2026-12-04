@@ -23,3 +23,5 @@ even for authorized invitees. Source files are retained internally. Only
 permission-cleared, scrubbed photos may be added to the private asset store. The contact link opens
 the visitor's own email composer; staff confirm the disclosure scope and
 provide the PDF individually. No automatic mail is sent.
+
+別館の入口には会員用メールアドレス欄があります。登録名簿・認証経路・セッションは通常の四葉倶楽部と共通です（名簿の複製や認証メールの追加なし）。別館の個別物件は、会員ログインとは別に従来の招待リンクが必要です。未ログインで招待リンクから入った場合は、同じブラウザーで登録メールを入力すると、権限が一致した場合だけ別館が開きます。

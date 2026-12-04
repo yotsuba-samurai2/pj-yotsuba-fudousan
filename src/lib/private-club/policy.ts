@@ -2,6 +2,8 @@ import { createHash, randomBytes } from "node:crypto";
 export const BASE = "/club-private";
 export const ORIGIN = "https://luck428.com";
 export const SESSION = "__Host-yotsuba-private-invitation";
+export const privateCookie = {httpOnly:true,secure:true,sameSite:"strict" as const,path:"/"};
+export const privateSessionSeconds = 168 * 3600;
 export const MIN_PRICE = BigInt("5500000000");
 export const TOKEN = /^[A-Za-z0-9_-]{43}$/, UUID = /^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i;
 export const languages = ["ja","en","zh","zh-tw"] as const;
