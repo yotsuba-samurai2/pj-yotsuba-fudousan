@@ -1,57 +1,7 @@
-import { NextRequest, NextResponse } from "next/server";
-import { authorizeInvestorOverviewActor } from "@/lib/investor-audit";
-import { OVERVIEW_COOKIE } from "@/lib/investor-lounge";
-import { investorMaterialsPath } from "@/lib/investor-path";
-import { ORIGIN, SESSION, TOKEN, UUID, language, readBody, safeMime, sameOrigin } from "@/lib/private-club/policy";
-import { asset, assets, cards } from "@/lib/private-club/store";
-import { denied, detail, headers, listing, login, opening, unavailable, url } from "@/lib/private-club/view";
+import { createPrivateRoomHandlers } from "@/lib/private-club/route-handler";
 
-export const dynamic="force-dynamic";
-type Context={params:Promise<{portal:string;parts?:string[]}>};
-const cookie={httpOnly:true,secure:true,sameSite:"strict" as const,path:"/"};
-async function resolve(req:NextRequest,ctx:Context){
- const {portal,parts=[]}=await ctx.params;
- const entry=investorMaterialsPath();
- if(req.nextUrl.origin!==ORIGIN||!entry||entry!=="/"+portal)return null;
- const base=entry+"/private-room";
- const actor=await authorizeInvestorOverviewActor(req.cookies.get(OVERVIEW_COOKIE)?.value);
- return {entry,base,parts,member:/^overview-[a-f0-9]{64}$/.test(actor??"")?actor!.slice(9):null};
-}
-export async function GET(req:NextRequest,ctx:Context){
- const l=language(req.nextUrl.searchParams.get("lang"));
- try{
-  const state=await resolve(req,ctx); if(!state)return denied(l);
-  const {entry,base,parts,member}=state;
-  const raw=req.cookies.get(SESSION)?.value??"";
-  if(parts[0]==="open"&&parts.length===1)return opening(l,base); // Cross-site clicks initially omit Strict cookies; redemption is same-origin.
-  if(!parts.length){
-   if(!member||!TOKEN.test(raw))return login(l,entry);
-   const rows=await cards(raw,member,l);
-   return rows.length?listing(l,base,rows):login(l,entry);
-  }
-  if(!member||!TOKEN.test(raw)||parts.length!==2||!UUID.test(parts[1]))return denied(l);
-  if(parts[0]==="item"){const [c]=await cards(raw,member,l,parts[1]);return c?detail(l,base,c,await assets(raw,member,parts[1])):denied(l);}
-  if(parts[0]==="asset"){
-   const a=await asset(raw,member,parts[1]); if(!a||!safeMime(a.mime,a.body))return denied(l);
-   return new NextResponse(new Uint8Array(a.body),{headers:{...headers,"Content-Type":a.mime,
-    "Content-Security-Policy":"sandbox; default-src 'none'; frame-ancestors 'none'; base-uri 'none'",
-    "Content-Disposition":a.mime==="application/pdf"?'attachment; filename="document.pdf"':"inline"}});
-  }
-  return denied(l);
- }catch{return unavailable(l);}
-}
-export async function HEAD(req:NextRequest,ctx:Context){const r=await GET(req,ctx);return new NextResponse(null,{status:r.status,headers:r.headers});}
-export async function POST(req:NextRequest,ctx:Context){
- if(!sameOrigin(req.headers.get("origin")))return denied("ja");
- const f=await readBody(req);if(!f)return denied("ja");
- const l=language(f.get("lang"));
- try{
-  const state=await resolve(req,ctx);if(!state||state.parts.length!==1)return denied(l);
-  const {base,parts,member}=state;
-  const r=new NextResponse(null,{status:303,headers:{...headers,Location:ORIGIN+url(base,"",l)}});
-  if(parts[0]==="logout"){r.cookies.set(SESSION,"",{...cookie,maxAge:0});return r;}
-  const proof=f.get("proof")??"";
-  if(parts[0]!=="redeem"||!member||!TOKEN.test(proof)||!(await cards(proof,member,l)).length)return denied(l,state.entry);
-  r.cookies.set(SESSION,proof,{...cookie,maxAge:168*3600});return r;
- }catch{return unavailable(l);}
-}
+export const dynamic = "force-dynamic";
+const handlers = createPrivateRoomHandlers("private-room");
+export const GET = handlers.GET;
+export const HEAD = handlers.HEAD;
+export const POST = handlers.POST;

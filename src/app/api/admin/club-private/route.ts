@@ -23,5 +23,5 @@ export async function POST(req:NextRequest){try{
  if(!await investorOverviewRegistered(email))return json({ok:false,code:"not_registered"},409);
  const proof=fresh(),expires=await issueLink(m,f.getAll("item"),proof);
  if(!expires)return json({ok:false},409);
- return json({ok:true,url:ORIGIN+entry+"/private-room/open?lang="+language(f.get("lang"))+"#"+proof,expires:expires.toISOString()});
+ return json({ok:true,url:ORIGIN+entry+"/annex/open?lang="+language(f.get("lang"))+"#"+proof,expires:expires.toISOString()});
 }catch(e){return fail(e);}}

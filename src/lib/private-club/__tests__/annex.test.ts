@@ -1,0 +1,81 @@
+import { NextRequest } from "next/server";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { GET as shortUrl } from "@/app/club-annex/route";
+import { GET, POST } from "@/app/toushi/[portal]/annex/[[...parts]]/route";
+import { GET as oldRoom } from "@/app/toushi/[portal]/private-room/[[...parts]]/route";
+import { ORIGIN, SESSION } from "../policy";
+import { asset, assets, cards } from "../store";
+import { authorizeInvestorOverviewActor } from "@/lib/investor-audit";
+
+vi.mock("../store", () => ({ cards: vi.fn(), asset:vi.fn(), assets:vi.fn() }));
+vi.mock("@/lib/investor-audit", () => ({ authorizeInvestorOverviewActor: vi.fn() }));
+
+const portal = "folia-aurea-123";
+const base = "/" + portal + "/annex";
+const item = "20000000-0000-4000-8000-000000000001";
+const invitation = "v".repeat(43);
+const cookie = `${SESSION}=${invitation}`;
+const ctx = (parts: string[] = []) => ({ params: Promise.resolve({ portal, parts }) });
+const request = (path: string, cookies = "") =>
+  new NextRequest(ORIGIN + path, { headers: { Cookie: cookies } });
+
+afterEach(() => { vi.unstubAllEnvs(); vi.resetAllMocks(); });
+
+describe("overview-only Club Annex", () => {
+  it("keeps the entry non-indexed, on the same origin and within the existing cookie path", () => {
+    vi.stubEnv("INVESTOR_PATH_LABEL", "123");
+    const r = shortUrl(request("/club-annex?lang=zh&sensitive=ignored"));
+    expect(r.status).toBe(302);
+    expect(r.headers.get("location")).toBe(ORIGIN + base + "?lang=zh");
+    expect(r.headers.get("x-robots-tag")).toContain("noindex");
+    expect(r.headers.get("cache-control")).toContain("no-store");
+    expect(r.headers.get("set-cookie")).toBeNull();
+  });
+
+  it("never reads property data without a member session and a valid-shaped invitation", async () => {
+    vi.stubEnv("INVESTOR_PATH_LABEL", "123");
+    const noMember = await GET(request(base + "/item/" + item, cookie), ctx(["item", item]));
+    expect(noMember.status).toBe(404);
+    vi.mocked(authorizeInvestorOverviewActor).mockResolvedValue("overview-" + "a".repeat(64));
+    const noInvite = await GET(request(base + "/item/" + item), ctx(["item", item]));
+    expect(noInvite.status).toBe(404);
+    expect(cards).not.toHaveBeenCalled();
+  });
+
+  it("shows only overview and a manual contact, and serves only permission-scoped image types, never a PDF", async () => {
+    vi.stubEnv("INVESTOR_PATH_LABEL", "123");
+    vi.mocked(authorizeInvestorOverviewActor).mockResolvedValue("overview-" + "a".repeat(64));
+    vi.mocked(cards).mockResolvedValue([{id:item,title:"Synthetic fixture",price:"5500000000",band:null,
+      summary:"Approved overview",detail:"Exact address and private materials"}]);
+    vi.mocked(assets).mockResolvedValue([{id:item,title:"Approved photo",mime:"image/png"},{id:"not-a-link",title:"Private PDF",mime:"application/pdf"}]);
+    const r = await GET(request(base + "/item/" + item + "?lang=ja", cookie), ctx(["item", item]));
+    expect(r.status).toBe(200);
+    expect(cards).toHaveBeenCalledWith(invitation, "a".repeat(64), "ja", item);
+    const html = await r.text();
+    expect(html).toContain("四葉倶楽部　別館");
+    expect(html).toContain("Approved overview");
+    expect(html).toContain("55億円");
+    expect(html).toContain("mailto:uramatsujoji@luck428.com");
+    expect(html).toContain("/asset/" + item);
+    expect(html).not.toMatch(/Exact address|Private PDF|not-a-link|\.pdf["?]/);
+    expect(html).toContain("詳細はお問い合わせください");
+    vi.mocked(asset).mockResolvedValue({mime:"application/pdf",body:Buffer.from("%PDF-")});
+    for (const get of [GET,oldRoom]) {
+      expect((await get(request(base + "/asset/" + item,cookie),ctx(["asset",item]))).status).toBe(404);
+    }
+    vi.mocked(asset).mockResolvedValue({mime:"image/png",body:Buffer.from("89504e470d0a1a0a", "hex")});
+    expect((await GET(request(base + "/asset/" + item,cookie),ctx(["asset",item]))).headers.get("content-type")).toBe("image/png");
+    vi.mocked(cards).mockResolvedValue([]);
+    expect((await GET(request(base + "/item/" + item,cookie),ctx(["item",item]))).status).toBe(404);
+  });
+
+  it("uses the existing redemption method without any automatic email", async () => {
+    vi.stubEnv("INVESTOR_PATH_LABEL", "123");
+    const opening = await GET(request(base + "/open?lang=zh"),ctx(["open"]));
+    expect(await opening.text()).toContain(base + "/redeem");
+    const crossSite = new NextRequest(ORIGIN + base + "/redeem", {
+      method:"POST", headers:{Origin:"https://example.test"}, body:new URLSearchParams({proof:invitation}),
+    });
+    expect((await POST(crossSite,ctx(["redeem"]))).status).toBe(404);
+  });
+});

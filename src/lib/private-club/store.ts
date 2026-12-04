@@ -33,12 +33,12 @@ export async function cards(raw:string,member:string,lang:Lang,id?:string) {
 export async function assets(raw:string,member:string,item:string) {
  if(!TOKEN.test(raw)||!emailDigest.test(member)||!UUID.test(item))return [];
  return prisma.$queryRaw<{id:string;title:string;mime:string}[]>`SELECT a.id::text,a.title,a.mime FROM investor_private.premium_asset a
- WHERE a.item_id=${item}::uuid AND EXISTS(SELECT 1 ${allowed(raw,member)} AND i.id=a.item_id) ORDER BY a.title,a.id`;
+ WHERE a.item_id=${item}::uuid AND a.mime IN ('image/jpeg','image/png','image/webp') AND EXISTS(SELECT 1 ${allowed(raw,member)} AND i.id=a.item_id) ORDER BY a.title,a.id`;
 }
 export async function asset(raw:string,member:string,id:string){
  if(!TOKEN.test(raw)||!emailDigest.test(member)||!UUID.test(id))return null;
  const rows=await prisma.$queryRaw<{mime:string;body:Uint8Array}[]>`SELECT a.mime,a.body FROM investor_private.premium_asset a
- WHERE a.id=${id}::uuid AND EXISTS(SELECT 1 ${allowed(raw,member)} AND i.id=a.item_id) LIMIT 1`;
+ WHERE a.id=${id}::uuid AND a.mime IN ('image/jpeg','image/png','image/webp') AND EXISTS(SELECT 1 ${allowed(raw,member)} AND i.id=a.item_id) LIMIT 1`;
  return rows[0]??null;
 }
 export async function ownerItems() {

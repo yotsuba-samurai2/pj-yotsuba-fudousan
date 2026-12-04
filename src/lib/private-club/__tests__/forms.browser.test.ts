@@ -12,6 +12,6 @@ it("does not render an email form; opens the private link via same-origin POST",
  expect(gate.headers.get("Content-Security-Policy")).toContain("script-src 'sha256-");
  expect(await gate.text()).toContain(base+"/redeem");
  expect(listing("ja",base,[]).headers.get("Referrer-Policy")).toBe("same-origin");
- for(const page of [denied("ja"),detail("ja",base,{title:"Fixture",summary:"",detail:"",price:"5500000000"},[])])
+ for(const page of [denied("ja"),detail("ja",base,{title:"Fixture",summary:"",price:"5500000000"})])
    expect(page.headers.get("Referrer-Policy")).toBe("no-referrer");
 });
