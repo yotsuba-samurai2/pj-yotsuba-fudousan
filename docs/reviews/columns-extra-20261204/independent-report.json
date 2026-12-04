@@ -1,0 +1,238 @@
+{
+  "pass": true,
+  "findings": [],
+  "articles": [
+    {
+      "key": "realestate:souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku",
+      "fingerprint": "03d85a5a24829dc721133404c1eac88caeb1d4efd5d160f5f8db6356bb87a3a1",
+      "requiresQualifiedReview": false,
+      "checks": {
+        "primarySources": "pass",
+        "duplicateIntent": "pass",
+        "legalClaims": "pass",
+        "translationAlignment": "pass"
+      },
+      "sources": [
+        {
+          "url": "https://www.mlit.go.jp/jutakukentiku/house/keikakunintei.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "管理計画認定の範囲、更新及び分譲段階制度。",
+          "verified": true
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/412AC1000000149?occasion_date=20261204",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "令和8年12月時点のマンション管理適正化法第5条の13・14・16。",
+          "verified": true
+        },
+        {
+          "url": "https://www.mlit.go.jp/jutakukentiku/house/mansionkiyaku.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "区分所有法改正の総会招集手続の経過措置。",
+          "verified": true
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/337AC0000000069",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "第7・8条。管理費等の特定承継人への請求。",
+          "verified": true
+        },
+        {
+          "url": "https://www.moj.go.jp/MINJI/minji05_00599.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "相続登記の義務及び経過措置。",
+          "verified": true
+        }
+      ],
+      "blockingFindings": []
+    },
+    {
+      "key": "legal:kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin",
+      "fingerprint": "a6d2c2f3f1df5f740c2f8c6648d50b75e93089293848d20b6a8d485231f03b6d",
+      "requiresQualifiedReview": false,
+      "checks": {
+        "primarySources": "pass",
+        "duplicateIntent": "pass",
+        "legalClaims": "pass",
+        "translationAlignment": "pass"
+      },
+      "sources": [
+        {
+          "url": "https://laws.e-gov.go.jp/law/411M50000100038",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "第2・3条。44人・49人、常勤、主任介護支援専門員と兼務。第20条の設備。",
+          "verified": true
+        },
+        {
+          "url": "https://www.city.bunkyo.lg.jp/b020/p000654.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "文京区における事前相談票、正式申請、補正の期限。",
+          "verified": true
+        },
+        {
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc5125&dataType=1&pageNo=1",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "主任管理者の経過措置と不測の事態の例外。",
+          "verified": true
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/409AC0000000123",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "介護保険法第79・79の2・81・82条。指定・更新・条例・変更等。",
+          "verified": true
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/343AC1000000089",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "第2・27条と別表第一、社会保険労務士の業務範囲。",
+          "verified": true
+        }
+      ],
+      "blockingFindings": []
+    },
+    {
+      "key": "legal:eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan",
+      "fingerprint": "9e98f883766f2de8c32bc7a6b965e04fcb6359aeb3543f10645048ec17213c6a",
+      "requiresQualifiedReview": false,
+      "checks": {
+        "primarySources": "pass",
+        "duplicateIntent": "pass",
+        "legalClaims": "pass",
+        "translationAlignment": "pass"
+      },
+      "sources": [
+        {
+          "url": "https://www.moj.go.jp/isa/applications/procedures/torikeshi_00002.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "現行の在留資格取消制度と、令和9年4月1日の改正施行。",
+          "verified": true
+        },
+        {
+          "url": "https://www.moj.go.jp/isa/content/001416944.pdf",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "令和8年10月1日策定、故意・支払困難・施行前の事情・在留資格職権変更の運用。",
+          "verified": true
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/506AC0000000060",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "令和6年改正法の取消事由追加と職権変更。",
+          "verified": true
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/426AC0000000068",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "行政不服審査法第7条の適用除外。",
+          "verified": true
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/337AC0000000139",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "取消訴訟と執行停止。",
+          "verified": true
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/326CO0000000319?occasion_date=20270401",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "第22条の4第1項柱書。難民又は補完的保護対象者として認定された人はこの条項から除外。",
+          "verified": true
+        }
+      ],
+      "blockingFindings": []
+    },
+    {
+      "key": "labor:bridal-shikijo-dosha-shuchu-1nen-henkei-roumu",
+      "fingerprint": "9b8377ebe7a39e0359dc8ac87e1feee2a8a86f83164a18e17bb5949d69de1734",
+      "requiresQualifiedReview": false,
+      "checks": {
+        "primarySources": "pass",
+        "duplicateIntent": "pass",
+        "legalClaims": "pass",
+        "translationAlignment": "pass"
+      },
+      "sources": [
+        {
+          "url": "https://laws.e-gov.go.jp/law/322AC0000000049",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "労働基準法第32条の4、第32条の4の2、第35～37条。年単位変形、途中精算、法定休日・割増賃金。",
+          "verified": true
+        },
+        {
+          "url": "https://jsite.mhlw.go.jp/hyogo-roudoukyoku/hourei_seido_tetsuzuki/roudoukijun_keiyaku/_79872/1nen.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "対象期間、上限、連続労働日数、勤務日・時間の特定と途中精算。",
+          "verified": true
+        },
+        {
+          "url": "https://jsite.mhlw.go.jp/fukui-roudoukyoku/hourei_seido_tetsuzuki/roudoukijun_keiyaku/1nenhenkei.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "導入時の様式第4号、協定書・年間カレンダーの届出。",
+          "verified": true
+        },
+        {
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc3842&dataType=1&pageNo=1",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "Q3。36協定1年中に一定の変形労働時間制期間が3か月超含まれる場合の月42・年320時間。",
+          "verified": true
+        },
+        {
+          "url": "https://www.check-roudou.mhlw.go.jp/study/roudousya_jikangai.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "時間外、深夜及び法定休日の割増賃金。",
+          "verified": true
+        }
+      ],
+      "blockingFindings": []
+    },
+    {
+      "key": "labor:shakaihosho-kyotei-nenkin-kikan-tsusan-jukyu-shikaku-chugoku-taiwan",
+      "fingerprint": "470806cf863cd7184887083e54b0f898e191c47e127ee7fd2f575c458b4069f3",
+      "requiresQualifiedReview": false,
+      "checks": {
+        "primarySources": "pass",
+        "duplicateIntent": "pass",
+        "legalClaims": "pass",
+        "translationAlignment": "pass"
+      },
+      "sources": [
+        {
+          "url": "https://www.nenkin.go.jp/service/shaho-kyotei/kunibetsu/notice/china.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "日中協定の対象制度、派遣期間の見込みを問わない特則、原則5年と例外。",
+          "verified": true
+        },
+        {
+          "url": "https://www.nenkin.go.jp/service/shaho-kyotei/kunibetsu/kyoteitimesystem.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "国別協定の対象。中国は加入期間を通算しない。台湾は協定なし。",
+          "verified": true
+        },
+        {
+          "url": "https://www.nenkin.go.jp/service/jukyu/seido/roureinenkin/jukyu-yoken/20140421-05.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "日本法の合算対象期間は受給資格と給付額で扱いが異なる。",
+          "verified": true
+        },
+        {
+          "url": "https://www.nenkin.go.jp/service/shaho-kyotei/shikumi/kikantsusan/japanway.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "協定国ごとの期間通算と日本の年金支給の特例。",
+          "verified": true
+        },
+        {
+          "url": "https://www.nenkin.go.jp/section/faq/jukyu/seido/sonota-kyufu/dattai-ichiji/2020042801.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "脱退一時金の請求要件と期限。",
+          "verified": true
+        },
+        {
+          "url": "https://www.nenkin.go.jp/section/faq/jukyu/seido/sonota-kyufu/dattai-ichiji/2020042808.html",
+          "checkedAt": "2026-12-04",
+          "relevantClaim": "一時金受給後の請求前の全日本加入期間の消滅。",
+          "verified": true
+        }
+      ],
+      "blockingFindings": []
+    }
+  ]
+}
