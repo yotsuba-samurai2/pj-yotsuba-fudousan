@@ -1,16 +1,17 @@
-# コラムの自動公開とSearch Consoleの確認（2026/12/4 8:32:54）
+# コラムの自動公開とSearch Consoleの確認（2026/12/4 9:37:52）
 
 ## 正午の自動公開
 
-- 公開結果：部分成功
-- 公開した記事：5本
-  - https://luck428.com/labor/column/muryo-teigaku-shukuhakujo-roumu-seikatsu-shienin-shukuchoku　無料低額宿泊所の労務──生活支援員の配置と夜間の宿直をどう整えるか
-  - https://luck428.com/legal/column/muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi　無料低額宿泊所を始めるときの届出は？第2種社会福祉事業の開始届と事前届出の違い
-  - https://luck428.com/legal/column/shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken　指定特定相談支援事業の指定を受けるには？相談支援専門員・設備・運営の要件を整理する
-  - https://luck428.com/column/chugokugo-pro-nichiei-shasen-seigen-biru-volume-dd　日影規制・斜線制限で収益ビルの階数とボリュームはどう削られるか（中国語圏の実務者向け）
-  - https://luck428.com/column/muryo-teigaku-shukuhakujo-bukken-youken-shakaifukushiho　無料低額宿泊所を開くための物件要件：床面積・用途地域・防火はどう見るか
-- 公開保留：72本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。
-- 保留中（自動公開していない）：72本
+- 公開結果：dry-run
+- dry-run（公開していません）：公開予定 5本
+  - https://luck428.com/labor/column/bridal-shikijo-dosha-shuchu-1nen-henkei-roumu　結婚式場の週末シフト：1年単位の変形労働時間制と残業の数え方
+  - https://luck428.com/labor/column/shakaihosho-kyotei-nenkin-kikan-tsusan-jukyu-shikaku-chugoku-taiwan　中国・台湾の年金加入期間は、日本の老齢年金の10年に足せますか？
+  - https://luck428.com/legal/column/eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan　税・社会保険料を滞納したら永住資格はどうなる？ 2027年4月施行の新制度【中国・台湾】
+  - https://luck428.com/legal/column/kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin　居宅介護支援事業所の指定申請：ケアマネの配置・設備と文京区での手続き
+  - https://luck428.com/column/souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku　相続した古いマンションは売れる？ 管理費の滞納・修繕積立金・管理計画認定の調べ方
+- 公開した記事：0本
+- 公開保留：67本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。
+- 保留中（自動公開していない）：67本
   - 印刷会社の開業・労務——有機溶剤や深夜勤務の安全衛生と労働時間管理
     - 公開レビュー記録が未登録です
   - 経営・管理ビザ2025年10月改正｜資本金3,000万円・常勤職員・経過措置の要点（中国・台湾の起業家向け）
@@ -145,23 +146,13 @@
     - 公開レビュー記録が未登録です
   - 学習塾・予備校の物件は、契約前に何を確認するのか──用途地域・消防の用途区分・採光と避難
     - 公開レビュー記録が未登録です
-  - ブライダル・結婚式場の労務は？土日集中と1年単位の変形労働時間制
-    - 公開レビュー記録が未登録です
-  - 社会保障協定の「期間通算」で年金受給資格は満たせる？中国は通算なし・台湾は協定なしに注意
-    - 公開レビュー記録が未登録です
-  - 永住許可の取消し（2024年改正入管法）とは？税・社会保険料の未納で何が起きるか【中国・台湾】
-    - 公開レビュー記録が未登録です
-  - 居宅介護支援事業所（ケアマネ）の指定申請は？人員・設備要件と流れ
-    - 公開レビュー記録が未登録です
   - LPガス（液化石油ガス）販売所・貯蔵施設の物件要件は？保安距離と立地の見方
-    - 公開レビュー記録が未登録です
-  - 相続した「管理不全」の古い分譲マンション、どう売る？管理計画認定制度との関係
     - 公開レビュー記録が未登録です
 
 ## Search Console
 
-- サイトマップを送り直しました（https://luck428.com/sitemap.xml）
-- 確認の対象：直近45日の日本語コラム 202本（今回確かめたのは115本）
+- dry-run のため、Search Console への接続・サイトマップ送信・URL検査を行っていません
+- 確認の対象：直近45日の日本語コラム 202本（今回確かめたのは0本）
 - 登録済み（PASS）95本・除外（NEUTRAL）107本・エラー（FAIL）0本・未確認 0本
 
 ## 手でリクエストする候補（公開から3日以上たって未登録）
