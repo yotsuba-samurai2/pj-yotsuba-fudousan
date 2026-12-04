@@ -1,54 +1,8 @@
 {
   "dryRun": false,
-  "runAt": "2026-12-04T00:38:24.516Z",
+  "runAt": "2026-12-04T03:49:38.018Z",
   "todayJst": "2026-12-04",
-  "targets": [
-    {
-      "key": "labor:bridal-shikijo-dosha-shuchu-1nen-henkei-roumu",
-      "business": "labor",
-      "slug": "bridal-shikijo-dosha-shuchu-1nen-henkei-roumu",
-      "title": "結婚式場の週末シフト：1年単位の変形労働時間制と残業の数え方",
-      "date": "2026-12-02",
-      "category": "業種別の労務管理",
-      "path": "/labor/column/bridal-shikijo-dosha-shuchu-1nen-henkei-roumu"
-    },
-    {
-      "key": "labor:shakaihosho-kyotei-nenkin-kikan-tsusan-jukyu-shikaku-chugoku-taiwan",
-      "business": "labor",
-      "slug": "shakaihosho-kyotei-nenkin-kikan-tsusan-jukyu-shikaku-chugoku-taiwan",
-      "title": "中国・台湾の年金加入期間は、日本の老齢年金の10年に足せますか？",
-      "date": "2026-12-02",
-      "category": "外国人雇用",
-      "path": "/labor/column/shakaihosho-kyotei-nenkin-kikan-tsusan-jukyu-shikaku-chugoku-taiwan"
-    },
-    {
-      "key": "legal:eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan",
-      "business": "legal",
-      "slug": "eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan",
-      "title": "税・社会保険料を滞納したら永住資格はどうなる？ 2027年4月施行の新制度【中国・台湾】",
-      "date": "2026-12-02",
-      "category": "外国人関連の手続き（行政書士の実務から）",
-      "path": "/legal/column/eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan"
-    },
-    {
-      "key": "legal:kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin",
-      "business": "legal",
-      "slug": "kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin",
-      "title": "居宅介護支援事業所の指定申請：ケアマネの配置・設備と文京区での手続き",
-      "date": "2026-12-02",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin"
-    },
-    {
-      "key": "realestate:souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku",
-      "business": "realestate",
-      "slug": "souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku",
-      "title": "相続した古いマンションは売れる？ 管理費の滞納・修繕積立金・管理計画認定の調べ方",
-      "date": "2026-12-02",
-      "category": "相続",
-      "path": "/column/souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku"
-    }
-  ],
+  "targets": [],
   "held": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -859,54 +813,7 @@
   ],
   "scheduled": [],
   "ok": false,
-  "published": [
-    {
-      "key": "labor:bridal-shikijo-dosha-shuchu-1nen-henkei-roumu",
-      "business": "labor",
-      "slug": "bridal-shikijo-dosha-shuchu-1nen-henkei-roumu",
-      "title": "結婚式場の週末シフト：1年単位の変形労働時間制と残業の数え方",
-      "date": "2026-12-02",
-      "category": "業種別の労務管理",
-      "path": "/labor/column/bridal-shikijo-dosha-shuchu-1nen-henkei-roumu"
-    },
-    {
-      "key": "labor:shakaihosho-kyotei-nenkin-kikan-tsusan-jukyu-shikaku-chugoku-taiwan",
-      "business": "labor",
-      "slug": "shakaihosho-kyotei-nenkin-kikan-tsusan-jukyu-shikaku-chugoku-taiwan",
-      "title": "中国・台湾の年金加入期間は、日本の老齢年金の10年に足せますか？",
-      "date": "2026-12-02",
-      "category": "外国人雇用",
-      "path": "/labor/column/shakaihosho-kyotei-nenkin-kikan-tsusan-jukyu-shikaku-chugoku-taiwan"
-    },
-    {
-      "key": "legal:eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan",
-      "business": "legal",
-      "slug": "eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan",
-      "title": "税・社会保険料を滞納したら永住資格はどうなる？ 2027年4月施行の新制度【中国・台湾】",
-      "date": "2026-12-02",
-      "category": "外国人関連の手続き（行政書士の実務から）",
-      "path": "/legal/column/eiju-torikeshi-2024-nyukanho-zeisha-mino-chuka-taiwan"
-    },
-    {
-      "key": "legal:kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin",
-      "business": "legal",
-      "slug": "kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin",
-      "title": "居宅介護支援事業所の指定申請：ケアマネの配置・設備と文京区での手続き",
-      "date": "2026-12-02",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin"
-    },
-    {
-      "key": "realestate:souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku",
-      "business": "realestate",
-      "slug": "souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku",
-      "title": "相続した古いマンションは売れる？ 管理費の滞納・修繕積立金・管理計画認定の調べ方",
-      "date": "2026-12-02",
-      "category": "相続",
-      "path": "/column/souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku"
-    }
-  ],
-  "skipped": [],
+  "published": [],
   "errors": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1178,6 +1085,6 @@
     }
   ],
   "blocked": "67本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "partial",
+  "outcome": "held",
   "httpStatus": "409"
 }
