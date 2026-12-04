@@ -4,8 +4,10 @@ import { GET as retiredDocument } from "../../app/toushi/[portal]/doc/[id]/route
 import { POST } from "../../app/toushi/[portal]/session/route";
 import { hashCode, overviewSessionDigest, investorEmailDigest, OVERVIEW_COOKIE } from "../investor-lounge";
 import { investorMaterialsPath } from "../investor-path";
+import { SESSION } from "../private-club/policy";
 
-const mocks = vi.hoisted(() => ({ send: vi.fn(), allow: vi.fn(), reserve: vi.fn(), audit: vi.fn(), registered:vi.fn() }));
+const mocks = vi.hoisted(() => ({ send: vi.fn(), allow: vi.fn(), reserve: vi.fn(), audit: vi.fn(), registered:vi.fn(), cards:vi.fn() }));
+vi.mock("@/lib/private-club/store", () => ({cards:mocks.cards}));
 vi.mock("resend", () => ({Resend: class {emails={send:mocks.send};}}));
 vi.mock("@/lib/investor-invite-control", () => ({inviteCanAccess:mocks.allow}));
 vi.mock("@/lib/investor-audit", () => ({
@@ -111,4 +113,38 @@ it("does not accept the temporary numeric guest path on the annex form", async (
   vi.stubEnv("INVESTOR_LUNCH_GUEST_CODE", "33337890");
   expect((await request({email:"33337890",intent:"members",destination:"annex"})).cookies.getAll()).toEqual([]);
   expect(mocks.registered).not.toHaveBeenCalled();
+});
+
+it("continues the personal invitation after a first-time sign in, and retains it on a mistyped email", async () => {
+  setup();
+  mocks.registered.mockImplementation(async (address:string) => address === email);
+  const proof = "P".repeat(43);
+  const fields = {intent:"members",destination:"annex",annex_invite:proof,lang:"zh"};
+  const retry = await request({...fields,email:"typo@example.test"});
+  expect(retry.status).toBe(200);
+  expect(retry.headers.get("cache-control")).toContain("no-store");
+  expect(retry.headers.get("location")).toBeNull();
+  expect(await retry.text()).toContain('name="annex_invite" value="'+proof+'"');
+  expect(retry.cookies.getAll()).toEqual([]);
+  expect(mocks.cards).not.toHaveBeenCalled();
+  mocks.cards.mockResolvedValueOnce([{id:"synthetic-property"}]);
+  const success = await request({...fields,email});
+  expect(mocks.cards).toHaveBeenCalledWith(proof,investorEmailDigest(email),"zh");
+  expect(success.status).toBe(303);
+  expect(success.headers.get("location")).toBe("https://luck428.com"+investorMaterialsPath()+"/annex?lang=zh");
+  expect(success.cookies.get(SESSION)?.value).toBe(proof);
+  expect(success.cookies.get(SESSION)?.httpOnly).toBe(true);
+  expect(success.cookies.get(OVERVIEW_COOKIE)?.value).toBeTruthy();
+  expect(mocks.send).not.toHaveBeenCalled();
+});
+
+it("rejects a registered signer when the invitation does not cover that address or has expired", async () => {
+  setup();
+  mocks.registered.mockResolvedValue(true);
+  mocks.cards.mockResolvedValue([]);
+  const response = await request({email,intent:"members",destination:"annex",annex_invite:"R".repeat(43)});
+  expect(response.cookies.getAll()).toEqual([]);
+  expect(response.headers.get("location")).toBeNull();
+  expect(await response.text()).toContain("招待リンクを開けませんでした");
+  expect(mocks.audit).not.toHaveBeenCalled();
 });

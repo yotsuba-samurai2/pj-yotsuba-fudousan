@@ -3,6 +3,10 @@ import { investorMaterialsPath, isInvestorPortal } from "@/lib/investor-path";
 import { NextRequest, NextResponse } from "next/server";
 import { COOKIE, OVERVIEW_COOKIE, commonAttemptScope, investorBudget, investorEmailDigest, investorGuestDigest, investorGuestEnd, investorKind, investorRegion, isInvestorId, issueMemberOverview } from "@/lib/investor-lounge";
 
+import { TOKEN, SESSION, language, privateCookie, privateSessionSeconds } from "@/lib/private-club/policy";
+import { cards } from "@/lib/private-club/store";
+import { annexLogin } from "@/lib/private-club/view";
+
 import { auditInvestor, investorOverviewRegistered, reserveInvestorAttempt } from "@/lib/investor-audit";
 
 export async function POST(request: NextRequest, {params}: {params: Promise<{portal:string}>}) {
@@ -66,6 +70,10 @@ async function submit(request: NextRequest, origin: string, path: string) {
     sameSite: "strict" as const,
   };
   if (form.get("intent") === "members" && !form.has("invite")) {
+    const candidateProof = annex ? form.get("annex_invite") : null;
+    const proof = candidateProof && TOKEN.test(candidateProof) ? candidateProof : null;
+    const annexFailure = (status: string) => annexLogin(language(locale), path, path + "/annex", false, status, proof ?? undefined);
+    if (candidateProof !== null && !proof) return annexFailure("invite-retry");
     try {
       const address = form.get("email") || "";
       const candidate = address.trim();
@@ -87,14 +95,20 @@ async function submit(request: NextRequest, origin: string, path: string) {
           digest = investorEmailDigest(address);
           if (digest) access = issueMemberOverview(digest);
         }
-        if (access && digest && !(await auditInvestor("overview-"+digest,"sign_in"))) throw new Error();
+        if (access && digest) {
+          if (proof && !(await cards(proof, digest, language(locale))).length) return annexFailure("invite-retry");
+          if (!(await auditInvestor("overview-"+digest,"sign_in"))) throw new Error();
+        }
       }
+      if (!access && proof) return annexFailure("members-retry");
       if (!access) next.searchParams.set("status", "members-retry");
       else if (!annex) next.searchParams.set("view", "members");
       const response = NextResponse.redirect(next, 303);
       if (access) response.cookies.set(OVERVIEW_COOKIE, access, {...cookieOptions, maxAge: 2 * 60 * 60});
+      if (access && proof) response.cookies.set(SESSION, proof, {...privateCookie, maxAge:privateSessionSeconds});
       return response;
     } catch {
+      if (proof) return annexFailure("unavailable");
       next.searchParams.set("status", "unavailable");
       return NextResponse.redirect(next, 303);
     }

@@ -2,13 +2,12 @@ import { NextRequest, NextResponse } from "next/server";
 import { authorizeInvestorOverviewActor } from "@/lib/investor-audit";
 import { OVERVIEW_COOKIE } from "@/lib/investor-lounge";
 import { investorMaterialsPath } from "@/lib/investor-path";
-import { ORIGIN, SESSION, TOKEN, UUID, language, readBody, safeMime, sameOrigin } from "@/lib/private-club/policy";
+import { ORIGIN, SESSION, TOKEN, UUID, language, privateCookie, privateSessionSeconds, readBody, safeMime, sameOrigin } from "@/lib/private-club/policy";
 import { asset, assets, cards } from "@/lib/private-club/store";
 import { annexLogin, denied, detail, headers, listing, login, opening, unavailable, url } from "@/lib/private-club/view";
 
 
 type Context={params:Promise<{portal:string;parts?:string[]}>};
-const cookie={httpOnly:true,secure:true,sameSite:"strict" as const,path:"/"};
 export function createPrivateRoomHandlers(segment:"private-room"|"annex"){
 async function resolve(req:NextRequest,ctx:Context){
  const {portal,parts=[]}=await ctx.params;
@@ -53,10 +52,14 @@ async function POST(req:NextRequest,ctx:Context){
   const state=await resolve(req,ctx);if(!state||state.parts.length!==1)return denied(l);
   const {base,parts,member}=state;
   const r=new NextResponse(null,{status:303,headers:{...headers,Location:ORIGIN+url(base,"",l)}});
-  if(parts[0]==="logout"){r.cookies.set(SESSION,"",{...cookie,maxAge:0});return r;}
+  if(parts[0]==="logout"){r.cookies.set(SESSION,"",{...privateCookie,maxAge:0});return r;}
   const proof=f.get("proof")??"";
-  if(parts[0]!=="redeem"||!member||!TOKEN.test(proof)||!(await cards(proof,member,l)).length)return denied(l,state.entry);
-  r.cookies.set(SESSION,proof,{...cookie,maxAge:168*3600});return r;
+  if(parts[0]!=="redeem"||!TOKEN.test(proof))return denied(l,state.entry);
+  if(!member||!(await cards(proof,member,l)).length){
+   if(segment==="annex")return annexLogin(l,state.entry,base,false,member?"invite-retry":null,proof);
+   return denied(l,state.entry);
+  }
+  r.cookies.set(SESSION,proof,{...privateCookie,maxAge:privateSessionSeconds});return r;
  }catch{return unavailable(l);}
 }
 
