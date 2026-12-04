@@ -34,7 +34,7 @@ describe.skipIf(!enabled)("isolated real PostgreSQL, synthetic data, real routes
   }
  });
  afterAll(async()=>{await prisma.$disconnect();});
- it("requires the ordinary email session plus the live link and checks selected assets on every request",async()=>{
+ it("requires the ordinary email session plus the live link and denies asset delivery even to a valid grantee",async()=>{
   const token=fresh(),owner=OVERVIEW_COOKIE+"="+issueMemberOverview(holder),otherCookie=OVERVIEW_COOKIE+"="+issueMemberOverview(other);
   const expiry=await issueLink(holder,[ids[0]],token);expect(expiry).toBeTruthy();
   expect(Math.abs(+expiry!-Date.now()-168*3600000)).toBeLessThan(10000);
@@ -50,13 +50,13 @@ describe.skipIf(!enabled)("isolated real PostgreSQL, synthetic data, real routes
   const alternate=otherCookie+"; "+SESSION+"="+token;
   const listed=await (await read([],cookie)).text();expect(listed).toContain("fixture 0");expect(listed).not.toContain("fixture 1");
   expect((await read(["item",ids[0]],cookie)).status).toBe(200);expect((await read(["item",ids[1]],cookie)).status).toBe(404);
-  const file=await read(["asset",assetids[0]],cookie);expect(file.status).toBe(200);expect(file.headers.get("Cache-Control")).toContain("no-store");
+  const file=await read(["asset",assetids[0]],cookie);expect(file.status).toBe(404);expect(file.headers.get("Cache-Control")).toContain("no-store");
   expect((await read(["asset",assetids[0]],alternate)).status).toBe(404);
   expect((await read(["asset",assetids[1]],cookie)).status).toBe(404);
   expect(await revokeLink(holder)).toBe(true);expect((await read(["asset",assetids[0]],cookie)).status).toBe(404);
   expect(await issueLink(holder,[ids[0],ids[1]],fresh())).toBeTruthy();expect((await read(["item",ids[0]],cookie)).status).toBe(404);
   const t2=fresh();expect(await issueLink(holder,[ids[0],ids[1]],t2)).toBeTruthy();
-  expect((await read(["asset",assetids[1]],owner+"; "+SESSION+"="+t2)).status).toBe(200);
+  expect((await read(["asset",assetids[1]],owner+"; "+SESSION+"="+t2)).status).toBe(404);
   await prisma.$executeRaw`UPDATE investor_private.premium_link SET expires_at=now()-interval '1 second' WHERE member_digest=${holder}`;
   expect((await read(["item",ids[0]],owner+"; "+SESSION+"="+t2)).status).toBe(404);
   expect(await issueLink(other,[ids[1]],fresh())).toBeTruthy();

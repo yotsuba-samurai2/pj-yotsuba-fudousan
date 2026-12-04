@@ -2,10 +2,10 @@ import {createHash} from "node:crypto";
 import { NextResponse } from "next/server";
 import { escape as e, type Lang } from "./policy";
 const text={
- ja:{brand:"四葉倶楽部",head:"個別展示室",intro:"個別開示室の新規ログインは現在受け付けておりません。物件のご案内については、四葉不動産にお問い合わせください。",denied:"閲覧できません。リンクの有効期限またはご利用のブラウザをご確認ください。",again:"入口へ",exit:"ログアウト",list:"ご覧いただける物件",detail:"概要・詳細",docs:"写真・資料",price:"ご案内価格",yen:"円",back:"物件一覧へ",service:"現在ご利用いただけません。しばらくしてからお試しください。",blank:"資料の掲載はありません。",privacy:"資料の転送・転載はご遠慮ください。"},
- en:{brand:"Yotsuba Club",head:"Private property room",intro:"New sign-ins are currently closed. Please contact Yotsuba Real Estate for property inquiries.",denied:"Access unavailable. Check that the link has not expired and that you are using the same browser.",again:"Return to entrance",exit:"Sign out",list:"Properties available to you",detail:"Property details",docs:"Photos and documents",price:"Indicative price",yen:" JPY",back:"Back to properties",service:"Temporarily unavailable. Please try again later.",blank:"No documents posted.",privacy:"Do not forward or reproduce these materials."},
- zh:{brand:"四叶俱乐部",head:"专属资料室",intro:"目前暂停新的登录申请。如需了解房源，请联系四叶不动产。",denied:"无法查看。请确认链接是否已过期，以及是否使用了申请时的浏览器。",again:"返回入口",exit:"退出登录",list:"您可查看的房源",detail:"房源详情",docs:"照片及资料",price:"参考报价",yen:"日元",back:"返回房源列表",service:"暂时无法使用，请稍后重试。",blank:"暂无资料。",privacy:"请勿转发或转载资料。"},
- "zh-tw":{brand:"四葉俱樂部",head:"專屬資料室",intro:"目前暫停新的登入申請。若需了解物件，請洽四葉不動產。",denied:"無法閱覽。請確認連結是否過期，以及是否使用了申請時的瀏覽器。",again:"返回入口",exit:"登出",list:"您可閱覽的物件",detail:"物件詳情",docs:"照片與資料",price:"參考報價",yen:"日圓",back:"返回物件列表",service:"暫時無法使用，請稍後再試。",blank:"暫無資料。",privacy:"請勿轉傳或轉載本資料。"}
+ ja:{brand:"四葉倶楽部",head:"別館",intro:"個別開示室の新規ログインは現在受け付けておりません。物件のご案内については、四葉不動産にお問い合わせください。",denied:"閲覧できません。リンクの有効期限またはご利用のブラウザをご確認ください。",again:"入口へ",exit:"ログアウト",list:"ご覧いただける物件",detail:"概要・詳細",docs:"写真・資料",price:"ご案内価格",yen:"円",back:"物件一覧へ",service:"現在ご利用いただけません。しばらくしてからお試しください。",blank:"資料の掲載はありません。",privacy:"資料の転送・転載はご遠慮ください。"},
+ en:{brand:"Yotsuba Club",head:"Annex",intro:"New sign-ins are currently closed. Please contact Yotsuba Real Estate for property inquiries.",denied:"Access unavailable. Check that the link has not expired and that you are using the same browser.",again:"Return to entrance",exit:"Sign out",list:"Properties available to you",detail:"Property details",docs:"Photos and documents",price:"Indicative price",yen:" JPY",back:"Back to properties",service:"Temporarily unavailable. Please try again later.",blank:"No documents posted.",privacy:"Do not forward or reproduce these materials."},
+ zh:{brand:"四叶俱乐部",head:"别馆",intro:"目前暂停新的登录申请。如需了解房源，请联系四叶不动产。",denied:"无法查看。请确认链接是否已过期，以及是否使用了申请时的浏览器。",again:"返回入口",exit:"退出登录",list:"您可查看的房源",detail:"房源详情",docs:"照片及资料",price:"参考报价",yen:"日元",back:"返回房源列表",service:"暂时无法使用，请稍后重试。",blank:"暂无资料。",privacy:"请勿转发或转载资料。"},
+ "zh-tw":{brand:"四葉俱樂部",head:"別館",intro:"目前暫停新的登入申請。若需了解物件，請洽四葉不動產。",denied:"無法閱覽。請確認連結是否過期，以及是否使用了申請時的瀏覽器。",again:"返回入口",exit:"登出",list:"您可閱覽的物件",detail:"物件詳情",docs:"照片與資料",price:"參考報價",yen:"日圓",back:"返回物件列表",service:"暫時無法使用，請稍後再試。",blank:"暫無資料。",privacy:"請勿轉傳或轉載本資料。"}
 } as const;
 export const t=(l:Lang)=>text[l];
 export const url=(base:string,path:string,l:Lang)=>base+(path?"/"+path:"")+"?lang="+l;
@@ -25,7 +25,7 @@ export function page(l:Lang,body:string,status=200,options:{base?:string; form?:
  // A no-referrer document makes a browser send Origin: null on form navigation.
  // Preserve the exact Origin for our same-origin POST checks, but never send a
  // referrer across origins.
- return new NextResponse(`<!doctype html><html lang="${l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>${v.brand} | ${v.head}</title><style>${css}</style></head><body><main><header><small>YOTSUBA CLUB · PRIVATE</small><h1>${v.brand}　${v.head}</h1>${nav}</header>${body}<footer>${v.privacy}</footer></main></body></html>`,{status,headers:{...headers,...(options.form?{"Referrer-Policy":"same-origin"}:{}),...(options.open?{"Content-Security-Policy":headers["Content-Security-Policy"].replace("script-src 'none'", "script-src 'sha256-"+inviteScriptHash+"'")}:{}),"Content-Type":"text/html; charset=utf-8"}});
+ return new NextResponse(`<!doctype html><html lang="${l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>${v.brand} | ${v.head}</title><style>${css}</style></head><body><main><header><small>YOTSUBA CLUB · PRIVATE ANNEX</small><h1>${v.brand}　${v.head}</h1>${nav}</header>${body}<footer>${v.privacy}</footer></main></body></html>`,{status,headers:{...headers,...(options.form?{"Referrer-Policy":"same-origin"}:{}),...(options.open?{"Content-Security-Policy":headers["Content-Security-Policy"].replace("script-src 'none'", "script-src 'sha256-"+inviteScriptHash+"'")}:{}),"Content-Type":"text/html; charset=utf-8"}});
 }
 export function price(yen:string|null,l:Lang,band?:string|null){
 if(yen===null){
@@ -44,6 +44,19 @@ export function opening(l:Lang,base:string){return page(l,`<p>${instructions[l]}
 export const denied=(l:Lang,entry?:string)=>page(l,`<p>${instructions[l]}</p>${entry?`<p><a href="${entry}?lang=${l}">四葉倶楽部 / Yotsuba Club</a></p>`:""}`,404);
 export const unavailable=(l:Lang)=>page(l,`<p>${t(l).service}</p>`,503);
 export function listing(l:Lang,base:string,rows:{id:string;title:string;summary:string;price:string|null;band?:string|null}[]){const v=t(l);
- return page(l,`<h2>${v.list}</h2>${rows.map(c=>`<article><h3><a href="${url(base,"item/"+c.id,l)}">${e(c.title)}</a></h3><strong>${price(c.price,l,c.band)}</strong><p>${e(c.summary)}</p></article>`).join("")}<form action="${base}/logout" method="post">${inputLang(l)}<button>${v.exit}</button></form>`,200,{base,form:true});}
-export function detail(l:Lang,base:string,c:{title:string;summary:string;detail:string;price:string|null;band?:string|null},assets:{id:string;mime:string;title:string}[]){const v=t(l);
- return page(l,`<h2>${e(c.title)}</h2><p>${c.price!==null?v.price+"：":""}<strong>${price(c.price,l,c.band)}</strong></p><p>${e(c.summary)}</p><p>${e(c.detail)}</p><h3>${v.docs}</h3>${assets.length?assets.map(a=>a.mime==="application/pdf"?`<p><a href="${url(base,"asset/"+a.id,l)}">${e(a.title)} (PDF)</a></p>`:`<figure><img loading="lazy" src="${url(base,"asset/"+a.id,l)}" alt="${e(a.title)}"><figcaption>${e(a.title)}</figcaption></figure>`).join(""):`<p>${v.blank}</p>`}<p><a href="${url(base,"",l)}">${v.back}</a></p>`);}
+ return page(l,`<h2>${v.list}</h2>${inquiry(l)}${rows.map(c=>`<article><h3><a href="${url(base,"item/"+c.id,l)}">${e(c.title)}</a></h3><strong>${price(c.price,l,c.band)}</strong><p>${e(c.summary)}</p></article>`).join("")}<form action="${base}/logout" method="post">${inputLang(l)}<button>${v.exit}</button></form>`,200,{base,form:true});}
+const inquiryText = {
+ ja: ["詳細はお問い合わせください。物件名をお知らせいただければ、提供条件を確認し、詳細PDFを個別にご案内します。", "詳細資料について問い合わせる", "四葉倶楽部別館：物件のお問い合わせ"],
+ en: ["The Annex shows property overviews only. To ask for the PDF, contact us with the property name. We will check the disclosure terms and respond to you directly.", "Ask about the property PDF", "Yotsuba Club Annex: property inquiry"],
+ zh: ["别馆仅展示房源概要。如需详细PDF，请注明房源名称与我们联系。我们会先确认资料的提供条件，再单独回复。", "咨询详细资料", "四叶俱乐部别馆：房源咨询"],
+ "zh-tw": ["別館僅提供物件概要。如需詳細PDF，請註明物件名稱與我們聯絡。我們會先確認資料的提供條件，再個別回覆。", "洽詢詳細資料", "四葉俱樂部別館：物件洽詢"],
+} as const;
+function inquiry(lang:Lang){
+ const [copy,label,subject]=inquiryText[lang];
+ return `<p>${copy} <a href="mailto:uramatsujoji@luck428.com?subject=${encodeURIComponent(subject)}">${label}</a></p>`;
+}
+export function detail(l:Lang,base:string,c:{title:string;summary:string;price:string|null;band?:string|null},photos:{id:string;mime:string}[]=[]){
+ const v=t(l);
+ const images=photos.filter(a=>["image/jpeg","image/png","image/webp"].includes(a.mime)).map(a=>`<figure><img loading="lazy" src="${url(base,"asset/"+e(a.id),l)}" alt="${e(c.title)}"></figure>`).join("");
+ return page(l,`<h2>${e(c.title)}</h2><p>${c.price!==null?v.price+"：":""}<strong>${price(c.price,l,c.band)}</strong></p><p>${e(c.summary)}</p>${images}${inquiry(l)}<p><a href="${url(base,"",l)}">${v.back}</a></p>`);
+}
