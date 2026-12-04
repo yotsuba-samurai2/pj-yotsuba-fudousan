@@ -22,13 +22,14 @@ export default function PrivateGrantConsole(){
  async function submit(e:FormEvent<HTMLFormElement>){
   e.preventDefault();if(pending)return;
   const f=new FormData(e.currentTarget),action=String(f.get("action")),items=f.getAll("item").map(String),email=String(f.get("email"));
+  const validity=String(f.get("validity")??"weekly");
   if(action==="issue"&&!items.length){setMessage("ご案内する物件を選択してください。");return;}
   const title=rows.filter(x=>items.includes(x.id)).map(x=>x.title).join("、");
-  if(!window.confirm(email+"\n"+(action==="issue"?title+"\n7日間の専用リンクを発行します。以前のリンクは無効になります。":"専用リンクを無効にします。")))return;
+  if(!window.confirm(email+"\n"+(action==="issue"?title+"\n"+(validity==="monthly"?"30日間":"7日間")+"の専用リンクを発行します。以前のリンクは無効になります。":"専用リンクを無効にします。")))return;
   setResult(null);setPending(true);
   try{
    const token=await getAccessToken();if(!token)throw Error();
-   const body=new URLSearchParams({email,action,lang:String(f.get("lang")??"ja")});
+   const body=new URLSearchParams({email,action,validity,lang:String(f.get("lang")??"ja")});
    for(const id of items)body.append("item",id);
    const r=await fetch("/api/admin/club-private",{method:"POST",cache:"no-store",headers:{Authorization:"Bearer "+token},body});
    const v=await r.json();
@@ -40,11 +41,12 @@ export default function PrivateGrantConsole(){
   finally{setPending(false);}
  }
  return <section className="mx-auto max-w-2xl space-y-4 p-6"><h1 className="text-2xl font-bold">四葉倶楽部｜個別展示室</h1>
- <p>売主側の開示条件に従い、通常の四葉倶楽部に登録済みの方に、選んだ物件だけを7日間ご案内します。</p>
+ <p>売主側の開示条件に従い、通常の四葉倶楽部に登録済みの方に、選んだ物件だけをご案内します。再発行すると、その方の旧URLは無効になります。</p>
  <p>発行したリンクはこの画面にのみ表示します。メールは自動送信されません。</p>
  <p role="status">{message}</p>{rows.length>0&&<form className="grid gap-4" onSubmit={submit}>
  <label>登録メールアドレス<input name="email" type="email" required maxLength={254} className="w-full rounded border p-2"/></label>
- <label>操作<select name="action" className="w-full rounded border p-2"><option value="issue">7日間のリンクを発行</option><option value="revoke">この方のリンクを停止</option></select></label>
+ <label>操作<select name="action" className="w-full rounded border p-2"><option value="issue">専用リンクを発行</option><option value="revoke">この方のリンクを停止</option></select></label>
+ <label>有効期間<select name="validity" className="w-full rounded border p-2"><option value="weekly">7日間</option><option value="monthly">30日間（月次更新用）</option></select></label>
  <label>入口の言語<select name="lang" className="w-full rounded border p-2"><option value="ja">日本語</option><option value="en">English</option><option value="zh">简体中文</option><option value="zh-tw">繁體中文</option></select></label>
  <fieldset className="grid gap-2"><legend>ご案内する物件（複数選択可。停止時は選択不要）</legend>{rows.filter(r=>r.published).map(r=><label key={r.id}><input type="checkbox" name="item" value={r.id}/> {r.title}</label>)}</fieldset>
  <button disabled={pending} className="rounded border p-2">{pending?"処理中…":"内容を確認"}</button></form>}
