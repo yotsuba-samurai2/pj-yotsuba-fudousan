@@ -44,17 +44,21 @@ async function submit(request: NextRequest, origin: string, path: string) {
   if (form.get("intent") === "email-start" || form.get("intent") === "email-code") {
     return new NextResponse(null, { status: 404 });
   }
-  const next = new URL(path, origin);
+  // Only this fixed destination is accepted; never redirect to a supplied URL.
+  const annex = form.get("intent") === "members" && form.get("destination") === "annex";
+  const next = new URL(annex ? path + "/annex" : path, origin);
   const locale = investorLocale(form.get("lang"));
   if (locale !== "ja") next.searchParams.set("lang", locale);
-  const item = form.get("item");
-  const budget = investorBudget(form.get("budget"));
-  const kind = investorKind(form.get("kind"));
-  const region = investorRegion(form.get("region"));
-  if (isInvestorId(item)) next.searchParams.set("item",item);
-  if (budget) next.searchParams.set("budget",budget);
-  if (kind) next.searchParams.set("kind",kind);
-  if (region) next.searchParams.set("region",region);
+  if (!annex) {
+    const item = form.get("item");
+    const budget = investorBudget(form.get("budget"));
+    const kind = investorKind(form.get("kind"));
+    const region = investorRegion(form.get("region"));
+    if (isInvestorId(item)) next.searchParams.set("item",item);
+    if (budget) next.searchParams.set("budget",budget);
+    if (kind) next.searchParams.set("kind",kind);
+    if (region) next.searchParams.set("region",region);
+  }
   const cookieOptions = {
     path,
     secure: process.env.NODE_ENV === "production",
@@ -75,7 +79,7 @@ async function submit(request: NextRequest, origin: string, path: string) {
           const now = Date.now();
           // A shared limiter bounds attempts across IP addresses. It does not
           // affect the regular email path. Unconfigured/expired guests fail closed.
-          if (investorGuestDigest(undefined, now) && await reserveInvestorAttempt("lunch-guest-2026-12-02")) {
+          if (!annex && investorGuestDigest(undefined, now) && await reserveInvestorAttempt("lunch-guest-2026-12-02")) {
             digest = investorGuestDigest(candidate, now);
             if (digest) access = issueMemberOverview(digest, undefined, now, investorGuestEnd);
           }
@@ -86,9 +90,7 @@ async function submit(request: NextRequest, origin: string, path: string) {
         if (access && digest && !(await auditInvestor("overview-"+digest,"sign_in"))) throw new Error();
       }
       if (!access) next.searchParams.set("status", "members-retry");
-      else {
-        next.searchParams.set("view", "members");
-      }
+      else if (!annex) next.searchParams.set("view", "members");
       const response = NextResponse.redirect(next, 303);
       if (access) response.cookies.set(OVERVIEW_COOKIE, access, {...cookieOptions, maxAge: 2 * 60 * 60});
       return response;

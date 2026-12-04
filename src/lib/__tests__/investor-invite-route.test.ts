@@ -83,3 +83,32 @@ it("admits only the configured lunch guest number and applies a shared guest-onl
   vi.setSystemTime(new Date("2026-12-03T00:00:00+09:00"));
   expect((await request({email:"57263190", intent:"members"})).cookies.get(OVERVIEW_COOKIE)).toBeUndefined();
 });
+
+it("uses the common member lookup for the annex without issuing an invitation or sending email", async () => {
+  setup();
+  mocks.registered.mockImplementation(async (address:string) => address === email);
+  const annex = "https://luck428.com" + investorMaterialsPath() + "/annex";
+  const fields = {intent:"members",destination:"annex",lang:"zh"};
+  const success = await request({...fields,email});
+  expect(success.status).toBe(303);
+  expect(success.headers.get("location")).toBe(annex+"?lang=zh");
+  expect(success.cookies.getAll().map(x=>x.name)).toEqual([OVERVIEW_COOKIE]);
+  expect(overviewSessionDigest(success.cookies.get(OVERVIEW_COOKIE)?.value)).toBe(investorEmailDigest(email));
+  expect(success.cookies.get(OVERVIEW_COOKIE)?.path).toBe(investorMaterialsPath());
+  expect(mocks.registered).toHaveBeenCalledWith(email);
+  const rejected = await request({...fields,email:"unknown@example.test"});
+  expect(rejected.headers.get("location")).toBe(annex+"?lang=zh&status=members-retry");
+  expect(rejected.cookies.getAll()).toEqual([]);
+  const unrelated = await request({...fields,email,destination:"https://example.test"});
+  expect(unrelated.headers.get("location")).toBe("https://luck428.com"+investorMaterialsPath()+"?lang=zh&view=members");
+  expect(mocks.send).not.toHaveBeenCalled();
+});
+
+it("does not accept the temporary numeric guest path on the annex form", async () => {
+  setup();
+  vi.useFakeTimers();
+  vi.setSystemTime(new Date("2026-12-02T11:30:00+09:00"));
+  vi.stubEnv("INVESTOR_LUNCH_GUEST_CODE", "33337890");
+  expect((await request({email:"33337890",intent:"members",destination:"annex"})).cookies.getAll()).toEqual([]);
+  expect(mocks.registered).not.toHaveBeenCalled();
+});

@@ -4,7 +4,7 @@ import { OVERVIEW_COOKIE } from "@/lib/investor-lounge";
 import { investorMaterialsPath } from "@/lib/investor-path";
 import { ORIGIN, SESSION, TOKEN, UUID, language, readBody, safeMime, sameOrigin } from "@/lib/private-club/policy";
 import { asset, assets, cards } from "@/lib/private-club/store";
-import { denied, detail, headers, listing, login, opening, unavailable, url } from "@/lib/private-club/view";
+import { annexLogin, denied, detail, headers, listing, login, opening, unavailable, url } from "@/lib/private-club/view";
 
 
 type Context={params:Promise<{portal:string;parts?:string[]}>};
@@ -26,9 +26,11 @@ async function GET(req:NextRequest,ctx:Context){
   const raw=req.cookies.get(SESSION)?.value??"";
   if(parts[0]==="open"&&parts.length===1)return opening(l,base); // Cross-site clicks initially omit Strict cookies; redemption is same-origin.
   if(!parts.length){
-   if(!member||!TOKEN.test(raw))return login(l,entry);
+   const front=()=>segment==="annex"
+    ?annexLogin(l,entry,base,Boolean(member),req.nextUrl.searchParams.get("status")):login(l,entry);
+   if(!member||!TOKEN.test(raw))return front();
    const rows=await cards(raw,member,l);
-   return rows.length?listing(l,base,rows):login(l,entry);
+   return rows.length?listing(l,base,rows):front();
   }
   if(!member||!TOKEN.test(raw)||parts.length!==2||!UUID.test(parts[1]))return denied(l);
   if(parts[0]==="item"){const [c]=await cards(raw,member,l,parts[1]);return c?detail(l,base,c,await assets(raw,member,parts[1])):denied(l);}

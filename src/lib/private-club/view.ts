@@ -40,6 +40,18 @@ const instructions={
  "zh-tw":"請使用收到邀請時登記的電子信箱登入四葉俱樂部，再重新開啟您的專屬連結。"
 };
 export function login(l:Lang,entry?:string){return page(l,`<p>${instructions[l]}</p>${entry?`<p><a href="${entry}?lang=${l}">四葉倶楽部 / Yotsuba Club</a></p>`:""}`);}
+const annexSignIn={
+ ja:["四葉倶楽部と同じ登録メールアドレスでログインできます。", "登録メールアドレス", "ログイン", "ログイン済みです。お手元の別館専用リンクをもう一度開いてください。", "ログインできませんでした。登録メールアドレスを確認し、もう一度お試しください。"],
+ en:["Sign in with the email address registered with Yotsuba Club.", "Registered email address", "Sign in", "You are signed in. Please reopen your personal Annex invitation link.", "Could not sign in. Check your registered email address and try again."],
+ zh:["请使用在四叶俱乐部登记的邮箱登录。", "已登记的邮箱", "登录", "您已登录。请重新打开您的别馆专属邀请链接。", "登录失败。请核对已登记的邮箱后重试。"],
+ "zh-tw":["請使用在四葉俱樂部登記的電子信箱登入。", "已登記的電子信箱", "登入", "您已登入。請重新開啟您的別館專屬邀請連結。", "登入失敗。請確認已登記的電子信箱後再試一次。"]
+} as const;
+export function annexLogin(l:Lang,entry:string,base:string,signedIn:boolean,status:string|null){
+ const [intro,label,button,signed,retry]=annexSignIn[l];
+ if(signedIn)return page(l,`<p>${signed}</p>`,200,{base});
+ const error=status==="unavailable"?t(l).service:status==="members-retry"?retry:"";
+ return page(l,`<p>${intro}</p><p>${instructions[l]}</p>${error?`<p role="alert">${error}</p>`:""}<form action="${e(entry)}/session" method="post">${inputLang(l)}<input type="hidden" name="intent" value="members"><input type="hidden" name="destination" value="annex"><label for="annex-email">${label}</label><input id="annex-email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required><button type="submit">${button}</button></form>`,200,{base,form:true});
+}
 export function opening(l:Lang,base:string){return page(l,`<p>${instructions[l]}</p><form action="${base}/redeem" method="post">${inputLang(l)}<input type="hidden" name="proof"></form><script>${inviteScript}</script>`,200,{form:true,open:true});}
 export const denied=(l:Lang,entry?:string)=>page(l,`<p>${instructions[l]}</p>${entry?`<p><a href="${entry}?lang=${l}">四葉倶楽部 / Yotsuba Club</a></p>`:""}`,404);
 export const unavailable=(l:Lang)=>page(l,`<p>${t(l).service}</p>`,503);
