@@ -4810,5 +4810,77 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-12-04",
     "validThrough": "2026-12-06"
+  },
+  {
+    "key": "realestate:souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku",
+    "fingerprint": "bc79d880a1a823279c678c908e10b27d83ec038e26a4eac1512b3c9289462445",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/129AC0000000089",
+        "checkedAt": "2026-12-05",
+        "relevantClaim": "民法826条1項（親権者と子の利益相反行為→子のために特別代理人の選任を家裁に請求しなければならない）・2項（数人の子の利益相反は一方のために特別代理人）を原文確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_11/index.html",
+        "checkedAt": "2026-12-05",
+        "relevantClaim": "特別代理人選任の申立人＝親権者または利害関係人、申立先＝子の住所地の家庭裁判所、費用＝収入印紙800円（子1人につき）＋郵券、必要書類。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/416AC0000000123",
+        "checkedAt": "2026-12-05",
+        "relevantClaim": "不動産登記法76条の2第1項＝相続により所有権を取得した者は、自己のために相続開始と所有権取得を知った日から3年以内に移転登記を申請（令和6年4月1日施行）を原文確認。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/47563831693"
+    },
+    "reviewedAt": "2026-12-06",
+    "validThrough": "2026-12-08"
+  },
+  {
+    "key": "legal:souzoku-tokubetsu-jueki-shomeisho-toki-kahi",
+    "fingerprint": "65055d602d7a837f2cecb7d215bf34887af3faeedae55d55625b019750219213",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/129AC0000000089",
+        "checkedAt": "2026-12-05",
+        "relevantClaim": "民法903条2項＝遺贈又は贈与の価額が相続分の価額に等しいか超えるときは、その相続分を受けることができない、を原文確認（907条1項・909条も同法）。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/416AC0000000123",
+        "checkedAt": "2026-12-05",
+        "relevantClaim": "不動産登記法76条の2＝相続登記の申請義務（令和6年4月1日施行）を原文確認。本文の『添付情報としての可否は管轄法務局・司法書士に確認』という留保は適切。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/47563831693"
+    },
+    "reviewedAt": "2026-12-06",
+    "validThrough": "2026-12-08"
   }
 ];

@@ -4388,6 +4388,46 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/souzoku"],
   },
+  {
+    file: "235-keito-yo-chikudenchi-storage-bukken-youto-shobo.md",
+    slug: "keito-yo-chikudenchi-storage-bukken-youto-shobo",
+    title: "系統用蓄電池（蓄電所）を遊休地に置けるか——用途地域・消防法・電気事業法の立地チェック",
+    publishedAt: "2026-12-05",
+    category: "投資・事業用不動産",
+    excerpt:
+      "遊休地に系統用蓄電所を置けるかは、用途地域より先に市街化調整区域かどうか、蓄電池が建築物・第一種特定工作物に当たるか、消防法の届出規模かで決まります。電気事業法の届出は事業者と経済産業省、消防の届出は所轄消防署、系統連系は一般送配電事業者の領域で、土地側の立地情報は不動産会社と行政書士が整理します。東京都文京区の宅地建物取引士兼行政書士が、契約前に確認できることを条文と公的資料から順に整理します。",
+    keywords: [
+      "系統用蓄電所 遊休地 立地",
+      "系統用蓄電池 市街化調整区域 開発許可",
+      "蓄電池 建築物 第一種特定工作物 国都計第7号",
+      "蓄電池設備 消防法 届出 20kWh 火災予防条例",
+      "系統用蓄電池 発電事業 電気事業法 1万kW",
+    ],
+    tags: ["投資・事業用不動産", "許認可", "都市計画法", "消防法"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi", "/office"],
+  },
+  {
+    file: "236-souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku.md",
+    slug: "souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku",
+    title: "相続人に未成年がいる不動産を売るには——特別代理人の選任から売却までの流れ",
+    publishedAt: "2026-12-05",
+    category: "相続",
+    excerpt:
+      "親と未成年の子が同じ相続で相続人になると、親が子を代理して遺産分割協議や売却契約を結ぶことは利益相反に当たり、家庭裁判所で子のために特別代理人を選ぶ必要があります。手続きの順は特別代理人の選任申立て、遺産分割協議、相続登記、売却です。東京都文京区の宅地建物取引士兼行政書士が、売る前に確認できることを民法の条文と裁判所の案内から整理します。",
+    keywords: [
+      "未成年 相続人 不動産 売却",
+      "特別代理人 選任 家庭裁判所 民法826条",
+      "親権者 子 利益相反 遺産分割",
+      "特別代理人 子 複数 人数",
+      "相続登記 義務化 3年 不動産登記法76条の2",
+    ],
+    tags: ["相続", "未成年", "特別代理人", "売却"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/souzoku"],
+  },
 ];
 
 function toPlainText(md: string): string {

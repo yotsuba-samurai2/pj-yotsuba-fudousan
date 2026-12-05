@@ -1707,6 +1707,21 @@ const REQUIRED_HUB_LINKS: Record<string, string[]> = {
     "/legal/column/kosei-shosho-yuigon-koshonin-shonin-hiyo",
     "/legal/column/tokutei-zaisan-shokei-yuigon-izo-chigai",
   ],
+  "shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/denki-koji-gyo-touroku-eigyosho-shunin",
+    "/legal/column/jokaso-koji-gyo-touroku-seiso-gyo-kyoka-nagare-youken",
+  ],
+  "souzoku-tokubetsu-jueki-shomeisho-toki-kahi": [
+    "/legal/services/inheritance",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/souzoku",
+    "/legal/column/souzoku-tokubetsu-jueki-kiyobun",
+    "/legal/column/isan-bunkatsu-kyougisho",
+  ],
 };
 
 /** 表示コンプライアンス上の禁止語 */
@@ -5058,6 +5073,38 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
     "別事業体",
     "紹介料を受け取りません",
   ],
+  "shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken": [
+    "水道法第16条の2",
+    "水道法第25条の2",
+    "水道法第25条の3",
+    "水道法第25条の3の2",
+    "水道法第25条の4",
+    "水道法第25条の5",
+    "水道法第25条の6",
+    "水道法第25条の7",
+    "水道法施行規則第20条",
+    "給水装置工事主任技術者",
+    "指定給水装置工事事業者",
+    "平成30年法律第92号",
+    "令和5年法律第36号",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "souzoku-tokubetsu-jueki-shomeisho-toki-kahi": [
+    "民法第903条",
+    "民法第907条",
+    "民法第909条",
+    "不動産登記法",
+    "第76条の2",
+    "特別受益",
+    "相続分がない旨の証明書",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
 };
 
 /** 記事ごとに含めてはならない表現 */
@@ -5306,6 +5353,8 @@ const FORBIDDEN_PHRASES: Record<string, string[]> = {
   "shiin-zoyo-keiyaku-yuigon-chigai-fudosan-karitouki": [],
   "fuzoku-eigyo-2go-3go-teishoudo-kukakuseki-kyoka": [],
   "gaikokuseki-souzokunin-houtei-souzoku-ichiran-zu-kahi": [],
+  "shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken": [],
+  "souzoku-tokubetsu-jueki-shomeisho-toki-kahi": [],
 };
 
 /** 本セット外へ張る既存legalコラムslug（リポジトリの他シードで実在確認済み） */
@@ -5332,6 +5381,60 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "208-shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken.md",
+    slug: "shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken",
+    date: "2026-12-05",
+    title:
+      "指定給水装置工事事業者の指定申請：要件・給水装置工事主任技術者・5年更新の流れ",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "指定給水装置工事事業者の指定は、水道事業者（市町村の水道局など）が、その給水区域で給水装置工事を適正に行える者を指定する制度で、根拠は水道法第16条の2第1項です。事業所ごとに給水装置工事主任技術者を選任し（水道法第25条の4）、省令で定める機械器具（水道法施行規則第20条の切断用・加工用・接合用・水圧テストポンプ）を備えること（水道法第25条の3）が指定の基準で、基準に適合すれば指定しなければなりません。指定は5年ごとに更新しなければ効力を失い（水道法第25条の3の2。2019年〔令和元年〕10月1日施行の平成30年法律第92号で導入）、給水区域を持つ水道事業者ごとに別々に申請します。主任技術者免状は国土交通大臣及び環境大臣が交付し、試験の受験には3年以上の実務経験が要ります（水道法第25条の5・第25条の6）。水道整備・管理行政は2024年〔令和6年〕4月1日に厚生労働省から国土交通省・環境省へ移管（令和5年法律第36号）。試験受験・資格取得は本人、指定の可否・審査は各水道事業者、技術基準適合の判断は主任技術者、物件は不動産、労務は社会保険労務士、税務は税理士が、それぞれ独立した事業体として別々にご契約のうえ担う分離受任で整理しました。",
+    keywords: [
+      "指定給水装置工事事業者 指定申請 要件 水道法16条の2 水道事業者 市町村",
+      "給水装置工事主任技術者 選任 免状 国土交通大臣 環境大臣 実務経験3年 水道法25条の5 25条の6",
+      "指定 機械器具 水道法施行規則20条 切断 加工 接合 水圧テストポンプ 25条の3",
+      "指定 5年 更新 水道法25条の3の2 平成30年法律第92号 令和元年10月1日 失効",
+      "水道行政 移管 厚生労働省 国土交通省 環境省 2024年4月1日 令和5年法律第36号",
+      "指定給水装置工事事業者 申請 業際 行政書士 本人 主任技術者 不動産 社労士 税理士 分離受任",
+    ],
+    tags: [
+      "水道法",
+      "指定給水装置工事事業者",
+      "給水装置工事主任技術者",
+      "指定申請",
+      "更新制",
+      "許認可",
+      "行政書士",
+    ],
+  },
+  {
+    file: "209-souzoku-tokubetsu-jueki-shomeisho-toki-kahi.md",
+    slug: "souzoku-tokubetsu-jueki-shomeisho-toki-kahi",
+    date: "2026-12-05",
+    title:
+      "特別受益証明書（相続分がない旨の証明書）で相続登記はできるのか：使える場面と危ない場面",
+    category: "相続の手続き（行政書士の実務から）",
+    excerpt:
+      "特別受益証明書（相続分がない旨の証明書）は、ある相続人が被相続人から相続分以上の遺贈・贈与（特別受益）を受けていて、自分には受けるべき相続分がないことを自ら証明する書面です。根拠は民法第903条第2項で、実際に特別受益がある場面では、印鑑証明書を添付して相続登記の添付情報として用い、遺産分割協議書に代える登記実務上の取扱いがあります。ただし実態がないのに「判子をつくだけ」の便法として押印すると、内容が事実に反するため無効の主張や持分をめぐる紛争のリスクがあります。相続放棄（家庭裁判所への申述）とは別物で、債務を当然には免れません。遺産分割協議書（民法第907条第1項）との違いを整理し、押印を求められた側が確認すべき点を解説します。相続分がない旨の証明書の有効性や紛争は弁護士、相続登記と添付情報の適否は司法書士、相続税は税理士、戸籍収集・協議書作成は行政書士が、それぞれ独立した事業体として別々にご契約のうえ担う分離受任で整理しました。相続登記の申請義務化は不動産登記法第76条の2（2024年〔令和6年〕4月1日施行）。",
+    keywords: [
+      "特別受益証明書 相続分がない旨の証明書 相続登記 添付情報 民法903条2項",
+      "相続分不存在証明書 印鑑証明書 遺産分割協議書に代えて 登記実務 司法書士 法務局",
+      "特別受益証明書 実態なし 無効 虚偽 持分 紛争 リスク 弁護士",
+      "特別受益証明書 相続放棄 違い 家庭裁判所 申述 債務 免れない",
+      "遺産分割協議書 民法907条1項 民法909条 遡及効 比較 どちらを選ぶ",
+      "相続分がない旨の証明書 押印 確認 行政書士 戸籍 税理士 司法書士 分離受任",
+    ],
+    tags: [
+      "民法",
+      "特別受益",
+      "相続分がない旨の証明書",
+      "相続登記",
+      "遺産分割協議書",
+      "相続",
+      "行政書士",
+    ],
+  },
   {
     file: "206-seijutsujo-kaisetsu-todokede-ahaki-judoseifuku.md",
     slug: "seijutsujo-kaisetsu-todokede-ahaki-judoseifuku",
