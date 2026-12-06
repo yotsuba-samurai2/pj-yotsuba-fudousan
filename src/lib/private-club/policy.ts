@@ -4,7 +4,8 @@ export const ORIGIN = "https://luck428.com";
 export const SESSION = "__Host-yotsuba-private-invitation";
 export const privateCookie = {httpOnly:true,secure:true,sameSite:"strict" as const,path:"/"};
 export const privateSessionSeconds = 168 * 3600;
-export const MIN_PRICE = BigInt("5500000000");
+export const MIN_PRICE = BigInt(3_000_000_000);
+export const annexSessionSeconds = 31*24*3600;
 export const TOKEN = /^[A-Za-z0-9_-]{43}$/, UUID = /^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i;
 export const languages = ["ja","en","zh","zh-tw"] as const;
 export type Lang = typeof languages[number];
@@ -15,7 +16,7 @@ export function normalizedEmail(value:string) {
   const email=value.trim().toLowerCase();
   return email.length<=254 && /^[^\s@<>()",;:]+@[a-z0-9.-]+\.[a-z]{2,63}$/i.test(email) ? email : null;
 }
-export type Copy = {title:string; summary:string; detail:string};
+export type Copy = {title:string; summary:string; detail:string; priceLabel?:string};
 export function content(raw:unknown,lang:Lang): Copy | null {
   if(!raw || typeof raw!=="object" || Array.isArray(raw)) return null;
   const record=raw as Record<string,unknown>;
@@ -24,7 +25,8 @@ export function content(raw:unknown,lang:Lang): Copy | null {
   const v=c as Record<string,unknown>;
   if(typeof v.title!=="string" || !v.title.trim() || v.title.length>200 ||
      typeof v.summary!=="string" || v.summary.length>1400 || typeof v.detail!=="string" || v.detail.length>10000)return null;
-  return {title:v.title,summary:v.summary,detail:v.detail};
+  const priceLabel = typeof v.priceLabel === "string" && v.priceLabel.trim() && v.priceLabel.length <= 120 ? v.priceLabel : undefined;
+  return {title:v.title,summary:v.summary,detail:v.detail,...(priceLabel?{priceLabel}:{})};
 }
 export function sameOrigin(origin:string|null) {return origin===ORIGIN;}
 export async function readBody(req:Request,max=1500) {

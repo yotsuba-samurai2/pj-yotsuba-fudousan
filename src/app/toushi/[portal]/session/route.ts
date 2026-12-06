@@ -3,7 +3,7 @@ import { investorMaterialsPath, isInvestorPortal } from "@/lib/investor-path";
 import { NextRequest, NextResponse } from "next/server";
 import { COOKIE, OVERVIEW_COOKIE, commonAttemptScope, investorBudget, investorEmailDigest, investorGuestDigest, investorGuestEnd, investorKind, investorRegion, isInvestorId, issueMemberOverview } from "@/lib/investor-lounge";
 
-import { TOKEN, SESSION, language, privateCookie, privateSessionSeconds } from "@/lib/private-club/policy";
+import { TOKEN, SESSION, language, privateCookie, annexSessionSeconds } from "@/lib/private-club/policy";
 import { cards } from "@/lib/private-club/store";
 import { annexLogin } from "@/lib/private-club/view";
 
@@ -73,7 +73,7 @@ async function submit(request: NextRequest, origin: string, path: string) {
     const candidateProof = annex ? form.get("annex_invite") : null;
     const proof = candidateProof && TOKEN.test(candidateProof) ? candidateProof : null;
     const annexFailure = (status: string) => annexLogin(language(locale), path, path + "/annex", false, status, proof ?? undefined);
-    if (candidateProof !== null && !proof) return annexFailure("invite-retry");
+    if (annex && !proof) return annexFailure("invite-retry");
     try {
       const address = form.get("email") || "";
       const candidate = address.trim();
@@ -96,7 +96,7 @@ async function submit(request: NextRequest, origin: string, path: string) {
           if (digest) access = issueMemberOverview(digest);
         }
         if (access && digest) {
-          if (proof && !(await cards(proof, digest, language(locale))).length) return annexFailure("invite-retry");
+          if (proof && !(await cards(proof, digest, language(locale), undefined, true)).length) return annexFailure("invite-retry");
           if (!(await auditInvestor("overview-"+digest,"sign_in"))) throw new Error();
         }
       }
@@ -105,7 +105,7 @@ async function submit(request: NextRequest, origin: string, path: string) {
       else if (!annex) next.searchParams.set("view", "members");
       const response = NextResponse.redirect(next, 303);
       if (access) response.cookies.set(OVERVIEW_COOKIE, access, {...cookieOptions, maxAge: 2 * 60 * 60});
-      if (access && proof) response.cookies.set(SESSION, proof, {...privateCookie, maxAge:privateSessionSeconds});
+      if (access && proof) response.cookies.set(SESSION, proof, {...privateCookie, maxAge:annexSessionSeconds});
       return response;
     } catch {
       if (proof) return annexFailure("unavailable");

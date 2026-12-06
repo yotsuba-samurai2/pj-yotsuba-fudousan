@@ -86,23 +86,15 @@ it("admits only the configured lunch guest number and applies a shared guest-onl
   expect((await request({email:"57263190", intent:"members"})).cookies.get(OVERVIEW_COOKIE)).toBeUndefined();
 });
 
-it("uses the common member lookup for the annex without issuing an invitation or sending email", async () => {
+it("requires the current dedicated URL before accepting an Annex email", async () => {
   setup();
-  mocks.registered.mockImplementation(async (address:string) => address === email);
-  const annex = "https://luck428.com" + investorMaterialsPath() + "/annex";
-  const fields = {intent:"members",destination:"annex",lang:"zh"};
-  const success = await request({...fields,email});
-  expect(success.status).toBe(303);
-  expect(success.headers.get("location")).toBe(annex+"?lang=zh");
-  expect(success.cookies.getAll().map(x=>x.name)).toEqual([OVERVIEW_COOKIE]);
-  expect(overviewSessionDigest(success.cookies.get(OVERVIEW_COOKIE)?.value)).toBe(investorEmailDigest(email));
-  expect(success.cookies.get(OVERVIEW_COOKIE)?.path).toBe(investorMaterialsPath());
-  expect(mocks.registered).toHaveBeenCalledWith(email);
-  const rejected = await request({...fields,email:"unknown@example.test"});
-  expect(rejected.headers.get("location")).toBe(annex+"?lang=zh&status=members-retry");
-  expect(rejected.cookies.getAll()).toEqual([]);
-  const unrelated = await request({...fields,email,destination:"https://example.test"});
-  expect(unrelated.headers.get("location")).toBe("https://luck428.com"+investorMaterialsPath()+"?lang=zh&view=members");
+  mocks.registered.mockResolvedValue(true);
+  const response = await request({intent:"members",destination:"annex",lang:"zh",email});
+  expect(response.status).toBe(200);
+  expect(response.cookies.getAll()).toEqual([]);
+  expect(mocks.registered).not.toHaveBeenCalled();
+  const unrelated = await request({intent:"members",email,destination:"https://example.test"});
+  expect(unrelated.headers.get("location")).toBe("https://luck428.com"+investorMaterialsPath()+"?view=members");
   expect(mocks.send).not.toHaveBeenCalled();
 });
 
@@ -129,7 +121,7 @@ it("continues the personal invitation after a first-time sign in, and retains it
   expect(mocks.cards).not.toHaveBeenCalled();
   mocks.cards.mockResolvedValueOnce([{id:"synthetic-property"}]);
   const success = await request({...fields,email});
-  expect(mocks.cards).toHaveBeenCalledWith(proof,investorEmailDigest(email),"zh");
+  expect(mocks.cards).toHaveBeenCalledWith(proof,investorEmailDigest(email),"zh",undefined,true);
   expect(success.status).toBe(303);
   expect(success.headers.get("location")).toBe("https://luck428.com"+investorMaterialsPath()+"/annex?lang=zh");
   expect(success.cookies.get(SESSION)?.value).toBe(proof);

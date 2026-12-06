@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { INVESTOR_ART, INVESTOR_ROBOTS, investorMaterialsPath } from "./src/lib/investor-path";
+import { INVESTOR_ART, INVESTOR_ROBOTS } from "./src/lib/investor-path";
 import { OPTIMIZABLE_REMOTE_PATTERNS } from "./src/lib/shared/image-hosts";
 
 const securityHeaders = [
@@ -36,8 +36,8 @@ const nextConfig: NextConfig = {
       : {}),
   },
   async rewrites() {
-    const path = investorMaterialsPath();
-    return { beforeFiles: path ? [{source: path + "/:tail*", destination: "/toushi" + path + "/:tail*"}] : [], afterFiles: [], fallback: [] };
+    // The proxy validates the exact active monthly path before this internal rewrite.
+    return { beforeFiles: [{source:"/folia-aurea-:label/:tail*", destination:"/toushi/folia-aurea-:label/:tail*"}], afterFiles:[], fallback:[] };
   },
   async headers() {
     const nonIndex = [{key:"X-Robots-Tag",value:INVESTOR_ROBOTS}];
