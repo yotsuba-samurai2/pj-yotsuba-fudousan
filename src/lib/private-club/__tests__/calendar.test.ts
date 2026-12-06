@@ -35,3 +35,14 @@ it("selects exactly the current month's Main URL at JST midnight, including acro
   expect(investorMaterialsPath(undefined,new Date("2026-12-31T15:00:00Z"))).toBe("/folia-aurea-"+"a".repeat(32));
   expect(investorMaterialsPath(undefined,new Date("2027-01-31T15:00:00Z"))).toBeNull();
 });
+
+it("derives a different Main URL each JST month without changing December", () => {
+  vi.stubEnv("INVESTOR_MAIN_ROTATION_KEY","1".repeat(64));
+  vi.stubEnv("INVESTOR_PATH_LABEL","123");
+  const at=(v:string)=>investorMaterialsPath(undefined,new Date(v));
+  expect(at("2026-12-31T14:59:59Z")).toBe("/folia-aurea-123");
+  const jan=at("2026-12-31T15:00:00Z");
+  expect(jan).toMatch(/^\/folia-aurea-[a-f0-9]{40}$/);
+  expect(at("2027-01-31T14:59:59Z")).toBe(jan);
+  expect(at("2027-01-31T15:00:00Z")).not.toBe(jan);
+});

@@ -7,7 +7,7 @@ type Item={id:string;title:string;published:boolean;ownerOnly?:boolean};
 type Result={url:string;starts:string;expires:string};
 type LinkRow={id:string;email:string;items:string[];starts:string;expires:string;state:"stopped"|"expired"|"scheduled"|"active"};
 type HistoryRow={id:string;member:string;event:"page_view"|"item_view";item:string|null;time:string};
-type Snapshot={items:Item[];candidates:string[];links:LinkRow[];history:HistoryRow[];next:string|null};
+type Snapshot={items:Item[];candidates:string[];main?:{current:string|null;next:string|null};links:LinkRow[];history:HistoryRow[];next:string|null};
 const statusText={active:"有効",scheduled:"予約済",expired:"期限切れ",stopped:"停止"};
 const jst=(s:string)=>new Intl.DateTimeFormat("ja-JP",{timeZone:"Asia/Tokyo",dateStyle:"medium",timeStyle:"short",hourCycle:"h23"}).format(new Date(s));
 const box="w-full rounded border p-2 text-sm";
@@ -78,6 +78,11 @@ export default function AnnexAdmin(){
   <nav aria-label="別館管理ページ内" className="flex flex-wrap gap-4 text-sm underline"><a href="#annex-members">登録メール・発行</a><a href="#annex-history">別館の閲覧履歴</a></nav>
   <p role="status" className="text-sm">{feedback}</p>
   {snapshot&&<>
+   <section className={section}><h2 className="text-lg font-semibold">本館の月替わりURL</h2>
+    <p className="text-sm">新しいURLは日本時間の毎月1日 0:00から有効になります。ご案内は手動で行います。</p>
+    {snapshot.main?.current&&<label>今月の本館URL<input readOnly value={snapshot.main.current} onFocus={e=>e.currentTarget.select()} className={box}/></label>}
+    {snapshot.main?.next&&<label>翌月の本館URL<input readOnly value={snapshot.main.next} onFocus={e=>e.currentTarget.select()} className={box}/></label>}
+   </section>
    <section id="annex-members" className={section}><h2 className="text-lg font-semibold">登録メール・専用リンク</h2>
     <p className="text-sm">本館の登録済みメールのみ利用できます。候補に表示されない登録済みアドレスは手入力できます。リンクは手動でお渡しし、メールは自動送信されません。</p>
     <form className="grid gap-4" onSubmit={issue}>

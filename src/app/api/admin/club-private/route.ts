@@ -7,7 +7,7 @@ import { investorMaterialsPath } from "@/lib/investor-path";
 import { ORIGIN, fresh, language, normalizedEmail, readBody, sameOrigin } from "@/lib/private-club/policy";
 import { ownerItems } from "@/lib/private-club/store";
 import { annexAdminSnapshot, issueCalendarLink, stopAnnexLinks } from "@/lib/private-club/admin-store";
-import { annexHistoryFilter } from "@/lib/private-club/calendar";
+import { annexHistoryFilter, calendarWindow } from "@/lib/private-club/calendar";
 import { headers } from "@/lib/private-club/view";
 export const dynamic="force-dynamic";
 function json(value:unknown,status=200){return NextResponse.json(value,{headers,status});}
@@ -20,7 +20,10 @@ export async function GET(req:NextRequest){
   const [items,snapshot,known]=await Promise.all([ownerItems(),annexAdminSnapshot(filter),watchedInvites()]);
   const candidates=[...new Set([...known.filter(x=>x.state==="active").map(x=>x.email),...snapshot.links.map(x=>x.email)]
    .filter((x):x is string=>!!x))];
-  return json({items,...snapshot,candidates});
+  const now=new Date();
+  const mainLink=(t:Date)=>{const path=investorMaterialsPath(undefined,t);return path?ORIGIN+path:null;};
+  const currentMain=mainLink(now), nextMain=mainLink(calendarWindow(now,"next").starts);
+  return json({items,...snapshot,candidates,main:{current:currentMain,next:nextMain!==currentMain?nextMain:null}});
  }catch(e){return fail(e);}
 }
 export async function POST(req:NextRequest){try{
