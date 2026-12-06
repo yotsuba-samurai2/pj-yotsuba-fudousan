@@ -29,3 +29,20 @@ REVOKE ALL ON SEQUENCE investor_private.premium_annex_audit_id_seq FROM PUBLIC,a
 ALTER TABLE investor_private.premium_item
   DROP CONSTRAINT premium_item_price_jpy_check,
   ADD CONSTRAINT premium_item_price_jpy_check CHECK (price_jpy >= 3000000000);
+
+-- A verified photo already stored in the private Main bucket can be served
+-- through the Annex, without making it available from the Main member portal.
+CREATE TABLE investor_private.premium_photo_ref (
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  item_id uuid NOT NULL REFERENCES investor_private.premium_item(id) ON DELETE CASCADE,
+  title text NOT NULL CHECK(length(title) BETWEEN 1 AND 160),
+  storage_key text NOT NULL CHECK(storage_key ~ '^member-gallery/[A-Za-z0-9_-]{1,100}[.](jpg|jpeg|png|webp)$'),
+  UNIQUE(item_id,storage_key)
+);
+ALTER TABLE investor_private.premium_photo_ref ENABLE ROW LEVEL SECURITY;
+REVOKE ALL ON investor_private.premium_photo_ref FROM PUBLIC,anon,authenticated,service_role;
+
+ALTER TABLE investor_private.premium_item
+  ADD COLUMN owner_only boolean NOT NULL DEFAULT false,
+  ADD COLUMN main_source_id text UNIQUE CHECK(main_source_id ~ '^[A-Za-z0-9_-]{6,80}$'),
+  ADD COLUMN main_source_snapshot jsonb CHECK(jsonb_typeof(main_source_snapshot)='object');

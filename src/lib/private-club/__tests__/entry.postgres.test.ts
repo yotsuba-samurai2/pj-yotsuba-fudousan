@@ -5,7 +5,7 @@ import {GET as oldGet,POST as oldPost} from "@/app/club-private/[[...parts]]/rou
 import {OVERVIEW_COOKIE, investorEmailDigest, issueMemberOverview} from "@/lib/investor-lounge";
 import {prisma} from "@/lib/prisma";
 import {SESSION,ORIGIN,fresh} from "../policy";
-import {issueLink,revokeLink} from "../store";
+import {issueLink,revokeLink,photoRef} from "../store";
 import { GET as annexGet, POST as annexPost } from "@/app/toushi/[portal]/annex/[[...parts]]/route";
 import { annexAdminSnapshot, issueCalendarLink, stopAnnexLinks } from "../admin-store";
 import { POST as memberSession } from "@/app/toushi/[portal]/session/route";
@@ -32,7 +32,7 @@ describe.skipIf(!enabled)("isolated real PostgreSQL, synthetic data, real routes
   await prisma.$executeRaw`INSERT INTO public.investor_overview_members(email_digest,enabled) VALUES (${holder},true),(${other},true)`;
   for(let n=0;n<2;n++){
    const c=JSON.stringify({ja:{title:"fixture "+n,summary:"test",detail:"local test"}});
-   await prisma.$executeRaw`INSERT INTO investor_private.premium_item(id,price_jpy,content,published) VALUES(${ids[n]}::uuid,${n===0?BigInt(3000000000):BigInt(5500000000)},${c}::jsonb,true)`;
+   await prisma.$executeRaw`INSERT INTO investor_private.premium_item(id,price_jpy,content,published) VALUES(${ids[n]}::uuid,5500000000,${c}::jsonb,true)`;
    await prisma.$executeRaw`INSERT INTO investor_private.premium_asset(id,item_id,title,mime,body)
       VALUES(${assetids[n]}::uuid,${ids[n]}::uuid,'fixture','application/pdf',${Buffer.from("%PDF-1.4 fixture"+n)})`;
   }
@@ -130,6 +130,19 @@ describe.skipIf(!enabled)("isolated real PostgreSQL, synthetic data, real routes
   expect(await stopAnnexLinks(other)).toBe(true);
   expect((await call(["item",ids[0]],visitor+"; "+SESSION+"="+rotated)).status).toBe(404);
   expect((await call([],visitor)).status).toBe(200); // Ordinary member login is not stopped.
+ });
+ it("protects a 30億円 Annex listing and photo against non-owner grants",async()=>{
+  const item="90000000-0000-4000-8000-000000000001", pic="90000000-0000-4000-8000-000000000002";
+  const c=JSON.stringify({ja:{title:"Owner fixture",summary:"",detail:""}});
+  await prisma.$executeRaw`INSERT INTO investor_private.premium_item(id,price_jpy,content,published,owner_only)
+      VALUES(${item}::uuid,3000000000,${c}::jsonb,true,true)`;
+  await prisma.$executeRaw`INSERT INTO investor_private.premium_photo_ref(id,item_id,title,storage_key)
+      VALUES(${pic}::uuid,${item}::uuid,'Fixture photo','member-gallery/synthetic.webp')`;
+  const secret=fresh();
+  expect(await issueCalendarLink("other-fixture@example.test",other,[item],secret,"current")).toBeNull();
+  expect(await issueCalendarLink("owner-fixture@example.test",holder,[item],secret,"current")).toBeTruthy();
+  expect(await photoRef(secret,holder,pic)).toBe("member-gallery/synthetic.webp");
+  expect(await photoRef(secret,other,pic)).toBeNull();
  });
  it("has no table-level read privileges for client roles",async()=>{
  const result=await prisma.$queryRaw<{n:number}[]>`SELECT count(*)::int AS n FROM pg_tables WHERE schemaname='investor_private' AND tablename LIKE 'premium_%'

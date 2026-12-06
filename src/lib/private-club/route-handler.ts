@@ -1,10 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
 import { authorizeInvestorOverviewActor } from "@/lib/investor-audit";
 import { OVERVIEW_COOKIE } from "@/lib/investor-lounge";
+import { fetchInvestorFile } from "@/lib/investor-pdf";
 import { investorMaterialsPath } from "@/lib/investor-path";
 import { ORIGIN, SESSION, TOKEN, UUID, language, privateCookie, privateSessionSeconds, readBody, safeMime, sameOrigin } from "@/lib/private-club/policy";
 import { recordAnnexView } from "@/lib/private-club/admin-store";
-import { asset, assets, cards } from "@/lib/private-club/store";
+import { asset, assets, cards, photoRef } from "@/lib/private-club/store";
 import { annexLogin, denied, detail, headers, listing, login, opening, unavailable, url } from "@/lib/private-club/view";
 
 
@@ -42,7 +43,20 @@ async function GET(req:NextRequest,ctx:Context){
    return detail(l,base,c,await assets(raw,member,parts[1],annex));
   }
   if(parts[0]==="asset"){
-   const photo=await asset(raw,member,parts[1],segment==="annex");
+   let photo=await asset(raw,member,parts[1],segment==="annex");
+   if(!photo&&segment==="annex"){
+     const key=await photoRef(raw,member,parts[1]);
+     if(!key||!/^member-gallery\/[A-Za-z0-9_-]{1,100}[.](jpg|jpeg|png|webp)$/.test(key))return denied(l);
+     const file=await fetchInvestorFile(key);
+     if(!file)return denied(l);
+     const size=Number(file.response.headers.get("content-length"));
+     if(!["image/jpeg","image/png","image/webp"].includes(file.type)||size>2_000_000){
+       await file.response.body?.cancel(); return denied(l);
+     }
+     const body=await file.response.arrayBuffer();
+     if(body.byteLength!==size)return denied(l);
+     photo={mime:file.type,body:new Uint8Array(body)};
+   }
    if(!photo||!["image/jpeg","image/png","image/webp"].includes(photo.mime)||!safeMime(photo.mime,photo.body))return denied(l);
    return new NextResponse(new Uint8Array(photo.body),{headers:{...headers,"Content-Type":photo.mime,
     "Content-Security-Policy":"sandbox; default-src 'none'; frame-ancestors 'none'; base-uri 'none'",

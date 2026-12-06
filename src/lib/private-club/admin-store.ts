@@ -1,6 +1,7 @@
 import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 import { investorAuditScope } from "@/lib/investor-audit-scope";
+import { isAnnexOwner } from "./store";
 import { calendarWindow, type annexHistoryFilter } from "./calendar";
 import { MIN_PRICE, digest, normalizedEmail, TOKEN, UUID } from "./policy";
 
@@ -17,7 +18,7 @@ export async function issueCalendarLink(email: string, member: string, items: st
       SELECT ${member},${email},${digest("link",raw)},${ids},${starts}::timestamptz,${expires}::timestamptz
       WHERE ${expires}::timestamptz > now() AND
         (SELECT count(*) FROM investor_private.premium_item
-        WHERE published AND (price_jpy>=${MIN_PRICE} OR price_band='upper_two_hundred_oku') AND id=ANY(${ids}))=${items.length}
+        WHERE published AND (price_jpy>=${MIN_PRICE} OR price_band='upper_two_hundred_oku') AND (NOT owner_only OR ${isAnnexOwner(member)}) AND id=ANY(${ids}))=${items.length}
       ON CONFLICT(member_digest,starts_at) DO UPDATE SET email=excluded.email,token_digest=excluded.token_digest,
         item_ids=excluded.item_ids,expires_at=excluded.expires_at,issued_at=now(),revoked_at=NULL
       RETURNING starts_at,expires_at
@@ -57,7 +58,7 @@ export async function recordAnnexView(member:string, proof:string, item?:string)
             SELECT item_ids FROM investor_private.premium_link WHERE member_digest=${member}
              AND token_digest=${token} AND expires_at>now() AND revoked_at IS NULL
           ) scope JOIN investor_private.premium_item i ON i.id=ANY(scope.item_ids)
-          WHERE i.published AND (i.price_jpy>=${MIN_PRICE} OR i.price_band='upper_two_hundred_oku')
+          WHERE i.published AND NOT i.owner_only AND (i.price_jpy>=${MIN_PRICE} OR i.price_band='upper_two_hundred_oku')
           ${item?Prisma.sql`AND i.id=${item}::uuid`:Prisma.empty}
         )`;
   } catch { console.error("annex_audit_write_failed"); }

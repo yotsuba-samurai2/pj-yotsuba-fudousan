@@ -3,7 +3,7 @@ import { useCallback, useEffect, useRef, useState, type FormEvent } from "react"
 import { getAccessToken } from "@/lib/admin-api";
 import { getSupabaseClient } from "@/lib/supabase/client";
 
-type Item={id:string;title:string;published:boolean};
+type Item={id:string;title:string;published:boolean;ownerOnly?:boolean};
 type Result={url:string;starts:string;expires:string};
 type LinkRow={id:string;email:string;items:string[];starts:string;expires:string;state:"stopped"|"expired"|"scheduled"|"active"};
 type HistoryRow={id:string;member:string;event:"page_view"|"item_view";item:string|null;time:string};
@@ -89,8 +89,8 @@ export default function AnnexAdmin(){
      </div>
      <fieldset className="grid gap-2 sm:grid-cols-2"><legend className="mb-2">ご案内する物件（複数選択可）</legend>
       <button type="button" className="rounded border p-1 text-sm"
-       onClick={e=>e.currentTarget.closest("fieldset")?.querySelectorAll<HTMLInputElement>('input[name="item"]').forEach(i=>{i.checked=true;})}>掲載中の物件をすべて選択</button>
-      {snapshot.items.filter(r=>r.published).map(r=><label key={r.id}><input type="checkbox" name="item" value={r.id}/> {r.title}</label>)}
+       onClick={e=>e.currentTarget.closest("fieldset")?.querySelectorAll<HTMLInputElement>('input[name="item"]:not([data-owner-only])').forEach(i=>{i.checked=true;})}>すべて選択（浦松さん限定を除く）</button>
+      {snapshot.items.filter(r=>r.published).map(r=><label key={r.id}><input type="checkbox" name="item" value={r.id} data-owner-only={r.ownerOnly?true:undefined}/> {r.title}{r.ownerOnly?"（浦松さんのみ）":""}</label>)}
      </fieldset>
      <button disabled={busy} className="rounded bg-[#461e2b] p-2 font-medium text-white disabled:opacity-50">{busy?"処理中…":"内容を確認して発行"}</button>
     </form>
