@@ -8,6 +8,7 @@ type SnapshotRow = {
   payload: unknown;
   rlsEnabled: boolean;
   rlsActive: boolean;
+  annexCutover: boolean;
 };
 const uninitializedRevision = BigInt(0);
 
@@ -19,11 +20,13 @@ export async function loadInvestorCatalog(memberId: string | null): Promise<Inve
 /** Call only after authorizing a registered-email session. All live listings use one catalog.
  * Individually assigned external videos are not converted into shared resources. */
 export async function loadClubMemberCatalog(): Promise<InvestorCatalogItem[]> {
-  return readInvestorCatalog(items=>items.map(item=>({...item,videoUrl:undefined,materials:undefined})));
+  return readInvestorCatalog((items,cutover)=>items
+    .filter(item=>!cutover||item.priceYen===null||item.priceYen<3_000_000_000)
+    .map(item=>({...item,videoUrl:undefined,materials:undefined})));
 }
-async function readInvestorCatalog(scope:(items:InvestorCatalogItem[])=>InvestorCatalogItem[]): Promise<InvestorCatalogItem[]> {
+async function readInvestorCatalog(scope:(items:InvestorCatalogItem[], annexCutover:boolean)=>InvestorCatalogItem[]): Promise<InvestorCatalogItem[]> {
   const source = process.env.INVESTOR_CATALOG_SOURCE ?? "env";
-  if (source === "env") return scope(publicItems());
+  if (source === "env") return scope(publicItems(),false);
   if (source !== "database" && source !== "database-or-env") return unavailable();
 
   try {
@@ -31,6 +34,7 @@ async function readInvestorCatalog(scope:(items:InvestorCatalogItem[])=>Investor
     // LIMIT 2 detects a constraint/schema drift without accepting an arbitrary winner.
     const rows = await prisma.$queryRaw<SnapshotRow[]>`
       SELECT "singleton" AS "isSingleton", "revision", "payload",
+        EXISTS(SELECT 1 FROM investor_private.premium_item WHERE main_source_id IS NOT NULL) AS "annexCutover",
         (SELECT c.relrowsecurity FROM pg_catalog.pg_class c
            WHERE c.oid = 'investor_private.catalog_snapshot'::pg_catalog.regclass) AS "rlsEnabled",
         pg_catalog.row_security_active('investor_private.catalog_snapshot'::pg_catalog.regclass) AS "rlsActive"
@@ -41,11 +45,11 @@ async function readInvestorCatalog(scope:(items:InvestorCatalogItem[])=>Investor
     // An explicit migration sentinel is the only fallback. A missing/filtered row,
     // permission problem or a published empty [] is never mistaken for this state.
     if (row.revision === uninitializedRevision && row.payload === null && source === "database-or-env") {
-      return scope(publicItems());
+      return scope(publicItems(),false);
     }
     if (typeof row.revision !== "bigint" || row.revision <= uninitializedRevision) return unavailable();
     const catalog = parseInvestorCatalogSnapshot(row.payload);
-    return catalog === null ? unavailable() : scope(catalog);
+    return catalog === null ? unavailable() : scope(catalog,row.annexCutover===true);
   } catch {
     return unavailable();
   }
