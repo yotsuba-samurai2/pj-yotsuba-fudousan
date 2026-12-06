@@ -1,8 +1,27 @@
 {
   "dryRun": false,
-  "runAt": "2026-12-05T11:25:32.267Z",
-  "todayJst": "2026-12-05",
-  "targets": [],
+  "runAt": "2026-12-06T11:16:26.554Z",
+  "todayJst": "2026-12-06",
+  "targets": [
+    {
+      "key": "legal:souzoku-tokubetsu-jueki-shomeisho-toki-kahi",
+      "business": "legal",
+      "slug": "souzoku-tokubetsu-jueki-shomeisho-toki-kahi",
+      "title": "特別受益証明書（相続分がない旨の証明書）で相続登記はできるのか：使える場面と危ない場面",
+      "date": "2026-12-05",
+      "category": "相続の手続き（行政書士の実務から）",
+      "path": "/legal/column/souzoku-tokubetsu-jueki-shomeisho-toki-kahi"
+    },
+    {
+      "key": "realestate:souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku",
+      "business": "realestate",
+      "slug": "souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku",
+      "title": "相続人に未成年がいる不動産を売るには——特別代理人の選任から売却までの流れ",
+      "date": "2026-12-05",
+      "category": "相続",
+      "path": "/column/souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku"
+    }
+  ],
   "held": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -809,11 +828,151 @@
       "qualityHoldReasons": [
         "公開レビュー記録が未登録です"
       ]
+    },
+    {
+      "key": "labor:fudosan-kanri-pm-bm-oncall-temachi-roudoujikan-roumu",
+      "business": "labor",
+      "slug": "fudosan-kanri-pm-bm-oncall-temachi-roudoujikan-roumu",
+      "title": "不動産管理会社の緊急対応とオンコール──手待ち時間は労働時間か、手当はどう設計するか",
+      "date": "2026-12-04",
+      "category": "労働時間",
+      "path": "/labor/column/fudosan-kanri-pm-bm-oncall-temachi-roudoujikan-roumu",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "labor:kaigai-chuzai-niju-roudo-keiyaku-junkyoho-funin-kitei-roumu",
+      "business": "labor",
+      "slug": "kaigai-chuzai-niju-roudo-keiyaku-junkyoho-funin-kitei-roumu",
+      "title": "中国・台湾へ駐在員を送るとき──労働契約の準拠法・二重契約と赴任規程の作り方",
+      "date": "2026-12-04",
+      "category": "外国人雇用",
+      "path": "/labor/column/kaigai-chuzai-niju-roudo-keiyaku-junkyoho-funin-kitei-roumu",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "legal:seijutsujo-kaisetsu-todokede-ahaki-judoseifuku",
+      "business": "legal",
+      "slug": "seijutsujo-kaisetsu-todokede-ahaki-judoseifuku",
+      "title": "接骨院・鍼灸マッサージの施術所を開く：あはき・柔整の開設届と開設者資格・施術管理者",
+      "date": "2026-12-04",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/seijutsujo-kaisetsu-todokede-ahaki-judoseifuku",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "legal:youshi-engumi-souzoku-futsu-tokubetsu-daishu",
+      "business": "legal",
+      "slug": "youshi-engumi-souzoku-futsu-tokubetsu-daishu",
+      "title": "養子がいる相続：普通養子・特別養子・連れ子の相続権と代襲、相続税の養子の数の制限",
+      "date": "2026-12-04",
+      "category": "相続の手続き（行政書士の実務から）",
+      "path": "/legal/column/youshi-engumi-souzoku-futsu-tokubetsu-daishu",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "realestate:kougyoujou-livehouse-gekijo-bukken-youto-boon-shoubou",
+      "business": "realestate",
+      "slug": "kougyoujou-livehouse-gekijo-bukken-youto-boon-shoubou",
+      "title": "ライブハウスや小劇場を開くための物件要件——興行場の用途地域・特殊建築物・防音・消防",
+      "date": "2026-12-04",
+      "category": "投資・事業用不動産",
+      "path": "/column/kougyoujou-livehouse-gekijo-bukken-youto-boon-shoubou",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "realestate:souzoku-sendensenka-chi-kubunchijoken-sensen-hosho-baikyaku",
+      "business": "realestate",
+      "slug": "souzoku-sendensenka-chi-kubunchijoken-sensen-hosho-baikyaku",
+      "title": "送電線の下の土地（線下地）を相続したら——区分地上権・線下補償と売却の進め方",
+      "date": "2026-12-04",
+      "category": "相続",
+      "path": "/column/souzoku-sendensenka-chi-kubunchijoken-sensen-hosho-baikyaku",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "labor:chingin-kojo-roushi-kyotei-shataku-zaikei-roumu",
+      "business": "labor",
+      "slug": "chingin-kojo-roushi-kyotei-shataku-zaikei-roumu",
+      "title": "給与から社宅費や親睦会費を天引きするには——賃金控除の労使協定（24条）の作り方",
+      "date": "2026-12-05",
+      "category": "賃金",
+      "path": "/labor/column/chingin-kojo-roushi-kyotei-shataku-zaikei-roumu",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "labor:warimashi-chingin-kiso-jogai-teate-hantei-roumu",
+      "business": "labor",
+      "slug": "warimashi-chingin-kiso-jogai-teate-hantei-roumu",
+      "title": "残業代の単価に入れる手当・入れない手当——割増賃金の基礎から除外できるのは何か",
+      "date": "2026-12-05",
+      "category": "割増賃金",
+      "path": "/labor/column/warimashi-chingin-kiso-jogai-teate-hantei-roumu",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "legal:shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken",
+      "business": "legal",
+      "slug": "shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken",
+      "title": "指定給水装置工事事業者の指定申請：要件・給水装置工事主任技術者・5年更新の流れ",
+      "date": "2026-12-05",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "realestate:keito-yo-chikudenchi-storage-bukken-youto-shobo",
+      "business": "realestate",
+      "slug": "keito-yo-chikudenchi-storage-bukken-youto-shobo",
+      "title": "系統用蓄電池（蓄電所）を遊休地に置けるか——用途地域・消防法・電気事業法の立地チェック",
+      "date": "2026-12-05",
+      "category": "投資・事業用不動産",
+      "path": "/column/keito-yo-chikudenchi-storage-bukken-youto-shobo",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
     }
   ],
   "scheduled": [],
   "ok": false,
-  "published": [],
+  "published": [
+    {
+      "key": "legal:souzoku-tokubetsu-jueki-shomeisho-toki-kahi",
+      "business": "legal",
+      "slug": "souzoku-tokubetsu-jueki-shomeisho-toki-kahi",
+      "title": "特別受益証明書（相続分がない旨の証明書）で相続登記はできるのか：使える場面と危ない場面",
+      "date": "2026-12-05",
+      "category": "相続の手続き（行政書士の実務から）",
+      "path": "/legal/column/souzoku-tokubetsu-jueki-shomeisho-toki-kahi"
+    },
+    {
+      "key": "realestate:souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku",
+      "business": "realestate",
+      "slug": "souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku",
+      "title": "相続人に未成年がいる不動産を売るには——特別代理人の選任から売却までの流れ",
+      "date": "2026-12-05",
+      "category": "相続",
+      "path": "/column/souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku"
+    }
+  ],
+  "skipped": [],
   "errors": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1082,9 +1241,49 @@
     {
       "key": "realestate:lpgas-hanbai-chozo-bukken-hoan-kyori-youken",
       "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:fudosan-kanri-pm-bm-oncall-temachi-roudoujikan-roumu",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:kaigai-chuzai-niju-roudo-keiyaku-junkyoho-funin-kitei-roumu",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "legal:seijutsujo-kaisetsu-todokede-ahaki-judoseifuku",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "legal:youshi-engumi-souzoku-futsu-tokubetsu-daishu",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "realestate:kougyoujou-livehouse-gekijo-bukken-youto-boon-shoubou",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "realestate:souzoku-sendensenka-chi-kubunchijoken-sensen-hosho-baikyaku",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:chingin-kojo-roushi-kyotei-shataku-zaikei-roumu",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:warimashi-chingin-kiso-jogai-teate-hantei-roumu",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "legal:shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "realestate:keito-yo-chikudenchi-storage-bukken-youto-shobo",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
     }
   ],
-  "blocked": "67本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "held",
+  "blocked": "77本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
+  "outcome": "partial",
   "httpStatus": "409"
 }
