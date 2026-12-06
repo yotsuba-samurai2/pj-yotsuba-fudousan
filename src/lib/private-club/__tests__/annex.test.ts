@@ -7,6 +7,7 @@ import { ORIGIN, SESSION } from "../policy";
 import { asset, assets, cards } from "../store";
 import { authorizeInvestorOverviewActor } from "@/lib/investor-audit";
 
+vi.mock("../admin-store", () => ({ recordAnnexView: vi.fn() }));
 vi.mock("../store", () => ({ cards: vi.fn(), asset:vi.fn(), assets:vi.fn() }));
 vi.mock("@/lib/investor-audit", () => ({ authorizeInvestorOverviewActor: vi.fn() }));
 
@@ -26,7 +27,7 @@ describe("overview-only Club Annex", () => {
     vi.stubEnv("INVESTOR_PATH_LABEL", "123");
     const r = shortUrl(request("/club-annex?lang=zh&sensitive=ignored"));
     expect(r.status).toBe(302);
-    expect(r.headers.get("location")).toBe(ORIGIN + base + "?lang=zh");
+    expect(r.headers.get("location")).toBe(ORIGIN + base + "?lang=zh&entry=1");
     expect(r.headers.get("x-robots-tag")).toContain("noindex");
     expect(r.headers.get("cache-control")).toContain("no-store");
     expect(r.headers.get("set-cookie")).toBeNull();
@@ -37,22 +38,15 @@ describe("overview-only Club Annex", () => {
     for (const lang of ["ja","en","zh","zh-tw"]) {
       const r=await GET(request(base+"?lang="+lang), ctx());
       const html=await r.text();
-      expect(r.headers.get("referrer-policy")).toBe("same-origin");
+      expect(r.headers.get("referrer-policy")).toBe("no-referrer");
       expect(r.headers.get("x-robots-tag")).toContain("noindex");
       expect(html).toContain('<html lang="'+lang+'">');
-      expect(html).toContain('action="/'+portal+'/session" method="post"');
-      expect(html).toContain('name="destination" value="annex"');
-      expect(html).toContain('name="intent" value="members"');
-      expect(html).toContain('type="email"');
+      expect(html).not.toContain('type="email"');
     }
-    const retry = await (await GET(request(base+"?status=members-retry"),ctx())).text();
-    expect(retry).toContain('role="alert"');
-    expect(retry).toContain("ごく限られたお客様");
-    expect(retry).toContain("第三者への転送はご遠慮ください");
-    vi.mocked(authorizeInvestorOverviewActor).mockResolvedValue("overview-" + "a".repeat(64));
-    const signed=await (await GET(request(base),ctx())).text();
-    expect(signed).toContain("ログイン済み");
-    expect(signed).not.toContain('type="email"');
+    const front = await (await GET(request(base),ctx())).text();
+    expect(front).toContain("ごく限られたお客様");
+    expect(front).toContain("第三者への転送はご遠慮ください");
+    expect(front).toContain("今月の別館専用リンク");
     expect(cards).not.toHaveBeenCalled();
   });
 
@@ -74,7 +68,7 @@ describe("overview-only Club Annex", () => {
     vi.mocked(assets).mockResolvedValue([{id:item,title:"Approved photo",mime:"image/png"},{id:"not-a-link",title:"Private PDF",mime:"application/pdf"}]);
     const r = await GET(request(base + "/item/" + item + "?lang=ja", cookie), ctx(["item", item]));
     expect(r.status).toBe(200);
-    expect(cards).toHaveBeenCalledWith(invitation, "a".repeat(64), "ja", item);
+    expect(cards).toHaveBeenCalledWith(invitation, "a".repeat(64), "ja", item, true);
     const html = await r.text();
     expect(html).toContain("四葉倶楽部　別館");
     expect(html).toContain("Approved overview");
@@ -93,6 +87,16 @@ describe("overview-only Club Annex", () => {
     expect((await GET(request(base + "/item/" + item,cookie),ctx(["item",item]))).status).toBe(404);
   });
 
+  it("keeps the approved price band instead of exposing the stored threshold", async () => {
+    vi.stubEnv("INVESTOR_PATH_LABEL","123");
+    vi.mocked(authorizeInvestorOverviewActor).mockResolvedValue("overview-"+"a".repeat(64));
+    vi.mocked(cards).mockResolvedValue([{id:item,title:"Fixture",price:"4500000000",band:null,
+      priceLabel:"45億円以上50億円未満",summary:"",detail:""}]);
+    const body=await (await GET(request(base,cookie),ctx())).text();
+    expect(body).toContain("45億円以上50億円未満");
+    expect(body).not.toContain("<strong>45億円</strong>");
+  });
+
   it("opens the common form directly when the personal invitation is reached before sign-in", async () => {
     vi.stubEnv("INVESTOR_PATH_LABEL", "123");
     const request = () => new NextRequest(ORIGIN + base + "/redeem", {
@@ -109,15 +113,11 @@ describe("overview-only Club Annex", () => {
     expect(first.headers.get("location")).toBeNull();
     expect(cards).not.toHaveBeenCalled();
     vi.mocked(authorizeInvestorOverviewActor).mockResolvedValue("overview-" + "a".repeat(64));
-    vi.mocked(cards).mockResolvedValue([]);
-    const mismatch = await POST(request(),ctx(["redeem"]));
-    expect(await mismatch.text()).toContain("无法打开邀请");
-    expect(mismatch.headers.get("set-cookie")).toBeNull();
-    vi.mocked(cards).mockResolvedValue([{id:item,title:"Fixture",price:"5500000000",band:null,summary:"Fixture",detail:""}]);
-    const allowed = await POST(request(),ctx(["redeem"]));
-    expect(allowed.status).toBe(303);
-    expect(allowed.cookies.get(SESSION)?.value).toBe(invitation);
-    expect(allowed.headers.get("location")).toBe(ORIGIN+base+"?lang=zh");
+    const again = await POST(request(),ctx(["redeem"]));
+    expect(again.status).toBe(200);
+    expect(await again.text()).toContain('name="email"');
+    expect(again.headers.get("set-cookie")).toBeNull();
+    expect(cards).not.toHaveBeenCalled();
   });
 
   it("uses the existing redemption method without any automatic email", async () => {

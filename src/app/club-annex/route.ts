@@ -11,9 +11,11 @@ export function GET(req: NextRequest) {
   const lang = language(req.nextUrl.searchParams.get("lang"));
   const entry = investorMaterialsPath();
   if (!entry || req.nextUrl.origin !== ORIGIN) return denied(lang);
+  const target = new URL(ORIGIN + url(entry + "/annex", "", lang));
+  target.searchParams.set("entry", "1");
   return new NextResponse(null, {
     status: 302,
-    headers: { ...headers, Location: ORIGIN + url(entry + "/annex", "", lang) },
+    headers: { ...headers, Location: target.toString() },
   });
 }
 export function HEAD(req: NextRequest) {

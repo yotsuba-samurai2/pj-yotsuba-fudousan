@@ -5,7 +5,11 @@ import {GET as oldGet,POST as oldPost} from "@/app/club-private/[[...parts]]/rou
 import {OVERVIEW_COOKIE, investorEmailDigest, issueMemberOverview} from "@/lib/investor-lounge";
 import {prisma} from "@/lib/prisma";
 import {SESSION,ORIGIN,fresh} from "../policy";
-import {issueLink,revokeLink} from "../store";
+import {issueLink,revokeLink,photoRef} from "../store";
+import { GET as annexGet, POST as annexPost } from "@/app/toushi/[portal]/annex/[[...parts]]/route";
+import { annexAdminSnapshot, issueCalendarLink, stopAnnexLinks } from "../admin-store";
+import { POST as memberSession } from "@/app/toushi/[portal]/session/route";
+import { annexHistoryFilter } from "../calendar";
 
 const enabled=process.env.RUN_PRIVATE_CLUB_LOCAL_TEST==="1";
 let holder:string,other:string;
@@ -89,6 +93,56 @@ describe.skipIf(!enabled)("isolated real PostgreSQL, synthetic data, real routes
   for(const endpoint of ["request","confirm","redeem"]){
    expect(oldPost().status).toBe(404);expect((await oldGet(req([endpoint]),ctx([endpoint]))).status).toBe(404);
   }
+ });
+ it("separates authorized annex history, current and reserved links, expiry and stop",async()=>{
+  const email="other-fixture@example.test", visitor=OVERVIEW_COOKIE+"="+issueMemberOverview(other);
+  process.env.INVESTOR_AUDIT_OWNER_EMAILS="owner-fixture@example.test,owner2@example.test,owner3@example.test";
+  const curr=fresh(), next=fresh(), rotated=fresh();
+  const call=(parts:string[],cookie="",form?:Record<string,string>)=>{
+    const r=new NextRequest(ORIGIN+"/folia-aurea-123/annex/"+parts.join("/"),
+      {method:form?"POST":"GET",headers:{Cookie:cookie,Origin:ORIGIN},body:form?new URLSearchParams(form):undefined});
+    return form?annexPost(r,ctx(parts)):annexGet(r,ctx(parts));
+  };
+  expect(await issueCalendarLink(email,other,[ids[0]],curr,"current")).toBeTruthy();
+  expect(await issueCalendarLink(email,other,[ids[1]],next,"next")).toBeTruthy();
+  expect(await (await call(["redeem"],visitor,{proof:curr})).text()).toContain('type="email"');
+  const signIn=(proof:string,email:string)=>memberSession(new NextRequest(ORIGIN+"/folia-aurea-123/session",
+    {method:"POST",headers:{Origin:ORIGIN,Cookie:visitor},body:new URLSearchParams({intent:"members",destination:"annex",annex_invite:proof,email})}),ctx([]));
+  expect((await signIn(next,email)).headers.get("set-cookie")).toBeNull();
+  expect((await signIn(curr,"wrong-fixture@example.test")).headers.get("set-cookie")).toBeNull();
+  expect((await signIn("",email)).headers.get("set-cookie")).toBeNull();
+  const signed=await signIn(curr,email);
+  expect(signed.status).toBe(303);
+  expect(signed.cookies.get(SESSION)?.value).toBe(curr);
+  expect((await call(["item",ids[0]],SESSION+"="+curr)).status).toBe(404);
+  expect((await call(["item",ids[0]],visitor+"; "+SESSION+"="+curr)).status).toBe(200);
+  expect((await call(["item",ids[1]],visitor+"; "+SESSION+"="+curr)).status).toBe(404);
+  // A valid calendar grant works only in the Annex, never the legacy room.
+  expect((await read(["item",ids[0]],visitor+"; "+SESSION+"="+curr)).status).toBe(404);
+  const snap=await annexAdminSnapshot(annexHistoryFilter(new URLSearchParams()));
+  expect(snap.history.map(x=>x.item)).toEqual([ids[0]]);
+  expect(snap.links.map(x=>x.state)).toEqual(["scheduled","active"]);
+  expect(JSON.stringify(snap.history)).not.toContain(email);
+  expect(JSON.stringify(snap)).not.toContain(curr);
+  expect(await issueCalendarLink(email,other,[ids[0]],rotated,"current")).toBeTruthy();
+  expect((await call(["item",ids[0]],visitor+"; "+SESSION+"="+curr)).status).toBe(404);
+  expect((await call(["item",ids[0]],visitor+"; "+SESSION+"="+rotated)).status).toBe(200);
+  expect(await stopAnnexLinks(other)).toBe(true);
+  expect((await call(["item",ids[0]],visitor+"; "+SESSION+"="+rotated)).status).toBe(404);
+  expect((await call([],visitor)).status).toBe(200); // Ordinary member login is not stopped.
+ });
+ it("protects a 30億円 Annex listing and photo against non-owner grants",async()=>{
+  const item="90000000-0000-4000-8000-000000000001", pic="90000000-0000-4000-8000-000000000002";
+  const c=JSON.stringify({ja:{title:"Owner fixture",summary:"",detail:""}});
+  await prisma.$executeRaw`INSERT INTO investor_private.premium_item(id,price_jpy,content,published,owner_only)
+      VALUES(${item}::uuid,3000000000,${c}::jsonb,true,true)`;
+  await prisma.$executeRaw`INSERT INTO investor_private.premium_photo_ref(id,item_id,title,storage_key)
+      VALUES(${pic}::uuid,${item}::uuid,'Fixture photo','member-gallery/synthetic.webp')`;
+  const secret=fresh();
+  expect(await issueCalendarLink("other-fixture@example.test",other,[item],secret,"current")).toBeNull();
+  expect(await issueCalendarLink("owner-fixture@example.test",holder,[item],secret,"current")).toBeTruthy();
+  expect(await photoRef(secret,holder,pic)).toBe("member-gallery/synthetic.webp");
+  expect(await photoRef(secret,other,pic)).toBeNull();
  });
  it("has no table-level read privileges for client roles",async()=>{
  const result=await prisma.$queryRaw<{n:number}[]>`SELECT count(*)::int AS n FROM pg_tables WHERE schemaname='investor_private' AND tablename LIKE 'premium_%'

@@ -51,10 +51,10 @@ const annexAbout = {
 } as const;
 const aboutAnnex=(l:Lang)=>`<p>${annexAbout[l]}</p>`;
 const annexSignIn={
- ja:["四葉倶楽部と同じ登録メールアドレスでログインできます。", "登録メールアドレス", "ログイン", "ログイン済みです。お手元の別館専用リンクをもう一度開いてください。", "ログインできませんでした。登録メールアドレスを確認し、もう一度お試しください。"],
- en:["Sign in with the email address registered with Yotsuba Club.", "Registered email address", "Sign in", "You are signed in. Please reopen your personal Annex invitation link.", "Could not sign in. Check your registered email address and try again."],
- zh:["请使用在四叶俱乐部登记的邮箱登录。", "已登记的邮箱", "登录", "您已登录。请重新打开您的别馆专属邀请链接。", "登录失败。请核对已登记的邮箱后重试。"],
- "zh-tw":["請使用在四葉俱樂部登記的電子信箱登入。", "已登記的電子信箱", "登入", "您已登入。請重新開啟您的別館專屬邀請連結。", "登入失敗。請確認已登記的電子信箱後再試一次。"]
+ ja:["四葉倶楽部と同じ登録メールアドレスでログインできます。", "登録メールアドレス", "ログイン", "今月の別館専用リンクを開き、表示された欄に登録メールアドレスを貼り付けてください。", "ログインできませんでした。登録メールアドレスを確認し、もう一度お試しください。"],
+ en:["Sign in with the email address registered with Yotsuba Club.", "Registered email address", "Sign in", "Open your Annex link for this month and paste your registered email into the field.", "Could not sign in. Check your registered email address and try again."],
+ zh:["请使用在四叶俱乐部登记的邮箱登录。", "已登记的邮箱", "登录", "请打开本月的别馆专属链接，在输入框中粘贴已登记的邮箱。", "登录失败。请核对已登记的邮箱后重试。"],
+ "zh-tw":["請使用在四葉俱樂部登記的電子信箱登入。", "已登記的電子信箱", "登入", "請開啟本月的別館專屬連結，在欄位中貼上已登記的電子信箱。", "登入失敗。請確認已登記的電子信箱後再試一次。"]
 } as const;
 const annexInviteCopy={
  ja:["ご案内を受けた登録メールアドレスでログインすると、別館が開きます。", "招待リンクを開けませんでした。ご案内を受けたメールアドレスか、有効期限をご確認ください。"],
@@ -64,7 +64,7 @@ const annexInviteCopy={
 } as const;
 export function annexLogin(l:Lang,entry:string,base:string,signedIn:boolean,status:string|null,proof?:string){
  const [intro,label,button,signed,retry]=annexSignIn[l];
- if(signedIn)return page(l,`${aboutAnnex(l)}<p>${signed}</p>`,200,{base});
+ if(signedIn||!proof)return page(l,`${aboutAnnex(l)}<p>${signed}</p>`,200,{base});
  const invite=proof&&TOKEN.test(proof)?proof:null;
  const error=status==="unavailable"?t(l).service:status==="invite-retry"?annexInviteCopy[l][1]:status==="members-retry"?retry:"";
  return page(l,`${aboutAnnex(l)}<p>${intro}</p><p>${invite?annexInviteCopy[l][0]:instructions[l]}</p>${error?`<p role="alert">${error}</p>`:""}<form action="${e(entry)}/session" method="post">${inputLang(l)}<input type="hidden" name="intent" value="members"><input type="hidden" name="destination" value="annex">${invite?`<input type="hidden" name="annex_invite" value="${e(invite)}">`:""}<label for="annex-email">${label}</label><input id="annex-email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required><button type="submit">${button}</button></form>`,200,{base,form:true,proof:invite??undefined});
@@ -72,8 +72,8 @@ export function annexLogin(l:Lang,entry:string,base:string,signedIn:boolean,stat
 export function opening(l:Lang,base:string){return page(l,`<p>${instructions[l]}</p><form action="${base}/redeem" method="post">${inputLang(l)}<input type="hidden" name="proof"></form><script>${inviteScript}</script>`,200,{form:true,open:true});}
 export const denied=(l:Lang,entry?:string)=>page(l,`<p>${instructions[l]}</p>${entry?`<p><a href="${entry}?lang=${l}">四葉倶楽部 / Yotsuba Club</a></p>`:""}`,404);
 export const unavailable=(l:Lang)=>page(l,`<p>${t(l).service}</p>`,503);
-export function listing(l:Lang,base:string,rows:{id:string;title:string;summary:string;price:string|null;band?:string|null}[]){const v=t(l);
- return page(l,`${base.endsWith("/annex")?aboutAnnex(l):""}<h2>${v.list}</h2>${inquiry(l)}${rows.map(c=>`<article><h3><a href="${url(base,"item/"+c.id,l)}">${e(c.title)}</a></h3><strong>${price(c.price,l,c.band)}</strong><p>${e(c.summary)}</p></article>`).join("")}<form action="${base}/logout" method="post">${inputLang(l)}<button>${v.exit}</button></form>`,200,{base,form:true});}
+export function listing(l:Lang,base:string,rows:{id:string;title:string;summary:string;price:string|null;band?:string|null;priceLabel?:string}[]){const v=t(l);
+ return page(l,`${base.endsWith("/annex")?aboutAnnex(l):""}<h2>${v.list}</h2>${inquiry(l)}${rows.map(c=>`<article><h3><a href="${url(base,"item/"+c.id,l)}">${e(c.title)}</a></h3><strong>${c.priceLabel?e(c.priceLabel):price(c.price,l,c.band)}</strong><p>${e(c.summary)}</p></article>`).join("")}<form action="${base}/logout" method="post">${inputLang(l)}<button>${v.exit}</button></form>`,200,{base,form:true});}
 const inquiryText = {
  ja: ["詳細はお問い合わせください。物件名をお知らせいただければ、提供条件を確認し、詳細PDFを個別にご案内します。", "詳細資料について問い合わせる", "四葉倶楽部別館：物件のお問い合わせ"],
  en: ["The Annex shows property overviews only. To ask for the PDF, contact us with the property name. We will check the disclosure terms and respond to you directly.", "Ask about the property PDF", "Yotsuba Club Annex: property inquiry"],
@@ -84,8 +84,8 @@ function inquiry(lang:Lang){
  const [copy,label,subject]=inquiryText[lang];
  return `<p>${copy} <a href="mailto:uramatsujoji@luck428.com?subject=${encodeURIComponent(subject)}">${label}</a></p>`;
 }
-export function detail(l:Lang,base:string,c:{title:string;summary:string;price:string|null;band?:string|null},photos:{id:string;mime:string}[]=[]){
+export function detail(l:Lang,base:string,c:{title:string;summary:string;price:string|null;band?:string|null;priceLabel?:string},photos:{id:string;mime:string}[]=[]){
  const v=t(l);
  const images=photos.filter(a=>["image/jpeg","image/png","image/webp"].includes(a.mime)).map(a=>`<figure><img loading="lazy" src="${url(base,"asset/"+e(a.id),l)}" alt="${e(c.title)}"></figure>`).join("");
- return page(l,`<h2>${e(c.title)}</h2><p>${c.price!==null?v.price+"：":""}<strong>${price(c.price,l,c.band)}</strong></p><p>${e(c.summary)}</p>${images}${inquiry(l)}<p><a href="${url(base,"",l)}">${v.back}</a></p>`);
+ return page(l,`<h2>${e(c.title)}</h2><p>${c.price!==null?v.price+"：":""}<strong>${c.priceLabel?e(c.priceLabel):price(c.price,l,c.band)}</strong></p><p>${e(c.summary)}</p>${images}${inquiry(l)}<p><a href="${url(base,"",l)}">${v.back}</a></p>`);
 }

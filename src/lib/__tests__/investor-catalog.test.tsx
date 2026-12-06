@@ -85,6 +85,21 @@ afterEach(() => {
 });
 
 describe("catalog source", () => {
+  it("keeps the Main unchanged until cutover and then excludes ¥3 billion and its images", async () => {
+    state.overview=true;
+    const boundary={...listing("boundary-fixture"),priceYen:3_000_000_000};
+    const below={...listing("under-boundary-fixture"),priceYen:2_999_999_999};
+    const both=snapshotRow([boundary,below]);
+    state.query.mockResolvedValueOnce([both]);
+    expect(await page(path+"?view=members")).toContain("title:boundary-fixture");
+    state.query.mockResolvedValue([{...both,annexCutover:true}]);
+    const result=await page(path+"?view=members");
+    expect(result).toContain("title:under-boundary-fixture");
+    expect(result).not.toContain("title:boundary-fixture");
+    expect((await image("boundary-fixture")).status).toBe(404);
+    expect(state.image).not.toHaveBeenCalled();
+  });
+
   it("accepts up to 50,000 characters for English summaries without changing other fields", async () => {
     const long = (n: number) => ({ ...shared, summary: { ...shared.summary, en: "a".repeat(n) } });
     for (const n of [590, 50_000]) {
