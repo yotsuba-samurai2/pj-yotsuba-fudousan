@@ -4882,5 +4882,167 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-12-06",
     "validThrough": "2026-12-08"
+  },
+  {
+    "key": "realestate:golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka",
+    "fingerprint": "8bed142ad447570143acc9ca167df9084e118c5f4bef88c79500bbecbe3a1c9d",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/343AC0000000100",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "都市計画法4条11項：第二種特定工作物＝ゴルフコースその他大規模な工作物で政令で定めるもの。29条1項：開発行為は都道府県知事の許可。34条柱書：『市街化調整区域に係る開発行為（主として第二種特定工作物の建設の用に供する目的で行う開発行為を除く。）』として立地基準各号の適用を除外、第33条の技術基準は適用。いずれも逐語確認。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/344CO0000000158",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "都市計画法施行令1条2項1号：野球場・庭球場・陸上競技場・遊園地・動物園その他の運動・レジャー施設である工作物で規模が『一ヘクタール以上』のもの。本文で確認。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/325CO0000000338",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "建築基準法施行令138条1項2号『高さが十五メートルを超える鉄筋コンクリート造の柱、鉄柱、木柱その他これらに類するもの（旗ざおを除く。）』、同項5号『高さが二メートルを超える擁壁』を逐語確認（法88条1項の準用工作物）。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/327AC0000000229",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "農地法4条1項：農地を農地以外にする自己転用は都道府県知事等の許可、7号で市街化区域内は農業委員会への届出で足りる。5条1項：転用目的の権利移動は許可、6号で市街化区域内は届出。本文で確認。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/47696013075"
+    },
+    "reviewedAt": "2026-12-07",
+    "validThrough": "2026-12-09"
+  },
+  {
+    "key": "legal:onsen-kussaku-riyo-kyoka-onsenho-youken-nagare",
+    "fingerprint": "6278c0bca6f5937acf704b8663f644a7bc89d1b5490ee02a4f705b3858c39617",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/323AC0000000125",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "温泉法3条（掘削の許可・掘削のための土地使用権）、11条（増掘・動力装置の許可）、13条（隣接都府県影響時の環境大臣協議）、14条の2（温泉の採取の許可）、15条（利用の許可・衛生上有害なとき不許可）、18条（成分等の掲示・登録分析機関の分析・政令期間ごと・通知から30日以内の掲示変更・事前届出）を本文で確認。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/359CO0000000025",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "温泉法施行令1条：第18条3項の政令で定める期間＝『前回の温泉成分分析を受けた日から十年以内』。2条：第15条1項利用許可事務を保健所設置市長・特別区長が行う。附則：改正法（平成19年法律第31号）施行日＝平成19年10月20日。本文で確認。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/323AC0000000139",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "公衆浴場法2条1項：業として公衆浴場を経営する者は都道府県知事の許可。2項：公衆衛生上不適当・配置の適正を欠くとき不許可可。3項：配置基準を都道府県（保健所設置市・特別区）が条例で定める。本文で確認（温泉法許可とは別手続きとの対比が成立）。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/47696013075"
+    },
+    "reviewedAt": "2026-12-07",
+    "validThrough": "2026-12-09"
+  },
+  {
+    "key": "legal:saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka",
+    "fingerprint": "bee5692ef0130ad8227ed61a765cab3d5435f49d0dfba7b15489244a9657e9bd",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/325AC0000000291",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "採石法32条（業を行う区域の都道府県知事の登録）、32条の4第1項6号（事務所ごとに採石業務管理者を置かない者は登録拒否）、32条の12（業務管理者の職務）、32条の13第1項（業務管理者試験は都道府県知事が行う）、33条（岩石採取場ごとに採取計画→都道府県知事〔指定都市は長〕の認可）、33条の2（採取計画の記載事項＝区域・種類数量・期間・方法・災害防止）を本文で確認。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/343AC0000000074",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "砂利採取法3条（砂利採取業を行う区域の都道府県知事の登録）、16条（砂利採取場ごとに採取計画→都道府県知事〔指定都市は長〕又は河川管理者の認可）を本文で確認。採石法との守備範囲の違いが成立。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/326AC1000000249",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "森林法10条の2第1項：地域森林計画対象の民有林（25条・25条の2の保安林等を除く）で政令で定める規模を超える土石の採掘等の開発行為は都道府県知事の許可（林地開発許可）。保安林は対象から除外。本文で確認。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/47696013075"
+    },
+    "reviewedAt": "2026-12-07",
+    "validThrough": "2026-12-09"
+  },
+  {
+    "key": "labor:funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu",
+    "fingerprint": "47bb4661541dc6a32da49deceb71f127607e8c95103798757c9d670d70fc18db",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/335AC0000000030",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "じん肺法4条2項（じん肺管理区分 管理一〜四）、7条（就業時健診）、8条（定期健診＝常時粉じん作業で管理一等は3年以内ごと、管理二・三は1年以内ごと、粉じん作業以外の元従事者で管理二は3年以内ごと・管理三は1年以内ごと）、9条（定期外）、9条の2（離職時・労働者の求めに応じて）、13条（都道府県労働局長への申請・地方じん肺診査医の審査で区分決定）、14条（通知）、17条（記録・エックス線写真を7年間保存）を本文で確認。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/354M50002000018",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "粉じん障害防止規則2条1項1号（粉じん作業＝別表第一）・2号（特定粉じん発生源＝別表第二）・3号（特定粉じん作業）、4条（特定粉じん発生源ごとの局所排気装置等）、5条（それ以外の粉じん作業の屋内作業場の全体換気）、22条（常時特定粉じん作業に就かせるときの特別教育・5科目）、25条（土石・岩石・鉱物・金属・炭素の粉じんを著しく発散する屋内作業場）、26条1項（6月以内ごとの測定）・8項（測定記録の7年保存）を本文で確認。",
+        "verified": true
+      },
+      {
+        "url": "https://jsite.mhlw.go.jp/yamaguchi-roudoukyoku/hourei_seido_tetsuzuki/anzen_eisei/qualification.html",
+        "checkedAt": "2026-12-06",
+        "relevantClaim": "労働安全衛生規則36条29号＝常時特定粉じん作業に係る業務（粉じん則2条1項3号）が特別教育を要する業務であり、根拠は安衛則36(29)と粉じん則22である旨を山口労働局（厚労省地方局・go.jp）で確認。e-Gov安衛則本体はファイルサイズ超過で直接取得不可のため号番号を官公庁一覧で裏取り。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/47696013075"
+    },
+    "reviewedAt": "2026-12-07",
+    "validThrough": "2026-12-09"
   }
 ];

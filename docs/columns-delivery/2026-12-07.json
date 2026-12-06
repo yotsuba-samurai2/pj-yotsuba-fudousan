@@ -1,0 +1,96 @@
+{
+  "todayJst": "2026-12-07",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/47696013075",
+  "generationStatus": "validated",
+  "generatedCount": 6,
+  "reviewResult": "success",
+  "reviewReportAvailable": true,
+  "reviewPass": true,
+  "findings": {
+    "blocker": 0,
+    "major": 0,
+    "minor": 0
+  },
+  "reviewFindings": [],
+  "registeredCount": 4,
+  "qualityEligibleCount": 4,
+  "heldCount": 2,
+  "scheduledCount": 0,
+  "unverifiedSourceCount": 1,
+  "publishedCount": null,
+  "articles": [
+    {
+      "key": "realestate:golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka",
+      "fingerprint": "8bed142ad447570143acc9ca167df9084e118c5f4bef88c79500bbecbe3a1c9d",
+      "title": "ゴルフ練習場を開くための物件は、どんな許認可と立地の確認が要りますか？",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:souzoku-shakuchi-tatemono-shakuchi-hishou-19jo-daidaku-baikyaku",
+      "fingerprint": "dcdf636440f1836c88d29622c621d69bb9763831e934b2fc9f1f3ad01f409b85",
+      "title": "相続した借地上の建物を地主が譲渡を認めてくれないとき、どう売れますか？",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://www.courts.go.jp/tokyo/saiban/minji-section22/minji-section22-2/index.html",
+          "checkedAt": "2026-12-06",
+          "relevantClaim": "借地非訟手続の流れ（管轄・申立書提出・手続代理人は弁護士・鑑定委員会の意見聴取と費用国負担）の補足出典。substantiveな制度内容は借地借家法本文で確認済みのため本URLは未取得（手続運用の参考）。",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:onsen-kussaku-riyo-kyoka-onsenho-youken-nagare",
+      "fingerprint": "6278c0bca6f5937acf704b8663f644a7bc89d1b5490ee02a4f705b3858c39617",
+      "title": "温泉を掘って使うには、温泉法のどんな許可が要りますか？掘削・採取・利用許可の流れ",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka",
+      "fingerprint": "bee5692ef0130ad8227ed61a765cab3d5435f49d0dfba7b15489244a9657e9bd",
+      "title": "岩石を採る事業を始めるには、採石法のどんな登録と認可が要りますか？",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:senin-hou-senin-hoken-gyosen-naiko-roudoujikan-roumu",
+      "fingerprint": "e9901207af896f50cb9643b8209b6f6b6f95106909b567359f59adf7f01a4e9a",
+      "title": "船員を雇うと、労働時間や社会保険は陸上の社員と何が違いますか？",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu",
+      "fingerprint": "47bb4661541dc6a32da49deceb71f127607e8c95103798757c9d670d70fc18db",
+      "title": "粉じんの出る作業では、特別教育やじん肺健診をどう整えればよいですか？",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    }
+  ]
+}

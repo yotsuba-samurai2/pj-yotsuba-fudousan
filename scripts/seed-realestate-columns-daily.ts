@@ -4428,6 +4428,46 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/souzoku"],
   },
+  {
+    file: "237-golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka.md",
+    slug: "golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka",
+    title: "ゴルフ練習場を開くための物件は、どんな許認可と立地の確認が要りますか？",
+    publishedAt: "2026-12-06",
+    category: "投資・事業用不動産",
+    excerpt:
+      "打ちっぱなしの物件で最初に分かれるのは、その施設が都市計画法の第二種特定工作物（規模1ヘクタール以上の運動・レジャー施設）に当たるかどうかです。市街化調整区域でも、主として第二種特定工作物の建設目的の開発行為は立地基準（法第34条）の適用外。一方、防球ネットの鉄柱は高さ15メートル超で工作物の建築確認が要ります。東京都文京区の宅地建物取引士兼行政書士が、物件選定の観点を条文から整理します。",
+    keywords: [
+      "ゴルフ練習場 物件",
+      "打ちっぱなし 市街化調整区域 開発許可",
+      "第二種特定工作物 1ヘクタール 運動レジャー施設",
+      "防球ネット 鉄柱 建築確認 15メートル",
+      "ゴルフ練習場 農地転用",
+    ],
+    tags: ["事業用不動産", "許認可", "市街化調整区域", "開発許可"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi", "/office"],
+  },
+  {
+    file: "238-souzoku-shakuchi-tatemono-shakuchi-hishou-19jo-daidaku-baikyaku.md",
+    slug: "souzoku-shakuchi-tatemono-shakuchi-hishou-19jo-daidaku-baikyaku",
+    title: "相続した借地上の建物を地主が譲渡を認めてくれないとき、どう売れますか？",
+    publishedAt: "2026-12-06",
+    category: "相続",
+    excerpt:
+      "借地上の建物を第三者に売ると借地権も一緒に移るため、地主の承諾が要ります（民法第612条）。承諾が得られないときは、地主に不利となるおそれがなければ、裁判所が承諾に代わる許可を与える借地非訟という制度があります（借地借家法第19条）。介入権や申立ての流れまで、東京都文京区の宅地建物取引士兼行政書士が条文から整理します。",
+    keywords: [
+      "相続 借地 建物 売却",
+      "借地非訟 承諾に代わる許可 借地借家法19条",
+      "借地権 譲渡 地主 承諾 民法612条",
+      "借地非訟 介入権 優先取得",
+      "借地非訟 申立て 弁護士 管轄",
+    ],
+    tags: ["相続", "借地権", "借地非訟", "売却"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/souzoku"],
+  },
 ];
 
 function toPlainText(md: string): string {

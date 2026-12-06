@@ -82,6 +82,20 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/koshu-yokujo-sauna-eigyo-kyoka-shinsei",
+    "/legal/column/ryokangyo-kani-shukujo-kyoka-shinsei",
+  ],
+  "saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/moritsuchi-kisei-ho-takuchi-zosei-tokutei-moritsuchi-kyoka",
+    "/legal/column/kaihatsu-kyoka-toshikeikakuho-29jo-nagare",
+  ],
   "seijutsujo-kaisetsu-todokede-ahaki-judoseifuku": [
     "/legal/services",
     "/legal/nagare",
@@ -1790,6 +1804,32 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare": [
+    "温泉法第3条",
+    "温泉法第11条",
+    "温泉法第14条の2",
+    "温泉法第15条",
+    "温泉法第18条",
+    "温泉法施行令第1条",
+    "10年以内",
+    "公衆浴場法第2条",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka": [
+    "採石法第32条",
+    "採石法第33条",
+    "採石業務管理者",
+    "砂利採取法第3条",
+    "砂利採取法第16条",
+    "森林法第10条の2",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "seijutsujo-kaisetsu-todokede-ahaki-judoseifuku": [
     "あん摩マツサージ指圧師、はり師、きゆう師等に関する法律",
     "第9条の2",
@@ -5109,6 +5149,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare": [],
+  "saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka": [],
   "seijutsujo-kaisetsu-todokede-ahaki-judoseifuku": [],
   "youshi-engumi-souzoku-futsu-tokubetsu-daishu": [],
   "muryo-teigaku-shukuhakujo-kaishi-todokede-dai2shu-shakaifukushi": [],
@@ -5381,6 +5423,63 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "210-onsen-kussaku-riyo-kyoka-onsenho-youken-nagare.md",
+    slug: "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare",
+    date: "2026-12-06",
+    title:
+      "温泉を掘って使うには、温泉法のどんな許可が要りますか？掘削・採取・利用許可の流れ",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "温泉を新しく掘るには、温泉をゆう出させる目的で土地を掘削しようとする者が都道府県知事の許可を受けます（温泉法第3条第1項）。許可を受けようとする者は、掘削に必要な土地を掘削のために使用する権利を有する者でなければならず（同条第2項）、既存のゆう出路の増掘や動力装置も別に都道府県知事の許可が要ります（温泉法第11条第1項）。汲み上げて業として採る段階では温泉の採取の許可（温泉法第14条の2。2007年〔平成19年〕の改正で導入。可燃性天然ガスによる災害の防止が目的）、公共の浴用・飲用に供するには温泉の利用の許可（温泉法第15条第1項）が必要です。供する者は温泉の成分・禁忌症・入浴上の注意等を施設内に掲示し（温泉法第18条第1項）、登録分析機関の温泉成分分析の結果に基づいて、前回の分析から10年以内ごとに分析を受け、通知から30日以内に掲示を変更します（温泉法第18条第3項、温泉法施行令第1条）。これらは温泉源側の許可で、浴場としての営業許可（公衆浴場法第2条第1項）とは別の手続きです。温泉法の各許可申請と公衆浴場・旅館業の許可申請は行政書士、掘削工事は工事業者、温泉成分分析は登録分析機関、物件は不動産、労務は社会保険労務士、税務は税理士が、それぞれ独立した事業体として別々にご契約のうえ担う分離受任で整理しました。",
+    keywords: [
+      "温泉 掘削 許可 温泉法3条 都道府県知事 ゆう出 土地 使用権",
+      "温泉 増掘 動力装置 許可 温泉法11条 環境大臣 協議 温泉法13条",
+      "温泉 採取 許可 温泉法14条の2 2007年 平成19年 可燃性天然ガス 災害防止",
+      "温泉 利用 許可 温泉法15条 公共の浴用 飲用 衛生 保健所設置市 特別区",
+      "温泉 成分分析 掲示 温泉法18条 禁忌症 登録分析機関 10年以内 温泉法施行令1条",
+      "温泉法 公衆浴場法2条 営業許可 違い 業際 行政書士 工事業者 登録分析機関 不動産 分離受任",
+    ],
+    tags: [
+      "温泉法",
+      "掘削の許可",
+      "温泉の採取の許可",
+      "温泉の利用の許可",
+      "温泉成分の掲示",
+      "公衆浴場法",
+      "許認可",
+      "行政書士",
+    ],
+  },
+  {
+    file: "211-saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka.md",
+    slug: "saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka",
+    date: "2026-12-06",
+    title:
+      "岩石を採る事業を始めるには、採石法のどんな登録と認可が要りますか？",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "岩石を採る事業は二段構えです。まず採石業を行おうとする区域を管轄する都道府県知事の登録を受け（採石法第32条）、登録では事務所ごとに採石業務管理者を置くことが要件で（採石法第32条の4第1項第6号）、置かない者は登録を拒否されます。採石業務管理者は岩石採取に伴う災害の防止に関する職務を担い（採石法第32条の12）、資格は都道府県知事が行う採石業務管理者試験で取得します（採石法第32条の13）。そのうえで、岩石の採取を行おうとするときは岩石採取場ごとに採取計画を定め、都道府県知事（指定都市の区域内はその長）の認可を受けます（採石法第33条）。採取計画には区域・岩石の種類と数量・採取の期間・方法・災害防止の方法等を定めます（採石法第33条の2）。川や山の砂利は砂利採取法（登録＝第3条、採取計画の認可＝第16条）が守備範囲で、対象が岩石か砂利かで法律が分かれます。採取場が森林にかかる場合は、地域森林計画対象の民有林（保安林等を除く）で政令で定める規模を超える土石の採掘等に林地開発許可（森林法第10条の2第1項・都道府県知事）が別に関わります。登録・認可・林地開発許可の申請は行政書士、試験の受験はご本人、測量は測量士、登記は司法書士、物件は不動産、税務は税理士が、それぞれ独立した事業体として別々にご契約のうえ担う分離受任で整理しました。",
+    keywords: [
+      "採石業者 登録 採石法32条 都道府県知事 区域 岩石採取",
+      "採石業務管理者 試験 採石法32条の13 32条の4 32条の12 事務所ごと 選任",
+      "岩石採取計画 認可 採石法33条 33条の2 岩石採取場 指定都市 区域 種類 数量 期間",
+      "採石法 砂利採取法3条 16条 違い 岩石 砂利 使い分け",
+      "林地開発許可 森林法10条の2 民有林 保安林 政令 規模 都道府県知事 採取場 森林",
+      "採石業 登録 認可 業際 行政書士 本人 測量士 司法書士 不動産 税理士 分離受任",
+    ],
+    tags: [
+      "採石法",
+      "採石業者登録",
+      "採石業務管理者",
+      "岩石採取計画の認可",
+      "砂利採取法",
+      "森林法",
+      "林地開発許可",
+      "許認可",
+      "行政書士",
+    ],
+  },
   {
     file: "208-shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken.md",
     slug: "shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken",
