@@ -1,15 +1,19 @@
 import { NextRequest } from "next/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { GET as shortUrl } from "@/app/club-annex/route";
+import { GET as standaloneOpen } from "@/app/club-annex/open/route";
+import { GET as soloGet, POST as soloPost } from "@/app/club-annex/[...parts]/route";
+import { issueAnnexCookie, readAnnexCookie, ANNEX_COOKIE } from "../annex-cookie";
+import { investorEmailDigest } from "@/lib/investor-lounge";
 import { GET, POST } from "@/app/toushi/[portal]/annex/[[...parts]]/route";
 import { GET as oldRoom } from "@/app/toushi/[portal]/private-room/[[...parts]]/route";
 import { ORIGIN, SESSION } from "../policy";
 import { asset, assets, cards } from "../store";
-import { authorizeInvestorOverviewActor } from "@/lib/investor-audit";
+import { authorizeInvestorOverviewActor, reserveInvestorAttempt } from "@/lib/investor-audit";
 
 vi.mock("../admin-store", () => ({ recordAnnexView: vi.fn() }));
 vi.mock("../store", () => ({ cards: vi.fn(), asset:vi.fn(), assets:vi.fn() }));
-vi.mock("@/lib/investor-audit", () => ({ authorizeInvestorOverviewActor: vi.fn() }));
+vi.mock("@/lib/investor-audit", () => ({ authorizeInvestorOverviewActor: vi.fn(), reserveInvestorAttempt: vi.fn() }));
 
 const portal = "folia-aurea-123";
 const base = "/" + portal + "/annex";
@@ -23,11 +27,12 @@ const request = (path: string, cookies = "") =>
 afterEach(() => { vi.unstubAllEnvs(); vi.resetAllMocks(); });
 
 describe("overview-only Club Annex", () => {
-  it("keeps the entry non-indexed, on the same origin and within the existing cookie path", () => {
+  it("opens a non-indexed Annex entry without exposing the Main Club path", async () => {
     vi.stubEnv("INVESTOR_PATH_LABEL", "123");
-    const r = shortUrl(request("/club-annex?lang=zh&sensitive=ignored"));
-    expect(r.status).toBe(302);
-    expect(r.headers.get("location")).toBe(ORIGIN + base + "?lang=zh&entry=1");
+    const r = await shortUrl(request("/club-annex?lang=zh&sensitive=ignored"));
+    expect(r.status).toBe(200);
+    expect(r.headers.get("location")).toBeNull();
+    expect(await r.text()).not.toContain(portal);
     expect(r.headers.get("x-robots-tag")).toContain("noindex");
     expect(r.headers.get("cache-control")).toContain("no-store");
     expect(r.headers.get("set-cookie")).toBeNull();
@@ -129,4 +134,79 @@ describe("overview-only Club Annex", () => {
     });
     expect((await POST(crossSite,ctx(["redeem"]))).status).toBe(404);
   });
+});
+
+describe("separate Annex-only login",()=>{
+ const key="b".repeat(64);
+ const email="annex-only@example.invalid";
+ const c=(...parts:string[])=>({params:Promise.resolve({parts})});
+ const get=(parts:string[], header="")=>soloGet(request("/club-annex/"+parts.join("/"),header),c(...parts));
+ const post=(part:string,form:Record<string,string>,origin=ORIGIN)=>
+  soloPost(new NextRequest(ORIGIN+"/club-annex/"+part,{method:"POST",headers:{Origin:origin},body:new URLSearchParams(form)}),c(part));
+ const fixture={id:item,title:"Authorized Annex fixture",price:"5500000000",band:null,summary:"Approved",detail:""};
+ function setup(){
+  vi.stubEnv("INVESTOR_SESSION_KEY",key);
+  vi.stubEnv("INVESTOR_PATH_LABEL","");
+  vi.mocked(reserveInvestorAttempt).mockResolvedValue(true);
+  const id=investorEmailDigest(email)!;
+  vi.mocked(cards).mockImplementation(async(raw,member)=>raw===invitation&&member===id?[fixture]:[]);
+  return id;
+ }
+
+ it("opens the invitation form with the Ginza artwork on an independent URL",async()=>{
+  setup();
+  const front=standaloneOpen(request("/club-annex/open?lang=zh-tw"));
+  expect(front.headers.get("content-security-policy")).toMatch(/script-src 'sha256-/);
+  expect(await front.text()).toContain("/club-annex/redeem");
+  const r=await post("redeem",{proof:invitation});
+  const html=await r.text();
+  expect(html).toContain("/hero/annex-ginza-wako.webp");
+  expect(html).toContain("本館への登録は不要");
+  expect(html).toContain('action="/club-annex/sign-in"');
+  expect(html).toContain('name="email"');
+  expect(html).not.toContain(fixture.title);
+  expect(cards).not.toHaveBeenCalled();
+  expect(authorizeInvestorOverviewActor).not.toHaveBeenCalled();
+ });
+
+ it("grants only the matching Annex invitation; does not create a Main Club session",async()=>{
+  setup();
+  const failed=await post("sign-in",{email:"different@example.invalid",proof:invitation});
+  expect(failed.headers.get("set-cookie")).toBeNull();
+  const r=await post("sign-in",{email:" ANNEX-ONLY@example.invalid ",proof:invitation});
+  expect(r.status).toBe(303);
+  expect(r.headers.get("location")).toBe(ORIGIN+"/club-annex?lang=ja");
+  const sc=r.headers.get("set-cookie")!;
+  expect(sc).toMatch(/HttpOnly.*SameSite=strict/i);
+  expect(sc).toContain(ANNEX_COOKIE+"=");
+  expect(sc).not.toContain("overview");
+  const pair=sc.split(";")[0];
+  const result=await shortUrl(request("/club-annex",pair));
+  expect(await result.text()).toContain(fixture.title);
+  vi.mocked(cards).mockResolvedValue([]); // revoked, expired, item unpublished or no longer in scope
+  expect(await (await shortUrl(request("/club-annex",pair))).text()).not.toContain(fixture.title);
+  expect((await get(["item",item],pair)).status).toBe(404);
+  expect((await get(["asset",item],cookie)).status).toBe(404);
+  const bye=await post("logout",{});
+  expect(bye.headers.get("set-cookie")).toContain(ANNEX_COOKIE+"=");
+  expect(bye.headers.get("set-cookie")).toContain("Max-Age=0");
+  expect(authorizeInvestorOverviewActor).not.toHaveBeenCalled();
+ });
+
+ it("blocks cross-origin posts and rate-limited attempts",async()=>{
+  setup();
+  expect((await post("sign-in",{email,proof:invitation},"https://example.invalid")).status).toBe(404);
+  vi.mocked(reserveInvestorAttempt).mockResolvedValue(false);
+  expect((await post("sign-in",{email,proof:invitation})).headers.get("set-cookie")).toBeNull();
+  expect(cards).not.toHaveBeenCalled();
+ });
+
+ it("distinguishes the Annex signature from a modified, expired or unsigned session",()=>{
+  const member=setup(),now=1796550000000;
+  const sig=issueAnnexCookie(member,invitation,key,now)!;
+  expect(readAnnexCookie(sig,key,now+1000)).toEqual({member,proof:invitation});
+  expect(readAnnexCookie(sig.replace(invitation,"c".repeat(43)),key,now+1000)).toBeNull();
+  expect(readAnnexCookie(sig,key,now+2*3600*1000)).toBeNull();
+  expect(readAnnexCookie(invitation,key,now)).toBeNull();
+ });
 });

@@ -1,3 +1,6 @@
+import { GET as standaloneHome } from "@/app/club-annex/route";
+import { POST as standalonePost, GET as standaloneGet } from "@/app/club-annex/[...parts]/route";
+import { ANNEX_COOKIE } from "../annex-cookie";
 import {beforeAll,afterAll,describe,it,expect} from "vitest";
 import {NextRequest} from "next/server";
 import {GET,POST} from "@/app/toushi/[portal]/private-room/[[...parts]]/route";
@@ -143,6 +146,27 @@ describe.skipIf(!enabled)("isolated real PostgreSQL, synthetic data, real routes
   expect(await issueCalendarLink("owner-fixture@example.test",holder,[item],secret,"current")).toBeTruthy();
   expect(await photoRef(secret,holder,pic)).toBe("member-gallery/synthetic.webp");
   expect(await photoRef(secret,other,pic)).toBeNull();
+ });
+ it("lets an Annex-only invite open just its scoped listings, without a Main registration",async()=>{
+  const email="annex-only-fixture@example.test",m=investorEmailDigest(email)!, proof=fresh(), renewal=fresh();
+  const post=(part:string,form:Record<string,string>)=>standalonePost(new NextRequest(ORIGIN+"/club-annex/"+part,{method:"POST",
+    headers:{Origin:ORIGIN,"x-vercel-forwarded-for":"192.0.2.10"},body:new URLSearchParams(form)}),ctx([part]));
+  const mainRecords=async()=>await prisma.$queryRaw<{n:number}[]>`SELECT count(*)::int AS n FROM investor_overview_members WHERE email_digest=${m}`;
+  expect((await mainRecords())[0].n).toBe(0);
+  expect(await issueCalendarLink(email,m,[ids[0]],proof,"current")).toBeTruthy();
+  expect((await post("sign-in",{email:"wrong-fixture@example.test",proof})).cookies.get(ANNEX_COOKIE)).toBeUndefined();
+  const r=await post("sign-in",{email,proof});
+  expect(r.status).toBe(303);
+  const cookie=ANNEX_COOKIE+"="+r.cookies.get(ANNEX_COOKIE)?.value;
+  expect(r.cookies.get(OVERVIEW_COOKIE)).toBeUndefined();
+  expect((await mainRecords())[0].n).toBe(0);
+  const home=()=>standaloneHome(new NextRequest(ORIGIN+"/club-annex",{headers:{Cookie:cookie}}));
+  const view=await (await home()).text();
+  expect(view).toContain("fixture 0");expect(view).not.toContain("fixture 1");
+  expect((await standaloneGet(new NextRequest(ORIGIN+"/club-annex/item/"+ids[1],{headers:{Cookie:cookie}}),ctx(["item",ids[1]]))).status).toBe(404);
+  expect(await issueCalendarLink(email,m,[ids[0]],renewal,"current")).toBeTruthy();
+  expect(await (await home()).text()).not.toContain("fixture 0");
+  expect(await stopAnnexLinks(m)).toBe(true);
  });
  it("has no table-level read privileges for client roles",async()=>{
  const result=await prisma.$queryRaw<{n:number}[]>`SELECT count(*)::int AS n FROM pg_tables WHERE schemaname='investor_private' AND tablename LIKE 'premium_%'
