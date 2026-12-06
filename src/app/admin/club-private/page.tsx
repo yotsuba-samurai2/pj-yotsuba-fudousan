@@ -54,7 +54,6 @@ export default function AnnexAdmin(){
    const r=await fetch("/api/admin/club-private",{method:"POST",cache:"no-store",headers:{Authorization:"Bearer "+token},body});
    const v=await r.json();
    if(version!==authVersion.current)return;
-   if(v.code==="not_registered"){setFeedback("先に本館へこのメールアドレスを登録してください。");return;}
    if(!r.ok)throw Error();
    if(action==="issue"){setResult({url:v.url,starts:v.starts,expires:v.expires});setFeedback("専用リンクを発行しました。メールは送信していません。");}
    else setFeedback("別館へのリンクを停止しました。本館の登録はそのままです。");
@@ -74,7 +73,7 @@ export default function AnnexAdmin(){
  const next=()=>{if(!snapshot?.next)return;const q=new URLSearchParams(latestFilter.current);q.set("before",snapshot.next);void load(q.toString(),true);};
  return <div className="mx-auto max-w-6xl space-y-5 p-3 sm:p-6">
   <header className="rounded-xl bg-[#461e2b] p-5 text-white"><p className="text-sm text-amber-100">所有者専用</p><h1 className="text-2xl font-bold">四葉倶楽部・別館管理</h1>
-  <p className="mt-2 text-sm">共通の登録メールを使い、別館の閲覧履歴と専用リンクを別々に管理します。</p></header>
+  <p className="mt-2 text-sm">別館の登録メール、専用リンク、閲覧履歴を管理します。</p></header>
   <nav aria-label="別館管理ページ内" className="flex flex-wrap gap-4 text-sm underline"><a href="#annex-members">登録メール・発行</a><a href="#annex-history">別館の閲覧履歴</a></nav>
   <p role="status" className="text-sm">{feedback}</p>
   {snapshot&&<>
@@ -84,7 +83,7 @@ export default function AnnexAdmin(){
     {snapshot.main?.next&&<label>翌月の本館URL<input readOnly value={snapshot.main.next} onFocus={e=>e.currentTarget.select()} className={box}/></label>}
    </section>
    <section id="annex-members" className={section}><h2 className="text-lg font-semibold">登録メール・専用リンク</h2>
-    <p className="text-sm">本館の登録済みメールのみ利用できます。候補に表示されない登録済みアドレスは手入力できます。リンクは手動でお渡しし、メールは自動送信されません。</p>
+    <p className="text-sm">本館への登録は不要です。お客様のメールアドレスを入力して専用リンクを発行すると、別館に登録されます。メールは自動送信されません。</p>
     <form className="grid gap-4" onSubmit={issue}>
      <label>登録メールアドレス<input type="email" value={email} onChange={e=>{setResult(null);setEmail(e.target.value);}} list="annex-candidates" required maxLength={254} className={box}/></label>
      <datalist id="annex-candidates">{snapshot.candidates.map(e=><option key={e} value={e}/>)}</datalist>

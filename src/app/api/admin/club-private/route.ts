@@ -1,6 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
 import { AuthError, verifyInquiryOwner } from "@/lib/api-auth";
-import { investorOverviewRegistered } from "@/lib/investor-audit";
 import { watchedInvites } from "@/lib/investor-invite-control";
 import { investorEmailDigest } from "@/lib/investor-lounge";
 import { investorMaterialsPath } from "@/lib/investor-path";
@@ -34,9 +33,9 @@ export async function POST(req:NextRequest){try{
  const m=email?investorEmailDigest(email):null;
  if(!email||!m)return json({ok:false},400);
  if(action==="revoke"){const ok=await stopAnnexLinks(m);return json({ok},ok?200:409);}
- const entry=investorMaterialsPath(), month=f.get("month");
- if(action!=="issue"||!entry||(month!=="current"&&month!=="next"))return json({ok:false},400);
- if(!await investorOverviewRegistered(email))return json({ok:false,code:"not_registered"},409);
+ const month=f.get("month");
+ // The owner-issued calendar link is this room’s independent registration.
+ if(action!=="issue"||(month!=="current"&&month!=="next"))return json({ok:false},400);
  const proof=fresh(), dates=await issueCalendarLink(email,m,f.getAll("item"),proof,month);
  if(!dates)return json({ok:false},409);
  return json({ok:true,url:ORIGIN+"/club-annex/open?lang="+language(f.get("lang"))+"#"+proof,
