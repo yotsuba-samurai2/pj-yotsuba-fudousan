@@ -1,25 +1,43 @@
 {
   "dryRun": false,
-  "runAt": "2026-12-06T11:16:26.554Z",
-  "todayJst": "2026-12-06",
+  "runAt": "2026-12-07T12:31:48.910Z",
+  "todayJst": "2026-12-07",
   "targets": [
     {
-      "key": "legal:souzoku-tokubetsu-jueki-shomeisho-toki-kahi",
-      "business": "legal",
-      "slug": "souzoku-tokubetsu-jueki-shomeisho-toki-kahi",
-      "title": "特別受益証明書（相続分がない旨の証明書）で相続登記はできるのか：使える場面と危ない場面",
-      "date": "2026-12-05",
-      "category": "相続の手続き（行政書士の実務から）",
-      "path": "/legal/column/souzoku-tokubetsu-jueki-shomeisho-toki-kahi"
+      "key": "labor:funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu",
+      "business": "labor",
+      "slug": "funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu",
+      "title": "粉じんの出る作業では、特別教育やじん肺健診をどう整えればよいですか？",
+      "date": "2026-12-06",
+      "category": "安全衛生",
+      "path": "/labor/column/funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu"
     },
     {
-      "key": "realestate:souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku",
+      "key": "legal:onsen-kussaku-riyo-kyoka-onsenho-youken-nagare",
+      "business": "legal",
+      "slug": "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare",
+      "title": "温泉を掘って使うには、温泉法のどんな許可が要りますか？掘削・採取・利用許可の流れ",
+      "date": "2026-12-06",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/onsen-kussaku-riyo-kyoka-onsenho-youken-nagare"
+    },
+    {
+      "key": "legal:saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka",
+      "business": "legal",
+      "slug": "saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka",
+      "title": "岩石を採る事業を始めるには、採石法のどんな登録と認可が要りますか？",
+      "date": "2026-12-06",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka"
+    },
+    {
+      "key": "realestate:golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka",
       "business": "realestate",
-      "slug": "souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku",
-      "title": "相続人に未成年がいる不動産を売るには——特別代理人の選任から売却までの流れ",
-      "date": "2026-12-05",
-      "category": "相続",
-      "path": "/column/souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku"
+      "slug": "golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka",
+      "title": "ゴルフ練習場を開くための物件は、どんな許認可と立地の確認が要りますか？",
+      "date": "2026-12-06",
+      "category": "投資・事業用不動産",
+      "path": "/column/golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka"
     }
   ],
   "held": [
@@ -948,28 +966,70 @@
       "qualityHoldReasons": [
         "公開レビュー記録が未登録です"
       ]
+    },
+    {
+      "key": "labor:senin-hou-senin-hoken-gyosen-naiko-roudoujikan-roumu",
+      "business": "labor",
+      "slug": "senin-hou-senin-hoken-gyosen-naiko-roudoujikan-roumu",
+      "title": "船員を雇うと、労働時間や社会保険は陸上の社員と何が違いますか？",
+      "date": "2026-12-06",
+      "category": "労働法の基本",
+      "path": "/labor/column/senin-hou-senin-hoken-gyosen-naiko-roudoujikan-roumu",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "realestate:souzoku-shakuchi-tatemono-shakuchi-hishou-19jo-daidaku-baikyaku",
+      "business": "realestate",
+      "slug": "souzoku-shakuchi-tatemono-shakuchi-hishou-19jo-daidaku-baikyaku",
+      "title": "相続した借地上の建物を地主が譲渡を認めてくれないとき、どう売れますか？",
+      "date": "2026-12-06",
+      "category": "相続",
+      "path": "/column/souzoku-shakuchi-tatemono-shakuchi-hishou-19jo-daidaku-baikyaku",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
     }
   ],
   "scheduled": [],
   "ok": false,
   "published": [
     {
-      "key": "legal:souzoku-tokubetsu-jueki-shomeisho-toki-kahi",
-      "business": "legal",
-      "slug": "souzoku-tokubetsu-jueki-shomeisho-toki-kahi",
-      "title": "特別受益証明書（相続分がない旨の証明書）で相続登記はできるのか：使える場面と危ない場面",
-      "date": "2026-12-05",
-      "category": "相続の手続き（行政書士の実務から）",
-      "path": "/legal/column/souzoku-tokubetsu-jueki-shomeisho-toki-kahi"
+      "key": "labor:funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu",
+      "business": "labor",
+      "slug": "funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu",
+      "title": "粉じんの出る作業では、特別教育やじん肺健診をどう整えればよいですか？",
+      "date": "2026-12-06",
+      "category": "安全衛生",
+      "path": "/labor/column/funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu"
     },
     {
-      "key": "realestate:souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku",
+      "key": "legal:onsen-kussaku-riyo-kyoka-onsenho-youken-nagare",
+      "business": "legal",
+      "slug": "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare",
+      "title": "温泉を掘って使うには、温泉法のどんな許可が要りますか？掘削・採取・利用許可の流れ",
+      "date": "2026-12-06",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/onsen-kussaku-riyo-kyoka-onsenho-youken-nagare"
+    },
+    {
+      "key": "legal:saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka",
+      "business": "legal",
+      "slug": "saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka",
+      "title": "岩石を採る事業を始めるには、採石法のどんな登録と認可が要りますか？",
+      "date": "2026-12-06",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka"
+    },
+    {
+      "key": "realestate:golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka",
       "business": "realestate",
-      "slug": "souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku",
-      "title": "相続人に未成年がいる不動産を売るには——特別代理人の選任から売却までの流れ",
-      "date": "2026-12-05",
-      "category": "相続",
-      "path": "/column/souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku"
+      "slug": "golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka",
+      "title": "ゴルフ練習場を開くための物件は、どんな許認可と立地の確認が要りますか？",
+      "date": "2026-12-06",
+      "category": "投資・事業用不動産",
+      "path": "/column/golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka"
     }
   ],
   "skipped": [],
@@ -1281,9 +1341,17 @@
     {
       "key": "realestate:keito-yo-chikudenchi-storage-bukken-youto-shobo",
       "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:senin-hou-senin-hoken-gyosen-naiko-roudoujikan-roumu",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "realestate:souzoku-shakuchi-tatemono-shakuchi-hishou-19jo-daidaku-baikyaku",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
     }
   ],
-  "blocked": "77本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
+  "blocked": "79本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
   "outcome": "partial",
   "httpStatus": "409"
 }
