@@ -5044,5 +5044,188 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-12-07",
     "validThrough": "2026-12-09"
+  },
+  {
+    "key": "realestate:chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd",
+    "fingerprint": "92a37021a0461888c9eae514549ac13179d08dec5791adf26247fa03f871f841",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/323AC0000000138",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "旅館業法第3条(許可は営業者に付与)/第3条の2(事業譲渡による地位承継の承認)/第3条の3(合併・分割の承認)/第3条の4(相続=死亡後60日以内申請、第2項で承認までのみなし営業)/第7条の2(基準不適合時の措置命令)/第8条(許可の取消し)。e-Gov本文で全条確認、本文記述と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/332CO0000000152",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "旅館業法施行令第1条第1項第1号『一客室の床面積は七平方メートル(寝台を置く客室にあつては、九平方メートル)以上』。本文の7㎡/9㎡と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/kaiseiryokangyohou/second_4.html",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "事業譲渡で譲渡人・譲受人が都道府県知事等の承認を受けると譲受人が営業者の地位を承継する。施行日=令和5年(2023)12月13日(複数lg.jp・厚労省パンフで確認)。本文と一致。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/47964526578"
+    },
+    "reviewedAt": "2026-12-08",
+    "validThrough": "2026-12-10"
+  },
+  {
+    "key": "realestate:souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare",
+    "fingerprint": "90e94705475be31f391616cac62baef697e53a4944a5d623e372b374cc6c4a67",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/129AC0000000089",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "民法第281条(地役権の付従性・要役地からの分離譲渡禁止)/第283条(継続的行使かつ外形上認識できるものに限り時効取得)/第289条(承役地占有者の取得時効による地役権消滅)/第293条(権利の一部不行使による一部消滅)。e-Gov本文で確認、本文と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/416AC0000000123",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "不動産登記法第80条 第1項(承役地の地役権登記事項=要役地・目的及び範囲・民法281条1項ただし書等)、第2項(地役権者の氏名住所の登記を要しない)、第3項(要役地に所有権登記がないとき設定登記不可)、第4項(要役地に職権登記)。e-Gov本文で全項確認、本文と一致。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/47964526578"
+    },
+    "reviewedAt": "2026-12-08",
+    "validThrough": "2026-12-10"
+  },
+  {
+    "key": "legal:tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui",
+    "fingerprint": "e1f16db2a84ace8e995653fb8a8999f746002614d92f69147738e944cf6cfee8",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/328AC0000000006",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "酒税法第9条第1項(販売業・代理業・媒介業は販売場ごとに所轄税務署長の免許)/第10条拒否要件(第6号=申請前2年内の国税・地方税の滞納処分、第10号=経営の基礎が薄弱、第11号=酒税保全上の需給均衡)。e-Gov本文で確認、本文と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://www.nta.go.jp/taxes/sake/menkyo/tebiki/8285.pdf",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "通信販売酒類小売業免許=2都道府県以上の広範な地域の消費者対象、取扱国産酒は前会計年度の品目ごと課税移出数量が全て3,000kL未満の特定製造者の酒類、輸入酒類は数量制限なし、平成27年3月11日改正で委託製造酒類追加。NTA資料で確認(本文と一致。当該PDFはバイナリで直接抽出不可だったがnta.go.jp公表資料で裏取り)。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/211AC1000000020",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "二十歳未満ノ者ノ飲酒ノ禁止ニ関スル法律 第1条第1項(飲酒禁止)・第3項(営業者の販売供与の禁止)・第4項(年齢確認その他必要な措置)、第3条第1項(第1条第3項違反は50万円以下の罰金)。e-Gov本文で確認、本文と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://www.nta.go.jp/law/kokuji/190614/03.htm",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "二十歳未満の者の飲酒防止に関する表示基準(平成元年国税庁告示第9号、令和4年4月1日から『二十歳未満の者』表記)。カタログ等・申込書・納品書・容器包装への表示義務。本文の記述と整合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/47964526578"
+    },
+    "reviewedAt": "2026-12-08",
+    "validThrough": "2026-12-10"
+  },
+  {
+    "key": "legal:jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare",
+    "fingerprint": "29c06be0b8ffb972967c933e665b115bda50b06d5a93dc14cc9b97fc91fa3bb8",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/414AC0000000087",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "自動車リサイクル法 第42条(引取業者の登録)/第53条(フロン類回収業者の登録)/第60条(解体業の許可・5年を下らない政令期間ごとの更新)/第62条(解体業許可基準=第1号施設能力の基準適合・第2号欠格要件)/第67条(破砕業の許可)/第69条(破砕業許可基準)/第122条第2項(解体業者)・第3項(破砕業者)が廃掃法7条・14条の許可を受けずに再資源化行為を業として実施できる特例。e-Gov本文で確認、本文と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/345AC0000000137",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "廃棄物処理法 第7条(一般廃棄物処理業の許可)・第14条(産業廃棄物処理業の許可)。第122条特例の対照先として本文の引用と整合(自リ法122条本文内で7条・14条を引用し確認)。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/47964526578"
+    },
+    "reviewedAt": "2026-12-08",
+    "validThrough": "2026-12-10"
+  },
+  {
+    "key": "labor:shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu",
+    "fingerprint": "48791f71d2f6da78d708b176f5dd51e5b1ba0523be9ff07e51771f4146f1fa80",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/419AC0000000128",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "労働契約法 第8条(合意による労働条件変更)、第9条(合意なき就業規則変更による不利益変更の原則禁止・ただし次条の場合を除く)、第10条(周知＋不利益の程度・変更の必要性・内容の相当性・労働組合等との交渉状況その他の事情に照らした合理性)、第11条(変更手続は労基法89条・90条による)。e-Gov本文で確認、本文と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/419AC0000000128",
+        "checkedAt": "2026-12-08",
+        "relevantClaim": "判例法理の条文化の記述(秋北バス事件=就業規則変更の合理性法理、第四銀行/みちのく銀行=重要な労働条件の引下げに高度の必要性、山梨県民信用組合=不利益変更への同意は自由な意思に基づくと認めるに足りる合理的理由の客観的存在が必要)は第9条・第10条の法文構造と整合。年月日(昭43.12.25/平9.2.28/平12.9.7/平28.2.19)は確立した最高裁判例と一致。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/47964526578"
+    },
+    "reviewedAt": "2026-12-08",
+    "validThrough": "2026-12-10"
   }
 ];

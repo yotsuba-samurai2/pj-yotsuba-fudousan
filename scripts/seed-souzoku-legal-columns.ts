@@ -82,6 +82,20 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/shurui-kouri-menkyo-tenpo-bukken-yoken",
+    "/legal/column/shurui-seizo-menkyo-shuzeiho-saitei-seizo-suuryo-craft-beer",
+  ],
+  "jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/jidosha-recycle-hikitori-furon-kaishu-gyo-touroku",
+    "/legal/column/sanpai-shobun-gyo-chukan-shori-kyoka-shisetsu",
+  ],
   "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare": [
     "/legal/services",
     "/legal/nagare",
@@ -1804,6 +1818,32 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui": [
+    "酒税法第9条",
+    "酒税法第10条",
+    "通信販売酒類小売業免許",
+    "特定製造者",
+    "3,000キロリットル",
+    "二十歳未満ノ者ノ飲酒ノ禁止ニ関スル法律",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare": [
+    "使用済自動車の再資源化等に関する法律",
+    "解体業の許可",
+    "破砕業の許可",
+    "第60条",
+    "第62条",
+    "第67条",
+    "第122条",
+    "廃棄物処理法",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare": [
     "温泉法第3条",
     "温泉法第11条",
@@ -5149,6 +5189,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui": [],
+  "jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare": [],
   "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare": [],
   "saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka": [],
   "seijutsujo-kaisetsu-todokede-ahaki-judoseifuku": [],
@@ -5423,6 +5465,62 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "212-tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui.md",
+    slug: "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui",
+    date: "2026-12-08",
+    title:
+      "ネットで酒を売るには——通信販売酒類小売業免許の要件と、扱える酒類の制限",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "酒類の販売業は、販売場ごとにその所在地の所轄税務署長の免許を受けます（酒税法第9条第1項）。2都道府県以上の広範な地域の消費者を対象に、インターネットやカタログで条件を示して通信手段で申込みを受けて売るには、一般酒類小売業免許とは別に通信販売酒類小売業免許が必要です。この免許で扱える国産酒類は、品目ごとの前会計年度の課税移出数量が全て3,000キロリットル未満である特定製造者が製造・販売する酒類に限られ（輸入酒類は数量制限なし）、受注画面・カタログ・申込書・納品書・容器包装には二十歳未満の者の飲酒防止の表示（平成元年国税庁告示第9号）が求められます。申請があっても酒税法第10条各号に該当すれば税務署長は免許を与えないことができ、申請前2年内の国税・地方税の滞納処分（第6号）、経営の基礎が薄弱（第10号）、需給の均衡の維持（第11号）が実務の要点です。免許申請は行政書士、酒税・消費税・インボイスは税理士、広告・景品表示法等は弁護士等、物件は不動産、労務は社会保険労務士が、それぞれ独立した事業体として別々にご契約のうえ担う分離受任で整理しました。",
+    keywords: [
+      "通信販売酒類小売業免許 酒税法9条 2都道府県以上 所轄税務署長 一般酒類小売業免許 違い",
+      "特定製造者 課税移出数量 3000キロリットル未満 前会計年度 国産酒類 輸入酒類 制限なし",
+      "酒税法10条 拒否要件 滞納処分 2年 経営基礎要件 需給調整要件 第10号 第11号",
+      "二十歳未満の者の飲酒防止 表示基準 平成元年国税庁告示第9号 カタログ 申込書 納品書 容器包装",
+      "二十歳未満ノ者ノ飲酒ノ禁止ニ関スル法律 大正11年法律第20号 年齢確認 必要な措置 罰金",
+      "通信販売 酒類 業際 行政書士 税理士 弁護士 不動産 社労士 分離受任 条件緩和申出書",
+    ],
+    tags: [
+      "酒税法",
+      "通信販売酒類小売業免許",
+      "酒類販売業免許",
+      "特定製造者",
+      "ネット販売",
+      "二十歳未満の者の飲酒防止",
+      "許認可",
+      "行政書士",
+    ],
+  },
+  {
+    file: "213-jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare.md",
+    slug: "jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare",
+    date: "2026-12-08",
+    title:
+      "使用済み自動車の解体業・破砕業の『許可』——引取業・フロン回収の『登録』と何が違うか",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "使用済自動車の再資源化等に関する法律（自動車リサイクル法）は、使用済自動車に関わる事業を4つに分け、引取業（第42条）とフロン類回収業（第53条）は都道府県知事の登録、解体業（第60条）と破砕業（第67条）は都道府県知事の許可としています。解体業・破砕業の許可は、事業所の所在地を管轄する都道府県知事が、施設・能力が主務省令の基準に適合し、かつ欠格要件に該当しないこと（第62条・第69条）を確かめて与え、5年を下らない政令で定める期間ごとに更新が要ります。許可を受ければ、自動車に関する再資源化の行為については廃棄物処理法の産業廃棄物処理業の許可が別途不要になる特例があります（第122条）。許可・登録の申請は行政書士、立地・建築・物件は不動産・建築士、安全衛生・労務は社会保険労務士、登記は司法書士、税務は税理士が、それぞれ独立した事業体として別々にご契約のうえ担う分離受任で整理しました。",
+    keywords: [
+      "自動車リサイクル法 解体業 許可 破砕業 許可 第60条 第67条 都道府県知事 5年更新",
+      "引取業 登録 第42条 フロン類回収業 登録 第53条 登録と許可の違い",
+      "許可の基準 第62条 第69条 施設 主務省令 欠格要件 拘禁刑 暴力団員 破産",
+      "産業廃棄物処理業 廃棄物処理法 第7条 第14条 特例 第122条 使い分け 解体自動車",
+      "標準処理期間 行政手続法 第6条 審査基準 都道府県 申請先 事業所所在地",
+      "解体業 破砕業 業際 行政書士 不動産 建築士 社労士 司法書士 税理士 分離受任",
+    ],
+    tags: [
+      "自動車リサイクル法",
+      "解体業の許可",
+      "破砕業の許可",
+      "引取業の登録",
+      "フロン類回収業の登録",
+      "廃棄物処理法",
+      "許認可",
+      "行政書士",
+    ],
+  },
   {
     file: "210-onsen-kussaku-riyo-kyoka-onsenho-youken-nagare.md",
     slug: "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare",

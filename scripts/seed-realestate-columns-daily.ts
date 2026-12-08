@@ -4468,6 +4468,46 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/souzoku"],
   },
+  {
+    file: "239-chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd.md",
+    slug: "chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd",
+    title: "旅館・ホテルを一棟買いするとき、旅館業の営業許可は引き継げるか（地位承継のデューデリ・中国語圏の実務者向け）",
+    publishedAt: "2026-12-08",
+    category: "投資・事業用不動産",
+    excerpt:
+      "旅館・ホテルを一棟買いしても、営業許可は自動では付いてきません。許可は営業者に与えられたもので物件に付属しないからです（旅館業法第3条第1項）。株式譲渡で会社ごと取得するなら許可は会社に残りますが、事業譲渡（第3条の2・2023年12月13日施行）・合併分割（第3条の3）・相続（第3条の4）では都道府県知事等の承認が要ります。東京都文京区の宅地建物取引士兼行政書士が、取得の形ごとの扱いとデューデリの要点を条文から整理します。",
+    keywords: [
+      "旅館 ホテル 一棟買い 営業許可",
+      "旅館業法 地位承継 第3条の2 事業譲渡 承認",
+      "旅館業法 第3条の4 相続 60日 承認",
+      "旅館業 株式譲渡 許可 承継不要",
+      "旅館業法施行令 構造設備基準 一客室 7平方メートル",
+    ],
+    tags: ["投資・事業用不動産", "旅館業法", "許認可", "中国語"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi", "/office"],
+  },
+  {
+    file: "240-souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare.md",
+    slug: "souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare",
+    title: "相続した土地に『通行地役権』が付いていた——私道持分とどう違い、売却でどう扱うか",
+    publishedAt: "2026-12-08",
+    category: "相続",
+    excerpt:
+      "相続した土地に通行地役権が付いていたら、まず自分の土地が通路を使う側（要役地）か貸す側（承役地）かを登記で確かめます。通行地役権は私道の共有持分とは別の権利で、要役地の所有権に従って移転する物権です（民法第280条・第281条）。承役地の登記・地役権図面の見方、未登記の時効取得の扱い（最判平成10年2月13日）まで、東京都文京区の宅地建物取引士兼行政書士が条文から整理します。",
+    keywords: [
+      "通行地役権 相続 売却",
+      "地役権 要役地 承役地 民法280条 281条",
+      "地役権 登記 不動産登記法80条 地役権図面",
+      "通行地役権 時効取得 民法283条 未登記 対抗",
+      "通行地役権 私道持分 違い",
+    ],
+    tags: ["相続", "地役権", "私道", "売却"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/souzoku"],
+  },
 ];
 
 function toPlainText(md: string): string {
