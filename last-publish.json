@@ -1,45 +1,8 @@
 {
   "dryRun": false,
-  "runAt": "2026-12-07T12:31:48.910Z",
-  "todayJst": "2026-12-07",
-  "targets": [
-    {
-      "key": "labor:funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu",
-      "business": "labor",
-      "slug": "funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu",
-      "title": "粉じんの出る作業では、特別教育やじん肺健診をどう整えればよいですか？",
-      "date": "2026-12-06",
-      "category": "安全衛生",
-      "path": "/labor/column/funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu"
-    },
-    {
-      "key": "legal:onsen-kussaku-riyo-kyoka-onsenho-youken-nagare",
-      "business": "legal",
-      "slug": "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare",
-      "title": "温泉を掘って使うには、温泉法のどんな許可が要りますか？掘削・採取・利用許可の流れ",
-      "date": "2026-12-06",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/onsen-kussaku-riyo-kyoka-onsenho-youken-nagare"
-    },
-    {
-      "key": "legal:saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka",
-      "business": "legal",
-      "slug": "saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka",
-      "title": "岩石を採る事業を始めるには、採石法のどんな登録と認可が要りますか？",
-      "date": "2026-12-06",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka"
-    },
-    {
-      "key": "realestate:golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka",
-      "business": "realestate",
-      "slug": "golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka",
-      "title": "ゴルフ練習場を開くための物件は、どんな許認可と立地の確認が要りますか？",
-      "date": "2026-12-06",
-      "category": "投資・事業用不動産",
-      "path": "/column/golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka"
-    }
-  ],
+  "runAt": "2026-12-08T13:52:21.358Z",
+  "todayJst": "2026-12-08",
+  "targets": [],
   "held": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -994,45 +957,7 @@
   ],
   "scheduled": [],
   "ok": false,
-  "published": [
-    {
-      "key": "labor:funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu",
-      "business": "labor",
-      "slug": "funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu",
-      "title": "粉じんの出る作業では、特別教育やじん肺健診をどう整えればよいですか？",
-      "date": "2026-12-06",
-      "category": "安全衛生",
-      "path": "/labor/column/funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu"
-    },
-    {
-      "key": "legal:onsen-kussaku-riyo-kyoka-onsenho-youken-nagare",
-      "business": "legal",
-      "slug": "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare",
-      "title": "温泉を掘って使うには、温泉法のどんな許可が要りますか？掘削・採取・利用許可の流れ",
-      "date": "2026-12-06",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/onsen-kussaku-riyo-kyoka-onsenho-youken-nagare"
-    },
-    {
-      "key": "legal:saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka",
-      "business": "legal",
-      "slug": "saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka",
-      "title": "岩石を採る事業を始めるには、採石法のどんな登録と認可が要りますか？",
-      "date": "2026-12-06",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka"
-    },
-    {
-      "key": "realestate:golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka",
-      "business": "realestate",
-      "slug": "golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka",
-      "title": "ゴルフ練習場を開くための物件は、どんな許認可と立地の確認が要りますか？",
-      "date": "2026-12-06",
-      "category": "投資・事業用不動産",
-      "path": "/column/golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka"
-    }
-  ],
-  "skipped": [],
+  "published": [],
   "errors": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1352,6 +1277,6 @@
     }
   ],
   "blocked": "79本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "partial",
+  "outcome": "held",
   "httpStatus": "409"
 }
