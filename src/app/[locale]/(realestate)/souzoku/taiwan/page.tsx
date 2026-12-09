@@ -401,6 +401,22 @@ export default async function Page() {
         )}
      </div>
 
+      {isTw && (
+        <section id="taiwan-professional-references" aria-label="延伸閱讀">
+          <ReH2>延伸閱讀｜台日跨境繼承</ReH2>
+          <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-text">
+            <li>
+              <a href="https://www.weiyu-land.com/column.html" className="text-primary underline">不動產法務專欄</a>
+              {"（出處：偉鈺地政士事務所 范馨文地政士）"}
+            </li>
+            <li>
+              <a href="https://www.hsu.attorney/blog/taiwan-inheritance-procedures-for-naturalized-japanese" className="text-primary underline">歸化日本後辦台灣繼承，準備程序有哪些？</a>
+              {"（作者：許育碩律師；本文介紹的是在台灣辦理繼承的準備程序。）"}
+            </li>
+          </ul>
+        </section>
+      )}
+
       {/* §4 なぜ四葉か。名誉顧問の言及は検収確認まで見送り */}
       <div>
         <ReH2>{isTw ? "一間與台灣距離很近的事務所" : "台湾との距離が近い事務所であること"}</ReH2>
