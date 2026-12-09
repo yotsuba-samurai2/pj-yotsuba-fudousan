@@ -1,8 +1,54 @@
 {
   "dryRun": false,
-  "runAt": "2026-12-08T13:52:21.358Z",
-  "todayJst": "2026-12-08",
-  "targets": [],
+  "runAt": "2026-12-09T15:51:13.311Z",
+  "todayJst": "2026-12-10",
+  "targets": [
+    {
+      "key": "labor:shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu",
+      "business": "labor",
+      "slug": "shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu",
+      "title": "就業規則で労働条件を下げられる？不利益変更の『合理性』（労働契約法10条）の考え方",
+      "date": "2026-12-08",
+      "category": "労働法の基本",
+      "path": "/labor/column/shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu"
+    },
+    {
+      "key": "legal:jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare",
+      "business": "legal",
+      "slug": "jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare",
+      "title": "使用済み自動車の解体業・破砕業の『許可』——引取業・フロン回収の『登録』と何が違うか",
+      "date": "2026-12-08",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare"
+    },
+    {
+      "key": "legal:tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui",
+      "business": "legal",
+      "slug": "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui",
+      "title": "ネットで酒を売るには——通信販売酒類小売業免許の要件と、扱える酒類の制限",
+      "date": "2026-12-08",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui"
+    },
+    {
+      "key": "realestate:chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd",
+      "business": "realestate",
+      "slug": "chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd",
+      "title": "旅館・ホテルを一棟買いするとき、旅館業の営業許可は引き継げるか（地位承継のデューデリ・中国語圏の実務者向け）",
+      "date": "2026-12-08",
+      "category": "投資・事業用不動産",
+      "path": "/column/chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd"
+    },
+    {
+      "key": "realestate:souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare",
+      "business": "realestate",
+      "slug": "souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare",
+      "title": "相続した土地に『通行地役権』が付いていた——私道持分とどう違い、売却でどう扱うか",
+      "date": "2026-12-08",
+      "category": "相続",
+      "path": "/column/souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare"
+    }
+  ],
   "held": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -953,11 +999,142 @@
       "qualityHoldReasons": [
         "公開レビュー記録が未登録です"
       ]
+    },
+    {
+      "key": "labor:shogaisha-tokurei-kogaisha-nintei-youken-roumu",
+      "business": "labor",
+      "slug": "shogaisha-tokurei-kogaisha-nintei-youken-roumu",
+      "title": "障害者雇用の特例子会社とは？認定要件と親会社の雇用率への算入の仕組み",
+      "date": "2026-12-08",
+      "category": "障害者雇用",
+      "path": "/labor/column/shogaisha-tokurei-kogaisha-nintei-youken-roumu",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "realestate:chugokugo-pro-kyutaishin-kubun-mansion-tatekae-ketsugi-dd",
+      "business": "realestate",
+      "slug": "chugokugo-pro-kyutaishin-kubun-mansion-tatekae-ketsugi-dd",
+      "title": "旧耐震の区分マンションを買う前に確認する耐震診断と建替え決議（中国語圏の実務者向け）",
+      "date": "2026-12-08",
+      "category": "投資・事業用不動産",
+      "path": "/column/chugokugo-pro-kyutaishin-kubun-mansion-tatekae-ketsugi-dd",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "realestate:pachinko-7go-bukken-youken-hozen-taisho-kyori",
+      "business": "realestate",
+      "slug": "pachinko-7go-bukken-youken-hozen-taisho-kyori",
+      "title": "ぱちんこ店（風営法4号営業）を出す物件はどう選ぶ？用途地域と保全対象施設からの距離",
+      "date": "2026-12-08",
+      "category": "投資・事業用不動産",
+      "path": "/column/pachinko-7go-bukken-youken-hozen-taisho-kyori",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "realestate:souzoku-kikaishiki-rittai-chushajo-tochi-baikyaku",
+      "business": "realestate",
+      "slug": "souzoku-kikaishiki-rittai-chushajo-tochi-baikyaku",
+      "title": "機械式立体駐車場が建つ土地を相続した——撤去費用とピット埋戻しは誰の負担で売る？",
+      "date": "2026-12-08",
+      "category": "相続",
+      "path": "/column/souzoku-kikaishiki-rittai-chushajo-tochi-baikyaku",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "labor:digital-nomad-tokutei-katsudo-ukeire-roumu-shakaihoken",
+      "business": "labor",
+      "slug": "digital-nomad-tokutei-katsudo-ukeire-roumu-shakaihoken",
+      "title": "デジタルノマド（特定活動）の人材を、日本の会社は雇えるのか",
+      "date": "2026-12-09",
+      "category": "外国人雇用",
+      "path": "/labor/column/digital-nomad-tokutei-katsudo-ukeire-roumu-shakaihoken",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "legal:shakaifukushi-hojin-setsuritsu-ninka-youken-nagare",
+      "business": "legal",
+      "slug": "shakaifukushi-hojin-setsuritsu-ninka-youken-nagare",
+      "title": "社会福祉法人を設立するには？所轄庁の認可、基本財産、評議員会までの流れ",
+      "date": "2026-12-09",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/shakaifukushi-hojin-setsuritsu-ninka-youken-nagare",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "legal:startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo",
+      "business": "legal",
+      "slug": "startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo",
+      "title": "外国人が日本で起業するなら、スタートアップビザと経営・管理ビザのどちらから？",
+      "date": "2026-12-09",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
     }
   ],
   "scheduled": [],
   "ok": false,
-  "published": [],
+  "published": [
+    {
+      "key": "labor:shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu",
+      "business": "labor",
+      "slug": "shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu",
+      "title": "就業規則で労働条件を下げられる？不利益変更の『合理性』（労働契約法10条）の考え方",
+      "date": "2026-12-08",
+      "category": "労働法の基本",
+      "path": "/labor/column/shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu"
+    },
+    {
+      "key": "legal:jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare",
+      "business": "legal",
+      "slug": "jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare",
+      "title": "使用済み自動車の解体業・破砕業の『許可』——引取業・フロン回収の『登録』と何が違うか",
+      "date": "2026-12-08",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare"
+    },
+    {
+      "key": "legal:tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui",
+      "business": "legal",
+      "slug": "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui",
+      "title": "ネットで酒を売るには——通信販売酒類小売業免許の要件と、扱える酒類の制限",
+      "date": "2026-12-08",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui"
+    },
+    {
+      "key": "realestate:chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd",
+      "business": "realestate",
+      "slug": "chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd",
+      "title": "旅館・ホテルを一棟買いするとき、旅館業の営業許可は引き継げるか（地位承継のデューデリ・中国語圏の実務者向け）",
+      "date": "2026-12-08",
+      "category": "投資・事業用不動産",
+      "path": "/column/chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd"
+    },
+    {
+      "key": "realestate:souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare",
+      "business": "realestate",
+      "slug": "souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare",
+      "title": "相続した土地に『通行地役権』が付いていた——私道持分とどう違い、売却でどう扱うか",
+      "date": "2026-12-08",
+      "category": "相続",
+      "path": "/column/souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare"
+    }
+  ],
+  "skipped": [],
   "errors": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1274,9 +1451,37 @@
     {
       "key": "realestate:souzoku-shakuchi-tatemono-shakuchi-hishou-19jo-daidaku-baikyaku",
       "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:shogaisha-tokurei-kogaisha-nintei-youken-roumu",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "realestate:chugokugo-pro-kyutaishin-kubun-mansion-tatekae-ketsugi-dd",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "realestate:pachinko-7go-bukken-youken-hozen-taisho-kyori",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "realestate:souzoku-kikaishiki-rittai-chushajo-tochi-baikyaku",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:digital-nomad-tokutei-katsudo-ukeire-roumu-shakaihoken",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "legal:shakaifukushi-hojin-setsuritsu-ninka-youken-nagare",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "legal:startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
     }
   ],
-  "blocked": "79本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "held",
+  "blocked": "86本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
+  "outcome": "partial",
   "httpStatus": "409"
 }
