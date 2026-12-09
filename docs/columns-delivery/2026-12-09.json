@@ -1,0 +1,246 @@
+{
+  "todayJst": "2026-12-09",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/48186032258",
+  "generationStatus": "validated",
+  "generatedCount": 6,
+  "reviewResult": "success",
+  "reviewReportAvailable": true,
+  "reviewPass": false,
+  "findings": {
+    "blocker": 0,
+    "major": 3,
+    "minor": 3
+  },
+  "reviewFindings": [
+    {
+      "file": "scripts/realestate-columns/243-chugokugo-pro-kyutaishin-kubun-mansion-tatekae-ketsugi-dd.md",
+      "severity": "major",
+      "issue": "核心が近時改正の区分所有法（令和7年法律第47号・2026年4月1日施行／建替え決議は原則5分の4維持、耐震性不足等で各4分の3へ緩和）に依拠するが、一次資料の直接読取りが環境制約で未完（国交省/法務省PDFはバイナリ、e-GovはJS描画で条文本文を取得不可、curl不許可）。拡張Web検索による複数の独立照合では本文の記載（『3分の2に下がった』は誤りとの注記を含む）と一致し誤りは検出されなかったが、一次確定ができていない。",
+      "fix": "資格者が国土交通省・法務省の改正概要および e-Gov の区分所有法第62条・附則を直接参照して施行日・多数決要件・緩和事由を確定したうえで公開する。"
+    },
+    {
+      "file": "scripts/legal-columns/214-startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo.md",
+      "severity": "major",
+      "issue": "核心が近時改正の在留資格『経営・管理』上陸基準（令和7年10月16日施行・資本金等3,000万円以上・常勤職員1人以上・日本語/本人要件）とスタートアップビザ（最長2年・2025年1月スキーム一本化）に依拠するが、出入国在留管理庁の一次ページがWebFetch 403で直接読取り未完。複数の二次情報で記載内容は一致確認済みだが一次確定ができていない。",
+      "fix": "資格者が出入国在留管理庁『経営・管理（令和7年10月16日からの取扱い）』と経済産業省の外国人起業活動促進事業ページを直接参照し、3,000万円・常勤職員・施行日・在留期間・一本化時期を確定して公開する。"
+    },
+    {
+      "file": "scripts/labor-columns/250-digital-nomad-tokutei-katsudo-ukeire-roumu-shakaihoken.md",
+      "severity": "major",
+      "issue": "核心が2024年新設のデジタルノマド在留資格（本人=特定活動告示第53号/配偶者子=第54号・6か月更新不可・在留カード不交付・年収1,000万円・民間医療保険・ビザ免除かつ租税条約締結国・令和6年3月31日施行）に依拠するが、moj.go.jpおよび在外公館ページがWebFetch 403で一次直読未完。在外公館引用を含む複数の二次情報で一致確認済みだが一次確定ができていない。",
+      "fix": "資格者が出入国在留管理庁『特定活動（デジタルノマド等）』の案内・告示別添を直接参照し、告示号・在留期間・就労不可・年収/保険要件・対象国を確定して公開する。"
+    },
+    {
+      "file": "scripts/realestate-columns/241-pachinko-7go-bukken-youken-hozen-taisho-kyori.md",
+      "severity": "minor",
+      "issue": "風営法第2条第1項第4号/第5号・第4条第2項・第13条、施行令第6条（周囲おおむね100m限度）、建築基準法別表第二/第87条の引用は拡張Web検索で記載と一致し、2016改正の号移動（7号→4号）も確認できたが、e-GovはJS描画で条文本文を直接取得できず一次直読は未完。別表第二の工業地域における遊技場の面積制限は検索でも確定できず本文は『別の制限に注意』と留保している。",
+      "fix": "公開前にe-Govの風営法・施行令第6条・建築基準法別表第二を資格者が直接確認し、根拠の記録を一次資料に差し替える。"
+    },
+    {
+      "file": "scripts/realestate-columns/242-souzoku-kikaishiki-rittai-chushajo-tochi-baikyaku.md",
+      "severity": "minor",
+      "issue": "民法第562〜564条・第566条・第572条、建築基準法第12条、租税特別措置法第39条、駐車場法第20条、国交省『機械式立体駐車場の安全対策に関するガイドライン』の引用はいずれも安定した基本法令で内容整合だが、cited go.jpページ（e-Gov・国交省）を許可ツールで直接取得できず一次直読は未完。",
+      "fix": "公開前にe-Gov民法/建築基準法と国交省ガイドラインページを直接確認して根拠を記録する（内容は基本法令で誤りの蓋然性は低い）。"
+    },
+    {
+      "file": "scripts/legal-columns/215-shakaifukushi-hojin-setsuritsu-ninka-youken-nagare.md",
+      "severity": "minor",
+      "issue": "社会福祉法人の機関設計（理事会・評議員会・監事・会計監査人）は厚労省HTML（newpage_13282）を直接取得して確認でき、理事6人以上・監事2人以上・評議員は理事の員数を超える数も厚労省/総務省資料で確認。ただし第31条(認可)・第34条(成立)・各条項番号の条文本文はe-Gov直読できず、特定社会福祉法人の会計監査人基準（収益30億円/負債60億円）は政令・見直しの経緯があり本文も要確認と留保している。",
+      "fix": "公開前にe-Gov社会福祉法の該当条項と最新の政令で特定社会福祉法人の規模基準を資格者が確定する。"
+    }
+  ],
+  "registeredCount": 0,
+  "qualityEligibleCount": 0,
+  "heldCount": 6,
+  "scheduledCount": 0,
+  "unverifiedSourceCount": 17,
+  "publishedCount": null,
+  "articles": [
+    {
+      "key": "realestate:pachinko-7go-bukken-youken-hozen-taisho-kyori",
+      "fingerprint": "cdc02fb1fe72552381555ecae8d5ca6c1adfa768eb7b5b8ce55a835b89f6202a",
+      "title": "ぱちんこ店（風営法4号営業）を出す物件はどう選ぶ？用途地域と保全対象施設からの距離",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://laws.e-gov.go.jp/law/323AC0000000122",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "風営法第2条第1項第4号（まあじゃん屋・ぱちんこ屋）・第5号（ゲームセンター等、4号を除く）・第3条・第4条第2項第1号/第2号・第13条（営業時間）",
+          "verified": false
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/359CO0000000319",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "風営法施行令第6条＝制限地域の基準（住居集合地域・保全対象施設の周囲おおむね100メートルを限度・必要最小限度）",
+          "verified": false
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/325AC0000000201",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "建築基準法第48条・別表第二（遊技場の用途制限）・第87条（用途変更200㎡超）・別表第一（特殊建築物）",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:souzoku-kikaishiki-rittai-chushajo-tochi-baikyaku",
+      "fingerprint": "6ba42fd0ae8c2a9348270327d4cd3a7dcd8d11874d12895ba1fbc246471f46e1",
+      "title": "機械式立体駐車場が建つ土地を相続した——撤去費用とピット埋戻しは誰の負担で売る？",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://laws.e-gov.go.jp/law/129AC0000000089",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "民法第562条(追完)・第563条(代金減額)・第564条(損害賠償・解除)・第566条(種類品質不適合の通知1年)・第572条(担保責任免除特約でも知って告げなかった事実は免責されない)",
+          "verified": false
+        },
+        {
+          "url": "https://www.mlit.go.jp/jidosha/jidosha_tk2_000020.html",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "国土交通省『機械式立体駐車場の安全対策に関するガイドライン』＝利用者の安全確保と維持管理",
+          "verified": false
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/325AC0000000201",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "建築基準法第12条（定期報告・昇降機等の定期検査報告）",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:chugokugo-pro-kyutaishin-kubun-mansion-tatekae-ketsugi-dd",
+      "fingerprint": "db86a1cf7585d0cbd27194f5e984eb4d7edf89ee2e9762ce7872bdca4a80d096",
+      "title": "旧耐震の区分マンションを買う前に確認する耐震診断と建替え決議（中国語圏の実務者向け）",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://laws.e-gov.go.jp/law/337AC0000000069",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "区分所有法第62条＝建替え決議は区分所有者及び議決権の各5分の4以上（原則）",
+          "verified": false
+        },
+        {
+          "url": "https://www.mansion-info.mlit.go.jp/wp-content/uploads/2025/10/km_kaisei_mansion.pdf",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "令和7年法律第47号＝公布2025年5月30日・施行2026年4月1日、建替え決議は原則5分の4維持・耐震性不足等の事由で各4分の3へ緩和、所在不明区分所有者を母数から除外",
+          "verified": false
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/407AC0000000123",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "耐震改修促進法＝所有者の耐震診断・改修の努力義務、新耐震基準は1981年6月1日施行の施行令改正",
+          "verified": false
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/412AC0000000149",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "マンション管理適正化法＝管理計画認定制度",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo",
+      "fingerprint": "a6ebebf61ca7f7518530ccc42d27e361aba23410d9e0137c523c69d0d23db3ab",
+      "title": "外国人が日本で起業するなら、スタートアップビザと経営・管理ビザのどちらから？",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://www.moj.go.jp/isa/",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "在留資格『経営・管理』上陸基準省令改正＝令和7年10月16日施行・資本金等3,000万円以上・常勤職員1人以上・日本語/本人要件（従来の500万円/2人雇用代替は見直し）",
+          "verified": false
+        },
+        {
+          "url": "https://www.meti.go.jp/",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "経済産業省 外国人起業活動促進事業（スタートアップビザ）＝自治体の起業準備活動計画の確認・確認証明書交付、2025年1月の国家戦略特区スキーム一本化",
+          "verified": false
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/326CO0000000319",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "出入国管理及び難民認定法 別表第一の二『経営・管理』・別表第一の五『特定活動』",
+          "verified": false
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/326AC1000000004",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "行政書士法第1条の3（申請取次等の業務）",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:shakaifukushi-hojin-setsuritsu-ninka-youken-nagare",
+      "fingerprint": "7f4e354b22c67116133c250d403f5ab50bbc51b008f24eec91973d62a2ed4bf8",
+      "title": "社会福祉法人を設立するには？所轄庁の認可、基本財産、評議員会までの流れ",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://laws.e-gov.go.jp/law/326AC1000000045",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "社会福祉法第22条(定義)・第25条(資産)・第30条(所轄庁)・第31条(設立認可)・第34条(成立)・第36条(機関設置)・第37条(会計監査人)・第40条第3項(評議員は理事の員数超)・第44条第3項(理事6人以上・監事2人以上)・第59条/59条の2(届出・情報公開)",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:digital-nomad-tokutei-katsudo-ukeire-roumu-shakaihoken",
+      "fingerprint": "e8520d94bf47f8176e7c4fb3c00cf353ee296fb4c43548cd78d82a5d8eecbaee",
+      "title": "デジタルノマド（特定活動）の人材を、日本の会社は雇えるのか",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://www.moj.go.jp/isa/applications/status/designatedactivities10_00001.html",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "デジタルノマド＝本人は特定活動告示第53号・配偶者子は第54号、在留6か月更新不可・在留カード不交付(中長期在留者でない)・日本国内の機関との雇用/請負不可・資格外活動原則不許可・年収1,000万円以上・民間医療保険・ビザ免除かつ租税条約締結国・令和6年3月31日施行",
+          "verified": false
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/law/322AC0000000049",
+          "checkedAt": "2026-12-09",
+          "relevantClaim": "労働基準法第9条（労働者の定義）／昭和60年労働基準法研究会報告の労働者性判断基準",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    }
+  ]
+}

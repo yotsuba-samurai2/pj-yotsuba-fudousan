@@ -82,6 +82,21 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo": [
+    "/legal/services",
+    "/legal/services/visa",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/startup-visa-gaikokujin-kigyo-katsudo-sokushin-tokutei-katsudo",
+    "/legal/column/keieikanri-koshin-jigyo-keizokusei-rissho-chuka-taiwan",
+  ],
+  "shakaifukushi-hojin-setsuritsu-ninka-youken-nagare": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/shakai-fukushi-hojin-setsuritsu-ninka-nagare-shisan-youken",
+    "/legal/column/iryohojin-setsuritsu-ninka-nagare-shorui",
+  ],
   "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui": [
     "/legal/services",
     "/legal/nagare",
@@ -1818,6 +1833,22 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo": [
+    "特定活動",
+    "経営・管理",
+    "外国人起業活動促進事業",
+    "資本金等3,000万円以上",
+    "常勤職員",
+    "行政書士法第1条の3",
+  ],
+  "shakaifukushi-hojin-setsuritsu-ninka-youken-nagare": [
+    "社会福祉法人",
+    "社会福祉法第31条",
+    "社会福祉法第34条",
+    "社会福祉法第44条第3項",
+    "評議員会",
+    "基本財産",
+  ],
   "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui": [
     "酒税法第9条",
     "酒税法第10条",
@@ -5189,6 +5220,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo": [],
+  "shakaifukushi-hojin-setsuritsu-ninka-youken-nagare": [],
   "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui": [],
   "jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare": [],
   "onsen-kussaku-riyo-kyoka-onsenho-youken-nagare": [],
@@ -5465,6 +5498,62 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "214-startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo.md",
+    slug: "startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo",
+    date: "2026-12-09",
+    title:
+      "外国人が日本で起業するなら、スタートアップビザと経営・管理ビザのどちらから？",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "外国人が日本で起業するときの在留資格は、本格的な「経営・管理」（出入国管理及び難民認定法別表第一の二）と、その準備段階に使える「特定活動」＝スタートアップビザ（経済産業省の外国人起業活動促進事業）に分かれます。どちらから入るかは、来日の時点で「経営・管理」の形式要件を満たせるかで決めるのが実務の基本です。「経営・管理」の上陸基準は令和7年（2025年）10月16日施行の上陸基準省令改正で引き上げられ、資本金等3,000万円以上と要件を満たす常勤職員1人以上の雇用などが求められるようになりました（従来の資本金500万円・2人雇用の代替要件は見直し）。この水準を来日時に用意できるなら「経営・管理」で直接、まだなら特定活動で入って期間中に整え満了前に変更します。計画の確認申請・在留資格の申請取次は行政書士（行政書士法第1条の3）、会社設立登記は司法書士、税務は税理士、労務・社会保険は社会保険労務士、物件は不動産が、それぞれ独立した事業体として別々にご契約のうえ担う分離受任で整理しました。",
+    keywords: [
+      "スタートアップビザ 経営管理ビザ 違い どちらから 外国人 起業 特定活動",
+      "経営・管理 上陸基準 令和7年 2025年10月16日 資本金等3000万円以上 常勤職員1人以上",
+      "外国人起業活動促進事業 経済産業省 起業準備活動計画 確認証明書 自治体 実施団体",
+      "特定活動 在留 最長2年 更新 経営管理への変更 申請取次 行政書士法第1条の3",
+      "出入国管理及び難民認定法 別表第一の二 経営・管理 別表第一の五 特定活動",
+      "事業の継続性 実体 更新 変更 不許可 事業計画 業際 行政書士 司法書士 税理士 社労士 分離受任",
+    ],
+    tags: [
+      "スタートアップビザ",
+      "経営・管理ビザ",
+      "特定活動",
+      "外国人起業活動促進事業",
+      "在留資格",
+      "申請取次",
+      "許認可",
+      "行政書士",
+    ],
+  },
+  {
+    file: "215-shakaifukushi-hojin-setsuritsu-ninka-youken-nagare.md",
+    slug: "shakaifukushi-hojin-setsuritsu-ninka-youken-nagare",
+    date: "2026-12-09",
+    title:
+      "社会福祉法人を設立するには？所轄庁の認可、基本財産、評議員会までの流れ",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "社会福祉法人は、社会福祉事業を行うことを目的として社会福祉法の定めにより設立される法人です（社会福祉法第22条）。特別養護老人ホームや保育所、障害福祉サービスを担うなら、株式会社・NPO法人・一般社団法人・医療法人との違いを押さえて選ぶのが出発点です。社会福祉法人は、設立に所轄庁（主たる事務所の所在地の都道府県知事など／社会福祉法第30条）の定款の認可が必要で（社会福祉法第31条）、社会福祉事業を行うのに必要な資産を基本財産として備え（社会福祉法第25条）、評議員・評議員会・理事・理事会・監事の設置が義務（社会福祉法第36条）、理事6人以上・監事2人以上（社会福祉法第44条第3項）、評議員は理事の員数を超える数（社会福祉法第40条第3項）という重い機関設計です。認可後に設立の登記をして成立し（社会福祉法第34条）、設立後も計算書類等の届出（社会福祉法第59条）や公表（社会福祉法第59条の2）が続きます。申請書類と定款の作成補助は行政書士、設立登記は司法書士、会計・税務は税理士、労務・社会保険は社会保険労務士、物件は不動産が、それぞれ独立した事業体として別々にご契約のうえ担う分離受任で整理しました。",
+    keywords: [
+      "社会福祉法人 設立 認可 所轄庁 基本財産 評議員会 流れ 社会福祉法第31条",
+      "社会福祉法人 医療法人 NPO法人 一般社団法人 違い 認可 認証 準則主義",
+      "社会福祉法第25条 資産要件 基本財産 施設 不動産 自己所有 在宅サービス",
+      "社会福祉法第44条第3項 理事6人以上 監事2人以上 第40条第3項 評議員 理事を超える数",
+      "社会福祉法第37条 特定社会福祉法人 会計監査人 30億円 60億円 政令",
+      "社会福祉法第59条 計算書類等 届出 第59条の2 情報公開 現況報告書 業際 行政書士 司法書士 税理士 社労士 分離受任",
+    ],
+    tags: [
+      "社会福祉法人",
+      "社会福祉法",
+      "設立認可",
+      "基本財産",
+      "評議員会",
+      "所轄庁",
+      "許認可",
+      "行政書士",
+    ],
+  },
   {
     file: "212-tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui.md",
     slug: "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui",

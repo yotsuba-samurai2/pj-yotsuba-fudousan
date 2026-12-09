@@ -4508,6 +4508,69 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/souzoku"],
   },
+  {
+    file: "241-pachinko-7go-bukken-youken-hozen-taisho-kyori.md",
+    slug: "pachinko-7go-bukken-youken-hozen-taisho-kyori",
+    title:
+      "ぱちんこ店（風営法4号営業）を出す物件はどう選ぶ？用途地域と保全対象施設からの距離",
+    publishedAt: "2026-12-08",
+    category: "投資・事業用不動産",
+    excerpt:
+      "ぱちんこ屋・まあじゃん屋は風営法第2条第1項第4号の営業（かつての7号営業）で、ゲームセンター（第5号）とは別です。物件の可否は、建築基準法の用途地域と、第4条第2項にもとづき政令の基準に従って都道府県条例が定める営業制限地域（住居集合地域・保全対象施設の周囲おおむね100メートル）の二重の網で決まります。東京都文京区の宅地建物取引士兼行政書士が、契約前に確認できることを条文と政令から整理します。",
+    keywords: [
+      "ぱちんこ 物件 風営法",
+      "風営法 4号営業 ぱちんこ まあじゃん",
+      "ぱちんこ 用途地域 遊技場 建築基準法 別表第二",
+      "風営法 保全対象施設 距離 100メートル 施行令6条",
+      "風営法 営業制限地域 都道府県条例",
+    ],
+    tags: ["事業用不動産", "許認可", "風営法", "用途地域"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi", "/office"],
+  },
+  {
+    file: "242-souzoku-kikaishiki-rittai-chushajo-tochi-baikyaku.md",
+    slug: "souzoku-kikaishiki-rittai-chushajo-tochi-baikyaku",
+    title:
+      "機械式立体駐車場が建つ土地を相続した——撤去費用とピット埋戻しは誰の負担で売る？",
+    publishedAt: "2026-12-08",
+    category: "相続",
+    excerpt:
+      "機械式（タワー式・ピット式）立体駐車場付きの土地は、現況のまま売ることも、撤去・ピット埋戻しをして更地で売ることもできます。どちらが有利かは撤去・埋戻し費用、残置設備の契約不適合リスク、買主の使い道で決まります。現況有姿で設備の不具合をどこまで免責できるか（民法第562条〜第564条・第572条）まで、東京都文京区の宅地建物取引士兼行政書士が条文から整理します。",
+    keywords: [
+      "機械式駐車場 土地 相続 売却",
+      "機械式立体駐車場 撤去費用 ピット 埋戻し",
+      "駐車場 現況有姿 契約不適合 民法562条 572条",
+      "機械式駐車装置 定期報告 建築基準法12条",
+      "附置義務駐車場 撤去 駐車場法",
+    ],
+    tags: ["相続", "駐車場", "契約不適合責任", "売却"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/souzoku"],
+  },
+  {
+    file: "243-chugokugo-pro-kyutaishin-kubun-mansion-tatekae-ketsugi-dd.md",
+    slug: "chugokugo-pro-kyutaishin-kubun-mansion-tatekae-ketsugi-dd",
+    title:
+      "旧耐震の区分マンションを買う前に確認する耐震診断と建替え決議（中国語圏の実務者向け）",
+    publishedAt: "2026-12-08",
+    category: "投資・事業用不動産",
+    excerpt:
+      "旧耐震（1981年〈昭和56年〉6月1日より前に建築確認）の区分マンションを買う前に、建替えという出口が合意形成できるかを見ます。建替え決議は区分所有法第62条で区分所有者及び議決権の各5分の4以上が原則。2026年4月1日施行の改正（令和7年法律第47号）で原則は維持しつつ、耐震性不足など一定の事由に限り4分の3へ緩和されました。東京都文京区の宅地建物取引士兼行政書士が、取得前デューデリの要点を条文と国交省資料から整理します。",
+    keywords: [
+      "旧耐震 区分マンション 購入前 DD",
+      "建替え決議 区分所有法 第62条 5分の4",
+      "区分所有法 改正 2026年4月1日 4分の3 令和7年法律第47号",
+      "新耐震 1981年6月1日 建築確認",
+      "マンション管理計画認定制度 修繕積立金",
+    ],
+    tags: ["投資・事業用不動産", "区分所有法", "旧耐震", "中国語"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi"],
+  },
 ];
 
 function toPlainText(md: string): string {
