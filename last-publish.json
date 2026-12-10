@@ -1,54 +1,8 @@
 {
   "dryRun": false,
-  "runAt": "2026-12-09T15:51:13.311Z",
-  "todayJst": "2026-12-10",
-  "targets": [
-    {
-      "key": "labor:shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu",
-      "business": "labor",
-      "slug": "shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu",
-      "title": "就業規則で労働条件を下げられる？不利益変更の『合理性』（労働契約法10条）の考え方",
-      "date": "2026-12-08",
-      "category": "労働法の基本",
-      "path": "/labor/column/shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu"
-    },
-    {
-      "key": "legal:jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare",
-      "business": "legal",
-      "slug": "jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare",
-      "title": "使用済み自動車の解体業・破砕業の『許可』——引取業・フロン回収の『登録』と何が違うか",
-      "date": "2026-12-08",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare"
-    },
-    {
-      "key": "legal:tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui",
-      "business": "legal",
-      "slug": "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui",
-      "title": "ネットで酒を売るには——通信販売酒類小売業免許の要件と、扱える酒類の制限",
-      "date": "2026-12-08",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui"
-    },
-    {
-      "key": "realestate:chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd",
-      "business": "realestate",
-      "slug": "chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd",
-      "title": "旅館・ホテルを一棟買いするとき、旅館業の営業許可は引き継げるか（地位承継のデューデリ・中国語圏の実務者向け）",
-      "date": "2026-12-08",
-      "category": "投資・事業用不動産",
-      "path": "/column/chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd"
-    },
-    {
-      "key": "realestate:souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare",
-      "business": "realestate",
-      "slug": "souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare",
-      "title": "相続した土地に『通行地役権』が付いていた——私道持分とどう違い、売却でどう扱うか",
-      "date": "2026-12-08",
-      "category": "相続",
-      "path": "/column/souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare"
-    }
-  ],
+  "runAt": "2026-12-10T17:35:45.931Z",
+  "todayJst": "2026-12-11",
+  "targets": [],
   "held": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1087,54 +1041,7 @@
   ],
   "scheduled": [],
   "ok": false,
-  "published": [
-    {
-      "key": "labor:shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu",
-      "business": "labor",
-      "slug": "shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu",
-      "title": "就業規則で労働条件を下げられる？不利益変更の『合理性』（労働契約法10条）の考え方",
-      "date": "2026-12-08",
-      "category": "労働法の基本",
-      "path": "/labor/column/shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu"
-    },
-    {
-      "key": "legal:jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare",
-      "business": "legal",
-      "slug": "jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare",
-      "title": "使用済み自動車の解体業・破砕業の『許可』——引取業・フロン回収の『登録』と何が違うか",
-      "date": "2026-12-08",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/jidosha-recycle-kaitai-gyo-hasai-gyo-kyoka-youken-nagare"
-    },
-    {
-      "key": "legal:tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui",
-      "business": "legal",
-      "slug": "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui",
-      "title": "ネットで酒を売るには——通信販売酒類小売業免許の要件と、扱える酒類の制限",
-      "date": "2026-12-08",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui"
-    },
-    {
-      "key": "realestate:chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd",
-      "business": "realestate",
-      "slug": "chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd",
-      "title": "旅館・ホテルを一棟買いするとき、旅館業の営業許可は引き継げるか（地位承継のデューデリ・中国語圏の実務者向け）",
-      "date": "2026-12-08",
-      "category": "投資・事業用不動産",
-      "path": "/column/chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd"
-    },
-    {
-      "key": "realestate:souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare",
-      "business": "realestate",
-      "slug": "souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare",
-      "title": "相続した土地に『通行地役権』が付いていた——私道持分とどう違い、売却でどう扱うか",
-      "date": "2026-12-08",
-      "category": "相続",
-      "path": "/column/souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare"
-    }
-  ],
-  "skipped": [],
+  "published": [],
   "errors": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1482,6 +1389,6 @@
     }
   ],
   "blocked": "86本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "partial",
+  "outcome": "held",
   "httpStatus": "409"
 }
