@@ -45693,5 +45693,359 @@ export const LABOR_COLUMNS_SEED: LaborSeedColumn[] = [
         ]
       }
     }
+  },
+  {
+    "business": "labor",
+    "slug": "kigyogata-dc-kakutei-kyoshutsu-nenkin-dounyu-roushi-roumu",
+    "title": "中小企業が企業型確定拠出年金（DC）を導入するときの労務の要点は？",
+    "date": "2026-12-11",
+    "category": "退職金・年金",
+    "excerpt": "企業型確定拠出年金（DC）は、事業主が掛金を拠出し加入者が自己責任で運用する企業年金です。とくに選択制DCは給与の一部を掛金に振り替えるため、社会保険料や税の負担が下がる一方で、将来の年金や傷病手当金などの給付も下がりうる両面があります。導入に必要な労使合意・規約・就業規則の整備と、拠出限度額（企業型DCのみ月額62,000円）を社労士の立場で整理します。規約の承認手続・運用商品・投資教育は運営管理機関・金融機関、税務は税理士へ、それぞれ独立した事業体として別々にご契約いただきます。",
+    "content": "**結論（先に要点）**：企業型確定拠出年金（DC）は、事業主が掛金を拠出し、加入者（従業員）が自己責任で運用する企業年金です。特に「選択制DC」は給与の一部を掛金に振り替えるため、社会保険料や税の負担が下がる一方で、将来の年金や傷病手当金などの給付も下がりうる両面があります。導入には労使合意・規約・就業規則の整備が欠かせません。\n\nこの記事は、退職金・福利厚生として企業型DC（選択制を含む）の導入を検討する中小企業の経営者・人事担当者に向けて、社会保険労務士の立場から労務面の要点を情報提供として整理します。**制度確認・内容更新日：2026年12月11日。** 規約の承認手続・運用商品の選定・投資教育は運営管理機関や金融機関、掛金の損金算入など法人の税務処理は税理士の領域で、それぞれ独立した事業体として別々にご契約いただきます。\n\n## 企業型DCとは何で、中退共やiDeCoとどう違うのか？\n\n企業型確定拠出年金（企業型DC）は、2001年（平成13年）に始まった確定拠出年金法に基づく企業年金です。事業主が毎月の掛金を拠出し、その掛金を加入者が運用商品を選んで運用します。給付額は運用結果によって変わり、原則60歳以降に受け取ります。似た制度と混同しやすいので、担当と仕組みの違いを整理します。\n\n| 制度 | 掛金を出すのは | 性格 | 主な窓口 |\n|---|---|---|---|\n| 企業型DC | 事業主（選択制は実質本人の給与原資） | 会社が実施する企業年金。規約の承認が必要 | 運営管理機関・金融機関 |\n| 中退共（中小企業退職金共済） | 事業主 | 国の外郭団体が運営する退職金の共済制度 | 勤労者退職金共済機構 |\n| iDeCo（個人型）・iDeCo＋ | 個人（iDeCo＋は事業主が上乗せ） | 個人が任意で加入する私的年金 | 国民年金基金連合会・金融機関 |\n\n中退共やiDeCo＋（中小事業主掛金納付制度）は別制度で、[退職金は中退共とiDeCo＋のどちらで用意するか](/labor/column/taishokukin-chutaikyo-ideco-plus-chusho-sentaku)で扱っています。本記事は企業型DC、とくに選択制DCの労務の論点に絞ります。\n\n## 選択制DCにすると給与・社会保険料・手取りはどう変わるのか？\n\n選択制DCは、給与（または賞与）の一部を「生涯設計手当」などの名目で切り出し、従業員本人が「DCの掛金に拠出する」か「給与として受け取る」かを選べる設計です。掛金に回した部分は事業主掛金として扱われ、賃金ではないため、標準報酬月額の算定基礎から外れます。ここに両面があります。\n\n| 観点 | 掛金に拠出した場合の向き | 補足 |\n|---|---|---|\n| 所得税・住民税 | 負担が下がる方向 | 掛金は課税対象の給与に含まれない |\n| 社会保険料（本人・会社とも） | 負担が下がる方向 | 標準報酬月額の等級が下がる場合 |\n| 将来の老齢厚生年金 | 受取額が下がりうる | 標準報酬月額を基礎に計算されるため |\n| 傷病手当金・出産手当金・育児休業給付・失業給付など | 給付額が下がりうる | いずれも報酬・賃金を基礎に算定されるため |\n\nつまり「手取りと社会保険料の軽減」と「将来の給付の減少」が表裏の関係にあります。どちらを重く見るかは年齢や家族構成で異なるため、本人が仕組みを理解したうえで選ぶことが前提です。社労士の立場では、この影響を給与・社会保険の両面から整理し、本人への説明資料づくりを支援します。運用そのもの（どの商品を選ぶか）は運営管理機関・金融機関の領域です。\n\n## 導入に必要な労使合意・規約・就業規則の整備は何か？\n\n企業型DCを実施するには、事業主が企業型年金規約を作成し、厚生労働大臣（地方厚生局）の承認を受けます。規約の作成にあたっては、確定拠出年金法第3条により、対象となる第1号等厚生年金被保険者の過半数で組織する労働組合（ないときは過半数を代表する者）の同意が必要です。労使の合意なしに会社だけで決めることはできません。\n\n選択制DCで給与規程・賃金体系・退職金規程を変える場合は、就業規則の整備も必要です。労働基準法第89条は、賃金の決定・計算・支払の方法や退職に関する事項を就業規則の記載事項とし、第90条は就業規則の作成・変更時に過半数代表者の意見を聴くことを求めています。あわせて、給与の切り出しが労働条件の不利益変更に当たらないか（本人の同意・制度の合理性）を検討します。労使協定や就業規則の整備の進め方は[時間単位年休を入れるときの労使協定と就業規則](/labor/column/jikantan-nenkyu-dounyu-roushi-kyotei-shugyokisoku)も参考になります。\n\n## 加入対象者の範囲や事業主掛金はどう設計するのか？\n\n加入者の範囲や掛金の額は規約で定めます。確定拠出年金法第4条は規約の承認基準を定めており、加入資格を設ける場合に特定の者を不当に差別してはならないこと、事業主掛金が定額や給与に一定の率を乗じる方法などで算定されることなどを求めています。掛金には法令上の上限（拠出限度額）があり、確定拠出年金法第20条を受けて政令で金額が定められています。\n\n| 区分 | 企業型DCの事業主掛金の月額上限 |\n|---|---|\n| 他の企業年金制度がない（企業型DCのみ） | 62,000円 |\n| 確定給付型（DB等）の他制度を併用 | 62,000円から他制度掛金相当額を控除した額 |\n\n2026年12月1日施行の改正により、企業型DCの各月の拠出限度額は原則62,000円です。DB等を併用する場合は、62,000円から他制度掛金相当額を差し引きます。従来の経過措置の対象で、終了要件に該当しない場合は、引き続き月額27,500円です。iDeCoも利用する場合は別途、企業型DC等の掛金を踏まえて拠出できる額を確認します。\n\n## 規約手続・運用商品・税務はそれぞれ誰に相談すべきか？\n\n企業型DCの導入は複数の領域にまたがります。業務ごとに相談先を分けます。\n\n| 内容 | 担当 |\n|---|---|\n| 選択制の賃金設計の労務面、就業規則・賃金規程・労使協定の整備、社会保険・労働保険への影響の整理、労働条件の明示 | 社会保険労務士（当事務所） |\n| 企業型年金規約の承認手続、運用商品ラインナップの用意、加入者への投資教育 | 運営管理機関・金融機関 |\n| 事業主掛金の損金算入など法人の税務処理 | 税理士 |\n\n同じ福利厚生の論点として、社宅や財形貯蓄の労務は[社宅・財形貯蓄を入れるときの労使協定と賃金の扱い](/labor/column/chingin-kojo-roushi-kyotei-shataku-zaikei-roumu)で扱っています。\n\n## 四葉社会保険労務士事務所は、何ができますか？\n\n四葉社会保険労務士事務所は、選択制DCを含む企業型DC導入時の労務面を支援します。具体的には、給与の切り出し設計の労務面の整理、就業規則・賃金規程・退職金規程・労使協定の整備、社会保険料・労働保険料と将来の給付への影響の整理、従業員への説明資料づくりの支援です。企業型年金規約の承認手続や運用商品の選定・投資教育は運営管理機関・金融機関、掛金の損金算入など法人の税務は税理士の担当です。それぞれ独立した事業体として、顧客と直接契約・直接請求・直接入金し、別々にご契約いただきます。当事務所は紹介料・キックバックを扱いません。**ご相談は無料です。** 費用は[報酬額表](/labor/ryokin)、相談の入口は[よくあるご質問](/labor/faq)をご覧ください。\n\n## よくある質問\n\n**Q. 選択制DCにすると、従業員の手取りは必ず増えますか？**\nA. 給与の一部を掛金に振り替えた分は課税対象の給与や標準報酬月額から外れるため、所得税・住民税・社会保険料の負担は下がる方向です。ただし掛金分は給与として受け取らないので、現金の手取りそのものが増えるとは限りません。将来の年金や傷病手当金などの給付が下がりうる点も含め、本人の理解のうえで選ぶ制度です。\n\n**Q. 社会保険料が下がると、将来もらう年金も減りますか？**\nA. 標準報酬月額が下がると、老齢厚生年金や傷病手当金・出産手当金の計算に影響する場合があります。育児休業給付・失業給付は雇用保険上の賃金を基に計算され、標準報酬月額とは別です。個別の影響額は年齢や加入期間で異なるため、一律には断定しません。社会保険の窓口や制度資料で確認します。\n\n**Q. 導入は会社の判断だけで決められますか？**\nA. 決められません。企業型年金規約の作成には確定拠出年金法第3条で過半数労働組合（ないときは過半数代表者）の同意が必要で、就業規則を変える場合は労働基準法第89条・第90条に沿った手続が必要です。労使の合意を欠いた導入はできません。\n\n**Q. 規約の承認手続や運用商品の選定も社労士に頼めますか？**\nA. 規約の承認手続や運用商品ラインナップの用意、投資教育は運営管理機関・金融機関の領域です。当事務所は賃金設計の労務面、就業規則・労使協定の整備、社会保険への影響の整理を担当します。税務は税理士へ、それぞれ独立した事業体として別々にご契約いただきます。\n\n## この記事の根拠\n\n- [確定拠出年金法（平成13年法律第88号）](https://laws.e-gov.go.jp/law/413AC0000000088)：第3条（企業型年金規約の承認・過半数で組織する労働組合または過半数代表者の同意）、第4条（規約の承認の基準・加入資格の不当差別の禁止・事業主掛金の算定方法）、第20条（拠出限度額＝具体の金額は政令で定める）。e-Gov法令検索・参照日2026年12月11日。\n- [厚生労働省「2025年の制度改正」](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/kyoshutsu/2025kaisei.html)、[厚生労働省「国民年金基金令等の一部を改正する政令の公布について」](https://www.mhlw.go.jp/web/t_doc?dataId=00tc9646&dataType=1&pageNo=1)（参照日：2026年12月11日）\n- 労働基準法第89条（就業規則の作成・賃金や退職に関する記載事項）・第90条（作成・変更時の過半数代表者の意見聴取と届出）。\n- 選択制DCで標準報酬月額が下がることによる社会保険給付（老齢厚生年金・傷病手当金・出産手当金・育児休業給付・失業給付など）への影響は、報酬・賃金を算定基礎とする各制度の仕組みから一般的に説明したものです。個別の影響額は未検証です。\n\n公的資料参照日・内容更新日：2026年12月11日。選択制DC導入による個別の給付への影響額は未検証です。\n\n本記事は一般的な情報提供です。個別の制度設計・規約・税務・給付の判断は、最新の一次情報と具体的事情に照らし、面談のうえ資格者が行います。執筆は[浦松丈二](/about/uramatsu)（社会保険労務士・行政書士・宅地建物取引士）です。",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "社会保険労務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+    },
+    "keywords": [
+      "企業型確定拠出年金 DC 導入 労務",
+      "選択制DC 給与 社会保険料 手取り",
+      "企業型DC 中退共 iDeCo 違い",
+      "企業型DC 拠出限度額 62000円 他制度掛金相当額",
+      "確定拠出年金法 第3条 規約 労使合意",
+      "選択制DC 標準報酬月額 年金 傷病手当金"
+    ],
+    "tags": [
+      "企業型DC",
+      "確定拠出年金",
+      "選択制DC",
+      "退職金",
+      "社会保険",
+      "就業規則"
+    ],
+    "locales": [],
+    "faq": [
+      {
+        "question": "選択制DCにすると、従業員の手取りは必ず増えますか？",
+        "answer": "給与の一部を掛金に振り替えた分は課税対象の給与や標準報酬月額から外れるため、所得税・住民税・社会保険料の負担は下がる方向です。ただし掛金分は給与として受け取らないので、現金の手取りそのものが増えるとは限りません。将来の年金や傷病手当金などの給付が下がりうる点も含め、本人の理解のうえで選ぶ制度です。"
+      },
+      {
+        "question": "社会保険料が下がると、将来もらう年金も減りますか？",
+        "answer": "標準報酬月額が下がると、老齢厚生年金や傷病手当金・出産手当金の計算に影響する場合があります。育児休業給付・失業給付は雇用保険上の賃金を基に計算され、標準報酬月額とは別です。個別の影響額は年齢や加入期間で異なるため、一律には断定しません。社会保険の窓口や制度資料で確認します。"
+      },
+      {
+        "question": "導入は会社の判断だけで決められますか？",
+        "answer": "決められません。企業型年金規約の作成には確定拠出年金法第3条で過半数労働組合（ないときは過半数代表者）の同意が必要で、就業規則を変える場合は労働基準法第89条・第90条に沿った手続が必要です。労使の合意を欠いた導入はできません。"
+      },
+      {
+        "question": "規約の承認手続や運用商品の選定も社労士に頼めますか？",
+        "answer": "規約の承認手続や運用商品ラインナップの用意、投資教育は運営管理機関・金融機関の領域です。当事務所は賃金設計の労務面、就業規則・労使協定の整備、社会保険への影響の整理を担当します。税務は税理士へ、それぞれ独立した事業体として別々にご契約いただきます。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "What are the labor points when an SME introduces a corporate-type defined contribution pension (DC)?",
+        "excerpt": "A corporate-type DC is a company pension funded by the employer and invested by the member. A \"selective DC,\" which diverts part of salary into contributions, lowers social insurance and tax burdens but can also lower future pensions and benefits. Introduction requires labor-management agreement, rules, and work-rule changes.",
+        "content": "**Key point:** A corporate-type defined contribution pension (DC) is a company pension in which the employer makes contributions and the member (employee) invests at their own responsibility. A \"selective DC\" in particular diverts part of salary into contributions, which lowers social insurance and tax burdens but can also lower future pensions and benefits such as injury-and-sickness allowance — the two sides go together. Introduction requires labor-management agreement, rules, and work-rule changes.\n\nThis article organizes the labor points from the standpoint of a Shakai Hoken Roumushi, as general information for the owners and HR of SMEs considering a corporate-type DC (including a selective DC) as a retirement or benefit scheme. **Information reviewed and content updated: December 11, 2026.** Approval procedures for the rules, selection of investment products and investment education are the area of the plan administrator and financial institutions; corporate tax matters such as deductibility of contributions are for tax accountants — each an independent entity engaged separately.\n\n## What is a corporate-type DC, and how does it differ from chutaikyo or iDeCo?\n\nA corporate-type DC is a company pension under the Defined Contribution Pension Act, which began in 2001. The employer makes monthly contributions, and the member invests them in chosen products. The benefit amount depends on investment results and is received in principle from age 60. Because it is easily confused with similar schemes, here is who handles what and how they differ.\n\n| Scheme | Who contributes | Character | Main window |\n|---|---|---|---|\n| Corporate-type DC | Employer (for a selective DC, in substance the member's salary funds it) | A company pension the firm runs; the rules need approval | Plan administrator and financial institution |\n| Chutaikyo (SME retirement allowance mutual aid) | Employer | A mutual-aid retirement scheme run by a national affiliated body | Organization for Workers' Retirement Allowance Mutual Aid |\n| iDeCo (individual type) / iDeCo+ | Individual (for iDeCo+ the employer tops up) | A voluntary private pension the individual joins | National Pension Fund Association and financial institutions |\n\nChutaikyo and iDeCo+ (the SME employer contribution scheme) are separate schemes, covered in [choosing between chutaikyo and iDeCo+ for retirement allowances](/en/labor/column/taishokukin-chutaikyo-ideco-plus-chusho-sentaku). This article focuses on the labor issues of a corporate-type DC, especially a selective DC.\n\n## How do salary, social insurance premiums and take-home pay change with a selective DC?\n\nA selective DC carves out part of salary (or bonus) under a name such as a \"life-planning allowance,\" and lets the employee choose to \"contribute it to the DC\" or \"receive it as salary.\" The part diverted to contributions is treated as an employer contribution and, not being wages, is excluded from the basis for the standard monthly remuneration. Two sides follow.\n\n| Aspect | Direction when contributed | Note |\n|---|---|---|\n| Income tax and resident tax | Burden falls | The contribution is not included in taxable salary |\n| Social insurance premiums (both employee and employer) | Burden falls | Because the standard monthly remuneration falls |\n| Future employees' pension | The amount received may fall | Because it is calculated on the standard monthly remuneration |\n| Injury-and-sickness allowance, maternity allowance, childcare-leave benefit, unemployment benefit, etc. | The amount may fall | Each is calculated on remuneration or wages |\n\nIn short, \"possible reductions in taxes and social insurance premiums\" and \"potentially lower future benefits\" are two sides of the same coin. Which weighs more depends on age and family, so the premise is that the employee chooses while understanding the mechanism. From the Shakai Hoken Roumushi standpoint, we help organize this impact across salary and social insurance and prepare explanatory materials for the employee. The investment itself (which products to choose) is the area of the plan administrator and financial institution.\n\n## What labor-management agreement, rules and work-rule changes are needed to introduce it?\n\nTo run a corporate-type DC, the employer prepares the corporate pension rules and obtains approval from the Minister of Health, Labour and Welfare (the Regional Bureau of Health and Welfare). Under Article 3 of the Defined Contribution Pension Act, preparing the rules requires the consent of a labor union organized by a majority of the covered insured persons (or, where there is none, a person representing a majority). The company cannot decide alone without labor-management agreement.\n\nIf a selective DC changes the salary rules, wage structure or retirement-allowance rules, the work rules also need updating. Labour Standards Act Article 89 makes the method of deciding, calculating and paying wages and matters on retirement items of the work rules, and Article 90 requires hearing the opinion of the majority representative when creating or changing them. We also examine whether carving out salary amounts to a disadvantageous change of working conditions (the member's consent and the reasonableness of the scheme). On how to handle labor-management agreements and work rules, [the labor-management agreement and work rules when introducing hourly paid leave](/en/labor/column/jikantan-nenkyu-dounyu-roushi-kyotei-shugyokisoku) is also a reference.\n\n## How do you design the scope of eligible members and the employer contribution?\n\nThe scope of members and the contribution amount are set in the rules. Article 4 of the Defined Contribution Pension Act sets the approval criteria for the rules, requiring that where eligibility is set, no particular person is unfairly discriminated against, and that the employer contribution is calculated by a method such as a fixed amount or a fixed rate on salary. Contributions have a statutory ceiling (the contribution limit), whose amount is set by Cabinet Order under Article 20 of the Act.\n\n| Category | Monthly ceiling for the employer DC contribution |\n|---|---|\n| No other company pension (DC only) | ¥62,000 |\n| A defined-benefit (DB, etc.) scheme used together | ¥62,000 less the equivalent contribution of the other scheme |\n\nUnder the amendment effective December 1, 2026, the monthly corporate DC contribution limit is generally ¥62,000. Where another pension scheme such as a defined-benefit (DB) plan is also in place, subtract that scheme’s equivalent contribution amount from ¥62,000. Participants still covered by the earlier transitional rules retain the ¥27,500 monthly limit unless the conditions for ending those rules are met. When using iDeCo alongside a corporate plan, check the amount that may be contributed after accounting for the other contributions.\n\n## Who should you consult for the approval procedure, investment products and tax?\n\nIntroducing a corporate-type DC spans several areas. We split the consultation route by task.\n\n| Content | In charge |\n|---|---|\n| The labor side of selective wage design, preparing work rules, wage rules and labor-management agreements, organizing the impact on social and labor insurance, and the notice of working conditions | Shakai Hoken Roumushi (our office) |\n| Approval procedure for the corporate pension rules, preparing the investment product lineup, investment education for members | Plan administrator and financial institution |\n| Corporate tax matters such as deductibility of employer contributions | Tax accountant |\n\nOn the same benefit theme, the labor of company housing and asset-formation savings is covered in [the labor-management agreement and wage treatment when introducing company housing and asset-formation savings](/en/labor/column/chingin-kojo-roushi-kyotei-shataku-zaikei-roumu).\n\n## What can 四葉社会保険労務士事務所 help with?\n\n四葉社会保険労務士事務所 can help with the labor side of introducing a corporate-type DC, including a selective DC: organizing the labor side of carving out salary, preparing work rules, wage rules, retirement-allowance rules and labor-management agreements, organizing the impact on social and labor insurance premiums and future benefits, and supporting explanatory materials for employees. The approval procedure for the corporate pension rules and the selection of products and investment education are handled by the plan administrator and financial institution, and corporate tax such as deductibility of contributions by a tax accountant. Each is an independent entity, with separate direct engagement, billing and payment by the client. Our office does not handle referral fees or kickbacks. **Consultation is free.** See [fees](/en/labor/ryokin) and [the FAQ](/en/labor/faq).\n\n## Frequently asked questions\n\n**Q. Does a selective DC always increase employees' take-home pay?**\nA. The part of salary diverted to contributions is excluded from taxable salary and the standard monthly remuneration, so income and resident taxes may fall; social insurance premiums may fall if the applicable remuneration band changes. But because the contribution is not received as salary, cash take-home itself does not necessarily rise. It is a scheme the employee chooses while understanding that future pensions and benefits such as injury-and-sickness allowance may fall.\n\n**Q. If social insurance premiums fall, does the future pension also fall?**\nA. If the standard monthly remuneration falls, this can affect employees’ old-age pension, injury-and-sickness allowance and maternity allowance. Childcare-leave and unemployment benefits are instead calculated using wages for employment-insurance purposes. The individual impact differs by age and enrollment period, so it cannot be stated uniformly. Confirm with the social insurance office and the scheme materials.\n\n**Q. Can the company decide to introduce it on its own judgment?**\nA. No. Preparing the corporate pension rules requires, under Article 3 of the Defined Contribution Pension Act, the consent of the majority labor union (or, where none, the majority representative), and changing the work rules requires the procedure under Labour Standards Act Articles 89 and 90. Introduction without labor-management agreement is not possible.\n\n**Q. Can a Shakai Hoken Roumushi also handle the approval procedure and product selection?**\nA. The approval procedure for the rules, preparing the product lineup and investment education are the area of the plan administrator and financial institution. Our office handles the labor side of wage design, preparing work rules and labor-management agreements, and organizing the impact on social insurance. Tax goes to a tax accountant — each an independent entity engaged separately.\n\n## Sources\n\n- [Defined Contribution Pension Act (Act No. 88 of 2001)](https://laws.e-gov.go.jp/law/413AC0000000088): Article 3 (approval of the corporate pension rules; consent of a majority labor union or majority representative), Article 4 (criteria for approval; no unfair discrimination in eligibility; method of calculating the employer contribution), Article 20 (contribution limit; the specific amount is set by Cabinet Order). e-Gov, reviewed December 11, 2026.\n- [MHLW: 2025 pension reform](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/kyoshutsu/2025kaisei.html)、[MHLW: notification on the Cabinet Order amendment](https://www.mhlw.go.jp/web/t_doc?dataId=00tc9646&dataType=1&pageNo=1) (reviewed December 11, 2026)\n- Labour Standards Act Article 89 (creation of work rules; items on wages and retirement) and Article 90 (hearing the majority representative's opinion and filing when creating or changing them).\n- The impact on social insurance benefits (employees' pension, injury-and-sickness allowance, maternity allowance, childcare-leave benefit, unemployment benefit, etc.) from a lower standard monthly remuneration under a selective DC is explained generally from how each scheme calculates on remuneration or wages. The individual impact is unverified.\n\nSources reviewed and content updated: December 11, 2026. The effect of a selective DC plan on an individual’s benefits has not been verified.\n\nThis article provides general information. Qualified professionals assess individual scheme design, rules, tax and benefits after consultation, using current primary sources and the facts. Written by [Joji Uramatsu](/en/about/uramatsu) (Shakai Hoken Roumushi, Gyoseishoshi and Registered Real Estate Transaction Specialist).",
+        "category": "Retirement and benefits",
+        "keywords": [
+          "corporate-type DC SME introduction labor",
+          "selective DC salary social insurance",
+          "DC vs chutaikyo iDeCo",
+          "DC contribution limit 62000 yen",
+          "work rules labor-management agreement DC"
+        ],
+        "tags": [
+          "Retirement and benefits",
+          "Defined contribution pension",
+          "Selective DC",
+          "Social insurance",
+          "Work rules"
+        ],
+        "author": {
+          "name": "Joji Uramatsu",
+          "title": "Shakai Hoken Roumushi (Certified Social Insurance and Labor Consultant), Gyoseishoshi (Certified Administrative Procedures Legal Specialist), Registered Real Estate Transaction Specialist — 四葉社会保険労務士事務所／四葉行政書士事務所"
+        },
+        "faq": [
+          {
+            "question": "Does a selective DC always increase employees' take-home pay?",
+            "answer": "The part of salary diverted to contributions is excluded from taxable salary and the standard monthly remuneration, so income and resident taxes may fall; social insurance premiums may fall if the applicable remuneration band changes. But because the contribution is not received as salary, cash take-home itself does not necessarily rise. It is a scheme the employee chooses while understanding that future pensions and benefits such as injury-and-sickness allowance may fall."
+          },
+          {
+            "question": "If social insurance premiums fall, does the future pension also fall?",
+            "answer": "If the standard monthly remuneration falls, this can affect employees’ old-age pension, injury-and-sickness allowance and maternity allowance. Childcare-leave and unemployment benefits are instead calculated using wages for employment-insurance purposes. The individual impact differs by age and enrollment period, so it cannot be stated uniformly. Confirm with the social insurance office and the scheme materials."
+          },
+          {
+            "question": "Can the company decide to introduce it on its own judgment?",
+            "answer": "No. Preparing the corporate pension rules requires, under Article 3 of the Defined Contribution Pension Act, the consent of the majority labor union (or, where none, the majority representative), and changing the work rules requires the procedure under Labour Standards Act Articles 89 and 90. Introduction without labor-management agreement is not possible."
+          },
+          {
+            "question": "Can a Shakai Hoken Roumushi also handle the approval procedure and product selection?",
+            "answer": "The approval procedure for the rules, preparing the product lineup and investment education are the area of the plan administrator and financial institution. Our office handles the labor side of wage design, preparing work rules and labor-management agreements, and organizing the impact on social insurance. Tax goes to a tax accountant — each an independent entity engaged separately."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "中小企業導入企業型確定提撥年金（DC）時的勞務要點是什麼？",
+        "excerpt": "企業型DC是由事業主提撥、加入者自負盈虧運用的企業年金。尤其「選擇制DC」將薪資的一部分轉為提撥，雖可降低社會保險費與稅負，但將來的年金與傷病手當金等給付也可能下降。導入需要勞資合意、規約與就業規則的整備。",
+        "content": "**先講結論**：企業型確定提撥年金（DC）是由事業主提撥掛金、加入者（員工）自負盈虧運用的企業年金。尤其「選擇制DC」將薪資的一部分轉為提撥，一方面可降低社會保險費與稅負，另一方面將來的年金與傷病手當金等給付也可能下降，兩面相伴。導入少不了勞資合意、規約與就業規則的整備。\n\n本文以社會保險勞務士的立場，為考慮將企業型DC（含選擇制）作為退休金・福利制度導入的中小企業經營者・人事，整理勞務面的要點作為資訊提供。**制度確認・內容更新日：2026年12月11日。** 規約的承認手續、運用商品的選定與投資教育為運營管理機構及金融機構的領域，掛金的損金算入等法人稅務為稅理士的領域，各為獨立事業體，分別另行簽約。\n\n## 企業型DC是什麼，與中退共或iDeCo有何不同？\n\n企業型DC是依據2001年（平成13年）開始的確定提撥年金法的企業年金。事業主每月提撥掛金，加入者自行選擇運用商品運用，給付額依運用結果而定，原則上自60歲起領取。因容易與相似制度混淆，整理各自的負責窗口與機制差異如下。\n\n| 制度 | 由誰提撥 | 性質 | 主要窗口 |\n|---|---|---|---|\n| 企業型DC | 事業主（選擇制實質以本人薪資為原資） | 公司實施的企業年金，需規約承認 | 運營管理機構・金融機構 |\n| 中退共（中小企業退職金共濟） | 事業主 | 國家外圍團體營運的退休金共濟制度 | 勤勞者退職金共濟機構 |\n| iDeCo（個人型）・iDeCo＋ | 個人（iDeCo＋由事業主上乘） | 個人任意加入的私人年金 | 國民年金基金聯合會・金融機構 |\n\n中退共與iDeCo＋（中小事業主掛金繳納制度）為另外的制度，於[退休金以中退共或iDeCo＋何者準備](/zh-tw/labor/column/taishokukin-chutaikyo-ideco-plus-chusho-sentaku)說明。本文聚焦於企業型DC，尤其是選擇制DC的勞務論點。\n\n## 採用選擇制DC後，薪資・社會保險費・實領會如何改變？\n\n選擇制DC是將薪資（或獎金）的一部分，以「生涯設計手當」等名目切出，由員工本人選擇「提撥為DC掛金」或「以薪資領取」的設計。轉為掛金的部分視為事業主掛金，因非屬薪資，故自標準報酬月額的計算基礎中排除。在此有兩面。\n\n| 觀點 | 提撥為掛金時的方向 | 補充 |\n|---|---|---|\n| 所得稅・住民稅 | 負擔下降 | 掛金不計入課稅薪資 |\n| 社會保險費（本人・公司皆是） | 負擔下降 | 因標準報酬月額下降 |\n| 將來的老齡厚生年金 | 領取額可能下降 | 因以標準報酬月額為基礎計算 |\n| 傷病手當金・生產手當金・育兒休業給付・失業給付等 | 給付額可能下降 | 傷病及生產手當金以標準報酬月額為基礎；育兒休業及失業給付另依僱用保險上的薪資計算 |\n\n即「實領與社會保險的減輕」與「將來給付的減少」為一體兩面。何者較重依年齡與家庭狀況而異，故前提是本人在理解機制後自行選擇。以社會保險勞務士的立場，協助自薪資與社會保險兩面整理此影響，並協助製作對本人的說明資料。運用本身（選擇何種商品）為運營管理機構・金融機構的領域。\n\n## 導入所需的勞資合意・規約・就業規則整備是什麼？\n\n要實施企業型DC，事業主須作成企業型年金規約，取得厚生勞動大臣（地方厚生局）的承認。作成規約時，依確定提撥年金法第3條，須取得由過半數對象被保險者組織的工會（若無則為過半數代表者）的同意。不能僅由公司單方決定而欠缺勞資合意。\n\n選擇制DC若變更薪資規程・薪資體系・退職金規程，亦須整備就業規則。勞動基準法第89條將薪資的決定・計算・支付方法與退職相關事項列為就業規則的記載事項，第90條要求在作成・變更就業規則時聽取過半數代表者的意見。並須檢討薪資的切出是否構成勞動條件的不利益變更（本人同意與制度的合理性）。勞資協定與就業規則整備的作法，於[導入時間單位年假時的勞資協定與就業規則](/zh-tw/labor/column/jikantan-nenkyu-dounyu-roushi-kyotei-shugyokisoku)亦可參考。\n\n## 加入對象者的範圍與事業主掛金如何設計？\n\n加入者的範圍與掛金額以規約訂定。確定提撥年金法第4條訂定規約的承認基準，要求設有加入資格時不得不當歧視特定者，且事業主掛金須以定額或對薪資乘以一定比率等方法計算。掛金有法令上的上限（提撥限度額），其金額依該法第20條由政令訂定。\n\n| 區分 | 企業型DC事業主掛金的月額上限 |\n|---|---|\n| 無其他企業年金制度（僅企業型DC） | 62,000日圓 |\n| 併用確定給付型（DB等）其他制度 | 自62,000日圓扣除其他制度掛金相當額後之額 |\n\n依2026年12月1日施行的修正，企業型DC的每月提撥上限原則為62,000日圓。併用確定給付型（DB）等其他制度時，須自62,000日圓扣除其他制度的相當提撥額。仍適用原過渡措施且未符合終止條件者，每月上限仍為27,500日圓。若同時使用iDeCo，須另行依企業型DC等提撥額確認可提撥金額。\n\n## 規約手續・運用商品・稅務各該向誰諮詢？\n\n企業型DC的導入橫跨多個領域。依業務分別諮詢窗口如下。\n\n| 內容 | 負責 |\n|---|---|\n| 選擇制薪資設計的勞務面、就業規則・薪資規程・勞資協定的整備、對社會保險・勞動保險影響的整理、勞動條件的明示 | 社會保險勞務士（本事務所） |\n| 企業型年金規約的承認手續、運用商品陣容的準備、對加入者的投資教育 | 運營管理機構・金融機構 |\n| 事業主掛金的損金算入等法人稅務 | 稅理士 |\n\n同為福利的論點，宿舍與財形儲蓄的勞務於[導入宿舍・財形儲蓄時的勞資協定與薪資處理](/zh-tw/labor/column/chingin-kojo-roushi-kyotei-shataku-zaikei-roumu)說明。\n\n## 四葉社会保険労務士事務所能提供什麼協助？\n\n四葉社会保険労務士事務所協助含選擇制DC在內的企業型DC導入的勞務面：薪資切出設計的勞務面整理，就業規則・薪資規程・退職金規程・勞資協定的整備，社會保險費・勞動保險費與將來給付影響的整理，以及對員工說明資料製作的支援。企業型年金規約的承認手續與運用商品的選定・投資教育由運營管理機構・金融機構負責，掛金的損金算入等法人稅務由稅理士負責。各為獨立事業體，與客戶直接簽約・直接請款・直接收款，分別另行簽約。本事務所不經手介紹費・回扣。**諮詢免費。** 費用請見[報酬額表](/zh-tw/labor/ryokin)，諮詢入口請見[常見問答](/zh-tw/labor/faq)。\n\n## 常見問題\n\n**Q. 採用選擇制DC後，員工的實領一定會增加嗎？**\nA. 轉為掛金的部分自課稅薪資與標準報酬月額中排除，故所得稅・住民稅・社會保險費的負擔朝下降方向。但因掛金部分不以薪資領取，現金實領本身未必增加。將來的年金與傷病手當金等給付可能下降，故為本人在理解後自行選擇的制度。\n\n**Q. 社會保險費下降，將來領取的年金也會減少嗎？**\nA. 標準報酬月額下降時，以其為基礎計算的老齡厚生年金，以及傷病手當金・生產手當金・育兒休業給付・失業給付等也可能下降，這在機制上確實如此。個別影響額依年齡與加入期間而異，不能一概斷定。請於社會保險窗口與制度資料確認。\n\n**Q. 導入可僅由公司判斷決定嗎？**\nA. 不可。企業型年金規約的作成依確定提撥年金法第3條須取得過半數工會（若無則過半數代表者）的同意，變更就業規則時須依勞動基準法第89條・第90條的手續。欠缺勞資合意的導入無法進行。\n\n**Q. 規約的承認手續與運用商品的選定也能委託社會保險勞務士嗎？**\nA. 規約的承認手續、運用商品陣容的準備與投資教育為運營管理機構・金融機構的領域。本事務所負責薪資設計的勞務面、就業規則・勞資協定的整備、對社會保險影響的整理。稅務則交由稅理士，各為獨立事業體，分別另行簽約。\n\n## 本文依據\n\n- [確定提撥年金法（平成13年法律第88號）](https://laws.e-gov.go.jp/law/413AC0000000088)：第3條（企業型年金規約的承認・過半數工會或過半數代表者的同意）、第4條（規約承認的基準・加入資格不得不當歧視・事業主掛金的計算方法）、第20條（提撥限度額＝具體金額由政令訂定）。e-Gov法令檢索・參照日2026年12月11日。\n- [厚生勞動省：2025年制度修正](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/kyoshutsu/2025kaisei.html)、[厚生勞動省：政令修正公布通知](https://www.mhlw.go.jp/web/t_doc?dataId=00tc9646&dataType=1&pageNo=1)（查核日期：2026年12月11日）\n- 勞動基準法第89條（就業規則的作成・薪資或退職相關記載事項）・第90條（作成・變更時聽取過半數代表者意見與申報）。\n- 選擇制DC因標準報酬月額下降而對社會保險給付（老齡厚生年金・傷病手當金・生產手當金・育兒休業給付・失業給付等）的影響，係自以報酬・薪資為計算基礎的各制度機制作一般性說明。個別影響額未檢證。\n\n公開資料參照日・內容更新日：2026年12月11日。未檢證者為提撥限度額進一步調升的施行日・內容、訂定提撥限度額的政令具體條項號碼，以及導入選擇制DC對個別給付的影響額。\n\n本文為一般性資訊提供。個別的制度設計・規約・稅務・給付判斷，須依最新一次資訊與具體情事，於面談後由有資格者進行。撰文為[浦松丈二](/zh-tw/about/uramatsu)（社會保險勞務士・行政書士・宅地建物取引士）。",
+        "category": "退休金・福利",
+        "keywords": [
+          "企業型DC 中小企業 導入 勞務",
+          "選擇制DC 薪資 社會保險",
+          "DC 中退共 iDeCo 差異",
+          "DC 提撥限度額 62000日圓",
+          "就業規則 勞資合意 DC"
+        ],
+        "tags": [
+          "退休金・福利",
+          "確定提撥年金",
+          "選擇制DC",
+          "社會保險",
+          "就業規則"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社會保險勞務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "採用選擇制DC後，員工的實領一定會增加嗎？",
+            "answer": "轉為掛金的部分自課稅薪資與標準報酬月額中排除，故所得稅・住民稅・社會保險費的負擔朝下降方向。但因掛金部分不以薪資領取，現金實領本身未必增加。將來的年金與傷病手當金等給付可能下降，故為本人在理解後自行選擇的制度。"
+          },
+          {
+            "question": "社會保險費下降，將來領取的年金也會減少嗎？",
+            "answer": "標準報酬月額下降時，以其為基礎計算的老齡厚生年金，以及傷病手當金・生產手當金・育兒休業給付・失業給付等也可能下降，這在機制上確實如此。個別影響額依年齡與加入期間而異，不能一概斷定。請於社會保險窗口與制度資料確認。"
+          },
+          {
+            "question": "導入可僅由公司判斷決定嗎？",
+            "answer": "不可。企業型年金規約的作成依確定提撥年金法第3條須取得過半數工會（若無則過半數代表者）的同意，變更就業規則時須依勞動基準法第89條・第90條的手續。欠缺勞資合意的導入無法進行。"
+          },
+          {
+            "question": "規約的承認手續與運用商品的選定也能委託社會保險勞務士嗎？",
+            "answer": "規約的承認手續、運用商品陣容的準備與投資教育為運營管理機構・金融機構的領域。本事務所負責薪資設計的勞務面、就業規則・勞資協定的整備、對社會保險影響的整理。稅務則交由稅理士，各為獨立事業體，分別另行簽約。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "中小企业导入企业型确定缴款年金（DC）时的劳务要点是什么？",
+        "excerpt": "企业型DC是由事业主缴款、加入者自负盈亏运用的企业年金。尤其「选择制DC」将薪资的一部分转为缴款，虽可降低社会保险费与税负，但将来的年金与伤病手当金等给付也可能下降。导入需要劳资合意、规约与就业规则的整备。",
+        "content": "**先讲结论**：企业型确定缴款年金（DC）是由事业主缴款、加入者（员工）自负盈亏运用的企业年金。尤其「选择制DC」将薪资的一部分转为缴款，一方面可降低社会保险费与税负，另一方面将来的年金与伤病手当金等给付也可能下降，两面相伴。导入少不了劳资合意、规约与就业规则的整备。\n\n本文以社会保险劳务士的立场，为考虑将企业型DC（含选择制）作为退休金・福利制度导入的中小企业经营者・人事，整理劳务面的要点作为信息提供。**制度确认・内容更新日：2026年12月11日。** 规约的承认手续、运用商品的选定与投资教育为运营管理机构及金融机构的领域，缴款的损金算入等法人税务为税理士的领域，各为独立事业体，分别另行签约。\n\n## 企业型DC是什么，与中退共或iDeCo有何不同？\n\n企业型DC是依据2001年（平成13年）开始的确定缴款年金法的企业年金。事业主每月缴款，加入者自行选择运用商品运用，给付额依运用结果而定，原则上自60岁起领取。因容易与相似制度混淆，整理各自的负责窗口与机制差异如下。\n\n| 制度 | 由谁缴款 | 性质 | 主要窗口 |\n|---|---|---|---|\n| 企业型DC | 事业主（选择制实质以本人薪资为原资） | 公司实施的企业年金，需规约承认 | 运营管理机构・金融机构 |\n| 中退共（中小企业退职金共济） | 事业主 | 国家外围团体运营的退休金共济制度 | 勤劳者退职金共济机构 |\n| iDeCo（个人型）・iDeCo＋ | 个人（iDeCo＋由事业主上乘） | 个人任意加入的私人年金 | 国民年金基金联合会・金融机构 |\n\n中退共与iDeCo＋（中小事业主缴款缴纳制度）为另外的制度，于[退休金以中退共或iDeCo＋何者准备](/zh/labor/column/taishokukin-chutaikyo-ideco-plus-chusho-sentaku)说明。本文聚焦于企业型DC，尤其是选择制DC的劳务论点。\n\n## 采用选择制DC后，薪资・社会保险费・实领会如何改变？\n\n选择制DC是将薪资（或奖金）的一部分，以「生涯设计手当」等名目切出，由员工本人选择「缴款为DC掛金」或「以薪资领取」的设计。转为缴款的部分视为事业主缴款，因非属薪资，故自标准报酬月额的计算基础中排除。在此有两面。\n\n| 观点 | 缴款时的方向 | 补充 |\n|---|---|---|\n| 所得税・住民税 | 负担下降 | 缴款不计入课税薪资 |\n| 社会保险费（本人・公司皆是） | 负担下降 | 因标准报酬月额下降 |\n| 将来的老龄厚生年金 | 领取额可能下降 | 因以标准报酬月额为基础计算 |\n| 伤病手当金・生产手当金・育儿休业给付・失业给付等 | 给付额可能下降 | 伤病及生育津贴以标准月报酬为基础；育儿休业及失业给付另按雇用保险工资计算 |\n\n即「实领与社会保险的减轻」与「将来给付的减少」为一体两面。何者较重依年龄与家庭状况而异，故前提是本人在理解机制后自行选择。以社会保险劳务士的立场，协助自薪资与社会保险两面整理此影响，并协助制作对本人的说明资料。运用本身（选择何种商品）为运营管理机构・金融机构的领域。\n\n## 导入所需的劳资合意・规约・就业规则整备是什么？\n\n要实施企业型DC，事业主须作成企业型年金规约，取得厚生劳动大臣（地方厚生局）的承认。作成规约时，依确定缴款年金法第3条，须取得由过半数对象被保险者组织的工会（若无则为过半数代表者）的同意。不能仅由公司单方决定而欠缺劳资合意。\n\n选择制DC若变更薪资规程・薪资体系・退职金规程，亦须整备就业规则。劳动基准法第89条将薪资的决定・计算・支付方法与退职相关事项列为就业规则的记载事项，第90条要求在作成・变更就业规则时听取过半数代表者的意见。并须检讨薪资的切出是否构成劳动条件的不利益变更（本人同意与制度的合理性）。劳资协定与就业规则整备的做法，于[导入时间单位年假时的劳资协定与就业规则](/zh/labor/column/jikantan-nenkyu-dounyu-roushi-kyotei-shugyokisoku)亦可参考。\n\n## 加入对象者的范围与事业主缴款如何设计？\n\n加入者的范围与缴款额以规约订定。确定缴款年金法第4条订定规约的承认基准，要求设有加入资格时不得不当歧视特定者，且事业主缴款须以定额或对薪资乘以一定比率等方法计算。缴款有法令上的上限（缴款限度额），其金额依该法第20条由政令订定。\n\n| 区分 | 企业型DC事业主缴款的月额上限 |\n|---|---|\n| 无其他企业年金制度（仅企业型DC） | 62,000日元 |\n| 并用确定给付型（DB等）其他制度 | 自62,000日元扣除其他制度缴款相当额后之额 |\n\n根据自2026年12月1日起施行的修订，企业型DC每月缴款上限原则上为62,000日元。并用确定给付型（DB）等其他制度时，从62,000日元中扣除其他制度的相当缴款额。仍适用原过渡措施且未触发终止条件的，每月上限仍为27,500日元。如同时参加iDeCo，需另行结合企业型DC等的缴款确认可缴额度。\n\n## 规约手续・运用商品・税务各该向谁咨询？\n\n企业型DC的导入横跨多个领域。依业务分别咨询窗口如下。\n\n| 内容 | 负责 |\n|---|---|\n| 选择制薪资设计的劳务面、就业规则・薪资规程・劳资协定的整备、对社会保险・劳动保险影响的整理、劳动条件的明示 | 社会保险劳务士（本事务所） |\n| 企业型年金规约的承认手续、运用商品阵容的准备、对加入者的投资教育 | 运营管理机构・金融机构 |\n| 事业主缴款的损金算入等法人税务 | 税理士 |\n\n同为福利的论点，宿舍与财形储蓄的劳务于[导入宿舍・财形储蓄时的劳资协定与薪资处理](/zh/labor/column/chingin-kojo-roushi-kyotei-shataku-zaikei-roumu)说明。\n\n## 四葉社会保険労務士事務所能提供什么协助？\n\n四葉社会保険労務士事務所协助含选择制DC在内的企业型DC导入的劳务面：薪资切出设计的劳务面整理，就业规则・薪资规程・退职金规程・劳资协定的整备，社会保险费・劳动保险费与将来给付影响的整理，以及对员工说明资料制作的支援。企业型年金规约的承认手续与运用商品的选定・投资教育由运营管理机构・金融机构负责，缴款的损金算入等法人税务由税理士负责。各为独立事业体，与客户直接签约・直接请款・直接收款，分别另行签约。本事务所不经手介绍费・回扣。**咨询免费。** 费用请见[报酬额表](/zh/labor/ryokin)，咨询入口请见[常见问答](/zh/labor/faq)。\n\n## 常见问题\n\n**Q. 采用选择制DC后，员工的实领一定会增加吗？**\nA. 转为缴款的部分自课税薪资与标准报酬月额中排除，故所得税・住民税・社会保险费的负担朝下降方向。但因缴款部分不以薪资领取，现金实领本身未必增加。将来的年金与伤病手当金等给付可能下降，故为本人在理解后自行选择的制度。\n\n**Q. 社会保险费下降，将来领取的年金也会减少吗？**\nA. 标准报酬月额下降时，以其为基础计算的老龄厚生年金，以及伤病手当金・生产手当金・育儿休业给付・失业给付等也可能下降，这在机制上确实如此。个别影响额依年龄与加入期间而异，不能一概断定。请于社会保险窗口与制度资料确认。\n\n**Q. 导入可仅由公司判断决定吗？**\nA. 不可。企业型年金规约的作成依确定缴款年金法第3条须取得过半数工会（若无则过半数代表者）的同意，变更就业规则时须依劳动基准法第89条・第90条的手续。欠缺劳资合意的导入无法进行。\n\n**Q. 规约的承认手续与运用商品的选定也能委托社会保险劳务士吗？**\nA. 规约的承认手续、运用商品阵容的准备与投资教育为运营管理机构・金融机构的领域。本事务所负责薪资设计的劳务面、就业规则・劳资协定的整备、对社会保险影响的整理。税务则交由税理士，各为独立事业体，分别另行签约。\n\n## 本文依据\n\n- [确定缴款年金法（平成13年法律第88号）](https://laws.e-gov.go.jp/law/413AC0000000088)：第3条（企业型年金规约的承认・过半数工会或过半数代表者的同意）、第4条（规约承认的基准・加入资格不得不当歧视・事业主缴款的计算方法）、第20条（缴款限度额＝具体金额由政令订定）。e-Gov法令检索・参照日2026年12月11日。\n- [厚生劳动省：2025年制度修订](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/kyoshutsu/2025kaisei.html)、[厚生劳动省：关于公布政令修订的通知](https://www.mhlw.go.jp/web/t_doc?dataId=00tc9646&dataType=1&pageNo=1)（查核日期：2026年12月11日）\n- 劳动基准法第89条（就业规则的作成・薪资或退职相关记载事项）・第90条（作成・变更时听取过半数代表者意见与申报）。\n- 选择制DC因标准报酬月额下降而对社会保险给付（老龄厚生年金・伤病手当金・生产手当金・育儿休业给付・失业给付等）的影响，系自以报酬・薪资为计算基础的各制度机制作一般性说明。个别影响额未检证。\n\n公开资料查核及内容更新日期：2026年12月11日。选择制DC对个人给付金额的影响未作核算。\n\n本文为一般性信息提供。个别的制度设计・规约・税务・给付判断，须依最新一次信息与具体情事，于面谈后由有资格者进行。撰文为[浦松丈二](/zh/about/uramatsu)（社会保险劳务士・行政书士・宅地建物取引士）。",
+        "category": "退休金・福利",
+        "keywords": [
+          "企业型DC 中小企业 导入 劳务",
+          "选择制DC 薪资 社会保险",
+          "DC 中退共 iDeCo 差异",
+          "DC 缴款限度额 62000日元",
+          "就业规则 劳资合意 DC"
+        ],
+        "tags": [
+          "退休金・福利",
+          "确定缴款年金",
+          "选择制DC",
+          "社会保险",
+          "就业规则"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社会保险劳务士・行政书士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "采用选择制DC后，员工的实领一定会增加吗？",
+            "answer": "转为缴款的部分自课税薪资与标准报酬月额中排除，故所得税・住民税・社会保险费的负担朝下降方向。但因缴款部分不以薪资领取，现金实领本身未必增加。将来的年金与伤病手当金等给付可能下降，故为本人在理解后自行选择的制度。"
+          },
+          {
+            "question": "社会保险费下降，将来领取的年金也会减少吗？",
+            "answer": "标准报酬月额下降时，以其为基础计算的老龄厚生年金，以及伤病手当金・生产手当金・育儿休业给付・失业给付等也可能下降，这在机制上确实如此。个别影响额依年龄与加入期间而异，不能一概断定。请于社会保险窗口与制度资料确认。"
+          },
+          {
+            "question": "导入可仅由公司判断决定吗？",
+            "answer": "不可。企业型年金规约的作成依确定缴款年金法第3条须取得过半数工会（若无则过半数代表者）的同意，变更就业规则时须依劳动基准法第89条・第90条的手续。欠缺劳资合意的导入无法进行。"
+          },
+          {
+            "question": "规约的承认手续与运用商品的选定也能委托社会保险劳务士吗？",
+            "answer": "规约的承认手续、运用商品阵容的准备与投资教育为运营管理机构・金融机构的领域。本事务所负责薪资设计的劳务面、就业规则・劳资协定的整备、对社会保险影响的整理。税务则交由税理士，各为独立事业体，分别另行签约。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "labor",
+    "slug": "muki-tenkan-tokurei-dai2shu-keikaku-nintei-teinen-go-roumu",
+    "title": "定年後に再雇用した高齢者は、無期転換の特例を使えるのか？",
+    "date": "2026-12-11",
+    "category": "労働法の基本",
+    "excerpt": "定年後に有期契約で再雇用した高齢者も、原則どおりなら通算5年を超えれば無期転換の申込権が発生します。ただし有期雇用特別措置法の第二種計画認定を都道府県労働局長から受けていれば、定年後に引き続き雇用されている期間は通算期間に算入されず、無期転換申込権は発生しません。高年齢者雇用確保措置などの認定要件と、第一種（高度専門職）との違いを社労士の立場で整理します。計画認定の申請・就業規則整備は社労士、認定は都道府県労働局、登記は司法書士、税務は税理士へ、それぞれ独立した事業体として別々にご契約いただきます。",
+    "content": "**結論（先に要点）**：定年後に有期契約で再雇用した高齢者も、原則どおりなら通算5年を超えれば無期転換の申込権が発生します。ただし、有期雇用特別措置法の「第二種計画認定」を都道府県労働局長から受けていれば、定年後に引き続き雇用されている期間は通算期間に算入されず、無期転換申込権は発生しません。認定には高年齢者雇用確保措置などの要件があります。\n\nこの記事は、定年後の継続雇用者を有期契約で雇っている企業の人事・経営者に向けて、社会保険労務士の立場からこの特例と手続の要点を情報提供として整理します。**制度確認・内容更新日：2026年12月11日。** 計画認定の申請と就業規則の整備は社労士の業務で、認定自体は都道府県労働局が行います。登記は司法書士、税務は税理士の領域で、それぞれ独立した事業体として別々にご契約いただきます。\n\n## 定年後再雇用の高齢者にも、通算5年で無期転換権は発生するのか？\n\n労働契約法第18条の無期転換ルールは、同一の使用者との有期労働契約が反復更新されて通算5年を超えたとき、労働者の申込みによって無期労働契約に転換するという仕組みです。これは定年後に有期契約で再雇用された高齢者にも、特段の手当てをしなければそのまま当てはまります。たとえば60歳定年後に1年契約を更新し続けると、通算5年を超えた時点で無期転換申込権が発生しうるということです。\n\n無期転換ルールそのものの基本は[無期転換ルール（通算5年）の実務](/labor/column/muki-tenkan-rule-5nen-jitsumu)で扱っています。本記事は、この原則に対する例外＝有期雇用特別措置法の第二種計画認定に絞ります。\n\n## 有期特措法の第二種計画認定とはどんな特例か？\n\n専門的知識等を有する有期雇用労働者等に関する特別措置法（平成26年法律第137号、2015年〈平成27年〉4月1日施行。以下「有期特措法」）は、無期転換ルールの特例を2つ設けています。このうち「第二種」は、定年後に引き続いて雇用される高齢者を対象にしたものです。\n\n同法第2条第3項第2号は、定年（60歳以上のものに限る）に達した後に引き続いて雇用される有期雇用労働者を「第二種特定有期雇用労働者」と定義します。そして第8条第2項により、第二種計画の認定を受けた事業主（第二種認定事業主）のもとで定年後引き続き雇用されている期間は、労働契約法第18条第1項の通算契約期間に算入されません。その結果、この期間については無期転換申込権が発生しません。\n\n| 項目 | 内容 |\n|---|---|\n| 対象 | 定年（60歳以上）に達した後、引き続いて雇用される有期雇用労働者 |\n| 効果 | 定年後引き続き雇用されている期間は通算5年に算入されない（無期転換申込権が発生しない） |\n| 根拠 | 有期特措法第2条第3項第2号・第6条（第二種計画の認定）・第8条第2項 |\n\n認定を受けていなければ、定年後の有期契約でも通算5年を超えると無期転換申込権が発生し得るする点に注意が必要です。特例は「認定を受けていること」が前提です。\n\n認定を受けた事業主は、対象者との契約締結・更新時に、特例により無期転換申込権が発生しない期間を明示します。\n\n## 認定を受けるには何を申請し、どんな雇用管理措置が必要か？\n\n事業主は、第二種特定有期雇用労働者の特性に応じた雇用管理の計画（第二種計画）を作成し、認定を受けます（有期特措法第6条）。法律上の認定権者は厚生労働大臣ですが、実務上は本社・本店の所在地を管轄する都道府県労働局長に「第二種計画認定・変更申請書」を提出して申請します。\n\n認定の前提として、高年齢者等の雇用の安定等に関する法律（高年齢者雇用安定法）第9条の高年齢者雇用確保措置（65歳までの定年の引上げ・継続雇用制度の導入・定年の定めの廃止のいずれか）を講じていることが必要です。あわせて、申請書では高年齢者雇用推進者の選任などの雇用管理措置を選んで記載します。確保措置を確認できる就業規則の定年規定などの疎明資料を添付します。\n\n| 手続の要素 | 内容 |\n|---|---|\n| 申請先 | 本社・本店所在地を管轄する都道府県労働局長 |\n| 申請書 | 第二種計画認定・変更申請書 |\n| 前提となる措置 | 高年齢者雇用安定法第9条の高年齢者雇用確保措置を講じていること |\n| 添付資料 | 確保措置を確認できる就業規則（定年・継続雇用の規定）など |\n\n継続雇用制度をめぐる近年の経過措置の終了は[継続雇用制度の経過措置が終わるときの労務](/labor/column/keizoku-koyo-rousikyotei-keikasochi-shuryo-2025)で扱っています。申請書の記載事項や最新の様式は、申請前に厚生労働省・都道府県労働局の公式案内で確認します。\n\n## 第一種（高度専門職）の特例と何が違うのか？\n\n有期特措法にはもう一つ「第一種」の特例があります。これは、高度の専門的知識等を有する有期雇用労働者（第一種特定有期雇用労働者）を対象に、第一種計画の認定（同法第4条）を受けた事業主のもとで、一定の期間、無期転換申込権を発生させないものです。\n\n| 区分 | 対象者 | 無期転換申込権が発生しない期間 |\n|---|---|---|\n| 第一種 | 高度の専門的知識等を有し、年収1,075万円以上で、5年を超える一定期間内に完了する業務に就く有期雇用労働者 | 計画に定めた特定有期業務（プロジェクト）の期間（上限10年） |\n| 第二種 | 定年（60歳以上）後に引き続き雇用される高齢者 | 定年後引き続き雇用されている期間 |\n\n第一種は「高度専門職を一定期間のプロジェクトで雇う」場面、第二種は「定年後の継続雇用」の場面で、対象者も認定の計画も要件も別です。定年後再雇用で使うのは第二種です。どちらに当たるかの個別の該当性は、具体的事情に照らして資格者が判断します。本記事では特定の事例の当否は断定しません。\n\n## 計画認定の申請と就業規則整備は誰に依頼すべきか？\n\n第二種計画認定の申請と、継続雇用に関する就業規則・労働条件の整備は社会保険労務士の業務です。認定そのものは都道府県労働局が行います。業務ごとに相談先を分けます。\n\n| 内容 | 担当 |\n|---|---|\n| 第二種計画認定・変更申請書の作成・提出、就業規則（定年・継続雇用規定）の整備、労働条件の明示、労務手続 | 社会保険労務士（当事務所） |\n| 計画の認定 | 都道府県労働局 |\n| 定年・役員に関する商業登記などの登記 | 司法書士 |\n| 退職金・給与に関する法人の税務処理 | 税理士 |\n\n## 四葉社会保険労務士事務所は、何ができますか？\n\n四葉社会保険労務士事務所は、第二種計画認定の申請支援、高年齢者雇用確保措置に沿った就業規則（定年・継続雇用規定）の整備、定年後再雇用の労働条件の明示、無期転換ルールとの関係の整理を支援します。計画の認定は都道府県労働局が行います。登記は司法書士、税務は税理士の担当です。それぞれ独立した事業体として、顧客と直接契約・直接請求・直接入金し、別々にご契約いただきます。当事務所は紹介料・キックバックを扱いません。**ご相談は無料です。** 費用は[報酬額表](/labor/ryokin)、相談の入口は[よくあるご質問](/labor/faq)をご覧ください。\n\n## よくある質問\n\n**Q. 定年後に再雇用した高齢者も、通算5年で無期転換になりますか？**\nA. 何も手当てをしなければ、定年後の有期契約でも労働契約法第18条により通算5年を超えた時点で無期転換申込権が発生しえます。これを発生させないためには、有期特措法の第二種計画認定を都道府県労働局長から受けておく必要があります。\n\n**Q. 第二種計画の認定はどこに申請しますか？**\nA. 本社・本店の所在地を管轄する都道府県労働局長に「第二種計画認定・変更申請書」を提出して申請します。前提として、高年齢者雇用安定法第9条の高年齢者雇用確保措置を講じていることが必要で、就業規則の定年規定などの疎明資料を添付します。\n\n**Q. 第一種の特例との違いは何ですか？**\nA. 第一種は高度の専門的知識等を有する有期雇用労働者を対象に、プロジェクト（特定有期業務）の期間（上限10年）について無期転換申込権を発生させない特例です。第二種は定年後に引き続き雇用される高齢者が対象で、定年後の継続雇用の期間が対象になります。定年後再雇用で使うのは第二種です。\n\n**Q. 認定を受ければ、定年後の有期契約は無期転換しなくてよいのですか？**\nA. 第二種認定事業主のもとで定年後引き続き雇用されている期間は通算期間に算入されないため、その期間について無期転換申込権は発生しません。ただし認定を受けていること・高年齢者雇用確保措置を講じていることが前提で、個別の適用は具体的事情で変わります。該当性は資格者が判断します。\n\n## この記事の根拠\n\n- [専門的知識等を有する有期雇用労働者等に関する特別措置法（平成26年法律第137号）](https://laws.e-gov.go.jp/law/426AC0000000137)：第2条第3項第2号（第二種特定有期雇用労働者＝定年〈60歳以上〉後に引き続き雇用される有期雇用労働者の定義）、第4条（第一種計画の認定）、第6条（第二種計画の認定）、第8条第1項（第一種の特例）・第2項（定年後引き続き雇用されている期間は労働契約法第18条第1項の通算契約期間に算入しない）。2015年（平成27年）4月1日施行。e-Gov法令検索・参照日2026年12月11日。\n- [労働契約法第18条](https://laws.e-gov.go.jp/law/419AC0000000128)：同一使用者との有期労働契約が通算5年を超えて反復更新されたとき、労働者の申込みにより無期労働契約に転換する。\n- [厚生労働省「無期転換ルールについて」](https://www.mhlw.go.jp/stf/newpage_21917.html)\n- 厚生労働省・都道府県労働局「有期雇用特別措置法に基づく第二種計画認定申請」：本社・本店所在地を管轄する都道府県労働局長への申請、「第二種計画認定・変更申請書」、高年齢者雇用安定法第9条の高年齢者雇用確保措置を講じていること、高年齢者雇用推進者の選任などの雇用管理措置、就業規則等の疎明資料の添付。参照日2026年12月11日。\n- 高年齢者等の雇用の安定等に関する法律第9条（高年齢者雇用確保措置＝65歳までの定年の引上げ・継続雇用制度の導入・定年の定めの廃止のいずれか）。\n\n公的資料参照日・内容更新日：2026年12月11日。未検証は、申請様式の最新改定の有無と、個別の事例が第一種・第二種のいずれに該当するかの判断です。\n\n本記事は一般的な情報提供です。個別の認定の該当性・就業規則・労働条件の判断は、最新の一次情報と具体的事情に照らし、面談のうえ資格者が行います。執筆は[浦松丈二](/about/uramatsu)（社会保険労務士・行政書士・宅地建物取引士）です。",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "社会保険労務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+    },
+    "keywords": [
+      "定年後 再雇用 無期転換 特例",
+      "有期特措法 第二種計画認定 申請",
+      "定年後 継続雇用 通算5年 無期転換",
+      "第二種計画認定 都道府県労働局長 申請書",
+      "高年齢者雇用確保措置 高年法9条",
+      "第一種 第二種 無期転換 違い"
+    ],
+    "tags": [
+      "無期転換",
+      "有期特措法",
+      "第二種計画認定",
+      "定年後再雇用",
+      "高齢者雇用",
+      "就業規則"
+    ],
+    "locales": [],
+    "faq": [
+      {
+        "question": "定年後に再雇用した高齢者も、通算5年で無期転換になりますか？",
+        "answer": "何も手当てをしなければ、定年後の有期契約でも労働契約法第18条により通算5年を超えた時点で無期転換申込権が発生しえます。これを発生させないためには、有期特措法の第二種計画認定を都道府県労働局長から受けておく必要があります。"
+      },
+      {
+        "question": "第二種計画の認定はどこに申請しますか？",
+        "answer": "本社・本店の所在地を管轄する都道府県労働局長に「第二種計画認定・変更申請書」を提出して申請します。前提として、高年齢者雇用安定法第9条の高年齢者雇用確保措置を講じていることが必要で、就業規則の定年規定などの疎明資料を添付します。"
+      },
+      {
+        "question": "第一種の特例との違いは何ですか？",
+        "answer": "第一種は高度の専門的知識等を有する有期雇用労働者を対象に、プロジェクト（特定有期業務）の期間（上限10年）について無期転換申込権を発生させない特例です。第二種は定年後に引き続き雇用される高齢者が対象で、定年後の継続雇用の期間が対象になります。定年後再雇用で使うのは第二種です。"
+      },
+      {
+        "question": "認定を受ければ、定年後の有期契約は無期転換しなくてよいのですか？",
+        "answer": "第二種認定事業主のもとで定年後引き続き雇用されている期間は通算期間に算入されないため、その期間について無期転換申込権は発生しません。ただし認定を受けていること・高年齢者雇用確保措置を講じていることが前提で、個別の適用は具体的事情で変わります。該当性は資格者が判断します。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Can rehired older workers after retirement age use the conversion-to-indefinite special exception?",
+        "excerpt": "Rehired older workers on fixed-term contracts also acquire the right to convert to an indefinite contract once the total exceeds five years, unless the employer has the \"Type 2 plan\" certified by the Prefectural Labour Bureau Director. With certification, the period of continued employment after retirement age is not counted, so the conversion right does not arise.",
+        "content": "**Key point:** Even older workers rehired on fixed-term contracts after retirement age acquire, in principle, the right to convert to an indefinite contract once the total exceeds five years. But if the employer has the \"Type 2 plan\" certified by the Prefectural Labour Bureau Director under the Act on Special Measures for Fixed-Term Contract Workers, the period of continued employment after retirement age is not counted toward the total, so the conversion right does not arise. Certification requires measures such as elderly employment security measures.\n\nThis article organizes this special exception and procedure from the standpoint of a Shakai Hoken Roumushi, as general information for the HR and owners of companies employing rehired older workers on fixed-term contracts. **Information reviewed and content updated: December 11, 2026.** Applying for plan certification and preparing work rules are the work of a Shakai Hoken Roumushi; the certification itself is done by the Prefectural Labour Bureau. Registration is for judicial scriveners and tax matters for tax accountants — each an independent entity engaged separately.\n\n## Does the conversion right arise at five years for rehired older workers too?\n\nThe conversion-to-indefinite rule under Article 18 of the Labour Contract Act works as follows: when fixed-term contracts with the same employer are repeatedly renewed and the total exceeds five years, the contract converts to an indefinite one on the worker's application. This applies, without special treatment, to older workers rehired on fixed-term contracts too. For example, if, after retirement at age 60, one-year contracts keep being renewed, the conversion right can arise once the total exceeds five years.\n\nThe basics of the conversion rule itself are covered in [the practice of the conversion-to-indefinite rule (five-year total)](/en/labor/column/muki-tenkan-rule-5nen-jitsumu). This article focuses on the exception to this principle — the Type 2 plan certification under the Act on Special Measures for Fixed-Term Contract Workers.\n\nAt contract execution or renewal, the certified employer must specify the period in which the conversion right does not arise under the exception.\n\n## What is the Type 2 plan certification under the Act on Special Measures?\n\nThe Act on Special Measures for Fixed-Term Contract Workers with Specialized Knowledge, etc. (Act No. 137 of 2014, effective April 1, 2015; the \"Special Measures Act\") sets two exceptions to the conversion-to-indefinite rule. Of these, \"Type 2\" is for older workers who continue to be employed after retirement age.\n\nArticle 2, paragraph 3, item 2 of the Act defines a \"Type 2 specified fixed-term worker\" as a fixed-term worker who continues to be employed after reaching the retirement age (limited to age 60 or older). And under Article 8, paragraph 2, the period during which such a worker continues to be employed after retirement age under a certified employer (a Type 2 certified employer) is not counted toward the total contract period in Article 18, paragraph 1 of the Labour Contract Act. As a result, no conversion right arises for that period.\n\n| Item | Content |\n|---|---|\n| Target | A fixed-term worker who continues to be employed after reaching the retirement age (60 or older) |\n| Effect | The period of continued employment after retirement age is not counted toward the five-year total (no conversion right) |\n| Basis | Special Measures Act Article 2(3)(2), Article 6 (Type 2 plan certification), Article 8(2) |\n\nNote that without certification, the conversion right can arise once the total exceeds five years even on a post-retirement fixed-term contract. The exception is premised on \"having obtained certification.\"\n\n## What do you apply for, and what employment-management measures are required?\n\nThe employer prepares a plan of employment management suited to the characteristics of Type 2 specified fixed-term workers (the Type 2 plan) and obtains certification (Special Measures Act Article 6). The statutory certifying authority is the Minister of Health, Labour and Welfare, but in practice you apply by submitting a \"Type 2 plan certification/change application\" to the Director of the Prefectural Labour Bureau with jurisdiction over the head office.\n\nAs a premise for certification, you must have in place the elderly employment security measures under Article 9 of the Act on Stabilization of Employment of Elderly Persons (raising the retirement age to 65, introducing a continued-employment system, or abolishing the retirement age). The application also records employment-management measures such as appointing an elderly employment promoter. You attach supporting materials such as the work rules showing the security measures.\n\n| Procedural element | Content |\n|---|---|\n| Where to apply | Director of the Prefectural Labour Bureau with jurisdiction over the head office |\n| Application form | Type 2 plan certification/change application |\n| Premise measure | Having in place the elderly employment security measures under Article 9 of the Act on Stabilization of Employment of Elderly Persons |\n| Attachments | Work rules (retirement/continued-employment provisions) showing the security measures, etc. |\n\nThe recent end of transitional measures around the continued-employment system is covered in [the labor when the transitional measures of the continued-employment system end](/en/labor/column/keizoku-koyo-rousikyotei-keikasochi-shuryo-2025). Confirm the application items and the latest form in the official MHLW and Prefectural Labour Bureau guidance before applying.\n\n## How does the Type 1 (highly specialized) exception differ?\n\nThe Special Measures Act has one more exception, \"Type 1.\" It is for fixed-term workers with highly specialized knowledge, etc. (Type 1 specified fixed-term workers): under a Type 1 plan certification (Article 4 of the Act), no conversion right arises for a certain period under a certified employer.\n\n| Category | Target | Period during which no conversion right arises |\n|---|---|---|\n| Type 1 | Fixed-term workers with advanced expertise earning at least ¥10.75 million annually and assigned to work scheduled to finish within a defined period longer than five years | The period of the specified fixed-term work (project) set in the plan (up to 10 years) |\n| Type 2 | Older workers who continue to be employed after retirement age (60 or older) | The period of continued employment after retirement age |\n\nType 1 fits \"employing a highly specialized professional for a fixed-term project,\" and Type 2 fits \"continued employment after retirement age\"; the target, the certified plan and the requirements all differ. What you use for post-retirement rehiring is Type 2. Which one applies in an individual case is judged by a qualified professional in light of the specific facts. This article does not conclude on a particular case.\n\n## Who should you ask for the plan certification application and work-rule preparation?\n\nApplying for Type 2 plan certification and preparing the work rules and working conditions for continued employment are the work of a Shakai Hoken Roumushi. The certification itself is done by the Prefectural Labour Bureau. We split the consultation route by task.\n\n| Content | In charge |\n|---|---|\n| Preparing and submitting the Type 2 plan certification/change application, preparing work rules (retirement/continued-employment provisions), the notice of working conditions, labor procedures | Shakai Hoken Roumushi (our office) |\n| Certification of the plan | Prefectural Labour Bureau |\n| Commercial registration such as of the retirement age or officers | Judicial scrivener |\n| Corporate tax matters on retirement allowances and wages | Tax accountant |\n\n## What can 四葉社会保険労務士事務所 help with?\n\n四葉社会保険労務士事務所 can help with the Type 2 plan certification application, preparing work rules (retirement/continued-employment provisions) in line with the elderly employment security measures, the notice of working conditions for post-retirement rehiring, and organizing the relationship with the conversion-to-indefinite rule. The certification of the plan is done by the Prefectural Labour Bureau. Registration is handled by a judicial scrivener and tax by a tax accountant. Each is an independent entity, with separate direct engagement, billing and payment by the client. Our office does not handle referral fees or kickbacks. **Consultation is free.** See [fees](/en/labor/ryokin) and [the FAQ](/en/labor/faq).\n\n## Frequently asked questions\n\n**Q. Do rehired older workers after retirement age also become indefinite at five years?**\nA. Without special treatment, even a post-retirement fixed-term contract can give rise to the conversion right once the total exceeds five years under Article 18 of the Labour Contract Act. To prevent this, you need to have obtained the Type 2 plan certification from the Director of the Prefectural Labour Bureau in advance.\n\n**Q. Where do you apply for the Type 2 plan certification?**\nA. You submit a \"Type 2 plan certification/change application\" to the Director of the Prefectural Labour Bureau with jurisdiction over the head office. As a premise, you must have in place the elderly employment security measures under Article 9 of the Act on Stabilization of Employment of Elderly Persons, and you attach supporting materials such as the retirement provisions of the work rules.\n\n**Q. How does it differ from the Type 1 exception?**\nA. Type 1 is for fixed-term workers with highly specialized knowledge, etc., and prevents the conversion right from arising for the period of the project (specified fixed-term work, up to 10 years). Type 2 is for older workers who continue to be employed after retirement age, and the period of continued employment after retirement is covered. What you use for post-retirement rehiring is Type 2.\n\n**Q. If we obtain certification, do we no longer need to convert post-retirement fixed-term contracts?**\nA. Because the period of continued employment after retirement age under a Type 2 certified employer is not counted toward the total, no conversion right arises for that period. But it is premised on having obtained certification and on having the elderly employment security measures in place, and individual application varies with the specific facts. Eligibility is judged by a qualified professional.\n\n## Sources\n\n- [Act on Special Measures for Fixed-Term Contract Workers with Specialized Knowledge, etc. (Act No. 137 of 2014)](https://laws.e-gov.go.jp/law/426AC0000000137): Article 2(3)(2) (definition of a Type 2 specified fixed-term worker — a fixed-term worker who continues to be employed after reaching the retirement age of 60 or older), Article 4 (Type 1 plan certification), Article 6 (Type 2 plan certification), Article 8(1) (Type 1 exception) and 8(2) (the period of continued employment after retirement age is not counted toward the total contract period in Labour Contract Act Article 18(1)). Effective April 1, 2015. e-Gov, reviewed December 11, 2026.\n- [Labour Contract Act Article 18](https://laws.e-gov.go.jp/law/419AC0000000128): when fixed-term contracts with the same employer are repeatedly renewed and the total exceeds five years, the contract converts to an indefinite one on the worker's application.\n- [MHLW: Indefinite conversion rule and special measures (Japanese)](https://www.mhlw.go.jp/stf/newpage_21917.html)\n- MHLW and Prefectural Labour Bureaus, \"Application for Type 2 plan certification under the Act on Special Measures for Fixed-Term Contract Workers\": application to the Director of the Prefectural Labour Bureau with jurisdiction over the head office, the \"Type 2 plan certification/change application,\" having in place the elderly employment security measures under Article 9 of the Act on Stabilization of Employment of Elderly Persons, employment-management measures such as appointing an elderly employment promoter, and attaching supporting materials such as the work rules. Reviewed December 11, 2026.\n- Act on Stabilization of Employment of Elderly Persons Article 9 (elderly employment security measures — raising the retirement age to 65, introducing a continued-employment system, or abolishing the retirement age).\n\nSources reviewed and content updated: December 11, 2026. Outstanding matters are whether the application form has had its latest revision and whether an individual case falls under Type 1 or Type 2.\n\nThis article provides general information. Qualified professionals assess individual certification eligibility, work rules and working conditions after consultation, using current primary sources and the facts. Written by [Joji Uramatsu](/en/about/uramatsu) (Shakai Hoken Roumushi, Gyoseishoshi and Registered Real Estate Transaction Specialist).",
+        "category": "Basics of labor law",
+        "keywords": [
+          "rehired older worker conversion to indefinite",
+          "Type 2 plan certification fixed-term special law",
+          "retirement age continued employment 5 years",
+          "Prefectural Labour Bureau Director certification",
+          "elderly employment security measures"
+        ],
+        "tags": [
+          "Basics of labor law",
+          "Conversion to indefinite",
+          "Fixed-term special measures",
+          "Older workers",
+          "Work rules"
+        ],
+        "author": {
+          "name": "Joji Uramatsu",
+          "title": "Shakai Hoken Roumushi (Certified Social Insurance and Labor Consultant), Gyoseishoshi (Certified Administrative Procedures Legal Specialist), Registered Real Estate Transaction Specialist — 四葉社会保険労務士事務所／四葉行政書士事務所"
+        },
+        "faq": [
+          {
+            "question": "Do rehired older workers after retirement age also become indefinite at five years?",
+            "answer": "Without special treatment, even a post-retirement fixed-term contract can give rise to the conversion right once the total exceeds five years under Article 18 of the Labour Contract Act. To prevent this, you need to have obtained the Type 2 plan certification from the Director of the Prefectural Labour Bureau in advance."
+          },
+          {
+            "question": "Where do you apply for the Type 2 plan certification?",
+            "answer": "You submit a \"Type 2 plan certification/change application\" to the Director of the Prefectural Labour Bureau with jurisdiction over the head office. As a premise, you must have in place the elderly employment security measures under Article 9 of the Act on Stabilization of Employment of Elderly Persons, and you attach supporting materials such as the retirement provisions of the work rules."
+          },
+          {
+            "question": "How does it differ from the Type 1 exception?",
+            "answer": "Type 1 is for fixed-term workers with highly specialized knowledge, etc., and prevents the conversion right from arising for the period of the project (specified fixed-term work, up to 10 years). Type 2 is for older workers who continue to be employed after retirement age, and the period of continued employment after retirement is covered. What you use for post-retirement rehiring is Type 2."
+          },
+          {
+            "question": "If we obtain certification, do we no longer need to convert post-retirement fixed-term contracts?",
+            "answer": "Because the period of continued employment after retirement age under a Type 2 certified employer is not counted toward the total, no conversion right arises for that period. But it is premised on having obtained certification and on having the elderly employment security measures in place, and individual application varies with the specific facts. Eligibility is judged by a qualified professional."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "退休年齡後再僱用的高齡者，能使用無期轉換的特例嗎？",
+        "excerpt": "退休後以有期契約再僱用的高齡者，原則上通算超過5年也會發生無期轉換申請權。但若已向都道府縣勞動局長取得有期特措法的「第二種計畫認定」，退休後持續受僱的期間不計入通算，故不發生無期轉換申請權。認定需要高齡者僱用確保措施等要件。",
+        "content": "**先講結論**：退休後以有期契約再僱用的高齡者，若不作特別處理，原則上通算超過5年也會發生無期轉換的申請權。但若已向都道府縣勞動局長取得有期僱用特別措施法的「第二種計畫認定」，退休後持續受僱的期間不計入通算，故不發生無期轉換申請權。認定需要高齡者僱用確保措施等要件。\n\n本文以社會保險勞務士的立場，為以有期契約僱用退休後繼續僱用者的企業人事・經營者，整理此特例與手續的要點作為資訊提供。**制度確認・內容更新日：2026年12月11日。** 計畫認定的申請與就業規則的整備為社會保險勞務士的業務，認定本身由都道府縣勞動局進行。登記為司法書士，稅務為稅理士的領域，各為獨立事業體，分別另行簽約。\n\n## 退休後再僱用的高齡者，通算5年也會發生無期轉換權嗎？\n\n勞動契約法第18條的無期轉換規則，是指與同一使用者的有期勞動契約反覆更新而通算超過5年時，依勞動者的申請轉換為無期勞動契約的機制。若不作特別處理，這對退休後以有期契約再僱用的高齡者亦同樣適用。例如60歲退休後持續更新1年契約，於通算超過5年之時點即可能發生無期轉換申請權。\n\n無期轉換規則本身的基礎於[無期轉換規則（通算5年）實務](/zh-tw/labor/column/muki-tenkan-rule-5nen-jitsumu)說明。本文聚焦於此原則的例外＝有期僱用特別措施法的第二種計畫認定。\n\n## 有期特措法的第二種計畫認定是怎樣的特例？\n\n專門知識等有期僱用勞動者等相關特別措施法（平成26年法律第137號，2015年〈平成27年〉4月1日施行。以下稱「有期特措法」）設有無期轉換規則的2項特例。其中「第二種」針對退休後繼續受僱的高齡者。\n\n同法第2條第3項第2號，將達退休年齡（限60歲以上）後持續受僱的有期僱用勞動者定義為「第二種特定有期僱用勞動者」。並依第8條第2項，在取得第二種計畫認定的事業主（第二種認定事業主）之下，退休後持續受僱的期間不計入勞動契約法第18條第1項的通算契約期間。其結果，此期間不發生無期轉換申請權。\n\n| 項目 | 內容 |\n|---|---|\n| 對象 | 達退休年齡（60歲以上）後持續受僱的有期僱用勞動者 |\n| 效果 | 退休後持續受僱的期間不計入通算5年（不發生無期轉換申請權） |\n| 依據 | 有期特措法第2條第3項第2號・第6條（第二種計畫認定）・第8條第2項 |\n\n須注意，若未取得認定，退休後的有期契約亦可能於累計超過5年時發生無期轉換申請權。特例以「已取得認定」為前提。\n\n取得認定的雇主在與適用對象簽訂或更新契約時，須明確告知因特例不會產生無期轉換申請權的期間。\n\n## 要取得認定須申請什麼、需要何種僱用管理措施？\n\n事業主須作成因應第二種特定有期僱用勞動者特性的僱用管理計畫（第二種計畫），並取得認定（有期特措法第6條）。法律上的認定權者為厚生勞動大臣，惟實務上向管轄本社・本店所在地的都道府縣勞動局長提交「第二種計畫認定・變更申請書」申請。\n\n認定的前提為，須已採行高齡者等僱用安定法（高齡者僱用安定法）第9條的高齡者僱用確保措施（將退休年齡提高至65歲・導入繼續僱用制度・廢除退休年齡規定之任一）。並於申請書中選擇記載高齡者僱用推進者的選任等僱用管理措施，附上可確認確保措施的就業規則退休規定等疏明資料。\n\n| 手續要素 | 內容 |\n|---|---|\n| 申請處 | 管轄本社・本店所在地的都道府縣勞動局長 |\n| 申請書 | 第二種計畫認定・變更申請書 |\n| 前提措施 | 已採行高齡者僱用安定法第9條的高齡者僱用確保措施 |\n| 附件資料 | 可確認確保措施的就業規則（退休・繼續僱用規定）等 |\n\n繼續僱用制度近年經過措施的終了，於[繼續僱用制度經過措施終了時的勞務](/zh-tw/labor/column/keizoku-koyo-rousikyotei-keikasochi-shuryo-2025)說明。申請書的記載事項與最新樣式，請於申請前在厚生勞動省・都道府縣勞動局的官方說明確認。\n\n## 與第一種（高度專門職）的特例有何不同？\n\n有期特措法另有一項「第一種」特例。此係針對具高度專門知識等的有期僱用勞動者（第一種特定有期僱用勞動者），在取得第一種計畫認定（同法第4條）的事業主之下，於一定期間不發生無期轉換申請權。\n\n| 區分 | 對象者 | 不發生無期轉換申請權的期間 |\n|---|---|---|\n| 第一種 | 具高度專業知識、年收入達1,075萬日圓，且受僱於預定在超過5年的一定期間內完成之業務的定期契約勞工 | 計畫所定特定有期業務（專案）的期間（上限10年） |\n| 第二種 | 退休年齡（60歲以上）後持續受僱的高齡者 | 退休後持續受僱的期間 |\n\n第一種適用於「以一定期間的專案僱用高度專門職」的場合，第二種適用於「退休後的繼續僱用」場合，對象者、認定的計畫與要件皆不同。退休後再僱用所使用者為第二種。個別事例屬何者的該當性，須依具體情事由有資格者判斷。本文不就特定事例的當否予以斷定。\n\n## 計畫認定的申請與就業規則整備該委託誰？\n\n第二種計畫認定的申請，以及繼續僱用相關就業規則・勞動條件的整備為社會保險勞務士的業務。認定本身由都道府縣勞動局進行。依業務分別諮詢窗口如下。\n\n| 內容 | 負責 |\n|---|---|\n| 第二種計畫認定・變更申請書的作成・提交、就業規則（退休・繼續僱用規定）的整備、勞動條件的明示、勞務手續 | 社會保險勞務士（本事務所） |\n| 計畫的認定 | 都道府縣勞動局 |\n| 退休年齡・董事相關商業登記等登記 | 司法書士 |\n| 退休金・薪資相關法人稅務 | 稅理士 |\n\n## 四葉社会保険労務士事務所能提供什麼協助？\n\n四葉社会保険労務士事務所協助第二種計畫認定的申請支援、因應高齡者僱用確保措施的就業規則（退休・繼續僱用規定）整備、退休後再僱用勞動條件的明示，以及與無期轉換規則關係的整理。計畫的認定由都道府縣勞動局進行。登記由司法書士、稅務由稅理士負責。各為獨立事業體，與客戶直接簽約・直接請款・直接收款，分別另行簽約。本事務所不經手介紹費・回扣。**諮詢免費。** 費用請見[報酬額表](/zh-tw/labor/ryokin)，諮詢入口請見[常見問答](/zh-tw/labor/faq)。\n\n## 常見問題\n\n**Q. 退休後再僱用的高齡者，通算5年也會轉為無期嗎？**\nA. 若不作特別處理，退休後的有期契約亦可能依勞動契約法第18條於通算超過5年之時點發生無期轉換申請權。為使其不發生，須事先向都道府縣勞動局長取得有期特措法的第二種計畫認定。\n\n**Q. 第二種計畫的認定向何處申請？**\nA. 向管轄本社・本店所在地的都道府縣勞動局長提交「第二種計畫認定・變更申請書」申請。前提為須已採行高齡者僱用安定法第9條的高齡者僱用確保措施，並附上就業規則的退休規定等疏明資料。\n\n**Q. 與第一種特例的差異為何？**\nA. 第一種針對具高度專門知識等的有期僱用勞動者，就專案（特定有期業務，上限10年）的期間不發生無期轉換申請權。第二種對象為退休後持續受僱的高齡者，涵蓋退休後繼續僱用的期間。退休後再僱用所使用者為第二種。\n\n**Q. 取得認定後，退休後的有期契約就不需轉為無期了嗎？**\nA. 在第二種認定事業主之下，退休後持續受僱的期間不計入通算，故該期間不發生無期轉換申請權。惟以已取得認定・已採行高齡者僱用確保措施為前提，個別適用依具體情事而異。該當性由有資格者判斷。\n\n## 本文依據\n\n- [專門知識等有期僱用勞動者等相關特別措施法（平成26年法律第137號）](https://laws.e-gov.go.jp/law/426AC0000000137)：第2條第3項第2號（第二種特定有期僱用勞動者＝達退休年齡〈60歲以上〉後持續受僱的有期僱用勞動者之定義）、第4條（第一種計畫認定）、第6條（第二種計畫認定）、第8條第1項（第一種特例）・第2項（退休後持續受僱的期間不計入勞動契約法第18條第1項的通算契約期間）。2015年（平成27年）4月1日施行。e-Gov法令檢索・參照日2026年12月11日。\n- [勞動契約法第18條](https://laws.e-gov.go.jp/law/419AC0000000128)：與同一使用者的有期勞動契約反覆更新而通算超過5年時，依勞動者的申請轉換為無期勞動契約。\n- [日本厚生勞動省：無期轉換規則與特例（日文）](https://www.mhlw.go.jp/stf/newpage_21917.html)\n- 厚生勞動省・都道府縣勞動局「有期僱用特別措施法之第二種計畫認定申請」：向管轄本社・本店所在地的都道府縣勞動局長申請、「第二種計畫認定・變更申請書」、須已採行高齡者僱用安定法第9條的高齡者僱用確保措施、高齡者僱用推進者的選任等僱用管理措施、就業規則等疏明資料的附上。參照日2026年12月11日。\n- 高齡者等僱用安定法第9條（高齡者僱用確保措施＝將退休年齡提高至65歲・導入繼續僱用制度・廢除退休年齡規定之任一）。\n\n公開資料參照日・內容更新日：2026年12月11日。未檢證者為申請樣式最新修訂的有無，以及個別事例屬第一種或第二種的判斷。\n\n本文為一般性資訊提供。個別的認定該當性・就業規則・勞動條件判斷，須依最新一次資訊與具體情事，於面談後由有資格者進行。撰文為[浦松丈二](/zh-tw/about/uramatsu)（社會保險勞務士・行政書士・宅地建物取引士）。",
+        "category": "勞動法基礎",
+        "keywords": [
+          "退休再僱用 高齡者 無期轉換",
+          "第二種計畫認定 有期特措法",
+          "退休後 持續僱用 5年",
+          "都道府縣勞動局長 認定",
+          "高齡者僱用確保措施"
+        ],
+        "tags": [
+          "勞動法基礎",
+          "無期轉換",
+          "有期特別措施",
+          "高齡者",
+          "就業規則"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社會保險勞務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "退休後再僱用的高齡者，通算5年也會轉為無期嗎？",
+            "answer": "若不作特別處理，退休後的有期契約亦可能依勞動契約法第18條於通算超過5年之時點發生無期轉換申請權。為使其不發生，須事先向都道府縣勞動局長取得有期特措法的第二種計畫認定。"
+          },
+          {
+            "question": "第二種計畫的認定向何處申請？",
+            "answer": "向管轄本社・本店所在地的都道府縣勞動局長提交「第二種計畫認定・變更申請書」申請。前提為須已採行高齡者僱用安定法第9條的高齡者僱用確保措施，並附上就業規則的退休規定等疏明資料。"
+          },
+          {
+            "question": "與第一種特例的差異為何？",
+            "answer": "第一種針對具高度專門知識等的有期僱用勞動者，就專案（特定有期業務，上限10年）的期間不發生無期轉換申請權。第二種對象為退休後持續受僱的高齡者，涵蓋退休後繼續僱用的期間。退休後再僱用所使用者為第二種。"
+          },
+          {
+            "question": "取得認定後，退休後的有期契約就不需轉為無期了嗎？",
+            "answer": "在第二種認定事業主之下，退休後持續受僱的期間不計入通算，故該期間不發生無期轉換申請權。惟以已取得認定・已採行高齡者僱用確保措施為前提，個別適用依具體情事而異。該當性由有資格者判斷。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "退休年龄后再雇用的高龄者，能使用无期转换的特例吗？",
+        "excerpt": "退休后以有期合同再雇用的高龄者，原则上通算超过5年也会发生无期转换申请权。但若已向都道府县劳动局长取得有期特措法的「第二种计划认定」，退休后持续受雇的期间不计入通算，故不发生无期转换申请权。认定需要高龄者雇用确保措施等要件。",
+        "content": "**先讲结论**：退休后以有期合同再雇用的高龄者，若不作特别处理，原则上通算超过5年也会发生无期转换的申请权。但若已向都道府县劳动局长取得有期雇用特别措施法的「第二种计划认定」，退休后持续受雇的期间不计入通算，故不发生无期转换申请权。认定需要高龄者雇用确保措施等要件。\n\n本文以社会保险劳务士的立场，为以有期合同雇用退休后继续雇用者的企业人事・经营者，整理此特例与手续的要点作为信息提供。**制度确认・内容更新日：2026年12月11日。** 计划认定的申请与就业规则的整备为社会保险劳务士的业务，认定本身由都道府县劳动局进行。登记为司法书士，税务为税理士的领域，各为独立事业体，分别另行签约。\n\n## 退休后再雇用的高龄者，通算5年也会发生无期转换权吗？\n\n劳动合同法第18条的无期转换规则，是指与同一使用者的有期劳动合同反复更新而通算超过5年时，依劳动者的申请转换为无期劳动合同的机制。若不作特别处理，这对退休后以有期合同再雇用的高龄者亦同样适用。例如60岁退休后持续更新1年合同，于通算超过5年之时点即可能发生无期转换申请权。\n\n无期转换规则本身的基础于[无期转换规则（通算5年）实务](/zh/labor/column/muki-tenkan-rule-5nen-jitsumu)说明。本文聚焦于此原则的例外＝有期雇用特别措施法的第二种计划认定。\n\n## 有期特措法的第二种计划认定是怎样的特例？\n\n专门知识等有期雇用劳动者等相关特别措施法（平成26年法律第137号，2015年〈平成27年〉4月1日施行。以下称「有期特措法」）设有无期转换规则的2项特例。其中「第二种」针对退休后继续受雇的高龄者。\n\n同法第2条第3项第2号，将达退休年龄（限60岁以上）后持续受雇的有期雇用劳动者定义为「第二种特定有期雇用劳动者」。并依第8条第2项，在取得第二种计划认定的事业主（第二种认定事业主）之下，退休后持续受雇的期间不计入劳动合同法第18条第1项的通算合同期间。其结果，此期间不发生无期转换申请权。\n\n| 项目 | 内容 |\n|---|---|\n| 对象 | 达退休年龄（60岁以上）后持续受雇的有期雇用劳动者 |\n| 效果 | 退休后持续受雇的期间不计入通算5年（不发生无期转换申请权） |\n| 依据 | 有期特措法第2条第3项第2号・第6条（第二种计划认定）・第8条第2项 |\n\n须注意，若未取得认定，退休后的有期合同亦可能于累计超过5年时发生无期转换申请权。特例以「已取得认定」为前提。\n\n取得认定的用人单位在与适用对象签订或续签合同时，须明确告知因特例不产生无固定期限合同转换申请权的期间。\n\n## 要取得认定须申请什么、需要何种雇用管理措施？\n\n事业主须作成因应第二种特定有期雇用劳动者特性的雇用管理计划（第二种计划），并取得认定（有期特措法第6条）。法律上的认定权者为厚生劳动大臣，惟实务上向管辖本社・本店所在地的都道府县劳动局长提交「第二种计划认定・变更申请书」申请。\n\n认定的前提为，须已采行高龄者等雇用安定法（高龄者雇用安定法）第9条的高龄者雇用确保措施（将退休年龄提高至65岁・导入继续雇用制度・废除退休年龄规定之任一）。并于申请书中选择记载高龄者雇用推进者的选任等雇用管理措施，附上可确认确保措施的就业规则退休规定等疏明资料。\n\n| 手续要素 | 内容 |\n|---|---|\n| 申请处 | 管辖本社・本店所在地的都道府县劳动局长 |\n| 申请书 | 第二种计划认定・变更申请书 |\n| 前提措施 | 已采行高龄者雇用安定法第9条的高龄者雇用确保措施 |\n| 附件资料 | 可确认确保措施的就业规则（退休・继续雇用规定）等 |\n\n继续雇用制度近年经过措施的终了，于[继续雇用制度经过措施终了时的劳务](/zh/labor/column/keizoku-koyo-rousikyotei-keikasochi-shuryo-2025)说明。申请书的记载事项与最新样式，请于申请前在厚生劳动省・都道府县劳动局的官方说明确认。\n\n## 与第一种（高度专门职）的特例有何不同？\n\n有期特措法另有一项「第一种」特例。此系针对具高度专门知识等的有期雇用劳动者（第一种特定有期雇用劳动者），在取得第一种计划认定（同法第4条）的事业主之下，于一定期间不发生无期转换申请权。\n\n| 区分 | 对象者 | 不发生无期转换申请权的期间 |\n|---|---|---|\n| 第一种 | 具备高度专业知识、年收入达1,075万日元，且从事预定在超过5年的一定期限内完成之业务的固定期限合同劳动者 | 计划所定特定有期业务（专案）的期间（上限10年） |\n| 第二种 | 退休年龄（60岁以上）后持续受雇的高龄者 | 退休后持续受雇的期间 |\n\n第一种适用于「以一定期间的专案雇用高度专门职」的场合，第二种适用于「退休后的继续雇用」场合，对象者、认定的计划与要件皆不同。退休后再雇用所使用者为第二种。个别事例属何者的该当性，须依具体情事由有资格者判断。本文不就特定事例的当否予以断定。\n\n## 计划认定的申请与就业规则整备该委托谁？\n\n第二种计划认定的申请，以及继续雇用相关就业规则・劳动条件的整备为社会保险劳务士的业务。认定本身由都道府县劳动局进行。依业务分别咨询窗口如下。\n\n| 内容 | 负责 |\n|---|---|\n| 第二种计划认定・变更申请书的作成・提交、就业规则（退休・继续雇用规定）的整备、劳动条件的明示、劳务手续 | 社会保险劳务士（本事务所） |\n| 计划的认定 | 都道府县劳动局 |\n| 退休年龄・董事相关商业登记等登记 | 司法书士 |\n| 退休金・薪资相关法人税务 | 税理士 |\n\n## 四葉社会保険労務士事務所能提供什么协助？\n\n四葉社会保険労務士事務所协助第二种计划认定的申请支援、因应高龄者雇用确保措施的就业规则（退休・继续雇用规定）整备、退休后再雇用劳动条件的明示，以及与无期转换规则关系的整理。计划的认定由都道府县劳动局进行。登记由司法书士、税务由税理士负责。各为独立事业体，与客户直接签约・直接请款・直接收款，分别另行签约。本事务所不经手介绍费・回扣。**咨询免费。** 费用请见[报酬额表](/zh/labor/ryokin)，咨询入口请见[常见问答](/zh/labor/faq)。\n\n## 常见问题\n\n**Q. 退休后再雇用的高龄者，通算5年也会转为无期吗？**\nA. 若不作特别处理，退休后的有期合同亦可能依劳动合同法第18条于通算超过5年之时点发生无期转换申请权。为使其不发生，须事先向都道府县劳动局长取得有期特措法的第二种计划认定。\n\n**Q. 第二种计划的认定向何处申请？**\nA. 向管辖本社・本店所在地的都道府县劳动局长提交「第二种计划认定・变更申请书」申请。前提为须已采行高龄者雇用安定法第9条的高龄者雇用确保措施，并附上就业规则的退休规定等疏明资料。\n\n**Q. 与第一种特例的差异为何？**\nA. 第一种针对具高度专门知识等的有期雇用劳动者，就专案（特定有期业务，上限10年）的期间不发生无期转换申请权。第二种对象为退休后持续受雇的高龄者，涵盖退休后继续雇用的期间。退休后再雇用所使用者为第二种。\n\n**Q. 取得认定后，退休后的有期合同就不需转为无期了吗？**\nA. 在第二种认定事业主之下，退休后持续受雇的期间不计入通算，故该期间不发生无期转换申请权。惟以已取得认定・已采行高龄者雇用确保措施为前提，个别适用依具体情事而异。该当性由有资格者判断。\n\n## 本文依据\n\n- [专门知识等有期雇用劳动者等相关特别措施法（平成26年法律第137号）](https://laws.e-gov.go.jp/law/426AC0000000137)：第2条第3项第2号（第二种特定有期雇用劳动者＝达退休年龄〈60岁以上〉后持续受雇的有期雇用劳动者之定义）、第4条（第一种计划认定）、第6条（第二种计划认定）、第8条第1项（第一种特例）・第2项（退休后持续受雇的期间不计入劳动合同法第18条第1项的通算合同期间）。2015年（平成27年）4月1日施行。e-Gov法令检索・参照日2026年12月11日。\n- [劳动合同法第18条](https://laws.e-gov.go.jp/law/419AC0000000128)：与同一使用者的有期劳动合同反复更新而通算超过5年时，依劳动者的申请转换为无期劳动合同。\n- [日本厚生劳动省：无固定期限转换规则和特例（日文）](https://www.mhlw.go.jp/stf/newpage_21917.html)\n- 厚生劳动省・都道府县劳动局「有期雇用特别措施法之第二种计划认定申请」：向管辖本社・本店所在地的都道府县劳动局长申请、「第二种计划认定・变更申请书」、须已采行高龄者雇用安定法第9条的高龄者雇用确保措施、高龄者雇用推进者的选任等雇用管理措施、就业规则等疏明资料的附上。参照日2026年12月11日。\n- 高龄者等雇用安定法第9条（高龄者雇用确保措施＝将退休年龄提高至65岁・导入继续雇用制度・废除退休年龄规定之任一）。\n\n公开资料参照日・内容更新日：2026年12月11日。未检证者为申请样式最新修订的有无，以及个别事例属第一种或第二种的判断。\n\n本文为一般性信息提供。个别的认定该当性・就业规则・劳动条件判断，须依最新一次信息与具体情事，于面谈后由有资格者进行。撰文为[浦松丈二](/zh/about/uramatsu)（社会保险劳务士・行政书士・宅地建物取引士）。",
+        "category": "劳动法基础",
+        "keywords": [
+          "退休再雇用 高龄者 无期转换",
+          "第二种计划认定 有期特措法",
+          "退休后 持续雇用 5年",
+          "都道府县劳动局长 认定",
+          "高龄者雇用确保措施"
+        ],
+        "tags": [
+          "劳动法基础",
+          "无期转换",
+          "有期特别措施",
+          "高龄者",
+          "就业规则"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社会保险劳务士・行政书士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "退休后再雇用的高龄者，通算5年也会转为无期吗？",
+            "answer": "若不作特别处理，退休后的有期合同亦可能依劳动合同法第18条于通算超过5年之时点发生无期转换申请权。为使其不发生，须事先向都道府县劳动局长取得有期特措法的第二种计划认定。"
+          },
+          {
+            "question": "第二种计划的认定向何处申请？",
+            "answer": "向管辖本社・本店所在地的都道府县劳动局长提交「第二种计划认定・变更申请书」申请。前提为须已采行高龄者雇用安定法第9条的高龄者雇用确保措施，并附上就业规则的退休规定等疏明资料。"
+          },
+          {
+            "question": "与第一种特例的差异为何？",
+            "answer": "第一种针对具高度专门知识等的有期雇用劳动者，就专案（特定有期业务，上限10年）的期间不发生无期转换申请权。第二种对象为退休后持续受雇的高龄者，涵盖退休后继续雇用的期间。退休后再雇用所使用者为第二种。"
+          },
+          {
+            "question": "取得认定后，退休后的有期合同就不需转为无期了吗？",
+            "answer": "在第二种认定事业主之下，退休后持续受雇的期间不计入通算，故该期间不发生无期转换申请权。惟以已取得认定・已采行高龄者雇用确保措施为前提，个别适用依具体情事而异。该当性由有资格者判断。"
+          }
+        ]
+      }
+    }
   }
 ];
