@@ -1,11 +1,11 @@
 ---
 title: "Requirements for a property to start a farm restaurant or farm stay on farmland in an urbanization-control area"
-excerpt: "On farmland in an urbanization-control area, check the agricultural plan, conversion rules and planning permission separately. An agricultural-facility route for a qualifying farm restaurant does not automatically cover guest rooms. Lodging also needs its own legal basis."
+excerpt: "Check the agricultural plan, farmland conversion and planning rules separately. A restaurant and guest rooms in the same building do not qualify together under the farm-restaurant land-use rule. Lodging permits are a separate question."
 category: "Business & investment real estate"
 faqHeading: "Frequently asked questions"
 ---
 
-**In short:** Before signing for farmland in an urbanization-control area, check three separate matters: the agricultural land-use plan, farmland conversion and planning permission. A qualifying farm restaurant may be allowed within a designated agricultural-use zone. That rule does not allow you to add guest rooms to the same building.
+**In short:** Before committing to farmland in an urbanization-control area, check the agricultural land-use plan, conversion rules and planning permission separately. A qualifying farm restaurant may operate in a designated agricultural-use zone. If the same building also provides lodging, the building as a whole falls outside this restaurant category.
 
 For farmers and operators who want to use land they own or lease to open a farm restaurant or farm stay, this guide sets out what to check about the property and its use, in the order of the statute and public materials. Because whether a given case is allowed varies with each municipality's and prefecture's practice, prior consultation before deciding on the land is the premise.
 
@@ -46,7 +46,9 @@ The 180-day cap is a limit on one route, not a universal licensing threshold. A 
 
 ## How do you meet the "the farmer runs it themselves" requirement, the area and the road frontage?
 
-Identify who will run and manage the restaurant and where its ingredients will come from. For prepared dishes, MAFF guidance looks for at least 50% by quantity or value of qualifying ingredients: the farmer’s own produce, alone or together with eligible local produce, and qualifying processed products. Accommodation in the same facility is not covered by this restaurant classification. Mark the dining room, kitchen and guest rooms separately on the plan when consulting agricultural, planning and health authorities.
+Identify who will establish and manage the restaurant, then list the ingredients used to prepare its dishes. Under MAFF guidance, at least 50% of all those ingredients, measured by quantity or value, must qualify. Count the farmer’s own produce, or that produce together with produce from farms in the facility’s municipality or agricultural promotion area. Eligible processed foods made from such produce also count.
+
+The 50% test concerns ingredients, not the share of floor space occupied by the restaurant. If the same building also provides lodging, the whole facility, not just the guest rooms, falls outside the farm-restaurant category in Article 1(iii)(c). Show the municipality a plan that includes the guest rooms and ask whether another siting route is available. A lodging permit or notification does not resolve the land-use question.
 
 Use the siting rules for the actual municipality. Niigata City, for example, requires the site and building to match the business plan and assesses the width and length of road frontage and the road width up to the nearest junction. Do not assume a nationwide floor-area cap or that the restaurant must be ancillary to a processing plant. For another use, see [building permission in a control area](https://luck428.com/en/column/golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka).
 
@@ -68,7 +70,7 @@ Yotsuba Real Estate Co., Ltd. handles property research and brokerage. Permit pr
 A. Ownership alone is not enough. Check the agricultural land-use plan, conversion permission under Article 4 or a specific exception, and eligibility under planning rules. Classification as an agricultural facility is not permission to build in a control area.
 
 **Q. Can a farm restaurant be built even in an agricultural-use zone (blue land)?**
-A. A restaurant set up and managed by a qualifying farmer and principally serving qualifying produce may be considered for classification as agricultural-facility land. The land remains in the zone, unlike removal under an Item 27 plan. Confirm conversion and planning requirements before signing.
+A. A restaurant set up and managed by a qualifying farmer and principally serving qualifying produce may be considered for classification as agricultural-facility land. The land remains in the zone, unlike removal under an Item 27 plan. Confirm conversion and planning requirements before signing. A restaurant that shares its building with guest accommodation does not qualify under this category.
 
 **Q. Does a farm stay need a hotel-business permit or a residential-lodging-business notification?**
 A. The number of days is not enough to decide. Notification is an option for a qualifying residence that meets the facilities and residential-use tests, local restrictions and the cap of 180 days actually accommodating guests. A dedicated or year-round lodge normally needs an Inns and Hotels Act permit. Any floor-area exemption for an experience guesthouse does not dispense with that permit.
@@ -78,8 +80,8 @@ A. No. We check the property documents, rights and road access and provide broke
 
 ## Sources
 
-- [Agricultural Land Act (農地法)](https://laws.e-gov.go.jp/law/327AC0000000229), Arts. 4–5; [Enforcement Regulations](https://laws.e-gov.go.jp/law/327M50010000079), Arts. 29(iv) and 53(iv). MAFF: [regional-plan exception procedure](https://www.maff.go.jp/j/keiei/koukai/nouchi_seido/attach/pdf/nouchi_sandan-230.pdf).
-- [Agricultural Promotion Areas Act (農業振興地域の整備に関する法律)](https://laws.e-gov.go.jp/law/344AC0000000058), Arts. 3(iv) and 13(2); [Enforcement Regulations](https://laws.e-gov.go.jp/law/344M50010000045), Arts. 1(iii)(c) and 4-5(1)(xxvii). Cabinet Office: [nationwide extension](https://www.chisou.go.jp/tiiki/kokusentoc/r020331_nouka.html); MAFF: [agricultural-area guidelines](https://www.maff.go.jp/j/nousin/noukei/totiriyo/t_sinko/attach/pdf/sinko_03-13.pdf), part 2, section 4(3).
+- [Agricultural Land Act (農地法)](https://laws.e-gov.go.jp/law/327AC0000000229), Arts. 4–5; [Enforcement Regulations](https://laws.e-gov.go.jp/law/327M50010000079), Arts. 29(iv) and 53(iv). MAFF: [regional-plan exception procedure](https://www.maff.go.jp/j/nousin/noukei/totiriyo/attach/pdf/nouchi_tenyo-102.pdf#page=11).
+- [Agricultural Promotion Areas Act (農業振興地域の整備に関する法律)](https://laws.e-gov.go.jp/law/344AC0000000058), Arts. 3(iv) and 13(2); [Enforcement Regulations](https://laws.e-gov.go.jp/law/344M50010000045), Arts. 1(iii)(c) and 4-5(1)(xxvii). Cabinet Office: [nationwide extension](https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/wg/nousui/20200409/gijiroku0409.pdf#page=3); MAFF: [agricultural-area guidelines](https://www.maff.go.jp/j/nousin/noukei/totiriyo/t_sinko/attach/pdf/sinko_03-44.pdf#page=14), part 2, section 4(3), items 1, 3(b) and 4 (revised 1 December 2026).
 - [City Planning Act (都市計画法)](https://laws.e-gov.go.jp/law/343AC0000000100), Arts. 29, 34 and 43; [Niigata City’s farm-restaurant standards](https://www.city.niigata.lg.jp/business/norinsuisan/nouringyo/nogyo-sesaku/noresuornochiku.html); [Building Standards Act (建築基準法)](https://laws.e-gov.go.jp/law/325AC0000000201), Arts. 6 and 6-2.
 - [Inns and Hotels Act (旅館業法)](https://laws.e-gov.go.jp/law/323AC0000000138), Art. 3; [Enforcement Regulations](https://www.mhlw.go.jp/web/t_doc?dataId=79090000), Art. 5(1)(iv) and (2); MHLW’s [lodging Q&A](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000111008.html). [Residential Lodging Business Act (住宅宿泊事業法)](https://laws.e-gov.go.jp/law/429AC0000000065), Arts. 2, 3 and 18; Japan Tourism Agency: [host guidance](https://www.mlit.go.jp/kankocho/minpaku/business/host/).
 - [Food Sanitation Act (食品衛生法)](https://laws.e-gov.go.jp/law/322AC0000000233), Arts. 51 and 55; Legal Affairs Bureau: [registration of rights and of physical particulars](https://houmukyoku.moj.go.jp/homu/touki1.html).
