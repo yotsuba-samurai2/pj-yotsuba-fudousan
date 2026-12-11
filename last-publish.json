@@ -1,8 +1,63 @@
 {
-  "dryRun": false,
-  "runAt": "2026-12-11T18:56:15.857Z",
+  "dryRun": true,
+  "runAt": "2026-12-11T23:52:24.764Z",
   "todayJst": "2026-12-12",
-  "targets": [],
+  "targets": [
+    {
+      "key": "labor:kigyogata-dc-kakutei-kyoshutsu-nenkin-dounyu-roushi-roumu",
+      "business": "labor",
+      "slug": "kigyogata-dc-kakutei-kyoshutsu-nenkin-dounyu-roushi-roumu",
+      "title": "中小企業が企業型確定拠出年金（DC）を導入するときの労務の要点は？",
+      "date": "2026-12-11",
+      "category": "退職金・年金",
+      "path": "/labor/column/kigyogata-dc-kakutei-kyoshutsu-nenkin-dounyu-roushi-roumu"
+    },
+    {
+      "key": "labor:muki-tenkan-tokurei-dai2shu-keikaku-nintei-teinen-go-roumu",
+      "business": "labor",
+      "slug": "muki-tenkan-tokurei-dai2shu-keikaku-nintei-teinen-go-roumu",
+      "title": "定年後に再雇用した高齢者は、無期転換の特例を使えるのか？",
+      "date": "2026-12-11",
+      "category": "労働法の基本",
+      "path": "/labor/column/muki-tenkan-tokurei-dai2shu-keikaku-nintei-teinen-go-roumu"
+    },
+    {
+      "key": "legal:kaiso-unko-kyoka-dealer-number-jidosha-hanbai",
+      "business": "legal",
+      "slug": "kaiso-unko-kyoka-dealer-number-jidosha-hanbai",
+      "title": "自動車販売業の回送運行許可（ディーラーナンバー）はどう取るのか？",
+      "date": "2026-12-11",
+      "category": "許認可・開業の手続き（行政書士の実務から）",
+      "path": "/legal/column/kaiso-unko-kyoka-dealer-number-jidosha-hanbai"
+    },
+    {
+      "key": "legal:tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei",
+      "business": "legal",
+      "slug": "tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei",
+      "title": "特定活動46号の申請書類：中国・台湾出身者の学歴証明、指定書と転職時の変更許可",
+      "date": "2026-12-11",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei"
+    },
+    {
+      "key": "realestate:chugokugo-pro-sokochi-toshi-jidai-kaitei-koshin-kyozetsu-dd",
+      "business": "realestate",
+      "slug": "chugokugo-pro-sokochi-toshi-jidai-kaitei-koshin-kyozetsu-dd",
+      "title": "中国語話者の専門家向け：底地（そこち）に投資する前に確認する地代・更新・出口のデューデリ",
+      "date": "2026-12-11",
+      "category": "投資・事業用不動産",
+      "path": "/column/chugokugo-pro-sokochi-toshi-jidai-kaitei-koshin-kyozetsu-dd"
+    },
+    {
+      "key": "realestate:nouka-restaurant-nouhaku-chosei-kuiki-nochi-tenyo-bukken",
+      "business": "realestate",
+      "slug": "nouka-restaurant-nouhaku-chosei-kuiki-nochi-tenyo-bukken",
+      "title": "市街化調整区域の農地で農家レストラン・農泊を始める物件の要件は？",
+      "date": "2026-12-11",
+      "category": "投資・事業用不動産",
+      "path": "/column/nouka-restaurant-nouhaku-chosei-kuiki-nochi-tenyo-bukken"
+    }
+  ],
   "held": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1389,6 +1444,6 @@
     }
   ],
   "blocked": "86本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "held",
+  "outcome": "dry-run",
   "httpStatus": "409"
 }

@@ -1,8 +1,15 @@
-# コラムの自動公開とSearch Consoleの確認（2026/12/12 3:57:33）
+# コラムの自動公開とSearch Consoleの確認（2026/12/12 8:53:53）
 
 ## 正午の自動公開
 
-- 公開結果：保留
+- 公開結果：dry-run
+- dry-run（公開していません）：公開予定 6本
+  - https://luck428.com/labor/column/kigyogata-dc-kakutei-kyoshutsu-nenkin-dounyu-roushi-roumu　中小企業が企業型確定拠出年金（DC）を導入するときの労務の要点は？
+  - https://luck428.com/labor/column/muki-tenkan-tokurei-dai2shu-keikaku-nintei-teinen-go-roumu　定年後に再雇用した高齢者は、無期転換の特例を使えるのか？
+  - https://luck428.com/legal/column/kaiso-unko-kyoka-dealer-number-jidosha-hanbai　自動車販売業の回送運行許可（ディーラーナンバー）はどう取るのか？
+  - https://luck428.com/legal/column/tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei　特定活動46号の申請書類：中国・台湾出身者の学歴証明、指定書と転職時の変更許可
+  - https://luck428.com/column/chugokugo-pro-sokochi-toshi-jidai-kaitei-koshin-kyozetsu-dd　中国語話者の専門家向け：底地（そこち）に投資する前に確認する地代・更新・出口のデューデリ
+  - https://luck428.com/column/nouka-restaurant-nouhaku-chosei-kuiki-nochi-tenyo-bukken　市街化調整区域の農地で農家レストラン・農泊を始める物件の要件は？
 - 公開した記事：0本
 - 公開保留：86本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。
 - 保留中（自動公開していない）：86本
@@ -183,8 +190,8 @@
 
 ## Search Console
 
-- サイトマップを送り直しました（https://luck428.com/sitemap.xml）
-- 確認の対象：直近45日の日本語コラム 177本（今回確かめたのは84本）
+- dry-run のため、Search Console への接続・サイトマップ送信・URL検査を行っていません
+- 確認の対象：直近45日の日本語コラム 177本（今回確かめたのは0本）
 - 登録済み（PASS）111本・除外（NEUTRAL）66本・エラー（FAIL）0本・未確認 0本
 
 ## 手でリクエストする候補（公開から3日以上たって未登録）
