@@ -1,0 +1,108 @@
+{
+  "todayJst": "2026-12-12",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/590",
+  "generationStatus": "validated",
+  "generatedCount": 6,
+  "reviewResult": "success",
+  "reviewReportAvailable": true,
+  "reviewPass": true,
+  "findings": {
+    "blocker": 0,
+    "major": 0,
+    "minor": 4
+  },
+  "reviewFindings": [
+    {
+      "file": "scripts/labor-columns/en/251-kigyogata-dc-kakutei-kyoshutsu-nenkin-dounyu-roushi-roumu.md",
+      "severity": "minor",
+      "issue": "英文の概要で “invests them” の指示対象が暗示されている。リード・表・FAQから掛金と分かり、本人が運用する意味は変わらない。",
+      "fix": "次回校正時に employer makes contributions and the member chooses how to invest them のように明確にする。"
+    },
+    {
+      "file": "scripts/labor-columns/252-muki-tenkan-tokurei-dai2shu-keikaku-nintei-teinen-go-roumu.md",
+      "severity": "minor",
+      "issue": "通常ルールの各該当更新時に明示する2項目は正しい。特例の直前の文と異なり、一般ルールにも書面等が必要な旨が同じ文で明示されていない。",
+      "fix": "4言語の通常ルールにも書面（法定要件を満たす電子的方法を含む）で明示すると補う。"
+    },
+    {
+      "file": "scripts/legal-columns/217-kaiso-unko-kyoka-dealer-number-jidosha-hanbai.md",
+      "severity": "minor",
+      "issue": "関東の販売業の月平均12両と大型車・輸入車の換算は正しく別表リンクもあるが、別表1その二注1の1両未満の切上げまで要約されていない。境界に近い実績の読者には注記が有用。",
+      "fix": "次回は4言語で端数は同表の注記に従う旨も添える。各月12両や3か月実数36両が必須という説明にはしない。"
+    },
+    {
+      "file": "scripts/legal-columns/en/216-tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei.md",
+      "severity": "minor",
+      "issue": "英語等の一部の役割表・著者表記では事務所名が訳名のみ。独立事業体と担当の意味に誤りはないが、各言語で日本語の正式表記を保つ編集方針には揺れがある。",
+      "fix": "英語等の初出・役割表には正式な日本語名を添え、訳名を説明として残す。ほかの対象記事の同様の表記も次回の校正で統一する。"
+    }
+  ],
+  "registeredCount": 6,
+  "qualityEligibleCount": 6,
+  "heldCount": 0,
+  "scheduledCount": 0,
+  "unverifiedSourceCount": 0,
+  "publishedCount": null,
+  "articles": [
+    {
+      "key": "realestate:chugokugo-pro-sokochi-toshi-jidai-kaitei-koshin-kyozetsu-dd",
+      "fingerprint": "8497b8754e1e71d0b4716f3d04bd61b7095c2212f15ed9565205839453a3c946",
+      "title": "中国語話者の専門家向け：底地（そこち）に投資する前に確認する地代・更新・出口のデューデリ",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:nouka-restaurant-nouhaku-chosei-kuiki-nochi-tenyo-bukken",
+      "fingerprint": "53abcfea32e8eb0fdb185b92ffb4c4d483848b44f96b84a0eac91ef79182dbe1",
+      "title": "市街化調整区域の農地で農家レストラン・農泊を始める物件の要件は？",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei",
+      "fingerprint": "6f6bcdd26a950e3202aecb73168412039a0b7f3a0a3f8b75ea8efebb03fcfec2",
+      "title": "特定活動46号の申請書類：中国・台湾出身者の学歴証明、指定書と転職時の変更許可",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:kaiso-unko-kyoka-dealer-number-jidosha-hanbai",
+      "fingerprint": "fc41871fc75d1e84c5659fab4ec40c3d92adaa8f6bd1cdb88366f4493c308cc8",
+      "title": "自動車販売業の回送運行許可（ディーラーナンバー）はどう取るのか？",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:kigyogata-dc-kakutei-kyoshutsu-nenkin-dounyu-roushi-roumu",
+      "fingerprint": "13bb69e9bee9c553ae1f62a9227e9973ea4412f0cae5f5a9566c16ad2776ba4f",
+      "title": "中小企業が企業型確定拠出年金（DC）を導入するときの労務の要点は？",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:muki-tenkan-tokurei-dai2shu-keikaku-nintei-teinen-go-roumu",
+      "fingerprint": "668fa50c5ff65e31d826fab84ed64ca899edfc847929d6e9c1aa2832537334fe",
+      "title": "定年後に再雇用した高齢者は、無期転換の特例を使えるのか？",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    }
+  ]
+}
