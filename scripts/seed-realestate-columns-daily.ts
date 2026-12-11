@@ -4571,6 +4571,48 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/toushi"],
   },
+  {
+    file: "244-chugokugo-pro-sokochi-toshi-jidai-kaitei-koshin-kyozetsu-dd.md",
+    slug: "chugokugo-pro-sokochi-toshi-jidai-kaitei-koshin-kyozetsu-dd",
+    title:
+      "中国語話者の専門家向け：底地（そこち）に投資する前に確認する地代・更新・出口のデューデリ",
+    publishedAt: "2026-12-11",
+    category: "投資・事業用不動産",
+    excerpt:
+      "底地に投資するとは、借地権が付いた土地の所有権を、地代を受け取る立場として買うことです。取得前に見るのは地代の改定余地と滞納リスク、更新・建替えの見通し、将来の出口。普通借地権では更新拒絶に正当の事由が必要ですが、定期借地権には法定更新がありません。地代や更新料・建替承諾料は、適用法と契約内容を確認します。東京都文京区の宅地建物取引士兼行政書士が、中国本土・台湾の専門家向けに条文から整理します。",
+    keywords: [
+      "底地 投資 購入前 DD",
+      "借地借家法 第11条 地代等増減請求権",
+      "借地 更新拒絶 正当事由 第6条",
+      "底地 借地権 同時売却 等価交換",
+      "財産評価基本通達 借地権割合 底地 評価",
+    ],
+    tags: ["投資・事業用不動産", "借地権", "底地", "中国語"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi"],
+  },
+  {
+    file: "245-nouka-restaurant-nouhaku-chosei-kuiki-nochi-tenyo-bukken.md",
+    slug: "nouka-restaurant-nouhaku-chosei-kuiki-nochi-tenyo-bukken",
+    title:
+      "市街化調整区域の農地で農家レストラン・農泊を始める物件の要件は？",
+    publishedAt: "2026-12-11",
+    category: "投資・事業用不動産",
+    excerpt:
+      "市街化調整区域の農地で農家レストランや農泊を始める前に、農用地利用計画、農地転用、開発・建築規制を別々に確認します。農用地区域（青地）内でも、要件を満たす農家レストランは農業用施設用地への用途区分変更を検討できます。ただし同じ建物で宿泊を兼ねると、建物全体がこの扱いの対象外です。飲食・宿泊の営業許可や届出も整理します。",
+    keywords: [
+      "農家レストラン 市街化調整区域 農地 物件",
+      "農泊 農家民宿 住宅宿泊事業法 旅館業法",
+      "農地転用 農地法4条 5条 農振除外",
+      "農用地区域 農業用施設用地 用途区分変更 農振除外",
+      "都市計画法 34条 開発許可 調整区域",
+    ],
+    tags: ["投資・事業用不動産", "許認可", "農地転用", "市街化調整区域"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi"],
+  },
 ];
 
 function toPlainText(md: string): string {

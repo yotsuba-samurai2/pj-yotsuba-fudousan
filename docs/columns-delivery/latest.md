@@ -1,62 +1,31 @@
-# コラム生成・レビュー・公開判定（2026-12-09）
+# コラム生成・レビュー・公開判定（2026-12-12）
 
 - 生成・機械検証：成功 6本
-- レビュー処理：success ／ 判定：false
-- レビュー指摘：blocker 0／major 3／minor 3
-- 今回の候補指紋に対応する公開証跡登録：0本
-- 自動公開の品質候補：0本
-- 品質保留：6本 ／ 公開日待ち：0本
-- 未確認の一次資料：17件
+- レビュー処理：success ／ 判定：true
+- レビュー指摘：blocker 0／major 0／minor 4
+- 今回の候補指紋に対応する公開証跡登録：6本
+- 自動公開の品質候補：6本
+- 品質保留：0本 ／ 公開日待ち：0本
+- 未確認の一次資料：0件
 - 本番公開：この処理では実行していません。公開済み件数は未照会です。
 
-正午の自動公開に渡せる品質候補は0本です。6本は保留、0本は公開日待ちです。
+6本は品質確認済み候補です。手動保留・既存DB・公開日・有効期限を公開実行時に再判定します。公開完了は実行結果で確認してください。
 未確認記事の品質保留はforceでも解除しません。
 
 ## 記事別の判定
 
-- ぱちんこ店（風営法4号営業）を出す物件はどう選ぶ？用途地域と保全対象施設からの距離：held（realestate:pachinko-7go-bukken-youken-hozen-taisho-kyori）
-  - 公開レビュー記録が未登録です
-  - 独立レビューに未解決の重大な指摘があります
-  - 未確認一次資料：https://laws.e-gov.go.jp/law/323AC0000000122 — 風営法第2条第1項第4号（まあじゃん屋・ぱちんこ屋）・第5号（ゲームセンター等、4号を除く）・第3条・第4条第2項第1号/第2号・第13条（営業時間）
-  - 未確認一次資料：https://laws.e-gov.go.jp/law/359CO0000000319 — 風営法施行令第6条＝制限地域の基準（住居集合地域・保全対象施設の周囲おおむね100メートルを限度・必要最小限度）
-  - 未確認一次資料：https://laws.e-gov.go.jp/law/325AC0000000201 — 建築基準法第48条・別表第二（遊技場の用途制限）・第87条（用途変更200㎡超）・別表第一（特殊建築物）
-- 機械式立体駐車場が建つ土地を相続した——撤去費用とピット埋戻しは誰の負担で売る？：held（realestate:souzoku-kikaishiki-rittai-chushajo-tochi-baikyaku）
-  - 公開レビュー記録が未登録です
-  - 独立レビューに未解決の重大な指摘があります
-  - 未確認一次資料：https://laws.e-gov.go.jp/law/129AC0000000089 — 民法第562条(追完)・第563条(代金減額)・第564条(損害賠償・解除)・第566条(種類品質不適合の通知1年)・第572条(担保責任免除特約でも知って告げなかった事実は免責されない)
-  - 未確認一次資料：https://www.mlit.go.jp/jidosha/jidosha_tk2_000020.html — 国土交通省『機械式立体駐車場の安全対策に関するガイドライン』＝利用者の安全確保と維持管理
-  - 未確認一次資料：https://laws.e-gov.go.jp/law/325AC0000000201 — 建築基準法第12条（定期報告・昇降機等の定期検査報告）
-- 旧耐震の区分マンションを買う前に確認する耐震診断と建替え決議（中国語圏の実務者向け）：held（realestate:chugokugo-pro-kyutaishin-kubun-mansion-tatekae-ketsugi-dd）
-  - 公開レビュー記録が未登録です
-  - 独立レビューに未解決の重大な指摘があります
-  - 未確認一次資料：https://laws.e-gov.go.jp/law/337AC0000000069 — 区分所有法第62条＝建替え決議は区分所有者及び議決権の各5分の4以上（原則）
-  - 未確認一次資料：https://www.mansion-info.mlit.go.jp/wp-content/uploads/2025/10/km_kaisei_mansion.pdf — 令和7年法律第47号＝公布2025年5月30日・施行2026年4月1日、建替え決議は原則5分の4維持・耐震性不足等の事由で各4分の3へ緩和、所在不明区分所有者を母数から除外
-  - 未確認一次資料：https://laws.e-gov.go.jp/law/407AC0000000123 — 耐震改修促進法＝所有者の耐震診断・改修の努力義務、新耐震基準は1981年6月1日施行の施行令改正
-  - 未確認一次資料：https://laws.e-gov.go.jp/law/412AC0000000149 — マンション管理適正化法＝管理計画認定制度
-- 外国人が日本で起業するなら、スタートアップビザと経営・管理ビザのどちらから？：held（legal:startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo）
-  - 公開レビュー記録が未登録です
-  - 独立レビューに未解決の重大な指摘があります
-  - 未確認一次資料：https://www.moj.go.jp/isa/ — 在留資格『経営・管理』上陸基準省令改正＝令和7年10月16日施行・資本金等3,000万円以上・常勤職員1人以上・日本語/本人要件（従来の500万円/2人雇用代替は見直し）
-  - 未確認一次資料：https://www.meti.go.jp/ — 経済産業省 外国人起業活動促進事業（スタートアップビザ）＝自治体の起業準備活動計画の確認・確認証明書交付、2025年1月の国家戦略特区スキーム一本化
-  - 未確認一次資料：https://laws.e-gov.go.jp/law/326CO0000000319 — 出入国管理及び難民認定法 別表第一の二『経営・管理』・別表第一の五『特定活動』
-  - 未確認一次資料：https://laws.e-gov.go.jp/law/326AC1000000004 — 行政書士法第1条の3（申請取次等の業務）
-- 社会福祉法人を設立するには？所轄庁の認可、基本財産、評議員会までの流れ：held（legal:shakaifukushi-hojin-setsuritsu-ninka-youken-nagare）
-  - 公開レビュー記録が未登録です
-  - 独立レビューに未解決の重大な指摘があります
-  - 未確認一次資料：https://laws.e-gov.go.jp/law/326AC1000000045 — 社会福祉法第22条(定義)・第25条(資産)・第30条(所轄庁)・第31条(設立認可)・第34条(成立)・第36条(機関設置)・第37条(会計監査人)・第40条第3項(評議員は理事の員数超)・第44条第3項(理事6人以上・監事2人以上)・第59条/59条の2(届出・情報公開)
-- デジタルノマド（特定活動）の人材を、日本の会社は雇えるのか：held（labor:digital-nomad-tokutei-katsudo-ukeire-roumu-shakaihoken）
-  - 公開レビュー記録が未登録です
-  - 独立レビューに未解決の重大な指摘があります
-  - 未確認一次資料：https://www.moj.go.jp/isa/applications/status/designatedactivities10_00001.html — デジタルノマド＝本人は特定活動告示第53号・配偶者子は第54号、在留6か月更新不可・在留カード不交付(中長期在留者でない)・日本国内の機関との雇用/請負不可・資格外活動原則不許可・年収1,000万円以上・民間医療保険・ビザ免除かつ租税条約締結国・令和6年3月31日施行
-  - 未確認一次資料：https://laws.e-gov.go.jp/law/322AC0000000049 — 労働基準法第9条（労働者の定義）／昭和60年労働基準法研究会報告の労働者性判断基準
+- 中国語話者の専門家向け：底地（そこち）に投資する前に確認する地代・更新・出口のデューデリ：quality-eligible（realestate:chugokugo-pro-sokochi-toshi-jidai-kaitei-koshin-kyozetsu-dd）
+- 市街化調整区域の農地で農家レストラン・農泊を始める物件の要件は？：quality-eligible（realestate:nouka-restaurant-nouhaku-chosei-kuiki-nochi-tenyo-bukken）
+- 特定活動46号の申請書類：中国・台湾出身者の学歴証明、指定書と転職時の変更許可：quality-eligible（legal:tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei）
+- 自動車販売業の回送運行許可（ディーラーナンバー）はどう取るのか？：quality-eligible（legal:kaiso-unko-kyoka-dealer-number-jidosha-hanbai）
+- 中小企業が企業型確定拠出年金（DC）を導入するときの労務の要点は？：quality-eligible（labor:kigyogata-dc-kakutei-kyoshutsu-nenkin-dounyu-roushi-roumu）
+- 定年後に再雇用した高齢者は、無期転換の特例を使えるのか？：quality-eligible（labor:muki-tenkan-tokurei-dai2shu-keikaku-nintei-teinen-go-roumu）
 
 ## レビューの指摘
 
-- [major] scripts/realestate-columns/243-chugokugo-pro-kyutaishin-kubun-mansion-tatekae-ketsugi-dd.md：核心が近時改正の区分所有法（令和7年法律第47号・2026年4月1日施行／建替え決議は原則5分の4維持、耐震性不足等で各4分の3へ緩和）に依拠するが、一次資料の直接読取りが環境制約で未完（国交省/法務省PDFはバイナリ、e-GovはJS描画で条文本文を取得不可、curl不許可）。拡張Web検索による複数の独立照合では本文の記載（『3分の2に下がった』は誤りとの注記を含む）と一致し誤りは検出されなかったが、一次確定ができていない。 ／ 修正案：資格者が国土交通省・法務省の改正概要および e-Gov の区分所有法第62条・附則を直接参照して施行日・多数決要件・緩和事由を確定したうえで公開する。
-- [major] scripts/legal-columns/214-startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo.md：核心が近時改正の在留資格『経営・管理』上陸基準（令和7年10月16日施行・資本金等3,000万円以上・常勤職員1人以上・日本語/本人要件）とスタートアップビザ（最長2年・2025年1月スキーム一本化）に依拠するが、出入国在留管理庁の一次ページがWebFetch 403で直接読取り未完。複数の二次情報で記載内容は一致確認済みだが一次確定ができていない。 ／ 修正案：資格者が出入国在留管理庁『経営・管理（令和7年10月16日からの取扱い）』と経済産業省の外国人起業活動促進事業ページを直接参照し、3,000万円・常勤職員・施行日・在留期間・一本化時期を確定して公開する。
-- [major] scripts/labor-columns/250-digital-nomad-tokutei-katsudo-ukeire-roumu-shakaihoken.md：核心が2024年新設のデジタルノマド在留資格（本人=特定活動告示第53号/配偶者子=第54号・6か月更新不可・在留カード不交付・年収1,000万円・民間医療保険・ビザ免除かつ租税条約締結国・令和6年3月31日施行）に依拠するが、moj.go.jpおよび在外公館ページがWebFetch 403で一次直読未完。在外公館引用を含む複数の二次情報で一致確認済みだが一次確定ができていない。 ／ 修正案：資格者が出入国在留管理庁『特定活動（デジタルノマド等）』の案内・告示別添を直接参照し、告示号・在留期間・就労不可・年収/保険要件・対象国を確定して公開する。
-- [minor] scripts/realestate-columns/241-pachinko-7go-bukken-youken-hozen-taisho-kyori.md：風営法第2条第1項第4号/第5号・第4条第2項・第13条、施行令第6条（周囲おおむね100m限度）、建築基準法別表第二/第87条の引用は拡張Web検索で記載と一致し、2016改正の号移動（7号→4号）も確認できたが、e-GovはJS描画で条文本文を直接取得できず一次直読は未完。別表第二の工業地域における遊技場の面積制限は検索でも確定できず本文は『別の制限に注意』と留保している。 ／ 修正案：公開前にe-Govの風営法・施行令第6条・建築基準法別表第二を資格者が直接確認し、根拠の記録を一次資料に差し替える。
-- [minor] scripts/realestate-columns/242-souzoku-kikaishiki-rittai-chushajo-tochi-baikyaku.md：民法第562〜564条・第566条・第572条、建築基準法第12条、租税特別措置法第39条、駐車場法第20条、国交省『機械式立体駐車場の安全対策に関するガイドライン』の引用はいずれも安定した基本法令で内容整合だが、cited go.jpページ（e-Gov・国交省）を許可ツールで直接取得できず一次直読は未完。 ／ 修正案：公開前にe-Gov民法/建築基準法と国交省ガイドラインページを直接確認して根拠を記録する（内容は基本法令で誤りの蓋然性は低い）。
-- [minor] scripts/legal-columns/215-shakaifukushi-hojin-setsuritsu-ninka-youken-nagare.md：社会福祉法人の機関設計（理事会・評議員会・監事・会計監査人）は厚労省HTML（newpage_13282）を直接取得して確認でき、理事6人以上・監事2人以上・評議員は理事の員数を超える数も厚労省/総務省資料で確認。ただし第31条(認可)・第34条(成立)・各条項番号の条文本文はe-Gov直読できず、特定社会福祉法人の会計監査人基準（収益30億円/負債60億円）は政令・見直しの経緯があり本文も要確認と留保している。 ／ 修正案：公開前にe-Gov社会福祉法の該当条項と最新の政令で特定社会福祉法人の規模基準を資格者が確定する。
+- [minor] scripts/labor-columns/en/251-kigyogata-dc-kakutei-kyoshutsu-nenkin-dounyu-roushi-roumu.md：英文の概要で “invests them” の指示対象が暗示されている。リード・表・FAQから掛金と分かり、本人が運用する意味は変わらない。 ／ 修正案：次回校正時に employer makes contributions and the member chooses how to invest them のように明確にする。
+- [minor] scripts/labor-columns/252-muki-tenkan-tokurei-dai2shu-keikaku-nintei-teinen-go-roumu.md：通常ルールの各該当更新時に明示する2項目は正しい。特例の直前の文と異なり、一般ルールにも書面等が必要な旨が同じ文で明示されていない。 ／ 修正案：4言語の通常ルールにも書面（法定要件を満たす電子的方法を含む）で明示すると補う。
+- [minor] scripts/legal-columns/217-kaiso-unko-kyoka-dealer-number-jidosha-hanbai.md：関東の販売業の月平均12両と大型車・輸入車の換算は正しく別表リンクもあるが、別表1その二注1の1両未満の切上げまで要約されていない。境界に近い実績の読者には注記が有用。 ／ 修正案：次回は4言語で端数は同表の注記に従う旨も添える。各月12両や3か月実数36両が必須という説明にはしない。
+- [minor] scripts/legal-columns/en/216-tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei.md：英語等の一部の役割表・著者表記では事務所名が訳名のみ。独立事業体と担当の意味に誤りはないが、各言語で日本語の正式表記を保つ編集方針には揺れがある。 ／ 修正案：英語等の初出・役割表には正式な日本語名を添え、訳名を説明として残す。ほかの対象記事の同様の表記も次回の校正で統一する。
 
-実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/48186032258
+実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/590

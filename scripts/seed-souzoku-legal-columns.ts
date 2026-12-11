@@ -82,6 +82,18 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/services/visa",
+  ],
+  "kaiso-unko-kyoka-dealer-number-jidosha-hanbai": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/rentacar-jikayou-yusho-kashiwatashi-kyoka-nagare",
+  ],
   "startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo": [
     "/legal/services",
     "/legal/services/visa",
@@ -1833,6 +1845,19 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei": [
+    "特定活動",
+    "平成2年法務省告示第131号",
+    "指定書",
+    "日本語能力試験N1",
+  ],
+  "kaiso-unko-kyoka-dealer-number-jidosha-hanbai": [
+    "回送運行許可",
+    "ディーラーナンバー",
+    "道路運送車両法第36条の2",
+    "臨時運行許可",
+    "地方運輸局長",
+  ],
   "startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo": [
     "特定活動",
     "経営・管理",
@@ -5220,6 +5245,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei": [],
+  "kaiso-unko-kyoka-dealer-number-jidosha-hanbai": [],
   "startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo": [],
   "shakaifukushi-hojin-setsuritsu-ninka-youken-nagare": [],
   "tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui": [],
@@ -10987,6 +11014,58 @@ const ARTICLES: Array<{
       "公益認定",
       "公益法人制度改革",
       "一般社団法人",
+      "業際",
+      "行政書士",
+    ],
+  },
+  {
+    file: "216-tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei.md",
+    slug: "tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei",
+    date: "2026-12-11",
+    title:
+      "特定活動46号の申請書類：中国・台湾出身者の学歴証明、指定書と転職時の変更許可",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "中国・台湾出身者が特定活動46号を申請するとき、どの学校の何を証明するのか。日本語専攻と学歴要件の違い、接客を含む職務の説明、指定書と契約先が変わる際の在留資格変更許可を整理します。",
+    keywords: [
+      "特定活動46号 本邦大学卒業者 平成2年法務省告示第131号",
+      "特定活動46号 日本語 N1 BJT480点 学歴要件",
+      "特定活動46号 学歴証明 高度専門士 日本語専攻",
+      "特定活動46号 指定書 活動範囲 在留資格変更",
+      "特定活動46号 申請取次 行政書士 中国 台湾",
+      "特定活動46号 契約先変更 転職 学位証明",
+    ],
+    tags: [
+      "出入国管理及び難民認定法",
+      "特定活動46号",
+      "本邦大学卒業者",
+      "申請取次",
+      "業際",
+      "行政書士",
+    ],
+  },
+  {
+    file: "217-kaiso-unko-kyoka-dealer-number-jidosha-hanbai.md",
+    slug: "kaiso-unko-kyoka-dealer-number-jidosha-hanbai",
+    date: "2026-12-11",
+    title:
+      "自動車販売業の回送運行許可（ディーラーナンバー）はどう取るのか？",
+    category: "許認可・開業の手続き（行政書士の実務から）",
+    excerpt:
+      "回送運行許可の有効期間は上限5年です。販売店が仮ナンバーと使い分ける場面、関東の販売実績基準と申請窓口、公道走行前の自賠責・保安基準・番号標・許可証の確認、返納と取消しの扱いを解説します。",
+    keywords: [
+      "回送運行許可 ディーラーナンバー 道路運送車両法第36条の2",
+      "回送運行許可 有効期間 上限5年 地方運輸局長 返納",
+      "回送運行許可 仮ナンバー 臨時運行許可 第35条 違い",
+      "回送運行許可 対象 製作 販売 整備 取扱台数",
+      "ディーラーナンバー 番号標 許可証 自賠責 保安基準",
+      "回送運行許可 申請 行政書士 中古車販売 開業",
+    ],
+    tags: [
+      "道路運送車両法",
+      "回送運行許可",
+      "ディーラーナンバー",
+      "臨時運行許可",
       "業際",
       "行政書士",
     ],
