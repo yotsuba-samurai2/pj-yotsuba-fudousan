@@ -82,6 +82,7 @@ export type LegalServicePageProps = {
   ctaHeading?: string;
   /** CTAリード文の上書き（2026-07-27）。省略時はvariant→テナント既定 */
   ctaSubtext?: string;
+  hideCta?: boolean;
   children: ReactNode; // H2セクション群（疑問文H2＝表示のみ・FAQPageは/faq専用）
 };
 
@@ -178,7 +179,7 @@ export async function LegalServicePage(p: LegalServicePageProps) {
         </aside>
       </article>
 
-      <div className="mx-auto max-w-3xl px-4">
+      {!p.hideCta && <div className="mx-auto max-w-3xl px-4">
         <CtaBand
           businessKey="legal"
           variant={p.ctaVariant}
@@ -186,7 +187,7 @@ export async function LegalServicePage(p: LegalServicePageProps) {
           heading={p.ctaHeading}
           subtext={p.ctaSubtext}
         />
-      </div>
+      </div>}
     </>
   );
 }
