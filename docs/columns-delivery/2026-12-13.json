@@ -1,0 +1,90 @@
+{
+  "todayJst": "2026-12-13",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/591",
+  "generationStatus": "validated",
+  "generatedCount": 6,
+  "reviewResult": "success",
+  "reviewReportAvailable": true,
+  "reviewPass": true,
+  "findings": {
+    "blocker": 0,
+    "major": 0,
+    "minor": 1
+  },
+  "reviewFindings": [
+    {
+      "file": "scripts/legal-columns/zh/218-biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu.md",
+      "severity": "minor",
+      "issue": "簡体字で「登录」と「登记」を併用。冒頭の括弧で対応関係を明示しており、意味や法的要件に齟齬はない。",
+      "fix": "任意の表記整理。日本語の登録表示を示す必要のない一般説明は「登记」に寄せると読みやすい。"
+    }
+  ],
+  "registeredCount": 6,
+  "qualityEligibleCount": 6,
+  "heldCount": 0,
+  "scheduledCount": 0,
+  "unverifiedSourceCount": 0,
+  "publishedCount": null,
+  "articles": [
+    {
+      "key": "realestate:scrap-yard-kinzoku-kuzu-saisei-shigen-jorei-bukken-ricchi",
+      "fingerprint": "a9616d7355a79c70e79e67f19ae46518074a50bad8ac6111ce6e3dd191cc2ded",
+      "title": "金属スクラップ・再生資源ヤードを置ける土地か—近年の『ヤード条例』で物件選びはどう変わったか",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:souzoku-hisai-kubun-shoyu-mansion-saiken-torikowashi-baikyaku",
+      "fingerprint": "0b2caf110e31378daef59be825dd3c0e8f024dc97eb8a63871661bbf02e82181",
+      "title": "相続した被災マンションをどうするか：再建・取壊し・売却への備え",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu",
+      "fingerprint": "0fdffd11f235d04dd605c00ef284caf7cd85e938c4610eb8aa4d8d940986403b",
+      "title": "ビルメン会社の『都道府県知事登録』——建築物衛生法の登録8業種の要件と申請",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan",
+      "fingerprint": "aa22891a9944cb46d53d43424f7d15e308f8a1a2c8d6b8e492e74efd9eb842b1",
+      "title": "J-SkipとJ-Findの違いは？高度専門職のポイント制との使い分け",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho",
+      "fingerprint": "eea91c616b1dd72ffe1a842e3714cfd3286da2ea3eb388cbf5fce04267719b0e",
+      "title": "中途採用比率の公表義務とは？常時301人以上の企業が公表する項目",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku",
+      "fingerprint": "61be313be469579584d25db276a618452b609602d086441dfb522d07fba99341",
+      "title": "くるみん・えるぼし認定を取る意味はありますか？取得基準・申請・入札や税での活用",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    }
+  ]
+}
