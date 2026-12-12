@@ -88,3 +88,18 @@ describe("料金の全出力が物件の正本に一致する", () => {
 it("limits the Japanese fee hub language links to existing translations", () => {
   expect(getColumnSwitchLocales("/bunkyo/chukai-033", {}, "ja")).toEqual(["ja"]);
 });
+
+it("labels the aggregate data timestamp rather than promising same-day availability checks", () => {
+  const stats = { slug: "nezu", publicListings: 2, fee033Listings: 0, advertisingAllowedListings: 2, privateAvailableListings: null, totalAvailableListings: null, updatedAt: "2026-11-25T02:00:00Z" };
+  const labels = {
+    ja: "一覧全件の空室確認日ではありません",
+    en: "not the date when every listing was checked",
+    "zh-tw": "不代表所有物件都在當天確認過空房狀況",
+    zh: "不代表所有房源都在当天核实过空置情况",
+  } as const;
+  for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
+    const html = renderToStaticMarkup(<RentalDiscoveryStats locale={locale} stats={stats} />);
+    expect(html).toContain(labels[locale]);
+    expect(html).toContain('dateTime="2026-11-25T02:00:00Z"');
+  }
+});
