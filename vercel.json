@@ -8,7 +8,9 @@
     "deploymentEnabled": {
       "feat/nonresident-company-review-20261006": false,
       "feat/nonresident-company-column-publish-20261006": false,
-      "feat/nonresident-bank-terms-review-20261006": false
+      "feat/nonresident-bank-terms-review-20261006": false,
+      "review/yotsuba-20261129-school-inquiry": false,
+      "review/yotsuba-20261129-source-comparison": false
     }
   }
 }
