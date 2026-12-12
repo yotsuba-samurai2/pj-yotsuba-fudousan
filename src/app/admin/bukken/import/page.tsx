@@ -202,6 +202,7 @@ function RentalImportBatch({operator}:{operator:string}) {
   return (
     <div className="mx-auto max-w-3xl p-6">
       <Link href="/admin/bukken" className="text-sm text-primary underline">物件管理へ戻る</Link>
+      <Link href="/admin/bukken/rotation" className="ml-4 text-sm text-primary underline">四葉・ATBBの入れ替えデスク</Link>
       <h1 className="mt-5 text-2xl font-semibold">賃貸物件の取込・掲載確認</h1>
       <p className="mt-2 text-sm text-text-muted">四葉サイトの直接検索（ITANDI BB・いい生活Square）の対象は、東京都の{DIRECT_RENTAL_SEARCH_AREA_LABEL}です。文京区の学区別掲載は文京区内に限ります。</p>
       <p className="mt-2 text-sm text-text-muted">最新の募集状況と広告掲載の許可を確認して登録します。当社報酬の額や確認記録は掲載条件にしません。東京建物不動産販売のメールに同一号室の広告掲載可が明示されていればREINS確認を省略し、それ以外は同じ物件のどこか1か所で広告可を確認します。画像は、今回の掲載先で素材の利用条件を確認できたものだけを選択してください。賃料・諸条件はITANDIの記載、ペットは確認できた中で多い条件を採用します。既に登録済みの同一号室は重複登録を止め、更新時だけ「公開済み物件の再確認」を使います。</p>

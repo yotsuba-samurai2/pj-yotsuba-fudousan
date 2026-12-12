@@ -94,3 +94,14 @@ it("改定時刻の直前だけ旧報酬条件を適用し、改定時刻から�
   expect(rentalAdoptionPolicyAt(now)).toBe(policy);
   expect(rentalAdoptionPolicyAt(new Date("2027-01-01T00:00:00Z"))).toBe(policy);
 });
+
+it("現行の直接検索はADの空欄と重複する検索画面証跡欄だけでは止めない", () => {
+  const v = candidate();
+  v.intake = {kind:"portal-search",policy:"publication-evidence-only-v2"};
+  const raw = JSON.parse(JSON.stringify(v));
+  delete raw.email;
+  delete raw.source.adQuote;
+  expect(validateRentalImport(raw, now, "published").ok).toBe(true);
+  delete raw.source.advertising;
+  expect(validateRentalImport(raw, now, "published").ok).toBe(false);
+});

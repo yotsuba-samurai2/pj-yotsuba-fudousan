@@ -27,7 +27,7 @@ describe("仲介手数料＋AD 80万円以上（直接検索）", () => {
   it.each(["AD 相談", "入力なし", "AD 2ヶ月まで", "AD 1ヶ月 AD 2ヶ月", "広告費：56.80万円迄相談"])("%s は確定できない", (ad) => expect(brokerIncomeYen(ad, 260000)).toBeNull());
 
   it("80万円以上はメールなし・更新時刻なしで公開できる", () => {
-    const v = candidate(); v.intake!.updateEvidence.quote = "掲載確認";
+    const v = candidate(); v.intake!.updateEvidence!.quote = "掲載確認";
     const result = validateRentalImport(v, NOW, "published");
     expect(result.ok).toBe(true);
     if (result.ok) expect(result.property.internal?.rentalImport).toMatchObject({ intake: { kind: "portal-search", policy: "bunkyo-income800k" } });
@@ -65,7 +65,7 @@ describe("旧方針（賃料20万円・AD30%）", () => {
     if (!result.ok) expect(result.reasons.join()).toContain("80万円以上");
   });
   it("登録済み物件の再確認は現在の掲載証拠があれば通す", () => {
-    const v = candidate(200000, "AD30%", "bunkyo-rent200k-ad30-or-rent250k"); v.intake!.updateEvidence.checkedAt = "2026-08-01T00:00:00Z";
+    const v = candidate(200000, "AD30%", "bunkyo-rent200k-ad30-or-rent250k"); v.intake!.updateEvidence!.checkedAt = "2026-08-01T00:00:00Z";
     expect(validateRentalImport(v, NOW, "published", true).ok).toBe(true);
     v.source.listingEvidence.checkedAt = "2026-08-01T00:00:00Z";
     expect(validateRentalImport(v, NOW, "published", true).ok).toBe(false);
