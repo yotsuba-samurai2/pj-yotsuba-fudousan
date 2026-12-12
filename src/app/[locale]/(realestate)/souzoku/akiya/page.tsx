@@ -20,6 +20,7 @@ import { pickFaqJa } from "@/data/faqJa";
 
 /** 本ページを公開するロケール（hreflang・sitemap と一致させる） */
 const PAGE_LOCALES: LangCode[] = ["ja", "en", "zh-tw", "zh"];
+const BUNKYO_AKIYA_SOURCE = "https://www.city.bunkyo.lg.jp/b032/p007802.html";
 
 // FAQPage（ja）＝faqJa（B-3の空き家分野5問）を参照
 const JA_FAQ_QUESTIONS = [
@@ -44,8 +45,18 @@ type Copy = {
   authorLabel: string;
   /** §1 放置のリスク。note＝専門家・自治体への誘導（全ロケール必須） */
   s1: { h2: string; p2: string; note: string };
-  /** §2 3つの出口。axes＝判断軸4つ／exits＝出口3つ */
-  s2: { h2: string; p: string; axes: TitleBody[]; exits: TitleBody[]; closing: string };
+  /** §2 片付け前に使う賃貸・売却比較。管理は保留時の選択肢として残す。 */
+  s2: {
+    h2: string;
+    p: string;
+    caption: string;
+    item: string;
+    columns: [rent: string, sale: string];
+    rows: [topic: string, rent: string, sale: string][];
+    manage: TitleBody;
+    note: string;
+    municipal: string;
+  };
   s3: { h2: string; p1: string; p2: string };
   s4: { h2: string; p1: string; p2: string };
   s6: {
@@ -64,7 +75,7 @@ type Copy = {
 const COPY: Record<LangCode, Copy> = {
   ja: {
     crumbs: { home: "ホーム", souzoku: "相続不動産", current: "空き家" },
-    serviceName: "文京区の相続空き家の売却・賃貸活用・管理の提案",
+    serviceName: "文京区の空き家の賃貸・売却・管理の相談",
     heroAlt: "文京区の住宅街の一戸建て（空き家のイメージ）",
     internalLinks: [
       // 2026-07-27：エリア別ページ（レーンB）。ja本文のみ＝町名ページはja先行公開のため他ロケールは対象外。
@@ -92,41 +103,23 @@ const COPY: Record<LangCode, Copy> = {
       note: "※指定・課税の詳細は文京区および税理士にご確認ください。",
     },
     s2: {
-      h2: "3つの出口——売却・賃貸活用・管理",
-      p: "空き家の出口は、大きく「売却」「賃貸活用」「管理」の3つです。どれか一つに今すぐ決める必要はありません。次の4つの判断軸で並べて比較するところから始めます。",
-      axes: [
-        {
-          title: "立地",
-          body: "駅からの距離や周辺環境により、売りやすさ・貸しやすさは大きく変わります。文京区の相場をふまえて査定します。",
-        },
-        {
-          title: "建物の状態",
-          body: "そのまま貸せるのか、修繕やリフォームが必要か。かかる費用は「売る場合」「貸す場合」の収支に直結します。",
-        },
-        {
-          title: "ご家族の意向",
-          body: "将来住む可能性があるか、思い入れのある実家か、相続人の間で現金化して分けたいか。",
-        },
-        {
-          title: "税負担",
-          body: "保有し続ける場合の固定資産税等と、売却した場合の譲渡所得課税。具体的な税額の判断は税理士にご確認ください。",
-        },
+      h2: "片付ける前に、貸す場合と売る場合を比較",
+      p: "家財が残っていてもご相談いただけます。ただし、相談できることと、荷物を残したまま引き渡せることは別です。建物・設備の状態を見たうえで、残す物と引き渡しの条件を借主または買主と確認します。",
+      caption: "ご家族で使える賃貸・売却の比較シート",
+      item: "比べる項目",
+      columns: ["貸す場合", "売る場合"],
+      rows: [
+        ["家財と引き渡し", "借主が使う設備と、貸主が搬出・保管する物を分ける。", "買主が引き受ける物と売主が搬出する物を分け、担当と期限を決める。"],
+        ["先にかかる費用", "安全に使うための点検・修繕や、募集準備にかかる費用。", "片付け・測量・建物調査などの要否。行う場合の費用と負担する人。"],
+        ["手元に残る金額", "想定家賃に空室期間を織り込み、管理費や維持費などを引いた収支。", "売却代金から仲介手数料や合意した作業費などを引いた受取額の目安。"],
+        ["時期と家族の予定", "募集・引き渡しの時期。家族が戻る可能性を踏まえた契約期間。", "売り出し・決済・引き渡しの時期。家族が家財を引き取る期限。"],
       ],
-      exits: [
-        {
-          title: "売却",
-          body: "住む予定がなく、維持費や税負担が重いときの現実的な出口です。文京区の相場をふまえた査定から進めます。",
-        },
-        {
-          title: "賃貸活用",
-          body: "立地の良い物件を収益源に変える選択肢です。「貸した場合」の収支を試算し、売却した場合と数字で比べます。",
-        },
-        {
-          title: "管理",
-          body: "すぐに決められないときに、資産価値を保ちながら次の一手を考えるための選択肢です。",
-        },
-      ],
-      closing: "四葉不動産株式会社は、3つを比較する材料づくりからお手伝いします。",
+      manage: {
+        title: "すぐに決めない場合",
+        body: "当面は管理を続けることも選べます。鍵を持つ人、見回る人、次に家族で話す時期だけ先に決めておきます。",
+      },
+      note: "金額は税引前の目安です。賃貸・売却の成立や価格、日程をお約束するものではありません。個別の税務は税理士にご確認ください。",
+      municipal: "文京区の空き家相談窓口（区公式）",
     },
     s3: {
       h2: "相続空き家の「3,000万円特別控除」という制度",
@@ -164,8 +157,7 @@ const COPY: Record<LangCode, Copy> = {
 
   en: {
     crumbs: { home: "Home", souzoku: "Inherited Real Estate", current: "Vacant Houses" },
-    serviceName:
-      "Proposals for the sale, rental use, and management of inherited vacant houses in Bunkyo",
+    serviceName: "Vacant home rental, sale and management enquiries in Bunkyo",
     heroAlt: "A detached house in a residential neighborhood of Bunkyo (image of a vacant house)",
     internalLinks: [
       { href: "/souzoku", label: "Inheriting Real Estate in Bunkyo | Complete Guide" },
@@ -185,42 +177,23 @@ const COPY: Record<LangCode, Copy> = {
       note: "*Please confirm the details of designation and taxation with Bunkyo City and a Tax Accountant (税理士).",
     },
     s2: {
-      h2: "Three Exits—Sale, Rental Use, and Management",
-      p: "There are broadly three exits for a vacant house: 'sale,' 'rental use,' and 'management.' You do not need to decide on one of them right away. We begin by lining them up and comparing them along the following four criteria.",
-      axes: [
-        {
-          title: "Location",
-          body: "How easy a property is to sell or rent varies greatly depending on the distance from the station and the surrounding environment. We appraise it taking the Bunkyo market into account.",
-        },
-        {
-          title: "Condition of the building",
-          body: "Can it be rented as is, or does it need repairs or renovation? The costs involved directly affect the income and expenses for both 'selling' and 'renting.'",
-        },
-        {
-          title: "The family's wishes",
-          body: "Whether there is a possibility of living there in the future, whether it is a family home with sentimental value, or whether the heirs wish to convert it to cash and divide it.",
-        },
-        {
-          title: "Tax burden",
-          body: "The fixed asset tax and the like if you continue to hold it, versus the capital gains taxation if you sell. For a judgment on specific tax amounts, please consult a Tax Accountant (税理士).",
-        },
+      h2: "Compare renting and selling before clearing out the home",
+      p: "You can start the conversation while belongings are still there. That does not automatically mean items can stay at handover. Once the building and fixtures have been checked, agree on what stays and on the terms of handover with the tenant or buyer.",
+      caption: "Rent-or-sell comparison sheet for your family",
+      item: "What to compare",
+      columns: ["Renting", "Selling"],
+      rows: [
+        ["Belongings and handover", "List fixtures the tenant can use and items the owner will remove or store.", "List items the buyer accepts and those the seller will remove. Agree on who does what and by when."],
+        ["Upfront costs", "Checks and repairs for safe use, plus the cost of preparing to list the home.", "Whether clearance, a land survey or a building inspection is needed, what each would cost and who would pay."],
+        ["What you receive", "Estimated rent after allowing for vacancies, management fees and upkeep.", "Estimated sale proceeds after brokerage fees and agreed costs."],
+        ["Timing and family plans", "When to list and hand over. Consider how long to rent it out if the family may need it back.", "When to list, close and hand over. Set a deadline for the family to collect any belongings."],
       ],
-      exits: [
-        {
-          title: "Sale",
-          body: "A realistic exit when there is no plan to live there and the upkeep costs and tax burden are heavy. We start from an appraisal that takes the Bunkyo market into account.",
-        },
-        {
-          title: "Rental use",
-          body: "An option that turns a well-located property into a source of income. We estimate the income and expenses 'if rented' and compare them in figures with the case of selling.",
-        },
-        {
-          title: "Management",
-          body: "An option for when you cannot decide right away, letting you consider your next move while preserving the asset's value.",
-        },
-      ],
-      closing:
-        "Yotsuba Real Estate Co., Ltd. helps from the very step of preparing the materials to compare the three.",
+      manage: {
+        title: "If you are not ready to decide",
+        body: "You can keep managing the home for now. Agree who holds the keys, who checks the property, and when the family will next review the options.",
+      },
+      note: "Amounts are estimates before tax. We do not guarantee a rental or sale, the price or the timing. Ask a tax accountant about your circumstances.",
+      municipal: "Bunkyo City’s vacant-home advice service (Japanese)",
     },
     s3: {
       h2: "The 'Special Deduction of Up to 30 Million Yen' for Inherited Vacant Houses",
@@ -285,7 +258,7 @@ const COPY: Record<LangCode, Copy> = {
 
   "zh-tw": {
     crumbs: { home: "首頁", souzoku: "繼承不動產", current: "空屋" },
-    serviceName: "文京區繼承空屋的出售・出租活用・管理方案",
+    serviceName: "文京區空屋的出租、出售與管理諮詢",
     heroAlt: "文京區住宅區的獨棟住宅（空屋的示意圖）",
     internalLinks: [
       { href: "/souzoku", label: "在文京區繼承不動產｜完整指南" },
@@ -306,41 +279,23 @@ const COPY: Record<LangCode, Copy> = {
       note: "※指定與課稅的詳細內容，請向文京區公所及稅理士（日本的稅務專業資格）確認。",
     },
     s2: {
-      h2: "三個出口——出售・出租活用・管理",
-      p: "空屋的出口大致分為「出售」「出租活用」「管理」三種。不需要現在就立刻決定其中之一。先從以下四個判斷軸並列比較開始。",
-      axes: [
-        {
-          title: "地點",
-          body: "距離車站的遠近與周邊環境，會大幅影響好不好賣、好不好出租。我們會參考文京區的行情進行估價。",
-        },
-        {
-          title: "建物的狀態",
-          body: "是可以直接出租，還是需要修繕或翻新。所需費用會直接影響「出售時」與「出租時」的收支。",
-        },
-        {
-          title: "家人的意向",
-          body: "將來是否有可能入住、是否為有情感的老家、繼承人之間是否希望變現後分配。",
-        },
-        {
-          title: "稅務負擔",
-          body: "持續持有時的固定資產稅等，以及出售時的讓渡所得課稅。具體稅額的判斷請向稅理士（日本的稅務專業資格）確認。",
-        },
+      h2: "清理前先比較出租與出售",
+      p: "屋內還有物品，也可先諮詢。但可以諮詢，不代表交屋時一定能把物品留下。確認房屋和設備的狀況後，再與承租人或買方確認哪些物品可保留，以及交屋條件。",
+      caption: "供家人討論的出租與出售比較表",
+      item: "比較項目",
+      columns: ["出租", "出售"],
+      rows: [
+        ["屋內物品與交屋", "列出供承租人使用的設備，以及由屋主搬走或另外保管的物品。", "列出買方願意接收與賣方須搬走的物品，確認負責人及期限。"],
+        ["前期費用", "為了安全使用所需的檢查、修繕，以及招租準備的費用。", "是否需要清運、土地測量或建物檢查。若需辦理，確認費用及由誰負擔。"],
+        ["實際可收到多少", "將空置期納入考量，從預估租金扣除管理費及維護費等支出。", "從預估售價扣除仲介費及雙方約定的作業費，作為實收金額的參考。"],
+        ["時程與家人的計畫", "何時招租、何時交屋。若家人日後可能搬回來，一併考量租期。", "何時刊登、結清款項及交屋，以及家人領回物品的期限。"],
       ],
-      exits: [
-        {
-          title: "出售",
-          body: "在沒有入住打算、維持費與稅務負擔沉重時，是現實的出口。從參考文京區行情的估價開始進行。",
-        },
-        {
-          title: "出租活用",
-          body: "將地點良好的物件轉為收益來源的選項。試算「出租時」的收支，以數字與出售時作比較。",
-        },
-        {
-          title: "管理",
-          body: "在無法立刻決定時，一邊維持資產價值、一邊思考下一步的選項。",
-        },
-      ],
-      closing: "四葉不動産株式会社會從製作比較這三者的材料開始協助您。",
+      manage: {
+        title: "還沒決定時",
+        body: "可以先繼續管理房屋。確認誰保管鑰匙、誰定期查看，以及家人何時再討論。",
+      },
+      note: "金額為稅前估算，不保證成交、價格或日期。個別稅務問題請向日本的稅理士確認。",
+      municipal: "文京區公所的空屋諮詢窗口（日文）",
     },
     s3: {
       h2: "繼承空屋的「3,000萬日圓特別扣除」這項制度",
@@ -405,7 +360,7 @@ const COPY: Record<LangCode, Copy> = {
 
   zh: {
     crumbs: { home: "首页", souzoku: "继承不动产", current: "空屋" },
-    serviceName: "文京区继承空屋的出售・出租活用・管理方案",
+    serviceName: "文京区空置房的出租、出售和管理咨询",
     heroAlt: "文京区住宅区的独栋住宅（空屋的示意图）",
     internalLinks: [
       { href: "/souzoku", label: "在文京区继承不动产｜完整指南" },
@@ -426,41 +381,23 @@ const COPY: Record<LangCode, Copy> = {
       note: "※指定与课税的详细内容，请向文京区政府及税理士（日本的税务专业资格）确认。",
     },
     s2: {
-      h2: "三个出口——出售・出租活用・管理",
-      p: "空屋的出口大致分为“出售”“出租活用”“管理”三种。不需要现在就立刻决定其中之一。先从以下四个判断轴并列比较开始。",
-      axes: [
-        {
-          title: "地点",
-          body: "距离车站的远近与周边环境，会大幅影响好不好卖、好不好出租。我们会参考文京区的行情进行估价。",
-        },
-        {
-          title: "建筑物的状态",
-          body: "是可以直接出租，还是需要修缮或翻新。所需费用会直接影响“出售时”与“出租时”的收支。",
-        },
-        {
-          title: "家人的意向",
-          body: "将来是否有可能入住、是否为有情感的老家、继承人之间是否希望变现后分配。",
-        },
-        {
-          title: "税务负担",
-          body: "持续持有时的固定资产税等，以及出售时的转让所得课税。具体税额的判断请向税理士（日本的税务专业资格）确认。",
-        },
+      h2: "清理前先比较出租和出售",
+      p: "屋内还有物品，可以先咨询。但能咨询并不意味着交房时一定能留下物品。查看房屋和设备状况后，再和承租人或买方确认可以保留哪些物品，以及交房条件。",
+      caption: "供家人讨论的出租与出售对照表",
+      item: "比较项目",
+      columns: ["出租", "出售"],
+      rows: [
+        ["屋内物品与交房", "列出供租客使用的设备，以及由业主搬走或另行保管的物品。", "列出买方接收的物品和卖方搬走的物品，明确负责人和期限。"],
+        ["前期费用", "安全使用所需的检查、维修，以及招租准备的费用。", "是否需要清运、土地测量或房屋检查。如需办理，明确费用及承担方。"],
+        ["预计到手金额", "考虑空置期，从预计租金中扣除管理费和维护费等开支。", "从预计售价中扣除中介费和约定的作业费等，作为到手金额的参考。"],
+        ["时间和家庭安排", "何时招租、交房。如果家人以后可能搬回来，也要考虑租期。", "何时挂牌、结算和交房，以及家人取走物品的期限。"],
       ],
-      exits: [
-        {
-          title: "出售",
-          body: "在没有入住打算、维持费与税务负担沉重时，是现实的出口。从参考文京区行情的估价开始进行。",
-        },
-        {
-          title: "出租活用",
-          body: "将地点良好的房屋转为收益来源的选项。试算“出租时”的收支，以数字与出售时作比较。",
-        },
-        {
-          title: "管理",
-          body: "在无法立刻决定时，一边维持资产价值、一边思考下一步的选项。",
-        },
-      ],
-      closing: "四葉不動産株式会社会从制作比较这三者的材料开始协助您。",
+      manage: {
+        title: "暂时不决定时",
+        body: "可以先继续管理房屋。确定谁保管钥匙、谁查看房屋，以及家人何时再讨论。",
+      },
+      note: "金额是税前估算，不保证租售成交、价格或时间。具体税务请向日本的税理士确认。",
+      municipal: "文京区政府的空置房咨询窗口（日语）",
     },
     s3: {
       h2: "继承空屋的“3,000万日元特别扣除”这项制度",
@@ -535,7 +472,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return buildPageMetadata({
     businessKey: "realestate",
     title: rental.title,
-    description: rental.lead,
+    description: rental.description,
     path: "/souzoku/akiya",
     locale,
     absoluteTitle: true,
@@ -567,6 +504,7 @@ export default async function Page() {
         { name: c.crumbs.current },
       ]}
       serviceName={c.serviceName}
+      serviceDescription={rental.lead}
       heroSrc="/hero/realestate-akiya-16x9.webp"
       heroAlt={c.heroAlt}
       h1={rental.h1}
@@ -612,6 +550,38 @@ export default async function Page() {
         zh: "浦松丈二｜四葉不動産株式会社 代表董事・专任宅地建物交易士",
       }[locale]}
     >
+      <Section id="akiya-options" h2={c.s2.h2}>
+        <P>{c.s2.p}</P>
+        <div className="mt-4 overflow-x-auto rounded-lg border border-border">
+          <table className="w-full text-left text-sm leading-relaxed text-text">
+            <caption className="bg-surface p-3 text-left font-semibold text-ink">{c.s2.caption}</caption>
+            <thead className="bg-surface text-ink">
+              <tr>
+                <th scope="col" className="p-3">{c.s2.item}</th>
+                {c.s2.columns.map((heading) => <th key={heading} scope="col" className="p-3">{heading}</th>)}
+              </tr>
+            </thead>
+            <tbody>
+              {c.s2.rows.map(([topic, rent, sale]) => (
+                <tr key={topic} className="border-t border-border align-top">
+                  <th scope="row" className="p-3">{topic}</th>
+                  <td className="p-3">{rent}</td>
+                  <td className="p-3">{sale}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div className="mt-4 rounded-lg border border-border bg-surface p-4">
+          <h3 className="font-semibold text-ink">{c.s2.manage.title}</h3>
+          <P>{c.s2.manage.body}</P>
+          <Link href={BUNKYO_AKIYA_SOURCE} className="mt-2 inline-block text-sm text-primary underline">
+            {c.s2.municipal}
+          </Link>
+        </div>
+        <p className="mt-3 text-sm leading-relaxed text-text-muted">{c.s2.note}</p>
+      </Section>
+
       <aside className="rounded-xl border border-border bg-surface p-4 leading-relaxed text-text">
         <p>{rental.saleCaution}</p>
         <Link href={AKIYA_TAX_SOURCE} className="mt-2 inline-block text-sm text-primary underline">{{ ja: "国税庁 No.3306", en: "National Tax Agency No. 3306 (Japanese)", "zh-tw": "日本國稅廳 No.3306（日文）", zh: "日本国税厅 No.3306（日语）" }[locale]}</Link>
@@ -648,34 +618,6 @@ export default async function Page() {
           </table>
         </div>
         <P>{rental.note}</P>
-      </Section>
-
-      {/* §2 出口の選択。判断軸4つ＋3つの出口＝/souzoku「3つの出口」と整合。制度事実の記述なし */}
-      <Section id="akiya-options" h2={c.s2.h2}>
-        <P>{c.s2.p}</P>
-        <ul className="mt-4 space-y-3">
-          {c.s2.axes.map((axis) => (
-            <li
-              key={axis.title}
-              className="rounded-lg border border-border bg-surface p-4 text-sm leading-relaxed text-text"
-            >
-              <strong className="text-ink">{axis.title}</strong>
-              <span className="mt-1 block">{axis.body}</span>
-            </li>
-          ))}
-        </ul>
-        <div className="mt-4 grid gap-3 sm:grid-cols-3">
-          {c.s2.exits.map((exit) => (
-            <div
-              key={exit.title}
-              className="rounded-lg border border-border bg-surface p-4 text-sm leading-relaxed text-text"
-            >
-              <strong className="text-ink">{exit.title}</strong>
-              <span className="mt-1 block">{exit.body}</span>
-            </div>
-          ))}
-        </div>
-        <P>{c.s2.closing}</P>
       </Section>
 
       <Section h2={c.s1.h2}>
