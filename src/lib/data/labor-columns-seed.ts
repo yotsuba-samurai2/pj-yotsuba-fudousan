@@ -46047,5 +46047,371 @@ export const LABOR_COLUMNS_SEED: LaborSeedColumn[] = [
         ]
       }
     }
+  },
+  {
+    "business": "labor",
+    "slug": "chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho",
+    "title": "中途採用比率の公表義務とは？常時301人以上の企業が公表する項目",
+    "date": "2026-12-13",
+    "category": "採用と雇用",
+    "excerpt": "常時雇用する労働者が301人以上の事業主は、各事業年度に採用した正規雇用労働者に占める中途採用者の割合を、直近3事業年度分、おおむね年1回以上、公表日を明示して公表します。労働施策総合推進法第27条の2（2021年4月1日施行）に基づき、対象者の範囲、割合の計算、公表方法を整理します。採用に関する個別紛争は弁護士の業務で、社会保険労務士とは独立した事業体として別々にご契約いただきます。",
+    "content": "**結論（先に要点）**：常時雇用する労働者が**301人以上**の企業は、その年度に採用した正規雇用労働者のうち中途採用者が占める割合を、**直近3事業年度について年度ごとに**公表します。**おおむね年1回以上、公表日を明記**し、求職者が見やすい場所に掲載します。\n\n301人の判定に使う人数と、中途採用比率の分母は違います。前者は条件を満たすパート・アルバイトを含む企業全体の人数、後者はその年度に採用した正規雇用労働者の人数です。常時雇用する労働者が300人以下なら、この公表は任意です。\n\n## 中途採用比率の公表義務は、どの法律で誰に課されていますか？\n\n根拠は、**労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律（労働施策総合推進法、昭和41年法律第132号）第27条の2第1項**です。第7章に置かれたこの条文は、2020年の改正（雇用保険法等の一部を改正する法律・令和2年法律第14号）で追加され、**2021年4月1日に施行**されました。\n\n| 項目 | 内容 |\n|---|---|\n| 根拠条文 | 労働施策総合推進法第27条の2第1項、同法施行規則第9条の2 |\n| 施行日 | 2021年4月1日 |\n| 対象 | 常時雇用する労働者が**301人以上**の事業主 |\n| 公表する内容 | 正規雇用労働者の採用者数に占める中途採用者数の割合（直近3事業年度分） |\n| 公表頻度 | おおむね年1回以上。公表日を明記 |\n| 公表方法 | 求職者が容易に確認できる方法（自社ホームページ、「しょくばらぼ」など） |\n\n制度の狙いは、中途採用に関する情報を見えるようにして、中途採用を希望する労働者と企業のマッチングを進めることにあります。義務の対象は労働者数で線が引かれており、同じ労働施策総合推進法が定めるパワーハラスメント防止措置が全事業主に及ぶのとは対象範囲が異なります。防止措置の中小企業への適用は[パワハラ防止措置は中小企業にも義務ですか](/labor/column/pawahara-boshi-sochi-chusho-kigyo-gimu)に整理しています。\n\n## 常時雇用する労働者が301人以上かどうかは、どう数えますか？\n\n支店や事業所ごとではなく、**企業単位**で数えます。無期雇用の人に加え、有期契約でも、過去1年以上継続して雇用している人、または雇入れ時から1年以上継続して雇用する見込みの人は対象です。条件を満たすパート・アルバイトも数えますが、昼間学生は原則として除き、海外事業所で雇用される人も含めません。\n\n例えば、無期雇用の正社員290人に、上の条件を満たすパート11人を加えると301人です。正社員だけで判断すると対象を見落とします。他の制度の人数基準は[従業員101人以上になったら行動計画の届出は必要ですか](/labor/column/josei-katsuyaku-jisedai-koudou-keikaku-101nin-gimu)にまとめています。\n\n年度途中で常時雇用する労働者が300人を超えた場合は、その事業年度から公表義務が生じます。以後は、前回の公表からおおむね1年以内に更新します。\n\n## 中途採用比率の分母と分子は、どう数えますか？\n\n**中途採用比率（％）＝分子÷分母×100**です。ここでいう正規雇用労働者には、通常の労働者のほか、無期契約で週の所定労働時間が短く、通常の労働者と同等の待遇を受ける短時間正社員も含みます。\n\n- **分母**：その年度に採用した正規雇用労働者の総数。内定のみで雇用開始前の人は含めません。\n- **分子**：そのうち新規学卒等の採用枠以外で採用した人数。既卒でも新卒と同じ枠で同等の処遇で採用した人は中途に含めません。\n\n例えば、正規雇用で採用した20人のうち中途採用が8人なら40％です。**非正規から正規への転換は転換年度の中途採用に含めます**。一方、グループ会社等からの転籍・出向は受入先の中途採用に含めず、高年齢者雇用安定法上の継続雇用制度による再雇用も中途採用に含めません。\n\n## どこに・いつ・どんな形で公表しますか？\n\n採用状況が確定した最新年度を含む**直近3事業年度**を、合算せず年度ごとに示します。正規雇用の採用がなかった年度は「採用なし」と記します。採用があり、中途採用がなかった年度の「0％」とは区別します。\n\n| 公表項目 | 記載・掲載方法 |\n|---|---|\n| 公表の時期 | おおむね年1回以上、前回からおおむね1年以内に更新 |\n| 公表先 | 自社サイトや厚生労働省の「しょくばらぼ」など、求職者が容易に閲覧できる場所 |\n| 公表内容 | 公表日と、各年度に採用した正規雇用労働者に占める中途採用者の割合（直近3事業年度） |\n\n公表しないこと自体に罰則はありませんが、公表義務は残ります。女性活躍推進法の情報公表や男性の育児休業取得状況の公表など、近年は「人に関する情報の見える化」が制度横断で広がっています。男性育休の公表義務は[育児休業の取得状況の公表義務はどこまで広がりましたか](/labor/column/dansei-ikukyu-shutoku-jokyo-kouhyo-gimu-300nin-2025-04)に、任意の認定取得による採用・広報での活用は[くるみん・えるぼし認定を取る意味はありますか](/labor/column/kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku)に整理しています。\n\n## 公表実務と採用トラブルは、誰に相談すればよいですか？\n\n中途採用比率の公表は、集計区分の設計、公表様式の整備、他の公表義務（女性活躍推進法の情報公表など）との整合が絡みます。ここは社会保険労務士が支援する領域です。一方、採用選考や不採用をめぐる個別の紛争の代理や、具体的な法的判断は弁護士の業務です。社会保険労務士と弁護士は独立した事業体として、それぞれ別々にご契約いただきます。\n\n- **公表の設計・様式・他制度との整合**：社会保険労務士が支援します\n- **採用に関する個別の紛争の代理・法的判断**：弁護士の業務です\n- **具体的な比率の算定と公表の実行**：会社が行います\n\n四葉社会保険労務士事務所では、中途採用比率の集計区分の設計、公表様式の整備、女性活躍推進法などの情報公表との整合を支援します。**ご相談は無料です。** 費用は[報酬額表](/labor/ryokin)を、よくいただくご質問は[よくあるご質問](/labor/faq)をご覧ください。\n\n## よくある質問\n\n**Q. 中途採用比率の公表は、どの企業に義務づけられていますか？**\nA. 常時雇用する労働者が301人以上の事業主が対象です。無期雇用の人のほか、有期でも過去1年以上雇用が続いた人、または雇入れ時から1年以上の継続雇用が見込まれる人を数えます。条件に該当するパートなども含みますが、昼間学生は原則除外です。\n\n**Q. 何を比率として公表するのですか？**\nA. 正規雇用労働者の採用者数に占める中途採用者数の割合（中途採用比率）を、直近3事業年度分、年度ごとに並べて公表します。分母はその年度に採用した正規雇用労働者の数、分子はそのうち中途採用に当たる数です。\n\n**Q. どのくらいの頻度で、どこに公表すればよいですか？**\nA. おおむね年1回以上、公表日を明記します。自社サイトや厚生労働省の「しょくばらぼ」など、求職者が容易に閲覧できる方法で公表します。\n\n**Q. 公表しなかった場合、罰則はありますか？**\nA. 厚生労働省のQ&A（問29）では、公表義務違反に対する罰則は設けられていないとされています。罰則の有無にかかわらず、対象事業主には公表義務があります。\n\n## この記事の根拠\n\n- [労働施策総合推進法](https://www.mhlw.go.jp/web/t_doc?dataId=75008000)第27条の2第1項（令和2年法律第14号による改正、2021年4月1日施行）、[同法施行規則](https://www.mhlw.go.jp/web/t_doc?dataId=75010000&dataType=0&pageNo=1)第9条の2第1〜4項（令和2年厚生労働省令第210号で新設、令和8年厚生労働省令第51号で一部改正）\n- 厚生労働省[施行通達（職発0209第3号）](https://www.mhlw.go.jp/content/11600000/000736911.pdf)：対象事業主と年度途中で300人を超えた場合の取扱い\n- 厚生労働省[正規雇用労働者の中途採用比率の公表Q&A](https://www.mhlw.go.jp/content/11600000/000737271.pdf)：問3〜14（集計）、問16〜25（公表方法）、問29（罰則）。以上、2026年12月13日参照\n- 算定と公表は事業主が行います。\n\nこの記事は、中途採用比率の具体的な数値の算定までは決めていません。集計区分の設計、公表様式の整備、他の情報公表義務との整合は社会保険労務士の業務です。採用に関する個別の紛争の代理や具体的な法的判断は弁護士の業務で、社会保険労務士と弁護士は独立した事業体として、それぞれ別々にご契約いただきます。\n\n本記事は一般的な情報提供です。個別のご事情に応じた判断は、面談のうえ資格者が行います。執筆は[浦松丈二](/about/uramatsu)（社会保険労務士・行政書士・宅地建物取引士）です。",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "社会保険労務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+    },
+    "keywords": [
+      "中途採用比率 公表義務 301人",
+      "労働施策総合推進法 第27条の2",
+      "中途採用比率 計算 分母 分子",
+      "中途採用比率 公表方法 しょくばらぼ",
+      "常時雇用 労働者 数え方 パート",
+      "中途採用比率 公表 罰則"
+    ],
+    "tags": [
+      "中途採用比率",
+      "情報公表",
+      "労働施策総合推進法",
+      "採用",
+      "社会保険労務士",
+      "コンプライアンス"
+    ],
+    "locales": [],
+    "faq": [
+      {
+        "question": "中途採用比率の公表は、どの企業に義務づけられていますか？",
+        "answer": "常時雇用する労働者が301人以上の事業主が対象です。無期雇用の人のほか、有期でも過去1年以上雇用が続いた人、または雇入れ時から1年以上の継続雇用が見込まれる人を数えます。条件に該当するパートなども含みますが、昼間学生は原則除外です。"
+      },
+      {
+        "question": "何を比率として公表するのですか？",
+        "answer": "正規雇用労働者の採用者数に占める中途採用者数の割合（中途採用比率）を、直近3事業年度分、年度ごとに並べて公表します。分母はその年度に採用した正規雇用労働者の数、分子はそのうち中途採用に当たる数です。"
+      },
+      {
+        "question": "どのくらいの頻度で、どこに公表すればよいですか？",
+        "answer": "おおむね年1回以上、公表日を明記します。自社サイトや厚生労働省の「しょくばらぼ」など、求職者が容易に閲覧できる方法で公表します。"
+      },
+      {
+        "question": "公表しなかった場合、罰則はありますか？",
+        "answer": "厚生労働省のQ&A（問29）では、公表義務違反に対する罰則は設けられていないとされています。罰則の有無にかかわらず、対象事業主には公表義務があります。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "How must employers with 301 or more employees in Japan disclose their mid-career hiring ratio?",
+        "excerpt": "Employers in Japan with 301 or more workers employed on an ongoing basis must publish the share of mid-career hires among new regular hires for each of the last three business years. State the disclosure date and update the figures at least once a year as a general rule.",
+        "content": "**In short:** Employers in Japan with **301 or more workers employed on an ongoing basis** must disclose the share of mid-career hires among new regular hires for **each of the last three business years**. Give the **disclosure date**, make the figures easy for job seekers to find and update them at least once a year as a general rule.\n\nThe 301-worker test and the denominator of the hiring ratio use different counts. The first covers the whole employer, including eligible part-time workers. The second counts new regular hires for the year. Employers with 300 or fewer ongoing workers can choose to disclose the figures.\n\n## Under which law, and on whom, is the mid-career hiring ratio disclosure duty imposed?\n\nThe duty comes from **Article 27-2, paragraph 1 of the Labour Policy Comprehensive Promotion Act (労働施策総合推進法, Act No. 132 of 1966)**. The amendment adding this provision to Chapter 7 (Act No. 14 of 2020) took effect on **1 April 2021**.\n\n| Item | Content |\n|---|---|\n| Legal basis | Labour Policy Comprehensive Promotion Act, Article 27-2(1), and its Enforcement Regulations, Article 9-2 |\n| In force | 1 April 2021 |\n| Target | Employers with **301 or more** workers employed on an ongoing basis |\n| What to disclose | Mid-career hires as a share of new regular hires for each of the last three business years |\n| Frequency | As a rule, at least annually. Give the disclosure date. |\n| Method | A method a job-seeker can easily check (your own website, the \"Shokuba-labo\" site, etc.) |\n\nThe aim is to make mid-career recruitment information visible and promote matching between workers seeking mid-career jobs and companies. The duty is drawn by the number of workers, unlike the power-harassment prevention measures under the same Act, which reach all employers. On whether prevention measures apply to small and medium enterprises, see [are anti-power-harassment measures mandatory for small and medium enterprises too](/en/labor/column/pawahara-boshi-sochi-chusho-kigyo-gimu).\n\n## How do you count workers for the 301-person threshold?\n\nCount workers **across the employer**, not branch by branch. Include people on indefinite contracts and fixed-term workers who have been employed continuously for at least one year or were expected at hiring to remain for at least one year. Qualifying part-time and casual workers count. Generally, daytime students do not count, and workers employed at overseas establishments are excluded.\n\nFor example, 290 permanent employees plus 11 qualifying part-time workers bring the total to 301. For other headcount thresholds, see [once you have 101 or more employees, must you file an action plan](/en/labor/column/josei-katsuyaku-jisedai-koudou-keikaku-101nin-gimu).\n\nIf the count rises above 300 during the business year, the obligation starts that year. Update the figures within approximately one year of the previous disclosure.\n\n## How do you calculate the mid-career hiring ratio?\n\nDivide the numerator by the denominator and multiply by 100. **Regular employees** include employees on indefinite contracts who work shorter scheduled weeks but receive treatment equivalent to that of ordinary employees.\n\n- **Denominator:** all regular hires for the business year. Do not count people who accepted offers but have not yet started employment.\n- **Numerator:** those regular hires recruited outside the new-graduate or equivalent intake. Earlier graduates hired on the same terms through the new-graduate intake do not count as mid-career hires.\n\nIf 8 of 20 new regular hires were mid-career hires, the ratio is 40%. **Count conversions from non-regular to regular employment as mid-career hires in the year of conversion.** Receiving employers do not count transfers or secondments from group companies as mid-career hires. Re-employment under the continued employment scheme for older workers is also excluded from mid-career hires.\n\n## Where, when, and in what form do you disclose?\n\nShow each of the **three most recent business years** for which recruitment figures are final, not a combined ratio. Write “no regular hires” for a year with no hiring. A rate of 0% means that there were regular hires, but none were mid-career.\n\n| Item | How to disclose |\n|---|---|\n| When | As a rule, update at least annually, within roughly a year of the previous disclosure. |\n| Where | A site job seekers can easily access, such as your website or the Ministry of Health, Labour and Welfare’s Shokuba-labo |\n| What | Date of disclosure and the share of mid-career hires among new regular hires in each of the last three business years |\n\nThere is no specific penalty for failing to disclose the figures, but the duty still applies. On the men's childcare-leave disclosure duty, see [how far has the duty to disclose childcare-leave take-up expanded](/en/labor/column/dansei-ikukyu-shutoku-jokyo-kouhyo-gimu-300nin-2025-04); on using voluntary certification in recruitment and publicity, see [is there value in obtaining Kurumin or Eruboshi certification](/en/labor/column/kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku).\n\n## Who do you turn to for disclosure practice and recruitment trouble?\n\nDisclosing the mid-career hiring ratio involves designing the tallying categories, preparing the disclosure format, and consistency with other disclosure duties (such as the Women's Active Engagement Act). This is an area a Shakai Hoken Roumushi supports. On the other hand, representing individual disputes over recruitment and selection, and specific legal judgments, are the work of an attorney (bengoshi). A Shakai Hoken Roumushi and an attorney are independent business entities, each contracted separately.\n\n- **Design of disclosure, format, and consistency with other schemes:** supported by a Shakai Hoken Roumushi\n- **Representation of individual recruitment disputes and legal judgment:** the work of an attorney\n- **Calculating the ratio and carrying out disclosure:** done by the company\n\n四葉社会保険労務士事務所 supports designing the tallying categories for the mid-career hiring ratio, preparing the disclosure format, and consistency with information disclosure under the Women's Active Engagement Act and the like. **Consultation is free.** For fees, see [the fee schedule](/en/labor/ryokin); for FAQs, see [the FAQ](/en/labor/faq).\n\n## FAQ\n\n**Q. Which companies are required to disclose the mid-career hiring ratio?**\nA. Employers with 301 or more ongoing workers are covered. Count workers on indefinite contracts and fixed-term workers who have worked continuously for a year or who were expected at hiring to stay at least a year. Include qualifying part-time workers, but generally exclude daytime students.\n\n**Q. What is disclosed as the ratio?**\nA. For each of the three most recent business years, divide mid-career regular hires by all new regular hires that year and express the result as a percentage.\n\n**Q. How often, and where, should it be disclosed?**\nA. As a rule, publish at least annually and state the disclosure date. Use a method job seekers can easily access, such as your website or the Ministry of Health, Labour and Welfare’s Shokuba-labo site.\n\n**Q. Is there a penalty for not disclosing?**\nA. The Ministry of Health, Labour and Welfare’s Q&A (Q29) confirms there is no specific penalty for non-disclosure. Employers in scope still have a legal duty to publish.\n\n## Sources\n\n- [Labour Policy Comprehensive Promotion Act](https://www.mhlw.go.jp/web/t_doc?dataId=75008000), Article 27-2(1) (Act No. 14 of 2020, effective 1 April 2021), and [Enforcement Regulations](https://www.mhlw.go.jp/web/t_doc?dataId=75010000&dataType=0&pageNo=1), Article 9-2(1)–(4) (Ministerial Ordinance No. 210 of 2020, amended by No. 51 of 2026).\n- Ministry of Health, Labour and Welfare, [implementation notice](https://www.mhlw.go.jp/content/11600000/000736911.pdf) on employers covered and crossing the threshold during the year.\n- Ministry of Health, Labour and Welfare, [Q&A on mid-career hiring disclosure](https://www.mhlw.go.jp/content/11600000/000737271.pdf), Q3–14 (counting), Q16–25 (publication), Q29 (penalties). All sources accessed 13 December 2026.\n- Employers calculate and publish their own figures.\n\nThis article does not decide the specific figures of the mid-career hiring ratio. Designing the tallying categories, preparing the disclosure format, and consistency with other disclosure duties are the work of a Shakai Hoken Roumushi. Representing individual recruitment disputes and specific legal judgments are the work of an attorney; a Shakai Hoken Roumushi and an attorney are independent business entities, each contracted separately.\n\nThis article is general information. A judgment on individual circumstances is made by a qualified professional after a consultation. Written by [Joji Uramatsu](/en/about/uramatsu) (Shakai Hoken Roumushi, Gyoseishoshi, Registered Real Estate Transaction Specialist).",
+        "category": "Hiring and employment",
+        "keywords": [
+          "mid-career hiring ratio disclosure 301 employees",
+          "Labour Policy Comprehensive Promotion Act Article 27-2",
+          "mid-career hiring ratio how to count",
+          "disclosure method website Shokuba-labo",
+          "ongoing workers counting part-time",
+          "2021 in force disclosure duty"
+        ],
+        "tags": [
+          "mid-career hiring ratio",
+          "information disclosure",
+          "Labour Policy Comprehensive Promotion Act",
+          "recruitment",
+          "Shakai Hoken Roumushi",
+          "compliance"
+        ],
+        "author": {
+          "name": "Joji Uramatsu",
+          "title": "Shakai Hoken Roumushi (Certified Social Insurance and Labor Consultant), Gyoseishoshi (Certified Administrative Procedures Legal Specialist), Registered Real Estate Transaction Specialist — 四葉社会保険労務士事務所／四葉行政書士事務所"
+        },
+        "faq": [
+          {
+            "question": "Which companies are required to disclose the mid-career hiring ratio?",
+            "answer": "Employers with 301 or more ongoing workers are covered. Count workers on indefinite contracts and fixed-term workers who have worked continuously for a year or who were expected at hiring to stay at least a year. Include qualifying part-time workers, but generally exclude daytime students."
+          },
+          {
+            "question": "What is disclosed as the ratio?",
+            "answer": "For each of the three most recent business years, divide mid-career regular hires by all new regular hires that year and express the result as a percentage."
+          },
+          {
+            "question": "How often, and where, should it be disclosed?",
+            "answer": "As a rule, publish at least annually and state the disclosure date. Use a method job seekers can easily access, such as your website or the Ministry of Health, Labour and Welfare’s Shokuba-labo site."
+          },
+          {
+            "question": "Is there a penalty for not disclosing?",
+            "answer": "The Ministry of Health, Labour and Welfare’s Q&A (Q29) confirms there is no specific penalty for non-disclosure. Employers in scope still have a legal duty to publish."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "日本中途採用比率的公布義務是什麼？常時僱用301人以上的企業如何計算？",
+        "excerpt": "日本常時僱用勞工達301人以上的企業，須分別公布最近3個事業年度新進正職員工中，透過中途採用管道進用的人數比例。原則上每年至少公布一次，並註明公布日期。",
+        "content": "**先講結論**：日本常時僱用勞工達**301人以上**的企業，須分別公布最近**3個事業年度**新進正職員工中，透過中途採用管道進用的人數比例。原則上每年至少公布一次，並註明公布日期。\n\n判斷是否達到301人門檻時，須計入全公司的合格兼職人員。計算中途採用比率時，分母則是當年度新進的正職員工人數。常時僱用300人以下的企業可以自願公布。\n\n## 哪些企業依法必須公布中途採用比率？\n\n依據為日本**《勞動施策綜合推進法》（昭和41年法律第132號）第27條之2第1項**。2020年修法（令和2年法律第14號）在第7章增訂此條，自**2021年4月1日施行**。\n\n| 項目 | 內容 |\n|---|---|\n| 法源 | 勞動施策綜合推進法第27條之2第1項、同法施行規則第9條之2 |\n| 施行日 | 2021年4月1日 |\n| 對象 | 常時僱用的勞動者達**301人以上**的事業主 |\n| 公布內容 | 最近3個事業年度，逐年列出新進正職員工中透過中途採用管道進用的比例 |\n| 公布頻率 | 原則上每年至少一次，並註明公布日期 |\n| 公布方式 | 求職者容易確認的方式（自家網站、「shokuba-labo」等） |\n\n制度的目的，在於讓中途採用相關資訊變得可見，促進尋求中途採用的勞動者與企業之間的媒合。義務的對象以勞動者人數劃線，與同一部勞動施策綜合推進法所定、及於全體事業主的職場騷擾防止措施，對象範圍不同。防止措施是否適用於中小企業，整理於[職場騷擾防止措施對中小企業也是義務嗎](/zh-tw/labor/column/pawahara-boshi-sochi-chusho-kigyo-gimu)。\n\n## 常時僱用301人以上的門檻怎麼算？\n\n以**整家企業**為單位，不按分店或營業據點分開計算。除了不定期契約員工，定期契約員工若已連續受僱滿1年，或從受僱時起即預計會連續受僱至少1年，也要計入。符合條件的兼職人員也算，但日間部學生原則上不計入，在海外據點受僱的人員也不計入。\n\n例如，290名不定期契約的正職員工加上11名符合條件的兼職員工，合計就達301人。其他制度的人數門檻，請參閱[員工達101人以上就需要提出行動計畫的申報嗎](/zh-tw/labor/column/josei-katsuyaku-jisedai-koudou-keikaku-101nin-gimu)。\n\n若年度中途超過300人，從該年度起就有公布義務。之後原則上在上次公布後約1年內更新。\n\n## 中途採用比率的分母、分子怎麼算？\n\n**中途採用比率（％）＝分子÷分母×100**。正職員工也包括簽訂不定期契約、每週約定工時較短，但享有與一般正職員工同等待遇的短工時正職員工。\n\n- **分母**：該年度新進的正職員工總數。已獲錄取但僱用關係尚未開始的人不列入。\n- **分子**：其中未經應屆畢業生等招募管道進用的人數。已畢業者若透過應屆畢業生管道錄取且待遇相同，不列入中途採用。\n\n例如，當年新進正職員工20人，其中8人為中途採用，比率就是40％。**非正職員工轉為正職，計入轉任年度的中途採用**。從集團其他公司等轉籍或借調的人員，不計入接收企業的中途採用；依日本高齡者僱用安定法的繼續僱用制度再僱用的人員也不計入中途採用。\n\n## 要在何處、何時、以什麼形式公布？\n\n採用已完成招募、可確認數字的最近3個事業年度，分年度公布，不合併計算。未招募任何正職員工的年度，應註明「無新進正職員工」。若有新進正職員工但沒有中途採用，才列為0％。\n\n| 項目 | 公布方式 |\n|---|---|\n| 時間 | 原則上每年至少一次，在上次公布後約1年內更新。 |\n| 公布管道 | 企業官網、厚生勞動省的「しょくばらぼ」等方便求職者查閱的地方 |\n| 公布內容 | 公布日期，以及最近3個事業年度各年度新進正職員工中的中途採用比例 |\n\n未公布本身雖然沒有罰則，但仍有公布義務。其他相關制度請參閱[育兒休業的取得狀況公布義務擴大到什麼程度](/zh-tw/labor/column/dansei-ikukyu-shutoku-jokyo-kouhyo-gimu-300nin-2025-04)及[取得kurumin、eruboshi認證有意義嗎](/zh-tw/labor/column/kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku)。\n\n## 公布實務與招募糾紛，該向誰諮詢？\n\n中途採用比率的公布，牽涉統計區分的設計、公布樣式的整備，以及與其他公布義務（如女性活躍推進法）的整合。這是社會保險勞務士支援的領域。另一方面，就招募甄選或不錄取的個別糾紛代理，以及具體的法律判斷，是律師的業務。社會保險勞務士與律師為獨立的事業體，請各自另行簽約。\n\n- **公布的設計、樣式、與其他制度的整合**：由社會保險勞務士支援\n- **招募相關個別糾紛的代理、法律判斷**：律師的業務\n- **具體比率的計算與公布的執行**：由公司進行\n\n四葉社会保険労務士事務所支援中途採用比率統計區分的設計、公布樣式的整備，以及與女性活躍推進法等資訊公布的整合。**諮詢免費。** 費用請見[報酬額表](/zh-tw/labor/ryokin)，常見問題請見[常見問答](/zh-tw/labor/faq)。\n\n## 常見問題\n\n**Q. 哪些企業有公布中途採用比率的義務？**\nA. 常時僱用301人以上的雇主須公布。除不定期契約員工外，已連續受僱滿1年或從受僱時起即預計會連續受僱至少1年的定期契約員工也算。符合條件的兼職員工也要計入，日間部學生原則上除外。\n\n**Q. 要公布什麼作為比率？**\nA. 分別公布最近3個事業年度的中途採用比率。每年的分母是當年度新進正職員工總數，分子是其中透過中途採用管道進用的人數。\n\n**Q. 要以多少頻率、在何處公布？**\nA. 原則上每年至少一次，並註明公布日期。可刊登在企業官網、厚生勞動省的「しょくばらぼ」等方便求職者查閱的地方。\n\n**Q. 未公布的話有罰則嗎？**\nA. 厚生勞動省的問答集第29題指出，未履行公布義務本身沒有罰則，但符合條件的雇主仍有公布義務。\n\n## 這篇文章的根據\n\n- [勞動施策綜合推進法](https://www.mhlw.go.jp/web/t_doc?dataId=75008000)第27條之2第1項（令和2年法律第14號修正，2021年4月1日施行）、[施行規則](https://www.mhlw.go.jp/web/t_doc?dataId=75010000&dataType=0&pageNo=1)第9條之2第1至4項（令和2年厚生勞動省令第210號增訂，令和8年厚生勞動省令第51號部分修正）\n- 厚生勞動省[施行通函（職發0209第3號）](https://www.mhlw.go.jp/content/11600000/000736911.pdf)：適用雇主、年度中途超過300人的處理方式。\n- 厚生勞動省[中途採用比率公布問答集](https://www.mhlw.go.jp/content/11600000/000737271.pdf)：第3至14題（計算）、第16至25題（公布方式）、第29題（罰則）。以上資料查閱日期為2026年12月13日。\n- 由雇主計算並公布比率。\n\n本文並未決定中途採用比率的具體數值。統計區分的設計、公布樣式的整備、與其他公布義務的整合是社會保險勞務士的業務。招募相關個別糾紛的代理與具體法律判斷是律師的業務，社會保險勞務士與律師為獨立的事業體，請各自另行簽約。\n\n本文為一般性資訊提供。依個別情況的判斷，於面談後由有資格者進行。撰文為[浦松丈二](/zh-tw/about/uramatsu)（社會保險勞務士・行政書士・宅地建物取引士）。",
+        "category": "招募與僱用",
+        "keywords": [
+          "中途採用比率 公布 301人",
+          "勞動施策綜合推進法 第27條之2",
+          "中途採用比率 計算方式",
+          "公布方式 網站 shokuba-labo",
+          "常時僱用 勞動者 計算 兼職",
+          "2021年施行 公布義務"
+        ],
+        "tags": [
+          "中途採用比率",
+          "資訊公布",
+          "勞動施策綜合推進法",
+          "招募",
+          "社會保險勞務士",
+          "法令遵循"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社會保險勞務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "哪些企業有公布中途採用比率的義務？",
+            "answer": "常時僱用301人以上的雇主須公布。除不定期契約員工外，已連續受僱滿1年或從受僱時起即預計會連續受僱至少1年的定期契約員工也算。符合條件的兼職員工也要計入，日間部學生原則上除外。"
+          },
+          {
+            "question": "要公布什麼作為比率？",
+            "answer": "分別公布最近3個事業年度的中途採用比率。每年的分母是當年度新進正職員工總數，分子是其中透過中途採用管道進用的人數。"
+          },
+          {
+            "question": "要以多少頻率、在何處公布？",
+            "answer": "原則上每年至少一次，並註明公布日期。可刊登在企業官網、厚生勞動省的「しょくばらぼ」等方便求職者查閱的地方。"
+          },
+          {
+            "question": "未公布的話有罰則嗎？",
+            "answer": "厚生勞動省的問答集第29題指出，未履行公布義務本身沒有罰則，但符合條件的雇主仍有公布義務。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "日本中途采用比率的公开义务是什么？经常雇用301人以上的企业如何计算？",
+        "excerpt": "在日本，经常雇用劳动者达301人以上的企业，须分别公开最近3个业务年度新录用的正式员工中，通过社会招聘录用的人员占比。原则上每年至少公开一次，并注明公开日期。",
+        "content": "**先讲结论**：在日本，经常雇用劳动者达**301人以上**的企业，须分别公开最近**3个业务年度**新录用的正式员工中，通过社会招聘录用的人员占比。原则上每年至少公开一次，并注明公开日期。\n\n判断是否达到301人的门槛时，要计入全公司符合条件的兼职人员。计算中途采用比率（社招占比）时，分母则是当年新录用的正式员工人数。经常雇用300人以下的企业可自愿公开。\n\n## 哪些企业依法需要公开中途采用比率？\n\n依据为日本**《劳动施策综合推进法》（昭和41年法律第132号）第27条之2第1项**。2020年修法（令和2年法律第14号）在第7章增设该条，自**2021年4月1日施行**。\n\n| 项目 | 内容 |\n|---|---|\n| 依据 | 劳动施策综合推进法第27条之2第1项、该法施行规则第9条之2 |\n| 施行日 | 2021年4月1日 |\n| 对象 | 经常雇用的劳动者达**301人以上**的事业主 |\n| 公开内容 | 最近3个业务年度，逐年列出新录用正式员工中通过社招录用的比例 |\n| 公开频率 | 原则上每年至少一次，并注明公开日期 |\n| 公开方式 | 求职者容易确认的方式（自家网站、\"shokuba-labo\"等） |\n\n制度的目的，在于让中途采用相关信息变得可见，促进寻求中途采用的劳动者与企业之间的媒合。义务的对象以劳动者人数划线，与同一部劳动施策综合推进法所定、及于全体事业主的职场骚扰防止措施，对象范围不同。防止措施是否适用于中小企业，整理于[职场骚扰防止措施对中小企业也是义务吗](/zh/labor/column/pawahara-boshi-sochi-chusho-kigyo-gimu)。\n\n## 经常雇用301人以上的门槛怎么算？\n\n按**整家企业**计算，不按分店或营业网点分别计算。除无固定期限合同员工外，已连续受雇满1年，或在入职时即预计会连续受雇至少1年的固定期限合同员工也要计入。符合条件的兼职人员同样计入，但日间全日制学生原则上不计入，在海外网点受雇的员工也不计入。\n\n例如，290名无固定期限合同的正式员工加上11名符合条件的兼职员工，合计就达到301人。其他制度的人数门槛请参阅[员工达101人以上就需要提出行动计划的申报吗](/zh/labor/column/josei-katsuyaku-jisedai-koudou-keikaku-101nin-gimu)。\n\n若年度内人数超过300人，从该年度起就有公开义务。此后原则上在上次公开后约1年内更新。\n\n## 中途采用比率的分母、分子怎么算？\n\n**中途采用比率（％）＝分子÷分母×100**。正式员工也包括签订无固定期限合同、每周约定工时较短，但享有与一般正式员工同等待遇的短工时正式员工。\n\n- **分母**：该年度新录用的正式员工总数。已收到录用通知但雇佣关系尚未开始的人不计入。\n- **分子**：其中不属于应届毕业生等招聘渠道的录用人数。往届毕业生若通过应届生渠道录用且待遇相同，不计入社招。\n\n例如，当年新录用正式员工20人，其中8人来自社招，比例就是40％。**非正式员工转为正式员工，计入转为正式员工当年的社招人数**。从集团其他公司等转籍或借调的人员，不计入接收企业的社招人数；依据日本高龄者雇用安定法的继续雇用制度重新雇用的人员也不计入社招人数。\n\n## 要在何处、何时、以什么形式公开？\n\n选取已完成招聘、数据可以确认的最近3个业务年度，逐年公开，不合并计算。未录用任何正式员工的年度，应注明“未录用正式员工”。只有录用了正式员工但无社招时，才列为0％。\n\n| 项目 | 公开方式 |\n|---|---|\n| 时间 | 原则上每年至少一次，在上次公开后约1年内更新。 |\n| 公开渠道 | 企业官网、厚生劳动省的“しょくばらぼ”等方便求职者查询的地方 |\n| 公开内容 | 公开日期，以及最近3个业务年度各年度新录用正式员工中的社招比例 |\n\n未公开本身虽没有处罚规定，但仍有公开义务。其他相关制度请参阅[育儿休业的取得状况公开义务扩大到什么程度](/zh/labor/column/dansei-ikukyu-shutoku-jokyo-kouhyo-gimu-300nin-2025-04)及[取得kurumin、eruboshi认证有意义吗](/zh/labor/column/kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku)。\n\n## 公开实务与招募纠纷，该向谁咨询？\n\n中途采用比率的公开，牵涉统计区分的设计、公开样式的整备，以及与其他公开义务（如女性活跃推进法）的整合。这是社会保险劳务士支援的领域。另一方面，就招募甄选或不录用的个别纠纷代理，以及具体的法律判断，是律师的业务。社会保险劳务士与律师为独立的事业体，请各自另行签约。\n\n- **公开的设计、样式、与其他制度的整合**：由社会保险劳务士支援\n- **招募相关个别纠纷的代理、法律判断**：律师的业务\n- **具体比率的计算与公开的执行**：由公司进行\n\n四葉社会保険労務士事務所支援中途采用比率统计区分的设计、公开样式的整备，以及与女性活跃推进法等信息公开的整合。**咨询免费。** 费用请见[报酬额表](/zh/labor/ryokin)，常见问题请见[常见问答](/zh/labor/faq)。\n\n## 常见问题\n\n**Q. 哪些企业需要公开中途采用比率？**\nA. 经常雇用301人以上的雇主须公开。除无固定期限合同员工外，已连续受雇满1年或入职时预计会连续受雇至少1年的固定期限合同员工也要计入。符合条件的兼职人员也要计入，日间全日制学生原则上除外。\n\n**Q. 要公开什么作为比率？**\nA. 分别公开最近3个业务年度的社招比例。每年的分母是该年度新录用正式员工总数，分子是其中通过社会招聘录用的人数。\n\n**Q. 要以多少频率、在何处公开？**\nA. 原则上每年至少一次，并注明公开日期。可以发布在企业官网、厚生劳动省的“しょくばらぼ”等便于求职者查询的地方。\n\n**Q. 未公开的话有罚则吗？**\nA. 厚生劳动省的问答第29题指出，未履行公开义务本身没有处罚规定，但符合条件的雇主仍有公开义务。\n\n## 这篇文章的根据\n\n- [劳动施策综合推进法](https://www.mhlw.go.jp/web/t_doc?dataId=75008000)第27条之2第1项（令和2年法律第14号修订，2021年4月1日施行）、[施行规则](https://www.mhlw.go.jp/web/t_doc?dataId=75010000&dataType=0&pageNo=1)第9条之2第1至4项（令和2年厚生劳动省令第210号增设，令和8年厚生劳动省令第51号部分修订）\n- 厚生劳动省[施行通知（职发0209第3号）](https://www.mhlw.go.jp/content/11600000/000736911.pdf)：适用雇主、年度内人数超过300人的处理方式。\n- 厚生劳动省[中途采用比率公开问答](https://www.mhlw.go.jp/content/11600000/000737271.pdf)：第3至14题（计算）、第16至25题（公开方式）、第29题（处罚规定）。以上资料查阅日期为2026年12月13日。\n- 由雇主计算并公开比例。\n\n本文并未决定中途采用比率的具体数值。统计区分的设计、公开样式的整备、与其他公开义务的整合是社会保险劳务士的业务。招募相关个别纠纷的代理与具体法律判断是律师的业务，社会保险劳务士与律师为独立的事业体，请各自另行签约。\n\n本文为一般性信息提供。依个别情况的判断，于面谈后由有资格者进行。撰文为[浦松丈二](/zh/about/uramatsu)（社会保险劳务士・行政书士・宅地建物取引士）。",
+        "category": "招募与雇用",
+        "keywords": [
+          "中途采用比率 公开 301人",
+          "劳动施策综合推进法 第27条之2",
+          "中途采用比率 计算方式",
+          "公开方式 网站 shokuba-labo",
+          "经常雇用 劳动者 计算 兼职",
+          "2021年施行 公开义务"
+        ],
+        "tags": [
+          "中途采用比率",
+          "信息公开",
+          "劳动施策综合推进法",
+          "招募",
+          "社会保险劳务士",
+          "法令遵循"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社会保险劳务士・行政书士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "哪些企业需要公开中途采用比率？",
+            "answer": "经常雇用301人以上的雇主须公开。除无固定期限合同员工外，已连续受雇满1年或入职时预计会连续受雇至少1年的固定期限合同员工也要计入。符合条件的兼职人员也要计入，日间全日制学生原则上除外。"
+          },
+          {
+            "question": "要公开什么作为比率？",
+            "answer": "分别公开最近3个业务年度的社招比例。每年的分母是该年度新录用正式员工总数，分子是其中通过社会招聘录用的人数。"
+          },
+          {
+            "question": "要以多少频率、在何处公开？",
+            "answer": "原则上每年至少一次，并注明公开日期。可以发布在企业官网、厚生劳动省的“しょくばらぼ”等便于求职者查询的地方。"
+          },
+          {
+            "question": "未公开的话有罚则吗？",
+            "answer": "厚生劳动省的问答第29题指出，未履行公开义务本身没有处罚规定，但符合条件的雇主仍有公开义务。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "labor",
+    "slug": "kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku",
+    "title": "くるみん・えるぼし認定を取る意味はありますか？取得基準・申請・入札や税での活用",
+    "date": "2026-12-13",
+    "category": "採用と雇用",
+    "excerpt": "くるみん・えるぼしは、子育て支援や女性活躍に取り組む事業主が要件を満たした場合に申請できる任意の認定です。制度ごとの基準、認定区分、目標達成や実績公表の要件、求人への認定マーク掲載や公共調達での取扱いを整理します。入札や税制の要件は制度・年度・案件ごとに異なり、認定だけで適用が決まるわけではありません。税務は税理士の業務で、社会保険労務士とは独立した事業体として別々にご契約いただきます。",
+    "content": "**結論（先に要点）**：子育て支援の「くるみん」と女性活躍の「えるぼし」は、いずれも**申請は任意**です。認定マークを求人や広告に使えます。公共調達の加点や賃上げ促進税制の上乗せは、案件や認定の種類・段階などによって対象が異なります。\n\n行動計画を届け出たら、次は自社の実績を確認します。例えば、計画の目標を達成する前でも、えるぼしの通常認定を申請できる場合があります。一方、くるみんでは目標の達成が必要です。\n\n## くるみん・えるぼしとは何で、行動計画の義務とどう違いますか？\n\n常時雇用する労働者が**101人以上**の企業は、原則として次世代育成支援対策推進法と女性活躍推進法に基づく一般事業主行動計画の策定・届出・社内周知・外部公表が必要です。100人以下では努力義務ですが、計画を策定して届け出たうえで、基準を満たせば認定を申請できます。詳しくは[従業員101人以上になったら行動計画の届出は必要ですか](/labor/column/josei-katsuyaku-jisedai-koudou-keikaku-101nin-gimu)をご覧ください。\n\n| 認定 | 根拠法 | 軸 |\n|---|---|---|\n| くるみん・トライくるみん（次世代育成支援対策推進法第13条） | 次世代育成支援対策推進法（平成15年法律第120号） | 仕事と子育ての両立支援 |\n| プラチナくるみん（同法第15条の2） | 同上（特例認定） | 両立支援の高水準の取組 |\n| えるぼし（女性活躍推進法第9条） | 女性活躍推進法（平成27年法律第64号） | 女性の活躍推進 |\n| プラチナえるぼし（同法第12条） | 同上（特例認定） | 女性活躍の高水準の取組 |\n\n認定するのは厚生労働大臣です。両制度に共通するのは、各法に基づく計画の策定・届出です。**くるみんとトライくるみんでは計画の実施と目標達成が必要**です。えるぼしでは、通常の1〜3段階の認定に計画目標の達成は一律に求められません。プラチナえるぼしでは必要です。\n\n## 各認定の取得基準は、どこにありますか？\n\nえるぼしの評価項目は**採用・継続就業・労働時間等の働き方・管理職比率・多様なキャリアコース**の5つです。満たした項目が1〜2つなら1段階目、3〜4つなら2段階目、5つなら3段階目が目安です。項目数だけでなく、実績の公表や、満たさない項目の改善に向けた取組などの要件もあります。\n\nくるみんとトライくるみんでは、男性の育児休業等取得率などの基準が異なります。**トライくるみんから、くるみんを経ずにプラチナくるみんを申請することもできます**。いずれにも、不妊治療と仕事の両立支援に取り組む企業向けの「プラス」認定があります。\n\n**2025年4月1日**に男性の育児休業等取得率などの基準が改定されました。経過措置として**2027年3月31日までは旧基準でも申請できます**。この場合、くるみん・トライくるみんのマークは旧基準のものです。認定とは別の制度である取得状況の公表義務は、[育児休業の取得状況の公表義務はどこまで広がりましたか](/labor/column/dansei-ikukyu-shutoku-jokyo-kouhyo-gimu-300nin-2025-04)にまとめています。\n\n## 認定の段階は、何が変わりますか？\n\nいずれのプラチナ認定も、取得すると**その認定の根拠法に基づく**行動計画の策定・届出が免除されます。その代わりに、取組の実施状況を毎年少なくとも1回公表する必要があります。\n\n- **えるぼし（1〜3段階）→ プラチナえるぼし**：いずれの段階からも申請できます。5つの評価基準をすべて満たし、計画に定めた数値目標を所定の数だけ達成する必要があります。2026年10月1日からは、求職者等へのセクシュアルハラスメント防止措置の内容を「女性の活躍推進企業データベース」で公表することも要件です。\n- **くるみん／トライくるみん → プラチナくるみん**：いずれかの認定を受けた企業が、計画の目標達成や、より高い水準の両立支援などの基準を満たした場合に申請できます。\n\n**2026年4月1日**にえるぼし1段階目の基準が見直され、女性の健康支援に関する基準を加えた「えるぼしプラス」「プラチナえるぼしプラス」が始まりました。プラスは認定の段階とは別の追加基準です。\n\n## 認定は公共調達や税で、どう使えますか？\n\n認定の主な活用場面は次のとおりです。\n\n| 活用場面 | 内容 |\n|---|---|\n| 採用・広報 | 認定マークを求人票・自社サイト・商品等に表示できる |\n| 公共調達 | 国等の総合評価落札方式・企画競争で、認定企業を加点評価する取組がある（配点は案件ごと） |\n| 税制 | 賃上げ促進税制の上乗せは、制度区分・認定の種類と段階・取得時期などによって対象が異なる |\n\n内閣府の配点例では、複数の認定がある場合は最も配点が高い区分で加点されます。えるぼし1・2段階目は、労働時間等の働き方に関する基準を満たすことも必要です。実際の対象と配点は各案件の入札説明書で確認します。\n\n法人の**2026年4月1日〜2027年3月31日に開始する事業年度**の賃上げ促進税制では、中小企業向けは「くるみん以上」または「えるぼし2段階目以上」、中堅企業向けは「プラチナくるみん」または「えるぼし3段階目以上」が上乗せ要件の一つです。通常認定は対象年度中の取得、プラチナ認定は対象年度末の保有が条件です。くるみんは2022年4月以降の基準に限られます。対象となるプラス認定も含みますが、**トライくるみんやえるぼし1段階目だけでは対象になりません**。賃上げなどの要件も別途あり、個別の適用可否は税理士にご確認ください。\n\n## 認定申請や税の優遇について、誰に相談すればよいですか？\n\n- **行動計画の作成・届出、認定申請書類の作成、認定基準を満たすための就業規則・諸規程の整備**：社会保険労務士が支援します\n- **賃上げ促進税制など、税の優遇の可否と計算**：税理士の業務です\n- **実績の確認・申請・公表**：会社が行い、認定の可否は行政が審査します\n\n社会保険労務士と税理士は独立した事業体として、それぞれ別々にご契約いただきます。四葉社会保険労務士事務所では、行動計画の作成支援、認定申請書類の作成、認定基準を満たすための就業規則・諸規程の整備を支援します。**ご相談は無料です。** 費用は[報酬額表](/labor/ryokin)を、よくいただくご質問は[よくあるご質問](/labor/faq)をご覧ください。中途採用比率などの情報公表の整理は[中途採用比率の公表義務とは何ですか](/labor/column/chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho)もあわせてご覧ください。\n\n## よくある質問\n\n**Q. くるみん・えるぼしの認定は取らないといけませんか？**\nA. いいえ。認定の申請は任意です。常時雇用する労働者が101人以上の企業には、原則として両法に基づく一般事業主行動計画の策定・届出・社内周知・外部公表などが必要です。100人以下の企業でも申請できます。\n\n**Q. くるみんとえるぼしは何が違いますか？**\nA. くるみんは次世代育成支援対策推進法に基づく「子育てサポート企業」の認定で、仕事と子育ての両立支援が軸です。えるぼしは女性活躍推進法に基づく「女性の活躍推進に優良な企業」の認定で、採用・継続就業・働き方・管理職比率・多様なキャリアコースの5項目が軸です。どちらも行動計画の策定・届出が前提です。\n\n**Q. 認定基準は最近変わりましたか？**\nA. くるみん等は2025年4月に基準が変わり、2027年3月末まで旧基準でも申請できます。2026年4月にはえるぼしプラス等が始まり、同年10月にプラチナえるぼしの要件に求職者等へのセクハラ防止措置の公表が加わりました。\n\n**Q. 認定を取ると入札や税で有利になりますか？**\nA. 国等の公共調達で加点される場合があります。対象と配点は案件ごとに異なります。賃上げ促進税制の上乗せは、認定の種類・段階・取得時期、制度区分や賃上げ実績などが条件です。個別の適用は税理士にご確認ください。\n\n## この記事の根拠\n\n- [次世代育成支援対策推進法](https://www.mhlw.go.jp/web/t_doc?dataId=82aa5128&dataType=0&pageNo=1)（平成15年法律第120号）第12条・第12条の2（行動計画）、第13条（認定）、第15条の2・第15条の3第1項・第2項（特例認定と公表）\n- [女性の職業生活における活躍の推進に関する法律](https://www.mhlw.go.jp/web/t_doc?dataId=73ab4892&dataType=0&pageNo=1)（平成27年法律第64号）第8条（行動計画）、第9条（認定）、第12条・第13条第1項・第2項（特例認定と公表）\n- 厚生労働省[くるみん等の認定基準](https://www.mhlw.go.jp/content/11909000/001679162.pdf)（2025年4月1日改定）、[旧基準で申請できる経過措置](https://www.mhlw.go.jp/content/11909000/001679725.pdf#page=4)\n- 厚生労働省[えるぼし・プラチナえるぼしの認定基準と申請手続](https://www.mhlw.go.jp/content/11900000/001684206.pdf)（2026年4月1日・10月1日施行の変更）\n- 内閣府[公共調達の配点例](https://www.gender.go.jp/policy/positive_act/pdf/seidogaiyou_jisseki_20260331.pdf#page=2)、中小企業庁[令和8年度改正後の賃上げ促進税制の概要](https://www.chusho.meti.go.jp/zaimu/zeisei/syotokukakudai/chinnagesokushin_pamphlet.pdf)（1ページ・注2）。以上、2026年12月13日参照\n- 会社が実績を確認し、申請・公表します。認定に当たっては行政の審査があります。\n\nこの記事は、個別の認定基準の充足や税の優遇の可否までは決めていません。行動計画の作成支援、認定申請書類の作成、就業規則・諸規程の整備は社会保険労務士の業務です。税の優遇の可否と計算は税理士の業務で、社会保険労務士と税理士は独立した事業体として、それぞれ別々にご契約いただきます。\n\n本記事は一般的な情報提供です。個別のご事情に応じた判断は、面談のうえ資格者が行います。執筆は[浦松丈二](/about/uramatsu)（社会保険労務士・行政書士・宅地建物取引士）です。",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "社会保険労務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+    },
+    "keywords": [
+      "くるみん えるぼし 認定 基準",
+      "次世代育成支援対策推進法 第13条 くるみん",
+      "女性活躍推進法 第9条 えるぼし",
+      "プラチナくるみん 第15条の2",
+      "くるみん えるぼし 公共調達 加点",
+      "くるみん えるぼし 賃上げ促進税制 上乗せ"
+    ],
+    "tags": [
+      "くるみん",
+      "えるぼし",
+      "次世代法",
+      "女性活躍推進法",
+      "公共調達",
+      "社会保険労務士"
+    ],
+    "locales": [],
+    "faq": [
+      {
+        "question": "くるみん・えるぼしの認定は取らないといけませんか？",
+        "answer": "いいえ。認定の申請は任意です。常時雇用する労働者が101人以上の企業には、原則として両法に基づく一般事業主行動計画の策定・届出・社内周知・外部公表などが必要です。100人以下の企業でも申請できます。"
+      },
+      {
+        "question": "くるみんとえるぼしは何が違いますか？",
+        "answer": "くるみんは次世代育成支援対策推進法に基づく「子育てサポート企業」の認定で、仕事と子育ての両立支援が軸です。えるぼしは女性活躍推進法に基づく「女性の活躍推進に優良な企業」の認定で、採用・継続就業・働き方・管理職比率・多様なキャリアコースの5項目が軸です。どちらも行動計画の策定・届出が前提です。"
+      },
+      {
+        "question": "認定基準は最近変わりましたか？",
+        "answer": "くるみん等は2025年4月に基準が変わり、2027年3月末まで旧基準でも申請できます。2026年4月にはえるぼしプラス等が始まり、同年10月にプラチナえるぼしの要件に求職者等へのセクハラ防止措置の公表が加わりました。"
+      },
+      {
+        "question": "認定を取ると入札や税で有利になりますか？",
+        "answer": "国等の公共調達で加点される場合があります。対象と配点は案件ごとに異なります。賃上げ促進税制の上乗せは、認定の種類・段階・取得時期、制度区分や賃上げ実績などが条件です。個別の適用は税理士にご確認ください。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Is there value in obtaining Kurumin or Eruboshi certification? Criteria, application, and use in bidding and tax",
+        "excerpt": "Kurumin recognises support for working parents, while Eruboshi recognises efforts to advance women’s careers in Japan. Both certifications are voluntary. Extra points in public procurement and tax credits for wage increases depend on additional conditions.",
+        "content": "**In short:** Kurumin recognises support for working parents, while Eruboshi recognises efforts to advance women’s careers in Japan. **Both certifications are voluntary.** The marks can appear in job listings and advertising. Public procurement points and additional tax credits for wage increases depend on the tender, certification level and other conditions.\n\nOnce you have filed an action plan, compare your results with the criteria for the scheme you want. You may qualify for regular Eruboshi certification before you reach the targets in your plan. Kurumin requires target achievement.\n\n## What are Kurumin and Eruboshi, and how do they differ from the action-plan duty?\n\nEmployers with **101 or more ongoing workers** generally have to draw up, file, share with staff and publish general employer action plans under both the Next-Generation Act (次世代育成支援対策推進法) and the Women’s Active Engagement Act (女性活躍推進法). Those with 100 or fewer workers must endeavour to do so. They too can apply once they have filed a plan and meet the criteria. See [once you have 101 or more employees, must you file an action plan](/en/labor/column/josei-katsuyaku-jisedai-koudou-keikaku-101nin-gimu).\n\n| Certification | Governing law | Focus |\n|---|---|---|\n| Kurumin / Try-Kurumin (Next-Generation Act, Article 13) | Next-Generation Act (Act No. 120 of 2003) | Support for balancing work and childcare |\n| Platinum Kurumin (same Act, Article 15-2) | Same (special certification) | High-level balancing support |\n| Eruboshi (Women's Active Engagement Act, Article 9) | Women's Active Engagement Act (Act No. 64 of 2015) | Women's active engagement |\n| Platinum Eruboshi (same Act, Article 12) | Same (special certification) | High-level women's active engagement |\n\nThe Minister of Health, Labour and Welfare grants these certifications. Both schemes require a plan under the relevant Act. **Kurumin and Try-Kurumin require implementation of the plan and achievement of its targets.** Meeting the plan’s targets is not a blanket prerequisite for Eruboshi tiers 1–3. Platinum Eruboshi does require target achievement.\n\n## Where are the criteria for each certification?\n\nEruboshi assesses **recruitment, retention, working hours and practices, the share of women in management and diverse career paths**. Meeting one or two criteria corresponds to tier 1, three or four to tier 2, and all five to tier 3. Other conditions include publishing results and working to improve areas where standards are not yet met.\n\nKurumin and Try-Kurumin set different thresholds for measures such as men’s uptake of childcare leave. **A Try-Kurumin holder may apply directly for Platinum Kurumin without first obtaining Kurumin.** All three have a Plus designation for employers that support staff balancing work and fertility treatment.\n\nThe criteria, including men’s uptake of childcare leave, changed on **1 April 2025**. Employers may apply under the previous criteria through **31 March 2027**. In that case, they receive the former Kurumin or Try-Kurumin mark. For the separate disclosure obligation, see [how far has the duty to disclose childcare-leave take-up expanded](/en/labor/column/dansei-ikukyu-shutoku-jokyo-kouhyo-gimu-300nin-2025-04).\n\n## What changes between the tiers?\n\nEach Platinum certification exempts the holder from drawing up and filing an action plan **under the corresponding Act only**. The employer must instead report progress publicly at least once a year.\n\n- **Eruboshi (tiers 1–3) → Platinum Eruboshi:** Employers may apply from any tier. They must meet all five performance standards and the required numerical targets in their plan. Since 1 October 2026, they must also publish their measures to prevent sexual harassment of job seekers and others in the Ministry’s database on women’s advancement (女性の活躍推進企業データベース).\n- **Kurumin or Try-Kurumin → Platinum Kurumin:** Holders of either certification may apply if they meet the higher standards for supporting working parents, including the action plan targets.\n\nOn **1 April 2026**, the Eruboshi tier 1 criteria changed and Eruboshi Plus and Platinum Eruboshi Plus were introduced. The Plus designation adds criteria on women’s health at work. It is not a higher tier.\n\n## How can certification be used in public procurement and tax?\n\nThe main uses of certification are as follows.\n\n| Use | Content |\n|---|---|\n| Recruitment / publicity | The certification mark can be shown on job postings, your website, products, etc. |\n| Public procurement | There are schemes giving certified companies extra points in the state's comprehensive-evaluation bidding and competitive proposals (allocation varies by case) |\n| Tax | The additional wage increase tax credit depends on the scheme, certification type, tier and date of certification. |\n\nIn the Cabinet Office’s scoring example, only the highest score applies if an employer holds multiple certifications. Eruboshi tier 1 and 2 holders must also meet the working hours and practices standard. Check each tender’s eligibility rules and scoring.\n\nFor corporate business years starting **1 April 2026 through 31 March 2027**, the SME tax incentive requires Kurumin or higher, or at least Eruboshi tier 2, for this additional credit. The mid-sized enterprise incentive requires Platinum Kurumin or at least Eruboshi tier 3. A non-Platinum certification must be obtained during the qualifying year; Platinum must be held at year-end. Kurumin must meet the April 2022 or later standards. Corresponding Plus certifications count, but **Try-Kurumin or Eruboshi tier 1 alone does not qualify**. Wage increases and other conditions still apply. Consult a tax accountant about your circumstances.\n\n## Who do you turn to for the certification application, the action plan, and tax benefits?\n\n- **Preparing and filing the action plan, preparing certification application documents, and arranging work rules and regulations to meet the certification criteria:** supported by a Shakai Hoken Roumushi\n- **Eligibility for and calculation of incentives such as the wage increase tax credit:** a tax accountant’s role\n- **Checking results, applying and disclosing:** the company’s role. The authorities assess the application.\n\nA Shakai Hoken Roumushi and a tax accountant are independent business entities, each contracted separately. 四葉社会保険労務士事務所 supports preparing the action plan, preparing certification application documents, and arranging work rules and regulations to meet the certification criteria. **Consultation is free.** For fees, see [the fee schedule](/en/labor/ryokin); for FAQs, see [the FAQ](/en/labor/faq). For organising information disclosure such as the mid-career hiring ratio, see also [what is the duty to disclose the mid-career hiring ratio](/en/labor/column/chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho).\n\n## FAQ\n\n**Q. Must we obtain Kurumin or Eruboshi certification?**\nA. No. Applying is voluntary. Employers with at least 101 ongoing workers generally must prepare, file, circulate internally and publish the action plans under both Acts. Employers with 100 or fewer workers may also apply.\n\n**Q. What is the difference between Kurumin and Eruboshi?**\nA. Kurumin is a \"childcare-supporting company\" certification under the Next-Generation Act, centred on balancing work and childcare. Eruboshi is a \"company excellent in promoting women's active engagement\" certification under the Women's Active Engagement Act, centred on five items: recruitment, continued employment, ways of working, the ratio of women in management, and diverse career courses. Both presuppose formulating and filing an action plan.\n\n**Q. Have the criteria changed recently?**\nA. The Kurumin criteria changed in April 2025, with the previous criteria available through March 2027. Eruboshi Plus and Platinum Eruboshi Plus began in April 2026. In October 2026, Platinum Eruboshi added a requirement to disclose measures to prevent sexual harassment of job seekers and others.\n\n**Q. Does certification help in bidding or tax?**\nA. Some public tenders award extra points. Eligibility and scoring vary. The additional wage increase tax credit depends on the scheme, certification type, tier and timing, wage increases and other conditions. Ask a tax accountant to check eligibility.\n\n## Sources\n\n- [Act on Advancement of Measures to Support Raising Next-Generation Children](https://www.mhlw.go.jp/web/t_doc?dataId=82aa5128&dataType=0&pageNo=1) (Act No. 120 of 2003), Articles 12, 12-2, 13, 15-2 and 15-3(1)–(2).\n- [Act on Promotion of Women’s Active Engagement in Professional Life](https://www.mhlw.go.jp/web/t_doc?dataId=73ab4892&dataType=0&pageNo=1) (Act No. 64 of 2015), Articles 8, 9, 12 and 13(1)–(2).\n- Ministry of Health, Labour and Welfare, [Kurumin criteria](https://www.mhlw.go.jp/content/11909000/001679162.pdf) (revised 1 April 2025) and [transitional arrangements](https://www.mhlw.go.jp/content/11909000/001679725.pdf#page=4).\n- Ministry of Health, Labour and Welfare, [Eruboshi and Platinum Eruboshi criteria and applications](https://www.mhlw.go.jp/content/11900000/001684206.pdf) (changes effective 1 April and 1 October 2026).\n- Cabinet Office, [sample procurement scores](https://www.gender.go.jp/policy/positive_act/pdf/seidogaiyou_jisseki_20260331.pdf#page=2); Small and Medium Enterprise Agency, [wage increase tax incentives after the FY2026 revision](https://www.chusho.meti.go.jp/zaimu/zeisei/syotokukakudai/chinnagesokushin_pamphlet.pdf) (page 1, note 2). All sources accessed 13 December 2026.\n- The company checks its results, applies and publishes information. The authorities decide on certification.\n\nThis article does not decide whether individual certification criteria are met or whether tax benefits apply. Preparing the action plan, preparing certification application documents, and arranging work rules and regulations are the work of a Shakai Hoken Roumushi. Whether and how tax benefits apply is the work of a tax accountant; a Shakai Hoken Roumushi and a tax accountant are independent business entities, each contracted separately.\n\nThis article is general information. A judgment on individual circumstances is made by a qualified professional after a consultation. Written by [Joji Uramatsu](/en/about/uramatsu) (Shakai Hoken Roumushi, Gyoseishoshi, Registered Real Estate Transaction Specialist).",
+        "category": "Hiring and employment",
+        "keywords": [
+          "Kurumin Eruboshi certification criteria",
+          "Next-Generation Act Article 13 Kurumin",
+          "Women's Active Engagement Act Article 9 Eruboshi",
+          "Platinum Kurumin Article 15-2",
+          "public procurement extra points",
+          "wage-increase promotion tax add-on requirement"
+        ],
+        "tags": [
+          "Kurumin",
+          "Eruboshi",
+          "Next-Generation Act",
+          "Women's Active Engagement Act",
+          "public procurement",
+          "Shakai Hoken Roumushi"
+        ],
+        "author": {
+          "name": "Joji Uramatsu",
+          "title": "Shakai Hoken Roumushi (Certified Social Insurance and Labor Consultant), Gyoseishoshi (Certified Administrative Procedures Legal Specialist), Registered Real Estate Transaction Specialist — 四葉社会保険労務士事務所／四葉行政書士事務所"
+        },
+        "faq": [
+          {
+            "question": "Must we obtain Kurumin or Eruboshi certification?",
+            "answer": "No. Applying is voluntary. Employers with at least 101 ongoing workers generally must prepare, file, circulate internally and publish the action plans under both Acts. Employers with 100 or fewer workers may also apply."
+          },
+          {
+            "question": "What is the difference between Kurumin and Eruboshi?",
+            "answer": "Kurumin is a \"childcare-supporting company\" certification under the Next-Generation Act, centred on balancing work and childcare. Eruboshi is a \"company excellent in promoting women's active engagement\" certification under the Women's Active Engagement Act, centred on five items: recruitment, continued employment, ways of working, the ratio of women in management, and diverse career courses. Both presuppose formulating and filing an action plan."
+          },
+          {
+            "question": "Have the criteria changed recently?",
+            "answer": "The Kurumin criteria changed in April 2025, with the previous criteria available through March 2027. Eruboshi Plus and Platinum Eruboshi Plus began in April 2026. In October 2026, Platinum Eruboshi added a requirement to disclose measures to prevent sexual harassment of job seekers and others."
+          },
+          {
+            "question": "Does certification help in bidding or tax?",
+            "answer": "Some public tenders award extra points. Eligibility and scoring vary. The additional wage increase tax credit depends on the scheme, certification type, tier and timing, wage increases and other conditions. Ask a tax accountant to check eligibility."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "取得kurumin、eruboshi認證有意義嗎？取得基準、申請，以及在投標與稅制上的運用",
+        "excerpt": "日本的kurumin認證著重育兒與工作兼顧，eruboshi認證著重女性職涯發展。兩者都可自願申請。政府採購能否加分、調薪能否享有額外稅額抵減，要看個案條件與認證等級。",
+        "content": "**先講結論**：日本的kurumin認證著重育兒與工作兼顧，eruboshi認證著重女性職涯發展。兩者都可**自願申請**。政府採購能否加分、調薪能否享有額外稅額抵減，要看個案條件與認證等級。認證標章可用於徵才與廣告。\n\n申報行動計畫後，可以先比對企業實績與各項認證的條件。即使尚未達成計畫目標，也可能申請一般的eruboshi認證。kurumin則要求達成目標。\n\n## kurumin、eruboshi是什麼，與行動計畫的義務有何不同？\n\n常時僱用勞工達**101人以上**的企業，原則上須依次世代育成支援對策推進法及女性活躍推進法擬定及申報一般事業主行動計畫，向員工說明並對外公布。100人以下的企業負有努力義務，只要擬定、申報計畫並符合條件，也能申請認證。詳見[員工達101人以上就需要提出行動計畫的申報嗎](/zh-tw/labor/column/josei-katsuyaku-jisedai-koudou-keikaku-101nin-gimu)。\n\n| 認證 | 根據法 | 軸心 |\n|---|---|---|\n| kurumin・try-kurumin（次世代育成支援對策推進法第13條） | 次世代育成支援對策推進法（平成15年法律第120號） | 工作與育兒的兼顧支援 |\n| 鉑金kurumin（同法第15條之2） | 同上（特例認證） | 兼顧支援的高水準取組 |\n| eruboshi（女性活躍推進法第9條） | 女性活躍推進法（平成27年法律第64號） | 女性的活躍推進 |\n| 鉑金eruboshi（同法第12條） | 同上（特例認證） | 女性活躍的高水準取組 |\n\n兩項認證都由日本厚生勞動大臣核發，企業須先依各該法律擬定及申報行動計畫。**kurumin與try-kurumin要求執行計畫並達成目標**。eruboshi第1至3階段並未一律要求達成計畫目標，鉑金eruboshi則有這項要求。\n\n## 各認證的取得基準在哪裡？\n\neruboshi評估**招募、持續就業、工時等工作方式、女性主管比例及多元職涯發展**5個項目。符合1至2項對應第1階段，3至4項對應第2階段，5項皆符合則對應第3階段。另有公布實績、改善未達標項目等要求。\n\nkurumin與try-kurumin的男性育嬰假使用率等門檻並不相同。**取得try-kurumin後，可以不經kurumin直接申請鉑金kurumin**。三種認證都另設Plus認證，表揚支持員工兼顧工作與不孕症治療的企業。\n\n男性育嬰假使用率等標準已於**2025年4月1日**修訂。依過渡規定，**2027年3月31日前（含當日）**仍可依舊標準申請，取得的kurumin或try-kurumin標章為舊版。另有獨立的育嬰假使用狀況公布義務，詳見[育兒休業的取得狀況公表義務擴大到什麼程度](/zh-tw/labor/column/dansei-ikukyu-shutoku-jokyo-kouhyo-gimu-300nin-2025-04)。\n\n## 認證的階段，會改變什麼？\n\n取得鉑金認證後，可免除**該項認證所依據法律**規定的行動計畫擬定及申報義務，但每年至少須公布1次執行情形。\n\n- **eruboshi第1至3階段 → 鉑金eruboshi**：任何階段都可申請。企業須符合全部5個項目的標準，且達成計畫中規定的數值目標等。自2026年10月1日起，還須在「女性の活躍推進企業データベース」公布防止求職者等遭受性騷擾的措施。\n- **kurumin或try-kurumin → 鉑金kurumin**：已取得其中一項認證，且達成計畫目標、符合更高育兒支援標準等條件的企業即可申請。\n\n**2026年4月1日**，日本調整eruboshi第1階段的標準，並新增eruboshi Plus與鉑金eruboshi Plus。Plus是增加女性健康支援的認證條件，不是更高的階段。\n\n## 認證在政府採購與稅上，如何運用？\n\n認證的主要運用場面如下。\n\n| 運用場面 | 內容 |\n|---|---|\n| 徵才・宣傳 | 可將認證標章標示於徵才票、自家網站、商品等 |\n| 政府採購 | 政府採購在綜合評選及企劃提案競爭時，部分案件會為認證企業加分 |\n| 稅制 | 調薪促進稅制的額外抵減，視適用類別、認證種類、階段及取得時間而定 |\n\n依日本內閣府的配分範例，同時持有多項認證時，僅採計分數最高的類別。eruboshi第1與第2階段還須符合工時等工作方式的標準。實際條件及配分請以個別招標文件為準。\n\n就法人而言，事業年度在**2026年4月1日至2027年3月31日**之間開始的，適用中小企業方案時，額外抵減的認證條件是kurumin以上或eruboshi第2階段以上；適用中堅企業方案時，須為鉑金kurumin或eruboshi第3階段以上。一般認證須在該年度內取得，鉑金認證則須在該年度結束時持有。kurumin限符合2022年4月起的標準者。相對應的Plus認證也適用，但**只有try-kurumin或eruboshi第1階段並不符合條件**。另須符合調薪等要件，個案請洽稅理士。\n\n## 認證申請、行動計畫、稅的優惠，該如何分配？\n\n- **行動計畫的作成、申報，認證申請文件的作成，為滿足認證基準的就業規則、諸規程的整備**：由社會保險勞務士支援\n- **調薪促進稅制等稅務優惠的適用與計算**：由稅理士處理。\n- **核對實績、提出申請及公布資訊**：由企業辦理，認證由主管機關審查。\n\n社會保險勞務士與稅理士為獨立的事業體，請各自另行簽約。四葉社会保険労務士事務所支援行動計畫的作成、認證申請文件的作成，以及為滿足認證基準的就業規則、諸規程的整備。**諮詢免費。** 費用請見[報酬額表](/zh-tw/labor/ryokin)，常見問題請見[常見問答](/zh-tw/labor/faq)。中途採用比率等資訊公表的整理，也請一併參見[中途採用比率的公表義務是什麼](/zh-tw/labor/column/chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho)。\n\n## 常見問題\n\n**Q. kurumin、eruboshi的認證非取得不可嗎？**\nA. 不必，兩者都由企業自願申請。常時僱用勞工達101人以上的企業原則上須依兩部法律擬定及申報行動計畫、告知員工並對外公布。100人以下的企業也能申請認證。\n\n**Q. kurumin與eruboshi有何不同？**\nA. kurumin是基於次世代育成支援對策推進法的「育兒支援企業」認證，以工作與育兒的兼顧支援為軸。eruboshi是基於女性活躍推進法的「女性活躍推進優良企業」認證，以錄用、持續就業、工作方式、管理職比率、多元職涯路徑5項為軸。兩者皆以行動計畫的擬定、申報為前提。\n\n**Q. 認證基準最近有變更嗎？**\nA. kurumin等認證的標準於2025年4月修訂，2027年3月底前仍可依舊標準申請。2026年4月新增eruboshi Plus等認證，同年10月起，鉑金eruboshi新增公布求職者等性騷擾防治措施的要求。\n\n**Q. 取得認證在投標或稅上會有利嗎？**\nA. 部分政府採購案件會加分，條件及配分依個案而定。調薪促進稅制的額外抵減須視認證種類、階段、取得時間、適用類別及調薪實績等條件而定。詳情請向稅理士確認。\n\n## 這篇文章的根據\n\n- [次世代育成支援對策推進法](https://www.mhlw.go.jp/web/t_doc?dataId=82aa5128&dataType=0&pageNo=1)（平成15年法律第120號）第12條、第12條之2、第13條、第15條之2、第15條之3第1項及第2項。\n- [女性活躍推進法](https://www.mhlw.go.jp/web/t_doc?dataId=73ab4892&dataType=0&pageNo=1)（平成27年法律第64號）第8條、第9條、第12條、第13條第1項及第2項。\n- 厚生勞動省[kurumin等認證標準](https://www.mhlw.go.jp/content/11909000/001679162.pdf)（2025年4月1日修訂）、[適用舊標準的過渡規定](https://www.mhlw.go.jp/content/11909000/001679725.pdf#page=4)。\n- 厚生勞動省[eruboshi與鉑金eruboshi的認證條件及申請手續](https://www.mhlw.go.jp/content/11900000/001684206.pdf)（2026年4月1日及10月1日施行的修訂）。\n- 內閣府[政府採購配分範例](https://www.gender.go.jp/policy/positive_act/pdf/seidogaiyou_jisseki_20260331.pdf#page=2)、中小企業廳[2026年度修訂後的調薪促進稅制概要](https://www.chusho.meti.go.jp/zaimu/zeisei/syotokukakudai/chinnagesokushin_pamphlet.pdf)（第1頁註2）。以上資料查閱日期為2026年12月13日。\n- 企業確認實績、提出申請並公布資訊；主管機關審查認證資格。\n\n本文並未決定個別認證基準的滿足或稅優惠的可否。行動計畫的作成支援、認證申請文件的作成、就業規則與諸規程的整備是社會保險勞務士的業務。稅優惠的可否與計算是稅理士的業務，社會保險勞務士與稅理士為獨立的事業體，請各自另行簽約。\n\n本文為一般性資訊提供。依個別情況的判斷，於面談後由有資格者進行。撰文為[浦松丈二](/zh-tw/about/uramatsu)（社會保險勞務士・行政書士・宅地建物取引士）。",
+        "category": "招募與僱用",
+        "keywords": [
+          "kurumin eruboshi 認證 基準",
+          "次世代育成支援對策推進法 第13條 kurumin",
+          "女性活躍推進法 第9條 eruboshi",
+          "鉑金kurumin 第15條之2",
+          "政府採購 加分",
+          "薪資調升促進稅制 加成要件"
+        ],
+        "tags": [
+          "kurumin",
+          "eruboshi",
+          "次世代法",
+          "女性活躍推進法",
+          "政府採購",
+          "社會保險勞務士"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社會保險勞務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "kurumin、eruboshi的認證非取得不可嗎？",
+            "answer": "不必，兩者都由企業自願申請。常時僱用勞工達101人以上的企業原則上須依兩部法律擬定及申報行動計畫、告知員工並對外公布。100人以下的企業也能申請認證。"
+          },
+          {
+            "question": "kurumin與eruboshi有何不同？",
+            "answer": "kurumin是基於次世代育成支援對策推進法的「育兒支援企業」認證，以工作與育兒的兼顧支援為軸。eruboshi是基於女性活躍推進法的「女性活躍推進優良企業」認證，以錄用、持續就業、工作方式、管理職比率、多元職涯路徑5項為軸。兩者皆以行動計畫的擬定、申報為前提。"
+          },
+          {
+            "question": "認證基準最近有變更嗎？",
+            "answer": "kurumin等認證的標準於2025年4月修訂，2027年3月底前仍可依舊標準申請。2026年4月新增eruboshi Plus等認證，同年10月起，鉑金eruboshi新增公布求職者等性騷擾防治措施的要求。"
+          },
+          {
+            "question": "取得認證在投標或稅上會有利嗎？",
+            "answer": "部分政府採購案件會加分，條件及配分依個案而定。調薪促進稅制的額外抵減須視認證種類、階段、取得時間、適用類別及調薪實績等條件而定。詳情請向稅理士確認。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "取得kurumin、eruboshi认证有意义吗？取得基准、申请，以及在投标与税制上的运用",
+        "excerpt": "日本的kurumin认证侧重帮助员工兼顾育儿和工作，eruboshi认证侧重女性职业发展。两者均可自愿申请。政府采购能否加分、加薪能否享受额外税额抵免，要看具体条件和认证等级。",
+        "content": "**先讲结论**：日本的kurumin认证侧重帮助员工兼顾育儿和工作，eruboshi认证侧重女性职业发展。两者均可**自愿申请**。政府采购能否加分、加薪能否享受额外税额抵免，要看具体条件和认证等级。认证标志可用于招聘与广告。\n\n申报行动计划后，可以先对照企业实际情况和各项认证条件。即使尚未达到计划目标，也可能申请普通eruboshi认证。kurumin则要求达到目标。\n\n## kurumin、eruboshi是什么，与行动计划的义务有何不同？\n\n经常雇用劳动者达**101人以上**的企业，原则上须依次世代育成支援对策推进法及女性活跃推进法制定并申报一般事业主行动计划，告知员工并对外公开。100人以下的企业负有努力义务，只要制定、申报计划并符合条件，也能申请认证。详见[员工达101人以上就需要提出行动计划的申报吗](/zh/labor/column/josei-katsuyaku-jisedai-koudou-keikaku-101nin-gimu)。\n\n| 认证 | 根据法 | 轴心 |\n|---|---|---|\n| kurumin・try-kurumin（次世代育成支援对策推进法第13条） | 次世代育成支援对策推进法（平成15年法律第120号） | 工作与育儿的兼顾支援 |\n| 白金kurumin（同法第15条之2） | 同上（特例认证） | 兼顾支援的高水准取组 |\n| eruboshi（女性活跃推进法第9条） | 女性活跃推进法（平成27年法律第64号） | 女性的活跃推进 |\n| 白金eruboshi（同法第12条） | 同上（特例认证） | 女性活跃的高水准取组 |\n\n两项认证均由日本厚生劳动大臣颁发，企业须先依相应法律制定并申报行动计划。**kurumin与try-kurumin要求执行计划并达到目标**。eruboshi第1至3级并不统一要求达到计划目标，白金eruboshi则有这项要求。\n\n## 各认证的取得基准在哪里？\n\neruboshi评估**招聘、持续就业、工时等工作方式、女性管理人员占比和多元职业发展路径**5个项目。符合1至2项对应第1级，3至4项对应第2级，全部符合对应第3级。另有公开实际情况、改善未达标项目等要求。\n\nkurumin与try-kurumin对男性育儿假使用率等指标的要求不同。**取得try-kurumin后，无须先取得kurumin即可直接申请白金kurumin**。三种认证均另设Plus认证，面向支持员工兼顾工作和不孕症治疗的企业。\n\n男性育儿假使用率等标准已于**2025年4月1日**修订。按过渡规定，**2027年3月31日前（含当天）**仍可按原标准申请，获得的kurumin或try-kurumin标志为旧版。育儿假使用情况的公开义务属于另一项制度，详见[育儿休业的取得状况公表义务扩大到什么程度](/zh/labor/column/dansei-ikukyu-shutoku-jokyo-kouhyo-gimu-300nin-2025-04)。\n\n## 认证的阶段，会改变什么？\n\n取得白金认证后，可以免除**该项认证所依据的法律**规定的行动计划制定和申报义务，但每年至少须公开1次执行情况。\n\n- **eruboshi第1至3级 → 白金eruboshi**：任一级别均可申请。企业须满足全部5个项目的标准，并达到计划中规定的量化目标等。自2026年10月1日起，还须在“女性の活躍推進企業データベース”公开防止求职者等遭受性骚扰的措施。\n- **kurumin或try-kurumin → 白金kurumin**：已取得其中一项认证，并达到计划目标、满足更高育儿支持标准等条件的企业可以申请。\n\n**2026年4月1日**，日本调整了eruboshi第1级的标准，并新增eruboshi Plus和白金eruboshi Plus。Plus表示增加了支持女性健康的认证条件，并不是更高的等级。\n\n## 认证在政府采购与税上，如何运用？\n\n认证的主要运用场面如下。\n\n| 运用场面 | 内容 |\n|---|---|\n| 征才・宣传 | 可将认证标章标示于征才票、自家网站、商品等 |\n| 政府采购 | 部分采用综合评审或方案比选的采购项目会为获认证企业加分 |\n| 税制 | 加薪促进税制的额外抵免取决于适用类别、认证种类、等级和取得时间 |\n\n按日本内阁府的评分示例，同时持有多项认证时，只按得分最高的一项加分。eruboshi第1、2级还须符合工时等工作方式的标准。具体条件和分值以各项目招标文件为准。\n\n对法人而言，业务年度在**2026年4月1日至2027年3月31日**之间开始的，适用中小企业方案时，额外抵免的认证条件是kurumin以上或eruboshi第2级以上；适用中坚企业方案时，须为白金kurumin或eruboshi第3级以上。普通认证须在该年度内取得，白金认证则须在该年度结束时持有。kurumin仅限符合2022年4月起的标准者。相应Plus认证也适用，但**仅有try-kurumin或eruboshi第1级并不符合条件**。另须满足加薪等要求，具体情况请咨询税理士。\n\n## 认证申请、行动计划、税的优惠，该如何分配？\n\n- **行动计划的作成、申报，认证申请文件的作成，为满足认证基准的就业规则、诸规程的整备**：由社会保险劳务士支援\n- **加薪促进税制等税收优惠的适用与计算**：由税理士处理。\n- **核对数据、提出申请和公开信息**：由企业办理，认证由主管部门审核。\n\n社会保险劳务士与税理士为独立的事业体，请各自另行签约。四葉社会保険労務士事務所支援行动计划的作成、认证申请文件的作成，以及为满足认证基准的就业规则、诸规程的整备。**咨询免费。** 费用请见[报酬额表](/zh/labor/ryokin)，常见问题请见[常见问答](/zh/labor/faq)。中途采用比率等信息公表的整理，也请一并参见[中途采用比率的公表义务是什么](/zh/labor/column/chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho)。\n\n## 常见问题\n\n**Q. kurumin、eruboshi的认证非取得不可吗？**\nA. 不必，两者均由企业自愿申请。经常雇用劳动者达101人以上的企业原则上须依两部法律制定并申报行动计划、告知员工并对外公开。100人以下的企业也能申请认证。\n\n**Q. kurumin与eruboshi有何不同？**\nA. kurumin是基于次世代育成支援对策推进法的\"育儿支援企业\"认证，以工作与育儿的兼顾支援为轴。eruboshi是基于女性活跃推进法的\"女性活跃推进优良企业\"认证，以录用、持续就业、工作方式、管理职比率、多元职涯路径5项为轴。两者皆以行动计划的拟定、申报为前提。\n\n**Q. 认证基准最近有变更吗？**\nA. kurumin等认证的标准于2025年4月修订，2027年3月底前仍可按原标准申请。2026年4月新增eruboshi Plus等认证，同年10月起，白金eruboshi增加了公开防止求职者等遭受性骚扰措施的要求。\n\n**Q. 取得认证在投标或税上会有利吗？**\nA. 部分政府采购项目会加分，具体条件和分值以招标文件为准。加薪促进税制的额外抵免取决于认证种类、等级、取得时间、适用类别和实际加薪情况等。详情请向税理士确认。\n\n## 这篇文章的根据\n\n- [次世代育成支援对策推进法](https://www.mhlw.go.jp/web/t_doc?dataId=82aa5128&dataType=0&pageNo=1)（平成15年法律第120号）第12条、第12条之2、第13条、第15条之2、第15条之3第1项及第2项。\n- [女性活跃推进法](https://www.mhlw.go.jp/web/t_doc?dataId=73ab4892&dataType=0&pageNo=1)（平成27年法律第64号）第8条、第9条、第12条、第13条第1项及第2项。\n- 厚生劳动省[kurumin等认证标准](https://www.mhlw.go.jp/content/11909000/001679162.pdf)（2025年4月1日修订）、[适用原标准的过渡规定](https://www.mhlw.go.jp/content/11909000/001679725.pdf#page=4)。\n- 厚生劳动省[eruboshi与白金eruboshi的认证条件和申请手续](https://www.mhlw.go.jp/content/11900000/001684206.pdf)（2026年4月1日及10月1日施行的修订）。\n- 内阁府[政府采购评分示例](https://www.gender.go.jp/policy/positive_act/pdf/seidogaiyou_jisseki_20260331.pdf#page=2)、中小企业厅[2026年度修订后的加薪促进税制概要](https://www.chusho.meti.go.jp/zaimu/zeisei/syotokukakudai/chinnagesokushin_pamphlet.pdf)（第1页注2）。以上资料查阅日期为2026年12月13日。\n- 企业确认数据、提出申请并公开信息；主管部门审核认证资格。\n\n本文并未决定个别认证基准的满足或税优惠的可否。行动计划的作成支援、认证申请文件的作成、就业规则与诸规程的整备是社会保险劳务士的业务。税优惠的可否与计算是税理士的业务，社会保险劳务士与税理士为独立的事业体，请各自另行签约。\n\n本文为一般性信息提供。依个别情况的判断，于面谈后由有资格者进行。撰文为[浦松丈二](/zh/about/uramatsu)（社会保险劳务士・行政书士・宅地建物取引士）。",
+        "category": "招募与雇用",
+        "keywords": [
+          "kurumin eruboshi 认证 基准",
+          "次世代育成支援对策推进法 第13条 kurumin",
+          "女性活跃推进法 第9条 eruboshi",
+          "白金kurumin 第15条之2",
+          "政府采购 加分",
+          "薪资调升促进税制 加成要件"
+        ],
+        "tags": [
+          "kurumin",
+          "eruboshi",
+          "次世代法",
+          "女性活跃推进法",
+          "政府采购",
+          "社会保险劳务士"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社会保险劳务士・行政书士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "kurumin、eruboshi的认证非取得不可吗？",
+            "answer": "不必，两者均由企业自愿申请。经常雇用劳动者达101人以上的企业原则上须依两部法律制定并申报行动计划、告知员工并对外公开。100人以下的企业也能申请认证。"
+          },
+          {
+            "question": "kurumin与eruboshi有何不同？",
+            "answer": "kurumin是基于次世代育成支援对策推进法的\"育儿支援企业\"认证，以工作与育儿的兼顾支援为轴。eruboshi是基于女性活跃推进法的\"女性活跃推进优良企业\"认证，以录用、持续就业、工作方式、管理职比率、多元职涯路径5项为轴。两者皆以行动计划的拟定、申报为前提。"
+          },
+          {
+            "question": "认证基准最近有变更吗？",
+            "answer": "kurumin等认证的标准于2025年4月修订，2027年3月底前仍可按原标准申请。2026年4月新增eruboshi Plus等认证，同年10月起，白金eruboshi增加了公开防止求职者等遭受性骚扰措施的要求。"
+          },
+          {
+            "question": "取得认证在投标或税上会有利吗？",
+            "answer": "部分政府采购项目会加分，具体条件和分值以招标文件为准。加薪促进税制的额外抵免取决于认证种类、等级、取得时间、适用类别和实际加薪情况等。详情请向税理士确认。"
+          }
+        ]
+      }
+    }
   }
 ];

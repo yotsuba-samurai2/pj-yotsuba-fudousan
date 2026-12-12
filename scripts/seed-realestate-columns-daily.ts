@@ -4613,6 +4613,48 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/toushi"],
   },
+  {
+    file: "246-scrap-yard-kinzoku-kuzu-saisei-shigen-jorei-bukken-ricchi.md",
+    slug: "scrap-yard-kinzoku-kuzu-saisei-shigen-jorei-bukken-ricchi",
+    title:
+      "金属スクラップ・再生資源ヤードを置ける土地か—近年の『ヤード条例』で物件選びはどう変わったか",
+    publishedAt: "2026-12-13",
+    category: "投資・事業用不動産",
+    excerpt:
+      "金属スクラップや再生資源の屋外保管用地を選ぶ際は、保管物の性状、所在地の条例と都市計画・建築上の要件を事前に確認します。千葉県の条例は2024年4月1日、埼玉県の条例は2025年1月1日施行です。青空置場と建築を伴う計画では、開発許可の扱いが異なります。条例の許可や届出と、国の法令に基づく手続が別であることも含め、契約前の確認点を整理します。",
+    keywords: [
+      "金属スクラップ ヤード 土地",
+      "ヤード条例 特定再生資源 屋外保管 許可",
+      "千葉県 特定再生資源屋外保管業 条例 令和6年",
+      "廃棄物処理法 有害使用済機器 17条の2",
+      "市街化調整区域 開発許可 都市計画法 29条 34条",
+    ],
+    tags: ["事業用不動産", "許認可", "ヤード条例", "市街化調整区域"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi", "/office"],
+  },
+  {
+    file: "247-souzoku-hisai-kubun-shoyu-mansion-saiken-torikowashi-baikyaku.md",
+    slug: "souzoku-hisai-kubun-shoyu-mansion-saiken-torikowashi-baikyaku",
+    title:
+      "相続した被災マンションをどうするか：再建・取壊し・売却への備え",
+    publishedAt: "2026-12-13",
+    category: "相続",
+    excerpt:
+      "災害で被害を受けた分譲マンションの一室を相続したときは、まず建物の被災状況、管理組合の方針、適用される決議の種類を確認します。区分所有法と被災区分所有法では、災害指定や建物の状態などにより適用関係が異なります。相続登記、決議の進み方、売却時に調べる書類を、個別の法的判断や税務相談とは分けて整理します。",
+    keywords: [
+      "被災マンション 相続 売却",
+      "被災区分所有建物 再建等 特別措置法 5条 2条",
+      "区分所有法 建替え決議 62条 5分の4 4分の3",
+      "取壊し決議 敷地売却決議 3分の2 被災",
+      "被災マンション 持分 売却 空き家 3000万円控除",
+    ],
+    tags: ["相続", "区分所有法", "被災マンション法", "売却"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/souzoku"],
+  },
 ];
 
 function toPlainText(md: string): string {
