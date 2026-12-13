@@ -82,6 +82,21 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/cleaning-jo-kaisetsu-kozo-setsubi-todokede",
+    "/legal/column/jokaso-koji-gyo-touroku-seiso-gyo-kyoka-nagare-youken",
+  ],
+  "j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan": [
+    "/legal/services",
+    "/legal/services/visa",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/kodo-senmonshoku-1go-point-keisan-chuka-taiwan",
+    "/legal/column/kodo-senmonshoku-2go-ikou-youken-chuka-taiwan",
+  ],
   "tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei": [
     "/legal/services",
     "/legal/nagare",
@@ -1845,6 +1860,32 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu": [
+    "建築物における衛生的環境の確保に関する法律",
+    "第12条の2",
+    "建築物清掃業",
+    "建築物環境衛生総合管理業",
+    "建築物環境衛生管理技術者",
+    "6年",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan": [
+    "J-Skip",
+    "J-Find",
+    "特別高度人材",
+    "未来創造人材",
+    "高度専門職",
+    "特定活動",
+    "行政書士法第1条の3",
+    "令和5年",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei": [
     "特定活動",
     "平成2年法務省告示第131号",
@@ -5245,6 +5286,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu": [],
+  "j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan": [],
   "tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei": [],
   "kaiso-unko-kyoka-dealer-number-jidosha-hanbai": [],
   "startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo": [],
@@ -5525,6 +5568,62 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "218-biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu.md",
+    slug: "biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu",
+    date: "2026-12-13",
+    title:
+      "ビルメン会社の『都道府県知事登録』——建築物衛生法の登録8業種の要件と申請",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "建築物衛生法第12条の2によるビルメンテナンス業の登録は、営業所と事業区分ごとに受ける任意の制度です。対象の8業種と登録表示のルール、人的・物的要件、有効期間6年を整理します。特定建築物における管理技術者の選任は建物側の別制度です。一方、建築物環境衛生総合管理業の統括管理者には、建築物環境衛生管理技術者の免状と指定講習等の要件があります。申請支援、資格者の配置、雇用・社会保険、登記、税務、物件の仲介は、それぞれ独立した事業体として別々にご契約いただきます。",
+    keywords: [
+      "建築物衛生法 事業登録 8業種 都道府県知事 ビルメンテナンス 登録 第12条の2",
+      "建築物における衛生的環境の確保に関する法律 昭和45年法律第20号 ビル管法 登録制度 任意",
+      "登録8業種 清掃業 空気環境測定 貯水槽清掃 排水管清掃 水質検査 ねずみ昆虫防除 環境衛生総合管理",
+      "登録の有効期間 6年 再登録 監督者 作業従事者 研修 人的要件 物的要件 機械器具",
+      "建築物環境衛生管理技術者 ビル管理士 特定建築物 3000平方メートル 選任 第6条",
+      "登録業者の表示 入札 元請 信用 業際 行政書士 社労士 司法書士 税理士 不動産 弁護士 分離受任",
+    ],
+    tags: [
+      "建築物衛生法",
+      "ビル管法",
+      "事業登録",
+      "登録8業種",
+      "ビルメンテナンス",
+      "建築物環境衛生管理技術者",
+      "許認可",
+      "行政書士",
+    ],
+  },
+  {
+    file: "219-j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan.md",
+    slug: "j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan",
+    date: "2026-12-13",
+    title:
+      "J-SkipとJ-Findの違いは？高度専門職のポイント制との使い分け",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "J-Skip（特別高度人材制度）は、研究・技術分野では博士・修士・専門職学位（外国の相当学位を含む）または関連実務10年以上に加え予定年収2,000万円以上、経営・管理分野では経験5年以上に加え予定年収4,000万円以上を要件とする、ポイント計算とは別の制度です。J-Find（未来創造人材制度）は、対象大学の学位等の授与から申請時点で5年を経過しておらず、本人名義の預貯金が円換算20万円以上などの要件を満たす方が対象で、就職活動や起業準備のため更新を含め最長2年滞在できます。書類作成・届出済み行政書士による申請取次と、税務・労務・登記・不動産の各業務は、それぞれ独立した事業体として別々にご契約いただきます。",
+    keywords: [
+      "J-Skip 特別高度人材 J-Find 未来創造人材 2023 違い 高度専門職 使い分け 中国 台湾",
+      "J-Skip 年収2000万円以上 修士号 職歴10年 研究 技術 経営管理 年収4000万円以上 職歴5年",
+      "J-Find 世界大学ランキング 2つ以上 100位以内 卒業 5年以内 特定活動 最長2年 20万円",
+      "高度専門職1号 在留期間5年 一律 2号 移行 1年 配偶者就労 親の帯同 家事使用人",
+      "高度人材ポイント制 70点 ポイント計算 不要 使い分け 令和5年 2023年4月21日 導入",
+      "在留資格 申請取次 行政書士法第1条の3 業際 税理士 社労士 司法書士 不動産 分離受任",
+    ],
+    tags: [
+      "J-Skip",
+      "J-Find",
+      "特別高度人材",
+      "未来創造人材",
+      "高度専門職",
+      "在留資格",
+      "申請取次",
+      "行政書士",
+    ],
+  },
   {
     file: "214-startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo.md",
     slug: "startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo",

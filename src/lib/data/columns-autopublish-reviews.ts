@@ -5545,5 +5545,467 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-12-12",
     "validThrough": "2026-12-14"
+  },
+  {
+    "key": "realestate:scrap-yard-kinzoku-kuzu-saisei-shigen-jorei-bukken-ricchi",
+    "fingerprint": "a9616d7355a79c70e79e67f19ae46518074a50bad8ac6111ce6e3dd191cc2ded",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/law/345AC0000000137",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "廃棄物処理法17条の2第1・2項。廃棄物を除く政令指定機器の保管・処分を業とする者の届出（省令で定める者を除く）・処理基準。2026年12月12日適用法令と改正法を区別。",
+        "verified": true
+      },
+      {
+        "url": "https://www.env.go.jp/recycle/waste/used/",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "環境省「有害使用済機器保管等届出制度」。2017年の改正による2018年4月施行、届出先・例外と処理基準を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.env.go.jp/content/900479568.pdf#page=5",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "環境省・令和3年4月14日環循規発第2104141号第1・4・5頁。2018年旧通知を廃止。物の性状、排出状況、通常の取扱い、取引価値、占有者の意思などの総合判断を継続。有償取引だけでは決まらない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260619043.htm",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "衆議院・令和8年法律第43号。2026年6月19日公布。改正後24条の7第1項・24条の15第1項の対象物の譲渡用保管、再生とそのための保管の許可制。附則1条の原則施行は公布から2年6か月以内の政令指定日。他の先行施行部分と区別。",
+        "verified": true
+      },
+      {
+        "url": "https://www.env.go.jp/content/000443212.pdf#page=7",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "環境省改正法概要・施行期日。新たな許可制の対象・施行時期を確認。12月12日時点の現行法に基づく既存届出・地方条例による許可と混同なし。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/343AC0000000100",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "都市計画法4条12項、29条1項、34条、43条1項。開発行為の目的・土地の区画形質の変更、調整区域における開発許可の立地基準及び開発行為を伴わない建築等の規制を区別。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/325AC0000000201",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "建築基準法2条1号、48条、88条。附属する塀と政令指定の工作物を区別。用途地域ごとの建築制限から屋外保管全般の可否までは導けない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/toshi/city_plan/toshi_city_plan_fr_000046.html",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "国土交通省「開発許可制度の概要」。建築物・特定工作物目的の開発行為、許可の要否と調整区域での立地基準の区別を照合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk5_000081.html",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "国土交通省「用途規制」。用途地域ごとに建築可能な建物用途が異なる点を照合。屋外保管だけで工業地域限定とはしていない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.pref.chiba.lg.jp/yard/scrapyard/scrap-jyourei.html",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "千葉県条例の対象、重機等を使用する屋外保管、指定資源と対象外の品目、2024年4月1日施行、事業場ごとの許可、新規許可申請手数料56,000円。",
+        "verified": true
+      },
+      {
+        "url": "https://www.pref.chiba.lg.jp/yard/scrapyard/index.html",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "千葉県の手続案内。申請前の県との協議、千葉市・袖ケ浦市は各市条例、施行時の既存事業者は2025年3月31日までに協議終了・申請。",
+        "verified": true
+      },
+      {
+        "url": "https://www.pref.saitama.lg.jp/a0506/saiseisigen/20240712.html",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "埼玉県の条例案内。2025年1月1日施行。さいたま市・越谷市には市条例が適用される。",
+        "verified": true
+      },
+      {
+        "url": "https://www.pref.saitama.lg.jp/documents/255871/yardtebiki08042.pdf#page=7",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "埼玉県手引き「新規許可」PDF第7ページ。対象業のうち敷地面積100平方メートル超。「以上」とせず、県条例の対象性を前提としている。",
+        "verified": true
+      },
+      {
+        "url": "https://www.pref.chiba.lg.jp/yard/scrapyard/kinzoku005.html",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "千葉県の事前協議手続。申請前に県との協議、周辺住民への説明会を行う順序を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.pref.chiba.lg.jp/yard/scrapyard/documents/scrap-tebiki.pdf",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "千葉県手引「住民への周知」。住民説明会は原則で、特段の事情があれば例外や他の周知方法がある。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/325CO0000000338",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "建築基準法施行令138条1項5号。高さ2メートル超の擁壁が指定工作物。一般の塀の扱いとは分ける。",
+        "verified": true
+      },
+      {
+        "url": "https://www.env.go.jp/content/000328605.pdf",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "環境省・令和7年6月16日環循規発第2506165号。令和3年の行政処分の指針の刑法改正に伴う一部改正。総合判断の該当箇所と区別。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/591"
+    },
+    "reviewedAt": "2026-12-13",
+    "validThrough": "2026-12-15"
+  },
+  {
+    "key": "realestate:souzoku-hisai-kubun-shoyu-mansion-saiken-torikowashi-baikyaku",
+    "fingerprint": "0b2caf110e31378daef59be825dd3c0e8f024dc97eb8a63871661bbf02e82181",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/law/407AC0000000043",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "被災区分所有法1条・2条・5条2項。政令指定災害、政令施行日から最長6年の範囲の指定期間、価格の過半に相当する大規模一部滅失と滅失を区別。決議・全員同意に基づく一定の取壊しを含む。対応する決議で3分の2に緩和。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/337AC0000000069",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "区分所有法22条1項、62条1・2項、63条、64条の5～8第1・3項、75・76条第1項。専有部分等の分離処分制限、原則4/5・法定事由のある場合の3/4、建替え等の人数・議決権、敷地売却を伴う場合の持分価格、滅失後の議決権、催告と売渡し請求を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250530047.htm",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "衆議院・令和7年法律第47号附則1条、2条2・4項、3条2項。2026年4月1日施行。施行前の招集手続には旧法、施行前滅失では原則改正後第3章不適用、施行日以降に施行された指定政令による場合に例外。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/content/001460460.pdf",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "法務省・区分所有法及び被災区分所有法改正資料。施行日、耐震性不足等の場合3/4、指定災害に係る2/3の区別を補足確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/hyoka/4667.htm",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "国税庁No.4667。相続した一室の家屋と敷地利用権を分ける評価、居住用区分所有財産の区分所有補正率。被災時の具体的な評価額や減免適用は述べていない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3306.htm",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "国税庁No.3306。相続空き家の最高3,000万円控除は区分所有建物登記のある建物が対象外。制度の他の要件を満たすかの個別判断は行わない。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/332AC0000000026",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "租税特別措置法35条3項及び5項2号。特例と被相続人居住用家屋の定義を照合。区分所有法1条の建物は除外され、具体的な登記上の条件を国税庁No.3306でも確認。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/591"
+    },
+    "reviewedAt": "2026-12-13",
+    "validThrough": "2026-12-15"
+  },
+  {
+    "key": "legal:biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu",
+    "fingerprint": "0fdffd11f235d04dd605c00ef284caf7cd85e938c4610eb8aa4d8d940986403b",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=79071000",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "厚生労働省法令本文。建築物衛生法6条1項の建物側の選任、12条の2第1項各号・第2項・第4項の8業種、種別・営業所ごとの任意登録と有効期間6年、12条の3・12条の10の登録表示・類似表示制限。令和4年法律68号附則の施行時期も照合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=79072000&dataType=0&pageNo=1",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "施行令第1条。対象用途の部分の延べ面積3,000㎡以上。専ら学校教育法1条の学校・幼保連携型認定こども園の用途に供する場合は8,000㎡以上。令和7年政令180号の施行日も照合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=79073000",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "施行規則24条は総合管理の業務範囲、25条1～4号は真空掃除機・床みがき機と清掃作業監督者の資格・講習等、30条1～8号は統括管理者等の資格・講習、設備・作業等の基準。講習等修了後6年未満と登録有効期間は別。令和8年厚労省令107号附則も照合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta5392&dataType=1&pageNo=1",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "厚生労働省の事業登録通知。事業種別・営業所の取扱い、未登録営業所に登録表示の効果が及ばない点と登録表示の扱い。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=79aa3318&dataType=0&pageNo=1",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "厚生労働省告示117号。清掃の方法・機械器具の点検と維持管理。令和6年告示171号による改正の2024年4月1日適用。",
+        "verified": true
+      },
+      {
+        "url": "https://www.tmiph.metro.tokyo.lg.jp/k_kenchiku/touroku/shinsei/seisou/",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "東京都の建築物清掃業の手引き。機器、清掃監督者の選任・資格・講習、兼務制限、従事者研修と申請時の提出資料。",
+        "verified": true
+      },
+      {
+        "url": "https://www.tmiph.metro.tokyo.lg.jp/k_kenchiku/touroku/shinsei/sougou/",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "東京都の総合管理業の手引き。統括・清掃・測定・空調給排水の4職の兼務制限、東京都の清掃作業従事者研修の年間合計7時間以上・分割可、建築物監視指導課と立入検査。",
+        "verified": true
+      },
+      {
+        "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?procurementItemInfoId=646334",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "佐賀地方検察庁ほか2庁舎の清掃業務に関する公告5(1)イ。登録証明を要求する調達例。見積合わせであり、一般競争入札そのものの例とせず、入札は別途さいたま市の原文で照合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.saitama.lg.jp/005/001/017/002/p118597_d/fil/keiyakukouhour1.pdf#page=112",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "さいたま市の入札公告の別表。参加資格を法12条の2第1項1号又は8号の登録とし、同法の登録証明書の写しを求める例。全ての入札や営業自体の必須条件ではない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.env.go.jp/hourei/11/000246.html",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "環境省「浄化槽法の施行について」。浄化槽工事業者の登録制度と浄化槽清掃業の許可制度を区別。浄化槽に係る4言語の補足を照合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/591"
+    },
+    "reviewedAt": "2026-12-13",
+    "validThrough": "2026-12-15"
+  },
+  {
+    "key": "legal:j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan",
+    "fingerprint": "aa22891a9944cb46d53d43424f7d15e308f8a1a2c8d6b8e492e74efd9eb842b1",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.meti.go.jp/shingikai/external_economy/highly_skilled_foreign/pdf/002_05_00.pdf#page=2",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "経済産業省掲載の出入国在留管理庁資料2～3頁。2023年4月21日制度開始、J-Skipの分野別要件・1年での2号変更の期間要件、配偶者就労範囲・家事使用人・空港優遇、J-Findの対象活動と最長期間。",
+        "verified": true
+      },
+      {
+        "url": "https://www.jil.go.jp/kokunai/mm/hourei/syourei/20230414b.html",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "労働政策研究・研修機構所載、令和5年法務省令25号の条文第1号ア・イ、第2号と附則。博士・修士・専門職学位（外国相当含む）又は関連実務10年以上と年額2,000万円以上、経営管理実務5年以上と4,000万円以上。過去の給与ではなく対象活動に係る報酬。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/isa/content/001360125.pdf#page=13",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "出入国在留管理庁の特定活動告示第51号。18歳以上、所定の直近3指標中2以上で上位100校、学位等の授与日から申請時に5年を経過していないこと、本人の預貯金20万円以上、求職・起業準備と有償活動の限定。5年の境界は告示原文で照合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/isa/content/001394998.pdf#page=1",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "出入国在留管理庁の制度概要本文・注2。求職・起業準備、対象となる類似の在留制度利用期間を含む通算最長2年、扶養を受ける配偶者・子。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mofa.go.jp/mofaj/ca/fna/page22_004064.html",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "外務省「特定活動（未来創造人材・未来創造人材の配偶者等）」。対象年齢、大学要件、本人の資力、配偶者・子、1年・6月・法務大臣が指定する1年以内の期間と更新。学位取得からの期間と資力の境界は告示51号を優先。",
+        "verified": true
+      },
+      {
+        "url": "https://www.cas.go.jp/jp/seisaku/kyouikumirai/pdf/230427sankou.pdf#page=139",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "内閣官房掲載の入管庁資料。通常の高度人材ポイント制70点、高度専門職1号の在留期間5年、通常の2号移行に係る3年以上の活動要件と特別高度人材制度の比較。",
+        "verified": true
+      },
+      {
+        "url": "https://www.cas.go.jp/jp/seisakukaigi/titeki2/tyousakai/kousou/2025/dai2/siryou6.pdf#page=9",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "内閣官房掲載の高度人材ポイント計算表「最低年収基準」。専門・技術、経営・管理の2分野（1号ロ・ハ）では年収300万円以上も必要。",
+        "verified": true
+      },
+      {
+        "url": "https://www.chisou.go.jp/tiiki/kokusentoc_wg/r5/pdf/20240307_shiryou_s_1_1.pdf#page=25",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "国家戦略特区資料の親の帯同に関する現行制度説明欄。7歳未満の子の養育等又は妊娠中の本人・配偶者の介助等、同居、世帯年収800万円以上等。提案部分と区別。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/isa/content/001448226.pdf#page=1",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "出入国在留管理庁「高度専門職」改正告知。2025年10月16日の経営・管理基準改正と対象活動。1号ハで経営・管理に該当する活動に注意という限定に整合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250613065.htm",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "衆議院の令和7年法律第65号条文・附則。行政書士法の条ずれ、書類作成の条文が2026年1月1日から第1条の3であること。入管取次の根拠とは区別。",
+        "verified": true
+      },
+      {
+        "url": "https://jsite.mhlw.go.jp/kumamoto-roudoukyoku/content/contents/002894938.pdf#page=40",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "熊本労働局掲載の出入国在留管理庁「申請等取次制度の概要」の資格者別表。所属行政書士会を経由する地方出入国在留管理局長への届出。現地アドバイザーという立場だけでは取次ぎ不可。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/591"
+    },
+    "reviewedAt": "2026-12-13",
+    "validThrough": "2026-12-15"
+  },
+  {
+    "key": "labor:chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho",
+    "fingerprint": "eea91c616b1dd72ffe1a842e3714cfd3286da2ea3eb388cbf5fce04267719b0e",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=75008000",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "常時雇用300人超の事業主、雇い入れた通常の労働者等に占める新規学卒等採用以外の割合の定期公表、令和2年法律第14号による追加を条文・改正注で確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=75010000&dataType=0&pageNo=1",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "直近3事業年度、おおむね年1回以上、公表日明示、求職者等が容易に閲覧できる方法、短時間正社員・新規学卒等採用者の定義、令和2年厚労令210号・令和8年同51号の改正注を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/11600000/000736911.pdf",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "通知番号、2021年4月1日施行、年度途中に常用300人超なら当該事業年度から対象、有期雇用者の1年基準、職場情報総合サイトを確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/11600000/000737271.pdf",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "正規転換は転換年度に算入、グループ会社等からの転籍・出向と高齢者継続雇用等の扱い、企業単位・パート・昼間学生・海外事業所、内定段階の除外、年度別公表・採用なしと0％の区別、公表義務違反自体に罰則なしを照合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/591"
+    },
+    "reviewedAt": "2026-12-13",
+    "validThrough": "2026-12-15"
+  },
+  {
+    "key": "labor:kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku",
+    "fingerprint": "61be313be469579584d25db276a618452b609602d086441dfb522d07fba99341",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa5128&dataType=0&pageNo=1",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "常時雇用100人超は行動計画の策定・届出等が原則義務、100人以下は努力義務。申請に基づく認定、計画実施と目標達成、特例認定を受けた事業主の計画義務の適用除外と年1回以上の実績公表を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=73ab4892&dataType=0&pageNo=1",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "100人超の行動計画の策定・届出等、100人以下の努力義務、通常認定と目標達成が条件の特例認定の違い、特例認定の計画免除、年1回以上の実績公表を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/11909000/001679162.pdf",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "2025年4月1日の男性育休等の基準改定、認定マークの利用、くるみん又はトライくるみん取得後のプラチナ申請、計画の目標達成、不妊治療との両立支援のプラス認定を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/11909000/001679725.pdf#page=4",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "計画期間の時期を問わず2027年3月31日まで旧基準で申請でき、くるみん・トライくるみんは旧基準マークとなることを確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/11900000/001684206.pdf",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "5評価項目、1〜2・3〜4・5項目の段階と公表・改善要件、2026年4月1日の第1段階の改定・女性の健康支援のプラス、各段階からプラチナ申請可能、数値目標と5基準、同年10月1日からの求職者等へのセクハラ防止措置の内容の公表要件を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.gender.go.jp/policy/positive_act/pdf/seidogaiyou_jisseki_20260331.pdf#page=2",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "複数該当時の最高配点区分の適用、えるぼし1・2段階は労働時間等の働き方の基準も必要。入札ごとの条件の確認を促し、加点を保証していない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.chusho.meti.go.jp/zaimu/zeisei/syotokukakudai/chinnagesokushin_pamphlet.pdf",
+        "checkedAt": "2026-12-13",
+        "relevantClaim": "法人の2026年4月1日〜2027年3月31日開始年度。中小企業向けはくるみん（2022年4月以降基準）以上又はえるぼし2段階目以上、中堅企業向けはプラチナくるみん又はえるぼし3段階目以上。通常認定は年度中取得、プラチナは年度末保有。対象のプラスを含む。賃上げ要件が別にある。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/591"
+    },
+    "reviewedAt": "2026-12-13",
+    "validThrough": "2026-12-15"
   }
 ];
