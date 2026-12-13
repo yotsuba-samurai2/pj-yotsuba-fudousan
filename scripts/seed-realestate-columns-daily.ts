@@ -4655,6 +4655,27 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/souzoku"],
   },
+  {
+    file: "248-chugokugo-pro-gaikoku-hojin-meigi-touki-sensei-kyojutsu-apostille.md",
+    slug: "chugokugo-pro-gaikoku-hojin-meigi-touki-sensei-kyojutsu-apostille",
+    title:
+      "外国法人名義で日本の不動産を登記するとき、宣誓供述書とアポスティーユは？",
+    publishedAt: "2026-12-14",
+    category: "投資・事業用不動産",
+    excerpt:
+      "日本に支店登記のない外国法人でも、日本の不動産を法人名義で所有権の登記名義人になれます。ただし会社の登記事項証明書が取れないため、不動産登記令第7条第1項第1号が求める「代表者の資格を証する情報」を、代表者が本国の公証人の面前で宣誓する宣誓供述書（affidavit）で補うのが実務です。会社法人等番号を有しない外国法人の住所証明情報は令和5年12月15日付け法務省民二第1596号通達（令和6年4月1日以後の申請に適用）が扱います。外国書類を日本で使う認証は締約国かで分かれ、中国本土は2023年11月7日にアポスティーユ条約が発効（在日中国大使館の領事認証は同日停止）、台湾は非締約国で別ルートです。登記は司法書士、宣誓供述書の文案整理・認証取次は行政書士と公証役場、媒介は当社、課税は税理士に分けて、東京都文京区の宅地建物取引士兼行政書士が条文から整理します。",
+    keywords: [
+      "外国法人 名義 日本 不動産 登記",
+      "宣誓供述書 affidavit 資格証明情報 不動産登記令 7条",
+      "アポスティーユ 中国 2023年11月7日 領事認証 停止",
+      "台湾 ハーグ条約 非締約 認証 台北駐日経済文化代表処",
+      "会社法人等番号ない 外国法人 住所証明情報 民二1596号 通達",
+    ],
+    tags: ["投資・事業用不動産", "外国法人", "登記", "アポスティーユ", "中国語圏"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi"],
+  },
 ];
 
 function toPlainText(md: string): string {

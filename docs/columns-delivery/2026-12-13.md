@@ -1,28 +1,33 @@
 # コラム生成・レビュー・公開判定（2026-12-13）
 
-- 生成・機械検証：成功 6本
-- レビュー処理：success ／ 判定：true
-- レビュー指摘：blocker 0／major 0／minor 1
-- 今回の候補指紋に対応する公開証跡登録：6本
-- 自動公開の品質候補：6本
-- 品質保留：0本 ／ 公開日待ち：0本
-- 未確認の一次資料：0件
+- 生成・機械検証：成功 3本
+- レビュー処理：success ／ 判定：false
+- レビュー指摘：blocker 0／major 1／minor 0
+- 今回の候補指紋に対応する公開証跡登録：0本
+- 自動公開の品質候補：0本
+- 品質保留：3本 ／ 公開日待ち：0本
+- 未確認の一次資料：1件
 - 本番公開：この処理では実行していません。公開済み件数は未照会です。
 
-6本は品質確認済み候補です。手動保留・既存DB・公開日・有効期限を公開実行時に再判定します。公開完了は実行結果で確認してください。
+正午の自動公開に渡せる品質候補は0本です。3本は保留、0本は公開日待ちです。
 未確認記事の品質保留はforceでも解除しません。
 
 ## 記事別の判定
 
-- 金属スクラップ・再生資源ヤードを置ける土地か—近年の『ヤード条例』で物件選びはどう変わったか：quality-eligible（realestate:scrap-yard-kinzoku-kuzu-saisei-shigen-jorei-bukken-ricchi）
-- 相続した被災マンションをどうするか：再建・取壊し・売却への備え：quality-eligible（realestate:souzoku-hisai-kubun-shoyu-mansion-saiken-torikowashi-baikyaku）
-- ビルメン会社の『都道府県知事登録』——建築物衛生法の登録8業種の要件と申請：quality-eligible（legal:biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu）
-- J-SkipとJ-Findの違いは？高度専門職のポイント制との使い分け：quality-eligible（legal:j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan）
-- 中途採用比率の公表義務とは？常時301人以上の企業が公表する項目：quality-eligible（labor:chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho）
-- くるみん・えるぼし認定を取る意味はありますか？取得基準・申請・入札や税での活用：quality-eligible（labor:kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku）
+- 外国法人名義で日本の不動産を登記するとき、宣誓供述書とアポスティーユは？：held（realestate:chugokugo-pro-gaikoku-hojin-meigi-touki-sensei-kyojutsu-apostille）
+  - 公開レビュー記録が未登録です
+  - 独立レビューに未解決の重大な指摘があります
+- 自筆証書遺言を法務局に預けると検認が要らなくなる？保管制度の使い方：held（legal:jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo）
+  - 公開レビュー記録が未登録です
+  - 候補指紋と修正後原稿が一致しません
+  - 独立レビューの証跡不足、重複、またはレビュー後の原稿変更
+  - 未確認一次資料：https://houmukyoku.moj.go.jp/tottori/page000001_00087.html — 自筆証書遺言書保管制度の開始（施行）は令和2年＝2020年7月10日。法務省広報誌（moj.go.jp/KANBOU/KOHOSHI/no69）および複数の法務局ページ題名『令和2年7月10日開始』で確認。本文の『2021年9月1日施行／in force from 1 September 2021』は誤り
+- 2024年度の保育士配置基準改正、短時間保育士と常勤換算の労務は？：held（labor:hoikushi-haichi-kijun-2024-tanjikan-jokin-kanzan-roumu）
+  - 公開レビュー記録が未登録です
+  - 独立レビューに未解決の重大な指摘があります
 
 ## レビューの指摘
 
-- [minor] scripts/legal-columns/zh/218-biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu.md：簡体字で「登录」と「登记」を併用。冒頭の括弧で対応関係を明示しており、意味や法的要件に齟齬はない。 ／ 修正案：任意の表記整理。日本語の登録表示を示す必要のない一般説明は「登记」に寄せると読みやすい。
+- [major] scripts/legal-columns/220-jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo.md：施行日の誤り。本文冒頭および出典欄で『法務局における遺言書の保管等に関する法律（平成30年法律第73号、2021年9月1日施行）』と断定しているが、自筆証書遺言書保管制度の開始＝施行日は令和2年（2020年）7月10日。法務省広報誌（moj.go.jp/KANBOU/KOHOSHI）および複数の地方法務局ページ（題名に『令和2年7月10日開始』）で確認。法律番号・第11条の検認適用除外・第4条等の実体規定は正しいが、引用した施行日が約1年ずれている。英・繁体字・簡体字の全訳文でも同一の誤り（『in force from 1 September 2021』『2021年9月1日施行』）。 ／ 修正案：施行日を『令和2年（2020年）7月10日施行』に修正（4言語すべて）。法律の公布は平成30年7月13日・保管制度の開始は2020年7月10日。※ファイルは変更していない（審査のみ）。
 
-実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/591
+実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49065116976

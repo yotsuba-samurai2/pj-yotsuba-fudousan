@@ -82,6 +82,14 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo": [
+    "/legal/services/inheritance",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/souzoku",
+    "/legal/column/jihitsu-yuigon-hokan-seido-souzoku-tetsuzuki",
+    "/legal/column/jihitsu-kosei-yuigon",
+  ],
   "biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu": [
     "/legal/services",
     "/legal/nagare",
@@ -1860,6 +1868,24 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo": [
+    "法務局における遺言書の保管等に関する法律",
+    "自筆証書遺言書保管制度",
+    "第4条",
+    "第11条",
+    "遺言書保管官",
+    "民法第968条",
+    "民法第1004条",
+    "検認",
+    "遺言書情報証明書",
+    "遺言書保管事実証明書",
+    "関係遺言書保管通知",
+    "無封",
+    "3,900円",
+    "紹介料を受け取りません",
+    "別々にご契約",
+    "独立した事業体",
+  ],
   "biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu": [
     "建築物における衛生的環境の確保に関する法律",
     "第12条の2",
@@ -5286,6 +5312,7 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo": [],
   "biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu": [],
   "j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan": [],
   "tokutei-katsudo-46go-honpou-daisotsu-chuka-taiwan-gaitosei": [],
@@ -5568,6 +5595,33 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "220-jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo.md",
+    slug: "jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo",
+    date: "2026-12-13",
+    title:
+      "自筆証書遺言を法務局に預けると検認が要らなくなる？保管制度の使い方",
+    category: "相続の手続き（行政書士の実務から）",
+    excerpt:
+      "自筆証書遺言書保管制度を使って法務局に遺言を預けると、法第11条により家庭裁判所の検認（民法第1004条第1項）が不要になります。申請は遺言者本人が遺言書保管所へ出頭し、無封で所定の様式の遺言に限られます（法第4条）。生前の保管申請の相手方・管轄・様式と、相続開始後に家族が遺言書保管事実証明書・遺言書情報証明書で有無と内容を調べる方法、関係遺言書保管通知と指定者通知の違いを整理します。文案は本人、執行の登記は司法書士、効力の争いは弁護士、相続税は税理士、相続不動産は不動産で、それぞれ独立した事業体として別々にご契約いただきます。",
+    keywords: [
+      "自筆証書遺言 法務局 保管 検認 不要 第11条 民法第1004条",
+      "遺言書保管制度 申請 遺言者本人 出頭 管轄 住所地 本籍地 不動産所在地 第4条",
+      "遺言書 無封 様式 法務省令 受付 補正 民法第968条 自書",
+      "遺言書保管事実証明書 遺言書情報証明書 関係相続人等 第9条 第10条",
+      "関係遺言書保管通知 指定者通知 死亡時通知 相続人 受遺者 遺言執行者",
+      "遺言書保管 手数料 3900円 1400円 800円 業際 行政書士 司法書士 弁護士 税理士 分離受任",
+    ],
+    tags: [
+      "自筆証書遺言書保管制度",
+      "遺言書保管",
+      "検認",
+      "自筆証書遺言",
+      "相続手続",
+      "遺言",
+      "行政書士",
+    ],
+  },
   {
     file: "218-biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu.md",
     slug: "biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu",

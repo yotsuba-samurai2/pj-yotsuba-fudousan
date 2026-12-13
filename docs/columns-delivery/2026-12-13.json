@@ -1,88 +1,75 @@
 {
   "todayJst": "2026-12-13",
-  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/591",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49065116976",
   "generationStatus": "validated",
-  "generatedCount": 6,
+  "generatedCount": 3,
   "reviewResult": "success",
   "reviewReportAvailable": true,
-  "reviewPass": true,
+  "reviewPass": false,
   "findings": {
     "blocker": 0,
-    "major": 0,
-    "minor": 1
+    "major": 1,
+    "minor": 0
   },
   "reviewFindings": [
     {
-      "file": "scripts/legal-columns/zh/218-biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu.md",
-      "severity": "minor",
-      "issue": "簡体字で「登录」と「登记」を併用。冒頭の括弧で対応関係を明示しており、意味や法的要件に齟齬はない。",
-      "fix": "任意の表記整理。日本語の登録表示を示す必要のない一般説明は「登记」に寄せると読みやすい。"
+      "file": "scripts/legal-columns/220-jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo.md",
+      "severity": "major",
+      "issue": "施行日の誤り。本文冒頭および出典欄で『法務局における遺言書の保管等に関する法律（平成30年法律第73号、2021年9月1日施行）』と断定しているが、自筆証書遺言書保管制度の開始＝施行日は令和2年（2020年）7月10日。法務省広報誌（moj.go.jp/KANBOU/KOHOSHI）および複数の地方法務局ページ（題名に『令和2年7月10日開始』）で確認。法律番号・第11条の検認適用除外・第4条等の実体規定は正しいが、引用した施行日が約1年ずれている。英・繁体字・簡体字の全訳文でも同一の誤り（『in force from 1 September 2021』『2021年9月1日施行』）。",
+      "fix": "施行日を『令和2年（2020年）7月10日施行』に修正（4言語すべて）。法律の公布は平成30年7月13日・保管制度の開始は2020年7月10日。※ファイルは変更していない（審査のみ）。"
     }
   ],
-  "registeredCount": 6,
-  "qualityEligibleCount": 6,
-  "heldCount": 0,
+  "registeredCount": 0,
+  "qualityEligibleCount": 0,
+  "heldCount": 3,
   "scheduledCount": 0,
-  "unverifiedSourceCount": 0,
+  "unverifiedSourceCount": 1,
   "publishedCount": null,
   "articles": [
     {
-      "key": "realestate:scrap-yard-kinzoku-kuzu-saisei-shigen-jorei-bukken-ricchi",
-      "fingerprint": "a9616d7355a79c70e79e67f19ae46518074a50bad8ac6111ce6e3dd191cc2ded",
-      "title": "金属スクラップ・再生資源ヤードを置ける土地か—近年の『ヤード条例』で物件選びはどう変わったか",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
+      "key": "realestate:chugokugo-pro-gaikoku-hojin-meigi-touki-sensei-kyojutsu-apostille",
+      "fingerprint": "c76ec989c83452cbf02fcbdf1bedb3d2cfe1391af4a3fdcca7847e906df52bd9",
+      "title": "外国法人名義で日本の不動産を登記するとき、宣誓供述書とアポスティーユは？",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
       "sourceFailures": [],
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "realestate:souzoku-hisai-kubun-shoyu-mansion-saiken-torikowashi-baikyaku",
-      "fingerprint": "0b2caf110e31378daef59be825dd3c0e8f024dc97eb8a63871661bbf02e82181",
-      "title": "相続した被災マンションをどうするか：再建・取壊し・売却への備え",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
+      "key": "legal:jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo",
+      "fingerprint": "ccc330bfc08f83cffeb5b2d0632b80434cbbbd5225ff83e436910aa28b9795db",
+      "title": "自筆証書遺言を法務局に預けると検認が要らなくなる？保管制度の使い方",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "候補指紋と修正後原稿が一致しません",
+        "独立レビューの証跡不足、重複、またはレビュー後の原稿変更"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://houmukyoku.moj.go.jp/tottori/page000001_00087.html",
+          "checkedAt": "2026-12-13",
+          "relevantClaim": "自筆証書遺言書保管制度の開始（施行）は令和2年＝2020年7月10日。法務省広報誌（moj.go.jp/KANBOU/KOHOSHI/no69）および複数の法務局ページ題名『令和2年7月10日開始』で確認。本文の『2021年9月1日施行／in force from 1 September 2021』は誤り",
+          "verified": false
+        }
+      ],
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "legal:biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu",
-      "fingerprint": "0fdffd11f235d04dd605c00ef284caf7cd85e938c4610eb8aa4d8d940986403b",
-      "title": "ビルメン会社の『都道府県知事登録』——建築物衛生法の登録8業種の要件と申請",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "legal:j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan",
-      "fingerprint": "aa22891a9944cb46d53d43424f7d15e308f8a1a2c8d6b8e492e74efd9eb842b1",
-      "title": "J-SkipとJ-Findの違いは？高度専門職のポイント制との使い分け",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "labor:chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho",
-      "fingerprint": "eea91c616b1dd72ffe1a842e3714cfd3286da2ea3eb388cbf5fce04267719b0e",
-      "title": "中途採用比率の公表義務とは？常時301人以上の企業が公表する項目",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "labor:kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku",
-      "fingerprint": "61be313be469579584d25db276a618452b609602d086441dfb522d07fba99341",
-      "title": "くるみん・えるぼし認定を取る意味はありますか？取得基準・申請・入札や税での活用",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
+      "key": "labor:hoikushi-haichi-kijun-2024-tanjikan-jokin-kanzan-roumu",
+      "fingerprint": "ed2e4f26b71336288938a870043e505e3abd10f5da58d5138053cec5d5e7125e",
+      "title": "2024年度の保育士配置基準改正、短時間保育士と常勤換算の労務は？",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
       "sourceFailures": [],
       "sourceEvidenceAvailable": true
     }
