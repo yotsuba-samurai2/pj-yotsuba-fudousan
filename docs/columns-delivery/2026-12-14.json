@@ -1,0 +1,96 @@
+{
+  "todayJst": "2026-12-14",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49206252022",
+  "generationStatus": "validated",
+  "generatedCount": 6,
+  "reviewResult": "success",
+  "reviewReportAvailable": true,
+  "reviewPass": true,
+  "findings": {
+    "blocker": 0,
+    "major": 0,
+    "minor": 1
+  },
+  "reviewFindings": [
+    {
+      "file": "scripts/legal-columns/zh/222-kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan.md",
+      "severity": "minor",
+      "issue": "簡体字の変換誤字「户籍谤本」（本文・表・FAQの計3箇所）。正しくは「户籍誊本（謄本）」。「谤」は誹謗の意で、戸籍謄本の意味にならない。他言語版（日本語「戸籍謄本」、zh-tw「戶籍謄本」、en「family register」）は正しく、法的内容への影響はないが表記誤り。",
+      "fix": "「户籍谤本」を「户籍誊本」（または「户籍謄本」）に修正。line 37・43・82。"
+    }
+  ],
+  "registeredCount": 4,
+  "qualityEligibleCount": 4,
+  "heldCount": 2,
+  "scheduledCount": 0,
+  "unverifiedSourceCount": 0,
+  "publishedCount": null,
+  "articles": [
+    {
+      "key": "realestate:chugokugo-buyer-teiki-shakuchiken-mansion-zonzoku-kaitai-dd",
+      "fingerprint": "71c269dee654728fd719fca6e7caf0cb8168b7bf44b0360e0e3f345e3c8f7f57",
+      "title": "定期借地権付き分譲マンションを買うときの残存期間・解体準備金・ローンの確認点（中国語投資家向け）",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:souzoku-shikichiken-touki-nashi-kodai-mansion-bunri-shobun-baikyaku",
+      "fingerprint": "9fa5c35bffeaab76892b722363348b9280125103ed46454b2a9e005aaffe40d4",
+      "title": "敷地権の登記がない古い区分マンションを相続したときの分離処分と売却の進め方",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan",
+      "fingerprint": "019a112b2755f9400e9dd7cc198582f495cfb45e07f2970e8d0b130c858c25d0",
+      "title": "特定技能に追加された4分野（自動車運送・鉄道・林業・木材産業）の受入れと協議会加入の手続き",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan",
+      "fingerprint": "54fbfab67bb7d7a7df30a61bd2812369bb53e3fc3e757743036bb0ae79042db3",
+      "title": "高度専門職・高度人材が親を日本に呼ぶときの在留（特定活動）の要件と手続き（中国・台湾籍向け）",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:tokutei-ginou-ringyo-tetsudo-mokuzai-shin4bunya-roumu",
+      "fingerprint": "7efc4db5dd3c42409a6fd58479139ded0d355cb7f6a1bdcf2e8acdab15316ba7",
+      "title": "特定技能の新分野（林業・鉄道・木材産業）で外国人を受け入れるときの労働時間と社会保険の設計",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:hikkoshi-gyo-hanboki-shuchu-1nen-henkei-kaizen-kijun-roumu",
+      "fingerprint": "acfc61458f955bfdfec827c3981b09f86c5584256037f3f00cb33a392b7ba151",
+      "title": "引越業の繁忙期集中に対応する1年単位の変形労働時間制と改善基準告示の労務",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    }
+  ]
+}

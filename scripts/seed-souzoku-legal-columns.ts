@@ -82,6 +82,23 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan": [
+    "/legal/services",
+    "/legal/services/visa",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/tokutei-ginou-1go-2go-ikou-zairyu-henko-youken",
+    "/legal/column/j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan",
+  ],
+  "kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan": [
+    "/legal/services",
+    "/legal/services/visa",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/kodo-senmonshoku-1go-point-keisan-chuka-taiwan",
+    "/legal/column/j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan",
+    "/legal/column/kazoku-taizai-zairyu-shikakugai-katsudo-28jikan-yobiyose",
+  ],
   "jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo": [
     "/legal/services/inheritance",
     "/legal/nagare",
@@ -1868,6 +1885,36 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan": [
+    "特定技能",
+    "自動車運送業",
+    "鉄道",
+    "林業",
+    "木材産業",
+    "令和6年3月29日",
+    "分野別運用方針",
+    "協議会",
+    "事前加入制",
+    "出入国管理及び難民認定法",
+    "別表第一の二",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan": [
+    "高度専門職",
+    "特別高度人材",
+    "特定活動告示",
+    "7歳未満",
+    "世帯年収",
+    "800万円",
+    "同居",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo": [
     "法務局における遺言書の保管等に関する法律",
     "自筆証書遺言書保管制度",
@@ -5312,6 +5359,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan": [],
+  "kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan": [],
   "jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo": [],
   "biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu": [],
   "j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan": [],
@@ -5595,6 +5644,61 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "221-tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan.md",
+    slug: "tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan",
+    date: "2026-12-14",
+    title:
+      "特定技能に追加された4分野（自動車運送・鉄道・林業・木材産業）の受入れと協議会加入の手続き",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "2024年（令和6年3月29日の閣議決定）で特定技能に自動車運送業・鉄道・林業・木材産業の4分野が加わり全16分野になりました。既存分野と同じ運用だと思い込むと、協議会の事前加入制（令和6年6月15日以降は在留諸申請の時点で構成員であることが必要）や分野別運用要領の違いで受入れが止まります。受入れ開始時期（自動車運送業以外は令和6年9月30日・自動車運送業は令和6年12月19日）、試験・技能実習からの移行、受入れ機関・登録支援機関の基準を整理します。労務は社労士、源泉徴収は税理士、登記は司法書士、物件は不動産で、それぞれ独立した事業体として別々にご契約いただきます。",
+    keywords: [
+      "特定技能 新分野 2024 自動車運送業 鉄道 林業 木材産業 16分野 令和6年3月29日 閣議決定",
+      "出入国管理及び難民認定法 別表第一の二 特定技能 第2条の5 分野を定める省令 平成31年法務省令第6号 告示第65号",
+      "特定技能 協議会 事前加入制 令和6年6月15日 在留諸申請 構成員 受入れ機関 事後加入制 4か月",
+      "特定技能 技能試験 日本語試験 JFT-Basic N4 N3 技能実習2号 移行 免除 分野別運用方針 運用要領",
+      "自動車運送業 特定活動 特定自動車運送業準備 運転免許 第二種免許 令和6年12月19日 令和7年2月17日",
+      "特定技能 受入れ機関 登録支援機関 基準 業際 行政書士 社労士 税理士 司法書士 不動産 分離受任 中国 台湾",
+    ],
+    tags: [
+      "特定技能",
+      "新分野",
+      "協議会",
+      "自動車運送業",
+      "林業",
+      "在留資格",
+      "行政書士",
+    ],
+  },
+  {
+    file: "222-kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan.md",
+    slug: "kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan",
+    date: "2026-12-14",
+    title:
+      "高度専門職・高度人材が親を日本に呼ぶときの在留（特定活動）の要件と手続き（中国・台湾籍向け）",
+    category: "在留資格の手続き（行政書士の実務から）",
+    excerpt:
+      "通常は就労資格で働く外国人の親を呼べませんが、高度専門職（特別高度人材を含む）の優遇措置として、特定活動告示第34号で親を呼べます。家族滞在と同じ感覚で進めると、7歳未満の子の養育や妊娠、世帯年収800万円以上、同居、親の重複禁止といった要件で不許可になります。認定・変更の要件、中国本土（公証書＋2023年11月7日発効のアポスティーユ）・台湾（戸籍謄本＋在日代表処の認証）の身分関係証明、就労や健康保険の扱いを整理します。本人の労務は社労士、源泉徴収は税理士、住まいは不動産で、それぞれ独立した事業体として別々にご契約いただきます。",
+    keywords: [
+      "高度専門職 親 帯同 特定活動 告示第34号 特別高度人材 令和5年法務省令第25号 中国 台湾",
+      "出入国管理及び難民認定法 別表第一の二 高度専門職 別表第一の五 特定活動 優遇措置 親の呼び寄せ",
+      "高度人材 親 要件 7歳未満 子 養育 妊娠 配偶者 世帯年収 800万円 同居 親の重複禁止",
+      "特定活動 親 提出書類 戸籍謄本 出生証明書 親族関係公証書 アポスティーユ 2023年11月7日 領事認証",
+      "台湾 戸籍謄本 台北駐日経済文化代表処 認証 身分関係 中国本土 公証処 公証書",
+      "高度人材 親 就労 健康保険 在留期間 業際 行政書士 社労士 税理士 不動産 分離受任",
+    ],
+    tags: [
+      "高度専門職",
+      "特別高度人材",
+      "特定活動",
+      "親の帯同",
+      "在留資格",
+      "中国",
+      "台湾",
+      "行政書士",
+    ],
+  },
   {
     file: "220-jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo.md",
     slug: "jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo",

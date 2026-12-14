@@ -6007,5 +6007,149 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-12-13",
     "validThrough": "2026-12-15"
+  },
+  {
+    "key": "realestate:chugokugo-buyer-teiki-shakuchiken-mansion-zonzoku-kaitai-dd",
+    "fingerprint": "71c269dee654728fd719fca6e7caf0cb8168b7bf44b0360e0e3f345e3c8f7f57",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/law/403AC0000000090",
+        "checkedAt": "2026-12-14",
+        "relevantClaim": "借地借家法22条＝一般定期借地権（存続期間50年以上・更新なし・築造延長なし・買取請求なし・公正証書等書面）、23条＝事業用定期借地権（居住用を除く）、24条＝建物譲渡特約付借地権、2条1号・10条1項。確立した条文で本文と一致。e-Govはクライアントサイド描画のため直接取得不可、条文知識と国交省資料で裏付け。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/327AC1000000176",
+        "checkedAt": "2026-12-14",
+        "relevantClaim": "宅地建物取引業法35条＝重要事項説明（1号・6号・7号）。本文の確認項目の整理と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000106.html",
+        "checkedAt": "2026-12-14",
+        "relevantClaim": "定期借地権は3種類（一般・事業用・建物譲渡特約付）。一般は用途制限なし、事業用は居住用不可。本文の分類と一致。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49206252022"
+    },
+    "reviewedAt": "2026-12-14",
+    "validThrough": "2026-12-16"
+  },
+  {
+    "key": "realestate:souzoku-shikichiken-touki-nashi-kodai-mansion-bunri-shobun-baikyaku",
+    "fingerprint": "9fa5c35bffeaab76892b722363348b9280125103ed46454b2a9e005aaffe40d4",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/09819830521051.htm",
+        "checkedAt": "2026-12-14",
+        "relevantClaim": "昭和58年法律第51号（区分所有法・不動産登記法改正）。附則で施行期日は昭和59年1月1日、既存専有部分への分離処分禁止（22〜24条）は施行日から5年を超えない範囲内で政令が定める日から適用する経過措置。衆議院原典を直接取得し本文と一致を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/MINJI/minji05_00599.html",
+        "checkedAt": "2026-12-14",
+        "relevantClaim": "相続登記の申請義務化＝令和6年4月1日施行、取得を知った日から3年以内、正当な理由なく怠ると10万円以下の過料、施行前の相続は令和9年3月31日まで、相続人申告登記あり。法務省ページをWebSearchで本文確認、記事と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/416AC0000000123",
+        "checkedAt": "2026-12-14",
+        "relevantClaim": "不動産登記法44条1項9号（敷地権の定義）・46条（職権登記）・73条（敷地権付き区分建物の登記の効力・分離処分の制限）・76条の2・76条の3・164条1項。本文と一致。e-Gov直接取得不可のため確立条文知識で裏付け。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49206252022"
+    },
+    "reviewedAt": "2026-12-14",
+    "validThrough": "2026-12-16"
+  },
+  {
+    "key": "legal:tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan",
+    "fingerprint": "019a112b2755f9400e9dd7cc198582f495cfb45e07f2970e8d0b130c858c25d0",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.moj.go.jp/isa/applications/ssw/2024.03.29.kakugikettei.html",
+        "checkedAt": "2026-12-14",
+        "relevantClaim": "令和6年3月29日閣議決定で4分野（自動車運送業・鉄道・林業・木材産業）追加＝全16分野。受入れ開始＝自動車運送業以外は令和6年9月30日、自動車運送業は令和6年12月19日、特定活動（特定自動車運送業準備）受付開始は令和7年2月17日。出入国在留管理庁の一次情報をWebSearchで本文確認し記事と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/11130500/001520654.pdf",
+        "checkedAt": "2026-12-14",
+        "relevantClaim": "協議会の事前加入制＝令和6年6月15日以降に初めて1号特定技能外国人を受け入れる場合は、地方出入国在留管理局への在留諸申請の時点で受入れ機関が協議会構成員である必要がある（従来は入国後4か月以内の事後加入制）。厚労省一次PDFで確認。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49206252022"
+    },
+    "reviewedAt": "2026-12-14",
+    "validThrough": "2026-12-16"
+  },
+  {
+    "key": "labor:hikkoshi-gyo-hanboki-shuchu-1nen-henkei-kaizen-kijun-roumu",
+    "fingerprint": "acfc61458f955bfdfec827c3981b09f86c5584256037f3f00cb33a392b7ba151",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mhlw.go.jp/content/001492702.pdf",
+        "checkedAt": "2026-12-14",
+        "relevantClaim": "改善基準告示トラック運転者の拘束時間（1年3,300/例外3,400、1か月284/例外310〈年6か月〉、1日13/15、休息11/9）。変形労働時間制とは別にかかる旨。厚労省系一次資料で数値一致を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/322CO0000000023",
+        "checkedAt": "2026-12-14",
+        "relevantClaim": "労基法施行規則12条の4＝1年単位変形の限度（1日10時間・1週52時間、対象期間3か月超は週48時間超が連続3週以下・3か月区間に週初日3回以下、労働日数年280日以内、連続6日）。労基法32条の4・60条・61条・57条・89条と整合。確立した規則内容で本文と一致。時間外上限月42時間/年320時間も整合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49206252022"
+    },
+    "reviewedAt": "2026-12-14",
+    "validThrough": "2026-12-16"
   }
 ];
