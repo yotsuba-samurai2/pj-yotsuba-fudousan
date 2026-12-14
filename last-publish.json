@@ -1,63 +1,8 @@
 {
   "dryRun": false,
-  "runAt": "2026-12-13T16:56:50.514Z",
-  "todayJst": "2026-12-14",
-  "targets": [
-    {
-      "key": "labor:chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho",
-      "business": "labor",
-      "slug": "chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho",
-      "title": "中途採用比率の公表義務とは？常時301人以上の企業が公表する項目",
-      "date": "2026-12-13",
-      "category": "採用と雇用",
-      "path": "/labor/column/chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho"
-    },
-    {
-      "key": "labor:kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku",
-      "business": "labor",
-      "slug": "kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku",
-      "title": "くるみん・えるぼし認定を取る意味はありますか？取得基準・申請・入札や税での活用",
-      "date": "2026-12-13",
-      "category": "採用と雇用",
-      "path": "/labor/column/kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku"
-    },
-    {
-      "key": "legal:biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu",
-      "business": "legal",
-      "slug": "biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu",
-      "title": "ビルメン会社の『都道府県知事登録』——建築物衛生法の登録8業種の要件と申請",
-      "date": "2026-12-13",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu"
-    },
-    {
-      "key": "legal:j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan",
-      "business": "legal",
-      "slug": "j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan",
-      "title": "J-SkipとJ-Findの違いは？高度専門職のポイント制との使い分け",
-      "date": "2026-12-13",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan"
-    },
-    {
-      "key": "realestate:scrap-yard-kinzoku-kuzu-saisei-shigen-jorei-bukken-ricchi",
-      "business": "realestate",
-      "slug": "scrap-yard-kinzoku-kuzu-saisei-shigen-jorei-bukken-ricchi",
-      "title": "金属スクラップ・再生資源ヤードを置ける土地か—近年の『ヤード条例』で物件選びはどう変わったか",
-      "date": "2026-12-13",
-      "category": "投資・事業用不動産",
-      "path": "/column/scrap-yard-kinzoku-kuzu-saisei-shigen-jorei-bukken-ricchi"
-    },
-    {
-      "key": "realestate:souzoku-hisai-kubun-shoyu-mansion-saiken-torikowashi-baikyaku",
-      "business": "realestate",
-      "slug": "souzoku-hisai-kubun-shoyu-mansion-saiken-torikowashi-baikyaku",
-      "title": "相続した被災マンションをどうするか：再建・取壊し・売却への備え",
-      "date": "2026-12-13",
-      "category": "相続",
-      "path": "/column/souzoku-hisai-kubun-shoyu-mansion-saiken-torikowashi-baikyaku"
-    }
-  ],
+  "runAt": "2026-12-14T18:20:21.513Z",
+  "todayJst": "2026-12-15",
+  "targets": [],
   "held": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1096,63 +1041,7 @@
   ],
   "scheduled": [],
   "ok": false,
-  "published": [
-    {
-      "key": "labor:chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho",
-      "business": "labor",
-      "slug": "chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho",
-      "title": "中途採用比率の公表義務とは？常時301人以上の企業が公表する項目",
-      "date": "2026-12-13",
-      "category": "採用と雇用",
-      "path": "/labor/column/chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho"
-    },
-    {
-      "key": "labor:kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku",
-      "business": "labor",
-      "slug": "kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku",
-      "title": "くるみん・えるぼし認定を取る意味はありますか？取得基準・申請・入札や税での活用",
-      "date": "2026-12-13",
-      "category": "採用と雇用",
-      "path": "/labor/column/kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku"
-    },
-    {
-      "key": "legal:biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu",
-      "business": "legal",
-      "slug": "biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu",
-      "title": "ビルメン会社の『都道府県知事登録』——建築物衛生法の登録8業種の要件と申請",
-      "date": "2026-12-13",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/biru-kanriho-kenchikubutsu-kankyo-eisei-sogo-kanri-gyo-touroku-8gyoshu"
-    },
-    {
-      "key": "legal:j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan",
-      "business": "legal",
-      "slug": "j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan",
-      "title": "J-SkipとJ-Findの違いは？高度専門職のポイント制との使い分け",
-      "date": "2026-12-13",
-      "category": "許認可の手続き（行政書士の実務から）",
-      "path": "/legal/column/j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan"
-    },
-    {
-      "key": "realestate:scrap-yard-kinzoku-kuzu-saisei-shigen-jorei-bukken-ricchi",
-      "business": "realestate",
-      "slug": "scrap-yard-kinzoku-kuzu-saisei-shigen-jorei-bukken-ricchi",
-      "title": "金属スクラップ・再生資源ヤードを置ける土地か—近年の『ヤード条例』で物件選びはどう変わったか",
-      "date": "2026-12-13",
-      "category": "投資・事業用不動産",
-      "path": "/column/scrap-yard-kinzoku-kuzu-saisei-shigen-jorei-bukken-ricchi"
-    },
-    {
-      "key": "realestate:souzoku-hisai-kubun-shoyu-mansion-saiken-torikowashi-baikyaku",
-      "business": "realestate",
-      "slug": "souzoku-hisai-kubun-shoyu-mansion-saiken-torikowashi-baikyaku",
-      "title": "相続した被災マンションをどうするか：再建・取壊し・売却への備え",
-      "date": "2026-12-13",
-      "category": "相続",
-      "path": "/column/souzoku-hisai-kubun-shoyu-mansion-saiken-torikowashi-baikyaku"
-    }
-  ],
-  "skipped": [],
+  "published": [],
   "errors": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1500,6 +1389,6 @@
     }
   ],
   "blocked": "86本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "partial",
+  "outcome": "held",
   "httpStatus": "409"
 }
