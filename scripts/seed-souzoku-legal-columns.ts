@@ -1817,6 +1817,21 @@ const REQUIRED_HUB_LINKS: Record<string, string[]> = {
     "/legal/column/souzoku-tokubetsu-jueki-kiyobun",
     "/legal/column/isan-bunkatsu-kyougisho",
   ],
+  "manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/chintai-jutaku-kanrigyo-touroku-sublease-kanyu",
+    "/legal/column/takuchi-tatemono-torihikigyo-menkyo-shinsei-senin-takkenshi-jimusho",
+  ],
+  "souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki": [
+    "/legal/services/inheritance",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/souzoku",
+    "/legal/column/souzoku-yochokin-karibarai",
+    "/legal/column/sougi-go-tetsuzuki-dare-ni-soudan",
+  ],
 };
 
 /** 表示コンプライアンス上の禁止語 */
@@ -5355,6 +5370,29 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
     "別事業体",
     "紹介料を受け取りません",
   ],
+  "manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha": [
+    "マンションの管理の適正化の推進に関する法律",
+    "マンション管理適正化法第44条",
+    "管理業務主任者",
+    "マンション管理適正化法第56条",
+    "基準資産額",
+    "マンション管理適正化法第72条",
+    "マンション管理適正化法第77条",
+    "別事業体",
+    "独立した事業体",
+    "紹介料を受け取りません",
+  ],
+  "souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki": [
+    "民法第909条の2",
+    "残高証明書",
+    "取引履歴",
+    "法定相続情報一覧図",
+    "150万円",
+    "平成30年法務省令第29号",
+    "別事業体",
+    "独立した事業体",
+    "紹介料を受け取りません",
+  ],
 };
 
 /** 記事ごとに含めてはならない表現 */
@@ -5618,6 +5656,8 @@ const FORBIDDEN_PHRASES: Record<string, string[]> = {
   "gaikokuseki-souzokunin-houtei-souzoku-ichiran-zu-kahi": [],
   "shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken": [],
   "souzoku-tokubetsu-jueki-shomeisho-toki-kahi": [],
+  "manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha": [],
+  "souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki": [],
 };
 
 /** 本セット外へ張る既存legalコラムslug（リポジトリの他シードで実在確認済み） */
@@ -11324,6 +11364,58 @@ const ARTICLES: Array<{
       "ディーラーナンバー",
       "臨時運行許可",
       "業際",
+      "行政書士",
+    ],
+  },
+  {
+    file: "223-manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha.md",
+    slug: "manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha",
+    date: "2026-12-16",
+    title:
+      "マンション管理業を始めるには｜マンション管理適正化法の登録と管理業務主任者の設置",
+    category: "許認可・開業の手続き（行政書士の実務から）",
+    excerpt:
+      "分譲マンションの管理組合から委託を受けて基幹事務を含む管理事務を業として行うマンション管理業には、マンション管理適正化法第44条の登録が必要です。賃貸住宅管理業とは別の法律・別の登録で、有効期間は5年・更新が要ります。事務所ごとに管理組合30組合につき1名以上の成年者である専任の管理業務主任者を置く義務（第56条）、基準資産額300万円以上などの財産的基礎、登録後に続く重要事項の説明（第72条）・管理事務の報告（第77条）・5年更新までを条文とともに整理し、登録申請書類の作成・提出代理は行政書士、管理業務主任者は本人の国家資格、管理組合との紛争は弁護士、分譲マンションの売買・賃貸の媒介は別事業体の四葉不動産株式会社へ分離受任で振る分担をまとめました。",
+    keywords: [
+      "マンション管理業 登録 マンション管理適正化法",
+      "マンション管理業 登録 第44条 国土交通省",
+      "管理業務主任者 設置 事務所ごと 30組合に1名 専任",
+      "マンション管理業 基準資産額 300万円 財産的基礎",
+      "マンション管理業 賃貸住宅管理業 違い",
+      "マンション管理業 登録申請 行政書士",
+    ],
+    tags: [
+      "マンション管理業",
+      "マンション管理適正化法",
+      "管理業務主任者",
+      "登録",
+      "許認可",
+      "行政書士",
+    ],
+  },
+  {
+    file: "224-souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki.md",
+    slug: "souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki",
+    date: "2026-12-16",
+    title:
+      "相続した預貯金の手続｜残高証明書・取引履歴の取り寄せと金融機関ごとの必要書類",
+    category: "相続の手続き（行政書士の実務から）",
+    excerpt:
+      "預貯金口座は金融機関が名義人の死亡を知った時点で凍結されます。まず死亡日時点の残高証明書と取引履歴を取り寄せ、各金融機関所定の相続手続依頼書に戸籍一式（または法定相続情報一覧図の写し）・相続人の印鑑登録証明書・遺産分割協議書や遺言書を添えて提出します。遺言の有無で手続がどう変わるか、分割前に使える民法第909条の2の払戻し（1金融機関あたり150万円が上限・平成30年法務省令第29号）、取引履歴の使途不明金・特別受益は弁護士・税理士の領域という線引きまでを整理し、戸籍収集・窓口整理は行政書士、相続登記は司法書士、相続税は税理士、争いは弁護士、相続不動産の売却は別事業体の四葉不動産株式会社へ分離受任で振る分担をまとめました。",
+    keywords: [
+      "相続 預貯金 手続き 残高証明書 取引履歴",
+      "預金 相続 必要書類 戸籍 法定相続情報一覧図",
+      "口座凍結 相続 払戻し 民法909条の2 150万円",
+      "相続手続依頼書 遺産分割協議書 遺言 金融機関",
+      "預金 相続 行政書士 司法書士 税理士 役割分担",
+      "法定相続情報証明制度 預貯金 払戻し",
+    ],
+    tags: [
+      "相続",
+      "預貯金",
+      "残高証明書",
+      "法定相続情報証明制度",
+      "民法909条の2",
       "行政書士",
     ],
   },

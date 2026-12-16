@@ -1,6 +1,6 @@
 {
-  "todayJst": "2026-12-14",
-  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49206252022",
+  "todayJst": "2026-12-16",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49729090573",
   "generationStatus": "validated",
   "generatedCount": 6,
   "reviewResult": "success",
@@ -9,27 +9,20 @@
   "findings": {
     "blocker": 0,
     "major": 0,
-    "minor": 1
+    "minor": 0
   },
-  "reviewFindings": [
-    {
-      "file": "scripts/legal-columns/zh/222-kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan.md",
-      "severity": "minor",
-      "issue": "簡体字の変換誤字「户籍谤本」（本文・表・FAQの計3箇所）。正しくは「户籍誊本（謄本）」。「谤」は誹謗の意で、戸籍謄本の意味にならない。他言語版（日本語「戸籍謄本」、zh-tw「戶籍謄本」、en「family register」）は正しく、法的内容への影響はないが表記誤り。",
-      "fix": "「户籍谤本」を「户籍誊本」（または「户籍謄本」）に修正。line 37・43・82。"
-    }
-  ],
-  "registeredCount": 4,
-  "qualityEligibleCount": 4,
-  "heldCount": 2,
+  "reviewFindings": [],
+  "registeredCount": 6,
+  "qualityEligibleCount": 6,
+  "heldCount": 0,
   "scheduledCount": 0,
   "unverifiedSourceCount": 0,
   "publishedCount": null,
   "articles": [
     {
-      "key": "realestate:chugokugo-buyer-teiki-shakuchiken-mansion-zonzoku-kaitai-dd",
-      "fingerprint": "71c269dee654728fd719fca6e7caf0cb8168b7bf44b0360e0e3f345e3c8f7f57",
-      "title": "定期借地権付き分譲マンションを買うときの残存期間・解体準備金・ローンの確認点（中国語投資家向け）",
+      "key": "realestate:neko-dobutsu-cafe-bukken-tenji-inshoku-nijyu-kyoninka",
+      "fingerprint": "e7d8a93b403e9719e4c9432196a7b0b7a0aa6a76fb760d5a1165a50dc771c4cd",
+      "title": "猫カフェ・動物カフェの物件を借りる前に——「展示」の動物取扱業登録と飲食店営業許可、二重の許認可で詰まる点",
       "registered": true,
       "state": "quality-eligible",
       "reasons": [],
@@ -37,9 +30,9 @@
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "realestate:souzoku-shikichiken-touki-nashi-kodai-mansion-bunri-shobun-baikyaku",
-      "fingerprint": "9fa5c35bffeaab76892b722363348b9280125103ed46454b2a9e005aaffe40d4",
-      "title": "敷地権の登記がない古い区分マンションを相続したときの分離処分と売却の進め方",
+      "key": "realestate:souzoku-genya-shoho-nijihigai-baikyaku-tehanashi",
+      "fingerprint": "727fd9c3e95bad545e4d60979bac3a09a2dd83b09946bd5020491dfe2048029c",
+      "title": "原野商法で買った山林・別荘地を相続した——「買い取る」勧誘（二次被害）に注意し、出口を考える",
       "registered": true,
       "state": "quality-eligible",
       "reasons": [],
@@ -47,9 +40,9 @@
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "legal:tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan",
-      "fingerprint": "019a112b2755f9400e9dd7cc198582f495cfb45e07f2970e8d0b130c858c25d0",
-      "title": "特定技能に追加された4分野（自動車運送・鉄道・林業・木材産業）の受入れと協議会加入の手続き",
+      "key": "legal:manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha",
+      "fingerprint": "d9b04bc731b200cb3d92ab821cbf268e63b9b46445b82123ff058b4a41a56b39",
+      "title": "マンション管理業を始めるには｜マンション管理適正化法の登録と管理業務主任者の設置",
       "registered": true,
       "state": "quality-eligible",
       "reasons": [],
@@ -57,35 +50,29 @@
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "legal:kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan",
-      "fingerprint": "54fbfab67bb7d7a7df30a61bd2812369bb53e3fc3e757743036bb0ae79042db3",
-      "title": "高度専門職・高度人材が親を日本に呼ぶときの在留（特定活動）の要件と手続き（中国・台湾籍向け）",
-      "registered": false,
-      "state": "held",
-      "reasons": [
-        "公開レビュー記録が未登録です",
-        "確認済みの公的な一次根拠が不足しています"
-      ],
+      "key": "legal:souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki",
+      "fingerprint": "d457bf97691a967766118da2c997b9e04fa833c23be13ecd9e89a5ec125caf80",
+      "title": "相続した預貯金の手続｜残高証明書・取引履歴の取り寄せと金融機関ごとの必要書類",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
       "sourceFailures": [],
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "labor:tokutei-ginou-ringyo-tetsudo-mokuzai-shin4bunya-roumu",
-      "fingerprint": "7efc4db5dd3c42409a6fd58479139ded0d355cb7f6a1bdcf2e8acdab15316ba7",
-      "title": "特定技能の新分野（林業・鉄道・木材産業）で外国人を受け入れるときの労働時間と社会保険の設計",
-      "registered": false,
-      "state": "held",
-      "reasons": [
-        "公開レビュー記録が未登録です",
-        "確認済みの公的な一次根拠が不足しています"
-      ],
+      "key": "labor:age-friendly-konenrei-roudosha-anzen-eisei-tento-saigai-boshi",
+      "fingerprint": "0266a673c7e375ee1e23c003d3ce5b8767392c231d0bad868d535c2e06f3ae8a",
+      "title": "70歳就業時代の高年齢労働者の安全——エイジフレンドリーガイドラインと転倒・腰痛・熱中症対策",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
       "sourceFailures": [],
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "labor:hikkoshi-gyo-hanboki-shuchu-1nen-henkei-kaizen-kijun-roumu",
-      "fingerprint": "acfc61458f955bfdfec827c3981b09f86c5584256037f3f00cb33a392b7ba151",
-      "title": "引越業の繁忙期集中に対応する1年単位の変形労働時間制と改善基準告示の労務",
+      "key": "labor:izoku-kosei-nenkin-2025-kaisei-danjosa-5nen-yuki-2028",
+      "fingerprint": "56c324f8531d19a7835457136cd25623ea41e0a2d7f8e97e7ed029211ca2168c",
+      "title": "遺族厚生年金の2025年改正——子のない配偶者への給付が原則5年の有期に（2028年4月から段階施行）",
       "registered": true,
       "state": "quality-eligible",
       "reasons": [],

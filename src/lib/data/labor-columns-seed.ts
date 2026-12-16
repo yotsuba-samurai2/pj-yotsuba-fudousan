@@ -46963,5 +46963,371 @@ export const LABOR_COLUMNS_SEED: LaborSeedColumn[] = [
         ]
       }
     }
+  },
+  {
+    "business": "labor",
+    "slug": "age-friendly-konenrei-roudosha-anzen-eisei-tento-saigai-boshi",
+    "title": "70歳就業時代の高年齢労働者の安全——エイジフレンドリーガイドラインと転倒・腰痛・熱中症対策",
+    "date": "2026-12-16",
+    "category": "労働安全衛生",
+    "excerpt": "高年齢労働者は転倒・墜落転落・熱中症の労災発生率が高く、休業も長引きます。令和6年には休業4日以上の死傷者の30.0%を60歳以上が占めました。2026年（令和8年）4月から労働安全衛生法第62条の2で、高齢者の特性に配慮した措置が事業者の努力義務になり、エイジフレンドリーガイドラインを引き継いだ指針が適用されています。求められるのは罰則付きの新設備ではなく、安全衛生管理体制の確立・職場環境の改善・健康と体力の状況の把握・安全衛生教育の積み重ねです。中小企業がすぐ着手できる改善例を整理します。",
+    "content": "**結論（先に要点）**：高年齢労働者は転倒・墜落転落・熱中症の労災発生率が高く、休業も長引きます。2026年（令和8年）4月から労働安全衛生法第62条の2で、高齢者の特性に配慮した措置が事業者の努力義務になりました。求められるのは罰則付きの新設備ではなく、職場環境の改善・健康と体力の状況の把握・安全衛生教育の積み重ねです。\n\n70歳就業時代に向け、60歳以上の労働者が現場で増えています。本記事は、高年齢者を雇用・継続雇用する中小企業の経営者・労務担当に向けて、エイジフレンドリーガイドラインと2026年4月適用の指針が求める安全衛生の取組を、努力義務の範囲で整理します。補助制度の申請窓口は別途ご確認ください。\n\n## なぜ高年齢労働者で労働災害が増えるのか？\n\n加齢で筋力・平衡感覚・視力などの身体機能が低下すると、同じ作業でもケガにつながりやすく、治るまでの休業も長引きます。厚生労働省の統計では、令和6年に休業4日以上の死傷者に占める60歳以上の割合は30.0%で、雇用者に占める60歳以上の割合（19.1%）を大きく上回りました。発生率でみても、60歳以上は30歳代と比べて男性で約2倍、女性で約4倍とされています。\n\n事故の型では、**転倒**と**墜落・転落**が加齢とともに発生率が著しく上がります。女性は転倒、男性は墜落・転落の防止が特に課題です。あわせて、腰痛（介護・運搬作業に多い）と熱中症（高齢になるほど暑熱環境に対処しにくい）も高年齢層で重くなりやすい類型です。熱中症は[職場の熱中症対策の義務化](/labor/column/necchusho-taisaku-gimuka-2025-06-genba-roumu)で別に扱っています。これらは「気をつける」だけでは減らず、職場の側を変える発想が要ります。\n\n## エイジフレンドリーガイドラインと2026年4月の指針は企業に何を求めるのか？\n\n厚生労働省は2020年（令和2年）3月16日付け基安発0316第1号で「高年齢労働者の安全と健康確保のためのガイドライン」（エイジフレンドリーガイドライン）を策定しました。この内容は、2026年（令和8年）4月1日から適用される「高年齢者の労働災害防止のための指針」（令和8年2月10日公示第1号）に引き継がれ、労働安全衛生法第62条の2第2項に基づく指針として位置づけられました。同条第1項により、高齢者の特性に配慮した作業環境の改善・作業の管理等の措置は、事業者の**努力義務**です。従来からある第62条（中高年齢者等についての配慮）が「心身の条件に応じた適正な配置」を求めてきたのと合わせ、配慮の中身が具体化されたと捉えてください。\n\n指針が事業者に求める取組は、次の5本柱です。実情に応じ、実施可能なものから積極的に取り組むよう努める、という構成です。\n\n| 柱 | 主な中身 |\n|---|---|\n| 1 安全衛生管理体制の確立 | 経営トップの方針表明、担当者・組織の指定、安全衛生委員会等での調査審議、危険源のリスクアセスメント |\n| 2 職場環境の改善 | 手すり・段差解消・照度確保・防滑対策などのハード面と、短時間・隔日・交替制勤務などソフト面の作業管理 |\n| 3 健康や体力の状況の把握 | 雇入時・定期の健康診断の確実な実施、体力チェックの継続 |\n| 4 状況に応じた対応 | 労働時間短縮・深夜業回数の減少・作業転換、本人と話し合った就業上の措置 |\n| 5 安全衛生教育 | 高年齢労働者本人と管理監督者への、時間をかけた丁寧な教育 |\n\n努力義務のため違反に直ちに罰則はありませんが、災害が起きれば安全配慮義務（民事）の問題になり得ます。全部を一度にではなく、リスクの高い作業から順位をつけて進めるのが指針の考え方です。[定年後の再雇用・70歳就業確保](/labor/column/teinen-saikoyo-70sai-shugyo-kakuho)とあわせ、雇用制度と安全衛生の両輪で設計します。\n\n## 健康・体力の状況は、どう把握すればよいのか？\n\n把握には「健康状況」と「体力」の2つの面があります。健康状況は、まず労働安全衛生法が定める雇入時・定期の健康診断を確実に実施することが土台です（[定期健康診断の実施義務](/labor/column/teiki-kenko-shindan-jisshi-gimu-hiyo-jikan)）。週の所定労働時間が短く法定健診の対象にならないパート等が、地域の特定健康診査等の受診を希望する場合は、勤務時間の変更や休暇取得に柔軟に対応するよう努めます。\n\n体力の把握は、事業者と本人の双方が体力を客観的に確かめ、体力にあった作業に就けるようにするためのものです。指針は、厚生労働省作成の「転倒等リスク評価セルフチェック票」やフレイルチェック等の活用、事業場の作業にあわせた体力チェックの継続を挙げています。進める際の留意点は次のとおりです。\n\n| 留意点 | 内容 |\n|---|---|\n| 目的の説明と同意 | 体力チェックの目的を丁寧に説明し、本人の同意の取り方や情報の取扱いを安全衛生委員会等で定める |\n| 不利益取扱いの防止 | 結果を理由とした不利益な取扱いを防ぐ。健康情報は「心身の状態に関する情報の適正な取扱い指針」を踏まえる |\n| 基準の合理性 | 評価基準を設ける場合は合理的な水準にし、基準に満たない人には職場環境の改善で対応する |\n\n「基準に届かないから辞めてもらう」ための仕組みではありません。基準に満たない人がいれば、その体力でも安全に働けるよう職場の側を直す、という向きで使います。\n\n## 中小企業が今できる職場改善は何か？\n\n高額な設備投資がなくても始められます。指針が例示する対策は、優先順位をつければ中小規模でも実施しやすいものが並びます。\n\n| 区分 | すぐ着手できる例 |\n|---|---|\n| 転倒・墜落転落 | 通路と作業場所の照度確保、階段の手すり設置と段差解消、水分・油分のこまめな清掃、防滑靴の利用、危険箇所への注意喚起の標識 |\n| 腰痛 | リフト・スライディングシート等で抱え上げ作業を抑制、作業台の高さや対象物の配置で不自然な姿勢をなくす |\n| 熱中症 | 涼しい休憩場所の整備、通気性の良い服装、意識的な水分補給の推奨、始業時の体調確認 |\n| 作業管理 | ゆとりある作業スピード、定期的な休憩、注意力を要する作業の時間配慮、夜勤の業務分散 |\n\n職場改善ツール「エイジアクション100」のチェックリストの活用も有効です。費用面では国や労働災害防止団体等による支援制度がありますが、支援の種類や申請窓口・要件は制度ごとに異なり、また年度で変わるため、着手前に所轄の労働局・労働基準監督署や各実施機関の最新案内で直接ご確認ください。本記事では個別の支給可否を判断していません。\n\nご相談は無料です。費用は[報酬額表](/labor/ryokin)に、[サービス内容](/labor/services)と[ご相談の流れ](/labor/nagare)もあわせてご覧ください。\n\n## この記事の根拠\n\n- 労働安全衛生法（昭和47年法律第57号）第62条（中高年齢者等についての配慮。心身の条件に応じた適正な配置を行うよう努める）・第62条の2（高年齢者の特性に配慮した作業環境の改善・作業の管理等を講ずるよう努める旨の努力義務〔第1項〕と、厚生労働大臣が指針を公表する旨〔第2項〕。労働安全衛生法及び作業環境測定法の一部を改正する法律〈令和7年法律第33号〉第2条による改正で新設、令和8年4月1日施行）── e-Gov法令検索（2026年12月16日参照）\n- 高年齢者の労働災害防止のための指針（令和8年2月10日 高年齢者の労働災害防止のための指針公示第1号。労働安全衛生法第62条の2第2項に基づき、令和8年4月1日適用）。第2に事業者が講ずべき措置として、1 安全衛生管理体制の確立等、2 職場環境の改善、3 高年齢労働者の健康や体力の状況の把握、4 状況に応じた対応、5 安全衛生教育を規定── 厚生労働省（2026年12月16日参照）\n- 高年齢労働者の安全と健康確保のためのガイドライン（エイジフレンドリーガイドライン。令和2年3月16日付け基安発0316第1号）── 厚生労働省（2026年12月16日参照）\n- 労働災害発生状況（令和6年、休業4日以上の死傷者に占める60歳以上の割合30.0%。雇用者に占める60歳以上の割合19.1%）、60歳以上の労働災害発生率は30歳代と比べ男性約2倍・女性約4倍── 厚生労働省（2026年12月16日参照）\n- 各企業の作業ごとの具体的な改善内容、体力チェックの評価基準の設定、支援制度の支給可否などの個別の当てはめは、事業場の実情ごとに分かれます。本記事では個別の結論を出していません（**未検証**）\n\n本記事は一般的な情報提供です。個別の職場改善や就業上の措置の判断は、作業実態と健康・体力の情報を確認したうえで資格者が行います。四葉社会保険労務士事務所では、高年齢労働者の安全衛生管理体制の整備、リスクアセスメントを踏まえた職場環境改善の進め方、健康診断・体力チェックの運用ルール作り、就業上の措置や安全衛生教育についてご相談いただけます。補助制度の申請窓口や他士業の領域については、それぞれ独立した事業体として別々にご契約いただき、当事務所は紹介料を受け取りません。よくいただくご質問は[よくあるご質問](/labor/faq)にまとめています。執筆は[浦松丈二](/about/uramatsu)（社会保険労務士・行政書士・宅地建物取引士）です。\n\n## よくある質問\n\n**Q. エイジフレンドリーガイドラインや2026年4月の指針に従わないと、罰則がありますか？**\nA. 第62条の2は努力義務で、従わないこと自体への直接の罰則はありません。ただし、災害が起きたときには安全配慮義務（民事上の責任）が問われ得ます。罰則の有無にかかわらず、リスクの高い作業から優先して取り組むのが指針の考え方です。\n\n**Q. 高年齢労働者は何歳からが対象ですか？**\nA. 指針や条文に「何歳から」という一律の定めはありません。一般に60歳以上で労働災害の発生率が上がるとされていますが、個人差が大きいため、年齢で線を引くより、作業内容と一人ひとりの健康・体力の状況に応じて対応するのが指針の立場です。\n\n**Q. 体力チェックの結果が悪い人を、配置転換や退職させてよいですか？**\nA. 体力チェックは、体力にあった作業に就けて安全に働き続けてもらうための仕組みで、不利益な取扱いのためのものではありません。基準に満たない人がいれば、その体力でも安全に作業できるよう職場環境を改善するのが先です。就業上の措置は本人と十分に話し合い、了解を得るよう努めます。\n\n**Q. 費用の支援制度は、社会保険労務士に申請を頼めますか？**\nA. 高年齢労働者向けの職場改善には国や関係団体の支援制度がありますが、種類・窓口・要件は制度ごとに異なり年度でも変わります。申請の可否や手続は、所轄の労働局・労働基準監督署や各実施機関の最新案内で直接ご確認ください。社会保険労務士がお引き受けできる範囲と、他士業・行政窓口の領域はそれぞれ独立した事業体として別々にご契約いただきます。",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "社会保険労務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+    },
+    "keywords": [
+      "エイジフレンドリーガイドライン 高年齢労働者",
+      "高年齢労働者 転倒 腰痛 熱中症 対策",
+      "労働安全衛生法 第62条の2 努力義務",
+      "高年齢者 労働災害防止 指針 2026年4月",
+      "高年齢労働者 体力チェック 転倒等リスク評価",
+      "高齢者 雇用 安全衛生 中小企業"
+    ],
+    "tags": [
+      "エイジフレンドリー",
+      "高年齢労働者",
+      "労働安全衛生",
+      "転倒防止",
+      "健康管理",
+      "社会保険労務士"
+    ],
+    "locales": [],
+    "faq": [
+      {
+        "question": "エイジフレンドリーガイドラインや2026年4月の指針に従わないと、罰則がありますか？",
+        "answer": "第62条の2は努力義務で、従わないこと自体への直接の罰則はありません。ただし、災害が起きたときには安全配慮義務（民事上の責任）が問われ得ます。罰則の有無にかかわらず、リスクの高い作業から優先して取り組むのが指針の考え方です。"
+      },
+      {
+        "question": "高年齢労働者は何歳からが対象ですか？",
+        "answer": "指針や条文に「何歳から」という一律の定めはありません。一般に60歳以上で労働災害の発生率が上がるとされていますが、個人差が大きいため、年齢で線を引くより、作業内容と一人ひとりの健康・体力の状況に応じて対応するのが指針の立場です。"
+      },
+      {
+        "question": "体力チェックの結果が悪い人を、配置転換や退職させてよいですか？",
+        "answer": "体力チェックは、体力にあった作業に就けて安全に働き続けてもらうための仕組みで、不利益な取扱いのためのものではありません。基準に満たない人がいれば、その体力でも安全に作業できるよう職場環境を改善するのが先です。就業上の措置は本人と十分に話し合い、了解を得るよう努めます。"
+      },
+      {
+        "question": "費用の支援制度は、社会保険労務士に申請を頼めますか？",
+        "answer": "高年齢労働者向けの職場改善には国や関係団体の支援制度がありますが、種類・窓口・要件は制度ごとに異なり年度でも変わります。申請の可否や手続は、所轄の労働局・労働基準監督署や各実施機関の最新案内で直接ご確認ください。社会保険労務士がお引き受けできる範囲と、他士業・行政窓口の領域はそれぞれ独立した事業体として別々にご契約いただきます。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Safety of older workers in the age of working to 70 — the Age-Friendly Guideline and measures against falls, back pain and heat stroke",
+        "excerpt": "Older workers have higher rates of falls, drops and heat stroke, and their leave runs longer. From April 2026, under Industrial Safety and Health Act Article 62-2, measures reflecting older workers' characteristics became an employer's effort obligation. What is asked is not penalty-backed new equipment but the steady work of improving the workplace, grasping health and fitness, and safety education.",
+        "content": "**Bottom line first**: Older workers have higher rates of falls, drops and heat stroke, and their leave runs longer. From April 2026 (Reiwa 8), under Industrial Safety and Health Act Article 62-2, measures reflecting the characteristics of older people became an employer's effort obligation. What is asked is not penalty-backed new equipment but the steady accumulation of workplace improvement, grasping health and fitness, and safety education.\n\nAs the age of working to 70 approaches, workers aged 60 and over are increasing on site. For the owners and labour staff of small and medium-sized enterprises who employ or continue to employ older people, this article sets out, within the scope of an effort obligation, the safety and health measures required by the Age-Friendly Guideline and the guidance applied from April 2026. Please check separately with the relevant window about application for support schemes.\n\n## Why do occupational accidents increase among older workers?\n\nWhen ageing lowers physical functions such as strength, balance and eyesight, the same task leads more readily to injury, and leave until recovery runs longer. In the Ministry of Health, Labour and Welfare's statistics, in 2024 the share of those aged 60 and over among the injured off work for 4 days or more was 30.0%, far above their share of employees (19.1%). By rate too, those 60 and over are said to be about twice the rate of those in their 30s for men and about four times for women.\n\nBy accident type, **falls** and **drops** rise markedly in rate with age. Preventing falls is especially an issue for women and drops for men. Alongside these, back pain (common in care and carrying work) and heat stroke (the older you are, the harder it is to cope with hot environments) also tend to be heavier among older age groups. Heat stroke is covered separately in [the mandating of workplace heat-stroke measures](/en/labor/column/necchusho-taisaku-gimuka-2025-06-genba-roumu). These do not fall just by \"being careful\"; they call for the idea of changing the workplace side.\n\n## What do the Age-Friendly Guideline and the April 2026 guidance require of companies?\n\nIn March 2020 (Reiwa 2), by Kian-hatsu No. 0316-1 of 16 March, the Ministry drew up the \"Guideline for Securing the Safety and Health of Older Workers\" (the Age-Friendly Guideline). Its content was carried into the \"Guideline for Preventing Occupational Accidents of Older Persons\" (Public Notice No. 1 of 10 February Reiwa 8), applied from 1 April 2026 (Reiwa 8), and positioned as a guideline under Industrial Safety and Health Act Article 62-2(2). Under Article 62-2(1), measures such as improving the work environment and work management in line with older people's characteristics are an employer's **effort obligation**. Taken with the long-standing Article 62 (consideration for middle-aged and older persons), which has required \"appropriate placement according to mind and body condition,\" the content of consideration has been made concrete.\n\nThe measures the guidance asks of employers are the following five pillars. The structure is to strive to tackle, from what is feasible, according to circumstances.\n\n| Pillar | Main content |\n|---|---|\n| 1 Establishing a safety and health management system | Top management's policy statement, designating a person/organisation in charge, deliberation at the safety and health committee, risk assessment identifying hazards |\n| 2 Improving the work environment | Hardware such as handrails, removing steps, securing lighting and anti-slip measures, and software work management such as short-time, alternate-day and shift work |\n| 3 Grasping health and fitness status | Reliable medical check-ups on hiring and periodically, continuous fitness checks |\n| 4 Responding to the status | Shorter hours, fewer night shifts, task change; work-related measures agreed with the person |\n| 5 Safety and health education | Unhurried, careful education for older workers themselves and for supervisors |\n\nBeing an effort obligation, there is no immediate penalty for a breach, but if an accident occurs it may become a matter of the duty of care (civil). Rather than all at once, the guidance's thinking is to proceed in order of priority from high-risk work. Design it on the two wheels of employment system and safety and health, together with [re-employment after mandatory retirement and securing work to 70](/en/labor/column/teinen-saikoyo-70sai-shugyo-kakuho).\n\n## How should you grasp health and fitness status?\n\nGrasping has two sides: \"health status\" and \"fitness.\" For health status, the foundation is first to reliably carry out the medical check-ups the Industrial Safety and Health Act requires on hiring and periodically ([the duty to carry out periodic medical check-ups](/en/labor/column/teiki-kenko-shindan-jisshi-gimu-hiyo-jikan)). Where a part-timer with short weekly hours, not covered by the statutory check-up, wishes to take a local specific health examination, strive to respond flexibly on changing hours and taking leave.\n\nGrasping fitness is so that employer and person both confirm fitness objectively and can place the worker in work suited to that fitness. The guidance lists using the Ministry's \"self-check sheet for assessing fall and similar risks\" and frailty checks, and continuing fitness checks matched to the workplace's work. Points to note when proceeding are as follows.\n\n| Point | Content |\n|---|---|\n| Explaining the purpose and consent | Explain the purpose of the fitness check carefully; set at the safety and health committee how consent is obtained and information handled |\n| Preventing disadvantageous treatment | Prevent disadvantageous treatment on the basis of results. Handle health information under the \"guideline for appropriate handling of information on mind and body condition\" |\n| Reasonableness of the standard | If a standard is set, make it a reasonable level; for those who fall short, respond by improving the workplace |\n\nIt is not a mechanism to \"have someone leave because they do not meet the standard.\" If anyone falls short, use it in the direction of fixing the workplace side so they can work safely even with that fitness.\n\n## What workplace improvement can a small business do now?\n\nYou can start without high equipment investment. The measures the guidance gives as examples, once prioritised, line up as feasible even at small scale.\n\n| Category | Examples you can start at once |\n|---|---|\n| Falls / drops | Secure lighting on passages and work places, fit handrails to stairs and remove steps, frequently clean up water and oil, use anti-slip shoes, signs to warn at hazard spots |\n| Back pain | Curb lifting work with lifts, sliding sheets and the like; remove unnatural postures with work-table height and placement of objects |\n| Heat stroke | Prepare a cool rest place, breathable clothing, encourage conscious hydration, check condition at the start of work |\n| Work management | Unhurried work speed, regular breaks, time consideration for attention-demanding work, spreading night-shift duties |\n\nUsing the checklist of the workplace improvement tool \"Age Action 100\" is also effective. On cost, there are support schemes by the state and occupational-accident-prevention bodies, but the type of support, the application window and requirements differ by scheme and change each year, so before starting, check directly with the competent Labour Bureau / Labour Standards Inspection Office or each implementing body's latest guidance. This article does not judge any individual eligibility for payment.\n\nYour first consultation is free. Please see the [fee schedule](/en/labor/ryokin), the [services](/en/labor/services) and [how we work](/en/labor/nagare).\n\n## This article's basis\n\n- Industrial Safety and Health Act (Act No. 57 of 1972) Article 62 (consideration for middle-aged and older persons; strive for appropriate placement according to mind and body condition), Article 62-2 (the effort obligation to strive to take measures such as improving the work environment and work management in line with older people's characteristics (paragraph 1), and that the Minister publishes a guideline (paragraph 2); newly created by Article 2 of the Act Partially Amending the Industrial Safety and Health Act and the Working Environment Measurement Act (Act No. 33 of 2025), effective 1 April 2026) — e-Gov law search (accessed 16 December 2026)\n- Guideline for Preventing Occupational Accidents of Older Persons (Public Notice No. 1 of 10 February Reiwa 8; under Industrial Safety and Health Act Article 62-2(2), applied from 1 April 2026). Section 2 sets out, as measures the employer should take, 1 establishing a safety and health management system, 2 improving the work environment, 3 grasping older workers' health and fitness status, 4 responding to the status, and 5 safety and health education — Ministry of Health, Labour and Welfare (accessed 16 December 2026)\n- Guideline for Securing the Safety and Health of Older Workers (the Age-Friendly Guideline; Kian-hatsu No. 0316-1 of 16 March Reiwa 2) — Ministry of Health, Labour and Welfare (accessed 16 December 2026)\n- Occupational accident statistics (2024: share of those 60 and over among the injured off work for 4 days or more, 30.0%; share of those 60 and over among employees, 19.1%); the accident rate of those 60 and over is about twice that of those in their 30s for men and about four times for women — Ministry of Health, Labour and Welfare (accessed 16 December 2026)\n- The concrete improvements for each company's work, setting the standard for fitness checks, and eligibility for support schemes vary by each workplace's circumstances. This article gives no individual conclusion (**unverified**).\n\nThis article is general information. An individual judgment on workplace improvement or work-related measures is made by a qualified professional after checking the reality of the work and information on health and fitness. At the Yotsuba Shakai Hoken Roumushi Office we can advise on establishing a safety and health management system for older workers, how to proceed with workplace improvement informed by risk assessment, building rules for running medical check-ups and fitness checks, and work-related measures and safety and health education. Application windows for support schemes and the areas of other professions are each a separate, independent entity engaged under separate contracts, with no referral fee. Common questions are gathered in the [FAQ](/en/labor/faq). Written by [Joji Uramatsu](/en/about/uramatsu) (Shakai Hoken Roumushi, Gyoseishoshi, Licensed Real Estate Transaction Agent).\n\n## Frequently asked questions\n\n**Q. If we do not follow the Age-Friendly Guideline or the April 2026 guidance, is there a penalty?**\nA. Article 62-2 is an effort obligation, and there is no direct penalty for not following it in itself. But when an accident occurs, the duty of care (civil liability) may be asked. Whether or not there is a penalty, the guidance's thinking is to tackle high-risk work first.\n\n**Q. From what age are \"older workers\" covered?**\nA. There is no uniform \"from what age\" set in the guidance or the article. In general, the accident rate rises from 60 and over, but because individual differences are large, the guidance's stance is to respond according to the work content and each person's health and fitness, rather than drawing a line by age.\n\n**Q. May we transfer or dismiss someone whose fitness-check result is poor?**\nA. A fitness check is a mechanism to place someone in work suited to their fitness so they can keep working safely; it is not for disadvantageous treatment. If anyone falls short, improving the workplace so they can work safely even with that fitness comes first. Discuss work-related measures fully with the person and strive to obtain their understanding.\n\n**Q. Can we ask a Shakai Hoken Roumushi to apply for cost support schemes?**\nA. There are support schemes by the state and related bodies for older-worker workplace improvement, but the type, window and requirements differ by scheme and change by year. Check directly with the competent Labour Bureau / Labour Standards Inspection Office or each implementing body's latest guidance on eligibility and procedure. The scope a Shakai Hoken Roumushi can take on, and the areas of other professions and administrative windows, are each engaged under separate contracts as separate, independent entities.",
+        "category": "Occupational safety and health",
+        "keywords": [
+          "age-friendly guideline",
+          "older worker fall prevention",
+          "Industrial Safety and Health Act Article 62-2",
+          "older worker fitness check",
+          "workplace improvement small business",
+          "older worker occupational accident"
+        ],
+        "tags": [
+          "Age-friendly",
+          "Older workers",
+          "Falls",
+          "Back pain",
+          "Heat stroke",
+          "Occupational safety and health"
+        ],
+        "author": {
+          "name": "Joji Uramatsu",
+          "title": "Shakai Hoken Roumushi (Certified Social Insurance and Labor Consultant), Gyoseishoshi (Certified Administrative Procedures Legal Specialist), Registered Real Estate Transaction Specialist — 四葉社会保険労務士事務所／四葉行政書士事務所"
+        },
+        "faq": [
+          {
+            "question": "If we do not follow the Age-Friendly Guideline or the April 2026 guidance, is there a penalty?",
+            "answer": "Article 62-2 is an effort obligation, and there is no direct penalty for not following it in itself. But when an accident occurs, the duty of care (civil liability) may be asked. Whether or not there is a penalty, the guidance's thinking is to tackle high-risk work first."
+          },
+          {
+            "question": "From what age are \"older workers\" covered?",
+            "answer": "There is no uniform \"from what age\" set in the guidance or the article. In general, the accident rate rises from 60 and over, but because individual differences are large, the guidance's stance is to respond according to the work content and each person's health and fitness, rather than drawing a line by age."
+          },
+          {
+            "question": "May we transfer or dismiss someone whose fitness-check result is poor?",
+            "answer": "A fitness check is a mechanism to place someone in work suited to their fitness so they can keep working safely; it is not for disadvantageous treatment. If anyone falls short, improving the workplace so they can work safely even with that fitness comes first. Discuss work-related measures fully with the person and strive to obtain their understanding."
+          },
+          {
+            "question": "Can we ask a Shakai Hoken Roumushi to apply for cost support schemes?",
+            "answer": "There are support schemes by the state and related bodies for older-worker workplace improvement, but the type, window and requirements differ by scheme and change by year. Check directly with the competent Labour Bureau / Labour Standards Inspection Office or each implementing body's latest guidance on eligibility and procedure. The scope a Shakai Hoken Roumushi can take on, and the areas of other professions and administrative windows, are each engaged under separate contracts as separate, independent entities."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "工作到70歲時代的高年齡勞工安全——高齡友善指引與跌倒・腰痛・中暑對策",
+        "excerpt": "高年齡勞工的跌倒・墜落跌落・中暑職災發生率高，休業也較長。2026年（令和8年）4月起，依勞動安全衛生法第62條之2，顧及高齡者特性的措施成為事業者的努力義務。所要求的並非有罰則的新設備，而是職場環境改善、健康與體力狀況的把握、安全衛生教育的累積。",
+        "content": "**結論（先講重點）**：高年齡勞工的跌倒・墜落跌落・中暑職災發生率高，休業也較長。2026年（令和8年）4月起，依勞動安全衛生法第62條之2，顧及高齡者特性的措施成為事業者的努力義務。所要求的並非有罰則的新設備，而是職場環境改善、健康與體力狀況的把握、安全衛生教育的累積。\n\n邁向工作到70歲的時代，現場的60歲以上勞工正在增加。本文面向雇用・繼續雇用高齡者的中小企業經營者・勞務負責人，在努力義務的範圍內，整理高齡友善指引與2026年4月適用的指針所要求的安全衛生措施。補助制度的申請窗口請另行確認。\n\n## 為何高年齡勞工的職業災害會增加？\n\n因年齡增長使肌力・平衡感・視力等身體機能下降時，同樣的作業也更易受傷，康復前的休業也更長。厚生勞動省的統計顯示，令和6年休業4日以上的死傷者中60歲以上佔30.0%，大幅高於其佔受雇者的比率（19.1%）。以發生率看，60歲以上與30多歲相比，男性約2倍、女性約4倍。\n\n依事故型態，**跌倒**與**墜落・跌落**隨年齡增長而發生率顯著上升。女性以跌倒、男性以墜落跌落的防止為特別課題。此外，腰痛（多見於照護・搬運作業）與中暑（年齡越高越難應對暑熱環境）在高年齡層也易加重。中暑於[職場中暑對策的義務化](/zh-tw/labor/column/necchusho-taisaku-gimuka-2025-06-genba-roumu)另有說明。這些僅靠「小心」不會減少，需要改變職場一側的思路。\n\n## 高齡友善指引與2026年4月的指針，對企業要求什麼？\n\n厚生勞動省於2020年（令和2年）3月16日以基安發0316第1號訂定「高年齡勞工安全與健康確保指引」（高齡友善指引）。其內容由2026年（令和8年）4月1日起適用的「高年齡者勞動災害防止指針」（令和8年2月10日公示第1號）承接，並定位為依勞動安全衛生法第62條之2第2項的指針。依同條第1項，顧及高齡者特性的作業環境改善・作業管理等措施，為事業者的**努力義務**。與既有第62條（對中高年齡者等的顧及）要求「依身心條件作適正配置」相配合，可理解為把顧及的內容具體化了。\n\n指針對事業者要求的措施為以下5大支柱。其構成是依實情，從可行者起積極努力推進。\n\n| 支柱 | 主要內容 |\n|---|---|\n| 1 確立安全衛生管理體制 | 經營高層的方針表明、指定負責人・組織、安全衛生委員會等的調查審議、危險源的風險評估 |\n| 2 職場環境的改善 | 扶手・消除高低差・確保照度・防滑對策等硬體面，與短時間・隔日・輪班勤務等軟體面的作業管理 |\n| 3 健康與體力狀況的把握 | 確實實施僱入時・定期的健康檢查，持續進行體力檢查 |\n| 4 依狀況的對應 | 縮短勞動時間・減少夜勤次數・作業轉換，與本人協商後的就業上措施 |\n| 5 安全衛生教育 | 對高年齡勞工本人與管理監督者，花時間的細緻教育 |\n\n因屬努力義務，違反本身無直接罰則，但若發生災害，可能成為安全照顧義務（民事）的問題。並非一次做完，而是依指針思路，從風險高的作業起排序推進。與[定年後再雇用・70歲就業確保](/zh-tw/labor/column/teinen-saikoyo-70sai-shugyo-kakuho)併同，以雇用制度與安全衛生的雙輪來設計。\n\n## 健康・體力的狀況該如何把握？\n\n把握有「健康狀況」與「體力」兩面。健康狀況的基礎，首先是確實實施勞動安全衛生法所定的僱入時・定期健康檢查（[定期健康檢查的實施義務](/zh-tw/labor/column/teiki-kenko-shindan-jisshi-gimu-hiyo-jikan)）。對週所定時間短而不在法定健檢對象內的兼職者，若希望接受地區的特定健康檢查等，就變更勤務時間或取得休假柔性對應。\n\n體力的把握，是為使事業者與本人雙方客觀確認體力，並使其從事適合體力的作業。指針舉出活用厚生勞動省作成的「跌倒等風險評估自我檢查表」與衰弱（frailty）檢查，以及配合事業場作業持續進行體力檢查。推進時的留意點如下。\n\n| 留意點 | 內容 |\n|---|---|\n| 說明目的與同意 | 細緻說明體力檢查的目的，於安全衛生委員會等決定本人同意的取得方式與資訊的處理 |\n| 防止不利對待 | 防止以結果為由的不利對待。健康資訊依「身心狀態資訊適正處理指針」處理 |\n| 基準的合理性 | 設基準時應為合理水準，對未達者以職場環境改善對應 |\n\n這不是「因未達基準而請其離職」的機制。若有未達者，應朝「即使以該體力也能安全工作而改善職場」的方向使用。\n\n## 中小企業現在能做的職場改善是什麼？\n\n無需高額設備投資也能開始。指針所例示的對策，經排序後在中小規模也易於實施。\n\n| 區分 | 可立即著手的例子 |\n|---|---|\n| 跌倒・墜落跌落 | 確保通路與作業場所照度、樓梯設扶手並消除高低差、勤加清掃水分・油分、使用防滑鞋、在危險處設警示標識 |\n| 腰痛 | 以升降機・滑動墊等抑制抱舉作業、以作業台高度與對象物配置消除不自然姿勢 |\n| 中暑 | 整備涼爽的休息場所、通氣良好的服裝、推獎有意識的補水、始業時確認體況 |\n| 作業管理 | 寬裕的作業速度、定期休息、對需注意力作業的時間考量、夜勤業務分散 |\n\n活用職場改善工具「Age Action 100」的檢查表亦有效。費用方面，有國家與勞動災害防止團體等的支援制度，但支援種類、申請窗口與要件依制度而異、且逐年變動，故著手前請向所轄勞動局・勞動基準監督署或各實施機關的最新案內直接確認。本文不判斷個別的支給可否。\n\n諮詢免費。費用請見[報酬額表](/zh-tw/labor/ryokin)，並參閱[服務內容](/zh-tw/labor/services)與[諮詢流程](/zh-tw/labor/nagare)。\n\n## 本文根據\n\n- 勞動安全衛生法（昭和47年法律第57號）第62條（對中高年齡者等的顧及；依身心條件努力作適正配置）・第62條之2（顧及高齡者特性的作業環境改善・作業管理等的努力義務〔第1項〕，與厚生勞動大臣公表指針〔第2項〕；由勞動安全衛生法及作業環境測定法部分修正法〈令和7年法律第33號〉第2條新設，令和8年4月1日施行）── e-Gov法令檢索（2026年12月16日參照）\n- 高年齡者勞動災害防止指針（令和8年2月10日 高年齡者勞動災害防止指針公示第1號；依勞動安全衛生法第62條之2第2項，令和8年4月1日適用）。第2規定事業者應採措施：1 確立安全衛生管理體制等、2 職場環境的改善、3 高年齡勞工健康與體力狀況的把握、4 依狀況的對應、5 安全衛生教育── 厚生勞動省（2026年12月16日參照）\n- 高年齡勞工安全與健康確保指引（高齡友善指引；令和2年3月16日基安發0316第1號）── 厚生勞動省（2026年12月16日參照）\n- 勞動災害發生狀況（令和6年，休業4日以上死傷者中60歲以上佔30.0%；受雇者中60歲以上佔19.1%）；60歲以上的勞動災害發生率與30多歲相比男性約2倍・女性約4倍── 厚生勞動省（2026年12月16日參照）\n- 各企業各作業的具體改善內容、體力檢查評估基準的設定、支援制度的支給可否等個別套用，依事業場實情而異。本文不作個別結論（**未驗證**）\n\n本文為一般性資訊提供。依個別的職場改善或就業上措施的判斷，由資格者於確認作業實態與健康・體力資訊後進行。四葉社会保険労務士事務所可就高年齡勞工安全衛生管理體制的整備、依風險評估推進職場環境改善、健康檢查・體力檢查的運用規則制定、就業上措施與安全衛生教育提供諮詢。補助制度的申請窗口與其他士業的領域，各為獨立事業體另行簽約，本事務所不收取介紹費。常見問題整理於[常見問答](/zh-tw/labor/faq)。撰文為[浦松丈二](/zh-tw/about/uramatsu)（社會保險勞務士・行政書士・宅地建物取引士）。\n\n## 常見問題\n\n**Q. 不遵守高齡友善指引或2026年4月的指針，會有罰則嗎？**\nA. 第62條之2為努力義務，不遵守本身無直接罰則。但發生災害時，可能被追究安全照顧義務（民事責任）。無論有無罰則，依指針思路應先處理風險高的作業。\n\n**Q. 高年齡勞工從幾歲起算？**\nA. 指針或條文並無「從幾歲起」的一律規定。一般而言60歲以上勞動災害發生率上升，但因個人差異大，指針立場是與其以年齡劃線，不如依作業內容與各人的健康・體力狀況對應。\n\n**Q. 可以將體力檢查結果差的人調職或令其離職嗎？**\nA. 體力檢查是為使人從事適合體力的作業並安全持續工作的機制，非為不利對待。若有未達基準者，應先改善職場使其以該體力也能安全作業。就業上措施應與本人充分協商，努力取得了解。\n\n**Q. 費用的支援制度，能委託社會保險勞務士申請嗎？**\nA. 高年齡勞工的職場改善有國家與相關團體的支援制度，但種類・窗口・要件依制度而異、逐年亦變。申請可否與手續，請向所轄勞動局・勞動基準監督署或各實施機關的最新案內直接確認。社會保險勞務士可承接的範圍，與其他士業・行政窗口的領域，各為獨立事業體另行簽約。",
+        "category": "勞動安全衛生",
+        "keywords": [
+          "高齡友善指引",
+          "高年齡勞工 跌倒防止",
+          "勞動安全衛生法 第62條之2",
+          "高年齡勞工 體力檢查",
+          "中小企業 職場改善",
+          "高年齡勞工 職災"
+        ],
+        "tags": [
+          "高齡友善",
+          "高年齡勞工",
+          "跌倒",
+          "腰痛",
+          "中暑",
+          "勞動安全衛生"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社會保險勞務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "不遵守高齡友善指引或2026年4月的指針，會有罰則嗎？",
+            "answer": "第62條之2為努力義務，不遵守本身無直接罰則。但發生災害時，可能被追究安全照顧義務（民事責任）。無論有無罰則，依指針思路應先處理風險高的作業。"
+          },
+          {
+            "question": "高年齡勞工從幾歲起算？",
+            "answer": "指針或條文並無「從幾歲起」的一律規定。一般而言60歲以上勞動災害發生率上升，但因個人差異大，指針立場是與其以年齡劃線，不如依作業內容與各人的健康・體力狀況對應。"
+          },
+          {
+            "question": "可以將體力檢查結果差的人調職或令其離職嗎？",
+            "answer": "體力檢查是為使人從事適合體力的作業並安全持續工作的機制，非為不利對待。若有未達基準者，應先改善職場使其以該體力也能安全作業。就業上措施應與本人充分協商，努力取得了解。"
+          },
+          {
+            "question": "費用的支援制度，能委託社會保險勞務士申請嗎？",
+            "answer": "高年齡勞工的職場改善有國家與相關團體的支援制度，但種類・窗口・要件依制度而異、逐年亦變。申請可否與手續，請向所轄勞動局・勞動基準監督署或各實施機關的最新案內直接確認。社會保險勞務士可承接的範圍，與其他士業・行政窗口的領域，各為獨立事業體另行簽約。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "工作到70岁时代的高年龄劳工安全——高龄友善指引与跌倒・腰痛・中暑对策",
+        "excerpt": "高年龄劳工的跌倒・坠落跌落・中暑职灾发生率高，休业也较长。2026年（令和8年）4月起，依劳动安全卫生法第62条之2，顾及高龄者特性的措施成为事业者的努力义务。所要求的并非有罚则的新设备，而是职场环境改善、健康与体力状况的把握、安全卫生教育的累积。",
+        "content": "**结论（先讲重点）**：高年龄劳工的跌倒・坠落跌落・中暑职灾发生率高，休业也较长。2026年（令和8年）4月起，依劳动安全卫生法第62条之2，顾及高龄者特性的措施成为事业者的努力义务。所要求的并非有罚则的新设备，而是职场环境改善、健康与体力状况的把握、安全卫生教育的累积。\n\n迈向工作到70岁的时代，现场的60岁以上劳工正在增加。本文面向雇用・继续雇用高龄者的中小企业经营者・劳务负责人，在努力义务的范围内，整理高龄友善指引与2026年4月适用的指针所要求的安全卫生措施。补助制度的申请窗口请另行确认。\n\n## 为何高年龄劳工的职业灾害会增加？\n\n因年龄增长使肌力・平衡感・视力等身体机能下降时，同样的作业也更易受伤，康复前的休业也更长。厚生劳动省的统计显示，令和6年休业4日以上的死伤者中60岁以上占30.0%，大幅高于其占受雇者的比率（19.1%）。以发生率看，60岁以上与30多岁相比，男性约2倍、女性约4倍。\n\n依事故型态，**跌倒**与**坠落・跌落**随年龄增长而发生率显著上升。女性以跌倒、男性以坠落跌落的防止为特别课题。此外，腰痛（多见于照护・搬运作业）与中暑（年龄越高越难应对暑热环境）在高年龄层也易加重。中暑于[职场中暑对策的义务化](/zh/labor/column/necchusho-taisaku-gimuka-2025-06-genba-roumu)另有说明。这些仅靠「小心」不会减少，需要改变职场一侧的思路。\n\n## 高龄友善指引与2026年4月的指针，对企业要求什么？\n\n厚生劳动省于2020年（令和2年）3月16日以基安发0316第1号订定「高年龄劳工安全与健康确保指引」（高龄友善指引）。其内容由2026年（令和8年）4月1日起适用的「高年龄者劳动灾害防止指针」（令和8年2月10日公示第1号）承接，并定位为依劳动安全卫生法第62条之2第2项的指针。依同条第1项，顾及高龄者特性的作业环境改善・作业管理等措施，为事业者的**努力义务**。与既有第62条（对中高年龄者等的顾及）要求「依身心条件作适正配置」相配合，可理解为把顾及的内容具体化了。\n\n指针对事业者要求的措施为以下5大支柱。其构成是依实情，从可行者起积极努力推进。\n\n| 支柱 | 主要内容 |\n|---|---|\n| 1 确立安全卫生管理体制 | 经营高层的方针表明、指定负责人・组织、安全卫生委员会等的调查审议、危险源的风险评估 |\n| 2 职场环境的改善 | 扶手・消除高低差・确保照度・防滑对策等硬件面，与短时间・隔日・轮班勤务等软件面的作业管理 |\n| 3 健康与体力状况的把握 | 确实实施雇入时・定期的健康检查，持续进行体力检查 |\n| 4 依状况的对应 | 缩短劳动时间・减少夜勤次数・作业转换，与本人协商后的就业上措施 |\n| 5 安全卫生教育 | 对高年龄劳工本人与管理监督者，花时间的细致教育 |\n\n因属努力义务，违反本身无直接罚则，但若发生灾害，可能成为安全照顾义务（民事）的问题。并非一次做完，而是依指针思路，从风险高的作业起排序推进。与[定年后再雇用・70岁就业确保](/zh/labor/column/teinen-saikoyo-70sai-shugyo-kakuho)并同，以雇用制度与安全卫生的双轮来设计。\n\n## 健康・体力的状况该如何把握？\n\n把握有「健康状况」与「体力」两面。健康状况的基础，首先是确实实施劳动安全卫生法所定的雇入时・定期健康检查（[定期健康检查的实施义务](/zh/labor/column/teiki-kenko-shindan-jisshi-gimu-hiyo-jikan)）。对周所定时间短而不在法定健检对象内的兼职者，若希望接受地区的特定健康检查等，就变更勤务时间或取得休假柔性对应。\n\n体力的把握，是为使事业者与本人双方客观确认体力，并使其从事适合体力的作业。指针举出活用厚生劳动省作成的「跌倒等风险评估自我检查表」与衰弱（frailty）检查，以及配合事业场作业持续进行体力检查。推进时的留意点如下。\n\n| 留意点 | 内容 |\n|---|---|\n| 说明目的与同意 | 细致说明体力检查的目的，于安全卫生委员会等决定本人同意的取得方式与资讯的处理 |\n| 防止不利对待 | 防止以结果为由的不利对待。健康资讯依「身心状态资讯适正处理指针」处理 |\n| 基准的合理性 | 设基准时应为合理水准，对未达者以职场环境改善对应 |\n\n这不是「因未达基准而请其离职」的机制。若有未达者，应朝「即使以该体力也能安全工作而改善职场」的方向使用。\n\n## 中小企业现在能做的职场改善是什么？\n\n无需高额设备投资也能开始。指针所例示的对策，经排序后在中小规模也易于实施。\n\n| 区分 | 可立即着手的例子 |\n|---|---|\n| 跌倒・坠落跌落 | 确保通路与作业场所照度、楼梯设扶手并消除高低差、勤加清扫水分・油分、使用防滑鞋、在危险处设警示标识 |\n| 腰痛 | 以升降机・滑动垫等抑制抱举作业、以作业台高度与对象物配置消除不自然姿势 |\n| 中暑 | 整备凉爽的休息场所、通气良好的服装、推奖有意识的补水、始业时确认体况 |\n| 作业管理 | 宽裕的作业速度、定期休息、对需注意力作业的时间考量、夜勤业务分散 |\n\n活用职场改善工具「Age Action 100」的检查表亦有效。费用方面，有国家与劳动灾害防止团体等的支援制度，但支援种类、申请窗口与要件依制度而异、且逐年变动，故着手前请向所辖劳动局・劳动基准监督署或各实施机关的最新案内直接确认。本文不判断个别的支给可否。\n\n咨询免费。费用请见[报酬额表](/zh/labor/ryokin)，并参阅[服务内容](/zh/labor/services)与[咨询流程](/zh/labor/nagare)。\n\n## 本文根据\n\n- 劳动安全卫生法（昭和47年法律第57号）第62条（对中高年龄者等的顾及；依身心条件努力作适正配置）・第62条之2（顾及高龄者特性的作业环境改善・作业管理等的努力义务〔第1项〕，与厚生劳动大臣公表指针〔第2项〕；由劳动安全卫生法及作业环境测定法部分修正法〈令和7年法律第33号〉第2条新设，令和8年4月1日施行）── e-Gov法令检索（2026年12月16日参照）\n- 高年龄者劳动灾害防止指针（令和8年2月10日 高年龄者劳动灾害防止指针公示第1号；依劳动安全卫生法第62条之2第2项，令和8年4月1日适用）。第2规定事业者应采措施：1 确立安全卫生管理体制等、2 职场环境的改善、3 高年龄劳工健康与体力状况的把握、4 依状况的对应、5 安全卫生教育── 厚生劳动省（2026年12月16日参照）\n- 高年龄劳工安全与健康确保指引（高龄友善指引；令和2年3月16日基安发0316第1号）── 厚生劳动省（2026年12月16日参照）\n- 劳动灾害发生状况（令和6年，休业4日以上死伤者中60岁以上占30.0%；受雇者中60岁以上占19.1%）；60岁以上的劳动灾害发生率与30多岁相比男性约2倍・女性约4倍── 厚生劳动省（2026年12月16日参照）\n- 各企业各作业的具体改善内容、体力检查评估基准的设定、支援制度的支给可否等个别套用，依事业场实情而异。本文不作个别结论（**未验证**）\n\n本文为一般性信息提供。依个别的职场改善或就业上措施的判断，由资格者于确认作业实态与健康・体力信息后进行。四葉社会保険労務士事務所可就高年龄劳工安全卫生管理体制的整备、依风险评估推进职场环境改善、健康检查・体力检查的运用规则制定、就业上措施与安全卫生教育提供咨询。补助制度的申请窗口与其他士业的领域，各为独立事业体另行签约，本事务所不收取介绍费。常见问题整理于[常见问答](/zh/labor/faq)。撰文为[浦松丈二](/zh/about/uramatsu)（社会保险劳务士・行政书士・宅地建物取引士）。\n\n## 常见问题\n\n**Q. 不遵守高龄友善指引或2026年4月的指针，会有罚则吗？**\nA. 第62条之2为努力义务，不遵守本身无直接罚则。但发生灾害时，可能被追究安全照顾义务（民事责任）。无论有无罚则，依指针思路应先处理风险高的作业。\n\n**Q. 高年龄劳工从几岁起算？**\nA. 指针或条文并无「从几岁起」的一律规定。一般而言60岁以上劳动灾害发生率上升，但因个人差异大，指针立场是与其以年龄划线，不如依作业内容与各人的健康・体力状况对应。\n\n**Q. 可以将体力检查结果差的人调职或令其离职吗？**\nA. 体力检查是为使人从事适合体力的作业并安全持续工作的机制，非为不利对待。若有未达基准者，应先改善职场使其以该体力也能安全作业。就业上措施应与本人充分协商，努力取得了解。\n\n**Q. 费用的支援制度，能委托社会保险劳务士申请吗？**\nA. 高年龄劳工的职场改善有国家与相关团体的支援制度，但种类・窗口・要件依制度而异、逐年亦变。申请可否与手续，请向所辖劳动局・劳动基准监督署或各实施机关的最新案内直接确认。社会保险劳务士可承接的范围，与其他士业・行政窗口的领域，各为独立事业体另行签约。",
+        "category": "劳动安全卫生",
+        "keywords": [
+          "高龄友善指引",
+          "高年龄劳工 跌倒防止",
+          "劳动安全卫生法 第62条之2",
+          "高年龄劳工 体力检查",
+          "中小企业 职场改善",
+          "高年龄劳工 职灾"
+        ],
+        "tags": [
+          "高龄友善",
+          "高年龄劳工",
+          "跌倒",
+          "腰痛",
+          "中暑",
+          "劳动安全卫生"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社会保险劳务士・行政书士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "不遵守高龄友善指引或2026年4月的指针，会有罚则吗？",
+            "answer": "第62条之2为努力义务，不遵守本身无直接罚则。但发生灾害时，可能被追究安全照顾义务（民事责任）。无论有无罚则，依指针思路应先处理风险高的作业。"
+          },
+          {
+            "question": "高年龄劳工从几岁起算？",
+            "answer": "指针或条文并无「从几岁起」的一律规定。一般而言60岁以上劳动灾害发生率上升，但因个人差异大，指针立场是与其以年龄划线，不如依作业内容与各人的健康・体力状况对应。"
+          },
+          {
+            "question": "可以将体力检查结果差的人调职或令其离职吗？",
+            "answer": "体力检查是为使人从事适合体力的作业并安全持续工作的机制，非为不利对待。若有未达基准者，应先改善职场使其以该体力也能安全作业。就业上措施应与本人充分协商，努力取得了解。"
+          },
+          {
+            "question": "费用的支援制度，能委托社会保险劳务士申请吗？",
+            "answer": "高年龄劳工的职场改善有国家与相关团体的支援制度，但种类・窗口・要件依制度而异、逐年亦变。申请可否与手续，请向所辖劳动局・劳动基准监督署或各实施机关的最新案内直接确认。社会保险劳务士可承接的范围，与其他士业・行政窗口的领域，各为独立事业体另行签约。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "labor",
+    "slug": "izoku-kosei-nenkin-2025-kaisei-danjosa-5nen-yuki-2028",
+    "title": "遺族厚生年金の2025年改正——子のない配偶者への給付が原則5年の有期に（2028年4月から段階施行）",
+    "date": "2026-12-16",
+    "category": "社会保険",
+    "excerpt": "2025年（令和7年）の年金制度改正法で、子のない配偶者への遺族厚生年金が、男女共通で原則5年の有期給付に見直されます。施行は2028年（令和10年）4月予定で、女性は年齢で区切った経過措置が設けられます。現行では30歳以上の妻は終身・55歳未満の夫は受給できませんが、この男女差を解消します。5年で打ち切りではなく、障害がある人や収入が十分でない人には継続給付があります。労災の遺族補償給付とは別の制度である点も整理します。確定した運用は施行時にご確認ください。",
+    "content": "**結論（先に要点）**：2025年（令和7年）の年金制度改正法で、子のない配偶者への遺族厚生年金が、男女共通で原則5年の有期給付に見直されます。施行は2028年（令和10年）4月予定で、女性は年齢で区切った経過措置が設けられます。5年で打ち切りではなく、障害がある人や収入が十分でない人には継続給付があります。確定した運用は施行時にご確認ください。\n\n遺族厚生年金は従業員本人や家族の生活に直結する制度ですが、2025年の改正で子のない配偶者の受け取り方が大きく変わります。本記事は、従業員の遺族保障を説明する企業の労務担当と、制度を知りたい在職者に向けて、現時点で分かる範囲を整理します。労災の遺族補償給付とは別の制度である点にも触れます。\n\n## 遺族厚生年金は、何がどう変わるのか？\n\n改正の核心は、**子のない配偶者への給付の男女差をなくし、原則5年の有期給付にそろえる**ことです。現行制度では、子のない配偶者の受け取り方に男女差があります。\n\n| 区分 | 現行（見直し前） |\n|---|---|\n| 子のない妻（30歳未満で死別） | 5年間のみの有期給付 |\n| 子のない妻（30歳以上で死別） | 終身（無期）で受給できる |\n| 子のない夫 | 死亡当時55歳以上の場合に限り受給でき、支給開始は60歳から（遺族基礎年金を受けられる場合は55〜60歳でも受給可） |\n\n女性は30歳以上なら終身で受け取れる一方、男性は55歳未満だと受け取れない――この差を、就労を通じて生活を立て直す期間という考え方で、男女とも原則5年の有期給付に統一します。あわせて、現行の遺族厚生年金より額を手厚くする**有期給付加算**が新設され、有期給付の額は現在の約1.3倍になります。遺族厚生年金は在職中の報酬をもとにした老齢厚生年金の報酬比例部分と連動するため、[在職老齢年金](/labor/column/nenkin-jukyuchu-koyo-zaishoku-rorei)や[厚生年金の標準報酬月額の上限引上げ](/labor/column/kousei-nenkin-hyojun-hoshu-getsugaku-jogen-hikiage-2027)と同じ、2025年の年金制度改正法に含まれる見直しの一つです。\n\n## いつから、誰に適用されるのか？\n\n遺族厚生年金の見直しの施行は2028年（令和10年）4月の予定です。すべての人が一斉に有期給付へ移るのではなく、新たに原則5年の有期給付の対象となるのは、死別当時に18歳年度末までの子がいない次の人です。\n\n| 性別 | 新たに有期給付の対象となる人 |\n|---|---|\n| 女性 | 18歳年度末までの子がいない、2028年度末時点で40歳未満の人 |\n| 男性 | 18歳年度末までの子がいない60歳未満の人（これまで受給できなかった層も対象になる） |\n\n逆に、次に該当する人は今回の見直しの影響を受けません。(1)すでに遺族厚生年金を受給している人、(2)60歳以降に受給権が発生する人、(3)18歳年度末までの子を養育している間にある人、(4)2028年度に40歳以上になる女性です。つまり、既に受け取っている人の額が減ることはなく、女性は年齢の区切りで段階的に対象が広がる経過措置が置かれる形です。経過措置の年齢区分や移行の具体的な日程は、施行に向けて定まるため、確定した取扱いは施行時に日本年金機構・厚生労働省の案内でご確認ください（**未検証**）。\n\n## 有期化でも給付が続くのは、どんな場合か？\n\n「原則5年」でも、5年で一律に打ち切るわけではありません。配慮措置として、5年経過後も給付が続く仕組みが用意されます。\n\n| 続く場合 | 内容 |\n|---|---|\n| 障害の状態にある人 | 障害年金の受給権がある人などは、増額された遺族厚生年金を引き続き受給できる |\n| 収入が十分でない人（継続給付） | 単身の場合、就労収入が月額約10万円（年間122万円）以下なら継続給付が全額支給される。概ね月額20〜30万円を超えると全額支給停止 |\n\nこのほか、改正法には、亡くなった配偶者の厚生年金の記録を分割して自身の年金に反映する死亡分割の仕組みや、中高齢寡婦加算の段階的な見直しも含まれます。継続給付の所得基準の金額（税制改正を反映した見込み額や、寡婦に該当する場合の額など）や、死亡分割・中高齢寡婦加算の詳細は、施行に向けて具体化されるため、施行時点の公表資料で確認が必要です（**未検証**）。\n\n## 企業の労務担当は、何を説明に備えればよいのか？\n\n遺族厚生年金は社会保険（厚生年金保険）の制度で、申請や裁定は本人・遺族が日本年金機構に対して行うものです。企業がすべきは、正確な保険料納付と、従業員からの一般的な問い合わせに制度の枠組みを説明できる備えです。次の整理を押さえておくと、過不足のない説明ができます。\n\n| 論点 | 説明のポイント |\n|---|---|\n| 施行前は従来どおり | 2028年4月の施行前に死別した場合は現行制度。施行後も、既受給者や上記の対象外の人は影響を受けない |\n| 労災とは別制度 | 業務上・通勤災害による死亡は労災保険の遺族補償給付が別にある。遺族厚生年金とは支給事由も窓口も異なる |\n| 具体的な受給額・可否は機構へ | 加入記録・生計維持・年齢で結論が変わるため、個別の受給額や可否は日本年金機構の年金事務所で確認してもらう |\n\n従業員が亡くなったときの会社側の手続（資格喪失届、未払賃金、労災の遺族補償給付など）は[従業員が亡くなったときの手続と労災の遺族補償給付](/labor/column/jugyoin-shibo-tetsuzuki-mibarai-chingin-izoku-kyufu)にまとめています。本記事はあくまで遺族「厚生年金」の制度改正の解説で、個別の受給の可否・金額を判断するものではありません。\n\nご相談は無料です。費用は[報酬額表](/labor/ryokin)に、[サービス内容](/labor/services)と[ご相談の流れ](/labor/nagare)もあわせてご覧ください。\n\n## この記事の根拠\n\n- 社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律（令和7年法律第74号。令和7年6月13日成立、同年6月20日公布）── 遺族厚生年金の見直し（子のない配偶者への給付を男女共通で原則5年の有期給付化、有期給付加算の新設、継続給付、死亡分割、中高齢寡婦加算の段階的見直し等）を含む。厚生労働省「年金制度改正法が成立しました」（2026年12月16日参照）\n- 遺族厚生年金の見直し（2028年〈令和10年〉4月施行予定。新たに有期給付の対象となるのは、18歳年度末までの子がいない、女性は2028年度末時点で40歳未満・男性は60歳未満の人。有期給付の額は現在の約1.3倍。単身で就労収入が月額約10万円〈年間122万円〉以下なら継続給付が全額支給。既受給者・60歳以降に受給権が発生する人・子を養育中の人・2028年度に40歳以上になる女性は影響を受けない）── 厚生労働省「遺族厚生年金の見直しについて」（2026年12月16日参照）\n- 現行の遺族厚生年金の受給要件（子のない30歳未満の妻は5年間のみ受給。子のない夫は55歳以上の場合に限り受給でき支給開始は60歳から〈遺族基礎年金を受けられる場合は55〜60歳でも受給可〉）── 日本年金機構「遺族厚生年金（受給要件・対象者・年金額）」（2026年12月16日参照）\n- 経過措置の年齢区分と移行日程、継続給付の所得基準の確定額、死亡分割・中高齢寡婦加算の見直しの具体的な内容など、施行に向けて定まる事項は、確定した運用を施行時に確認する必要があります。本記事では個別の結論を出していません（**未検証**）\n\n本記事は一般的な情報提供です。個別の受給の可否や金額の判断は、加入記録と生計維持の状況を確認したうえで資格者が行います。裁定は日本年金機構が行います。四葉社会保険労務士事務所では、従業員や遺族からの一般的な制度のご説明、死亡時の社会保険・労働保険の手続、労災の遺族補償給付の請求のご相談を承ります。個別の年金額の試算や裁定請求のご本人手続、税務は、それぞれ独立した事業体・窓口として別々にご契約・ご相談いただき、当事務所は紹介料を受け取りません。よくいただくご質問は[よくあるご質問](/labor/faq)にまとめています。執筆は[浦松丈二](/about/uramatsu)（社会保険労務士・行政書士・宅地建物取引士）です。\n\n## よくある質問\n\n**Q. 2028年4月より前に配偶者が亡くなった場合も、5年で打ち切りになりますか？**\nA. いいえ。遺族厚生年金の見直しの施行は2028年4月の予定で、それより前に死別した場合は現行制度で判断されます。また、施行後でも、すでに遺族厚生年金を受給している人は今回の見直しの影響を受けません。\n\n**Q. 子のない夫は、改正でどう変わりますか？**\nA. 現行では、子のない夫は死亡当時55歳以上の場合に限り受給でき、支給開始は60歳からです。改正後は、18歳年度末までの子がいない60歳未満の夫も、男女共通の原則5年の有期給付の対象になります。これまで受け取れなかった層が新たに対象となる一方、終身ではなく原則5年の有期給付です。\n\n**Q. 5年たつと、必ず給付は止まりますか？**\nA. 一律には止まりません。障害の状態にある人や、収入が十分でない人には継続給付があります。単身で就労収入が月額約10万円（年間122万円）以下なら継続給付が全額支給され、概ね月額20〜30万円を超えると全額支給停止とされています。所得基準の確定額は施行時にご確認ください。\n\n**Q. 遺族厚生年金と労災の遺族補償給付は同じものですか？**\nA. 別の制度です。遺族厚生年金は厚生年金保険の給付で、業務外の死亡も含めて加入記録と生計維持で判断されます。労災の遺族補償給付は、業務上・通勤による死亡を対象とする労災保険の給付で、支給事由も請求窓口も異なります。会社側の死亡時の手続は別の記事にまとめています。",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "社会保険労務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+    },
+    "keywords": [
+      "遺族厚生年金 2025 改正",
+      "子のない配偶者 5年 有期 遺族厚生年金",
+      "遺族厚生年金 2028年4月 施行",
+      "遺族厚生年金 男女差 解消",
+      "遺族厚生年金 継続給付 収入要件",
+      "年金制度改正法 令和7年 遺族年金"
+    ],
+    "tags": [
+      "遺族厚生年金",
+      "年金制度改正",
+      "有期給付",
+      "社会保険",
+      "厚生年金保険",
+      "社会保険労務士"
+    ],
+    "locales": [],
+    "faq": [
+      {
+        "question": "2028年4月より前に配偶者が亡くなった場合も、5年で打ち切りになりますか？",
+        "answer": "いいえ。遺族厚生年金の見直しの施行は2028年4月の予定で、それより前に死別した場合は現行制度で判断されます。また、施行後でも、すでに遺族厚生年金を受給している人は今回の見直しの影響を受けません。"
+      },
+      {
+        "question": "子のない夫は、改正でどう変わりますか？",
+        "answer": "現行では、子のない夫は死亡当時55歳以上の場合に限り受給でき、支給開始は60歳からです。改正後は、18歳年度末までの子がいない60歳未満の夫も、男女共通の原則5年の有期給付の対象になります。これまで受け取れなかった層が新たに対象となる一方、終身ではなく原則5年の有期給付です。"
+      },
+      {
+        "question": "5年たつと、必ず給付は止まりますか？",
+        "answer": "一律には止まりません。障害の状態にある人や、収入が十分でない人には継続給付があります。単身で就労収入が月額約10万円（年間122万円）以下なら継続給付が全額支給され、概ね月額20〜30万円を超えると全額支給停止とされています。所得基準の確定額は施行時にご確認ください。"
+      },
+      {
+        "question": "遺族厚生年金と労災の遺族補償給付は同じものですか？",
+        "answer": "別の制度です。遺族厚生年金は厚生年金保険の給付で、業務外の死亡も含めて加入記録と生計維持で判断されます。労災の遺族補償給付は、業務上・通勤による死亡を対象とする労災保険の給付で、支給事由も請求窓口も異なります。会社側の死亡時の手続は別の記事にまとめています。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "The 2025 reform of the survivors' employees' pension — payment to a spouse without children becomes a 5-year fixed term in principle (phased from April 2028)",
+        "excerpt": "The 2025 pension reform act revises the survivors' employees' pension so that payment to a spouse without children becomes, for men and women alike, a fixed term of 5 years in principle. It takes effect in April 2028, with transitional measures for women set by age. It is not a cut-off at 5 years — those with a disability or insufficient income have continued payment. Confirm the settled operation at the time it takes effect.",
+        "content": "**Bottom line first**: The 2025 (Reiwa 7) pension reform act revises the survivors' employees' pension so that payment to a spouse without children becomes, for men and women alike, a fixed term of 5 years in principle. It takes effect in April 2028 (Reiwa 10), with transitional measures for women set by age. It is not a cut-off at 5 years — those with a disability or insufficient income have continued payment. Please confirm the settled operation when it takes effect.\n\nThe survivors' employees' pension bears directly on the life of an employee and their family, but the 2025 reform greatly changes how a spouse without children receives it. For the labour staff who explain survivor protection and for in-service employees who want to know the scheme, this article organises what is known at present. It also touches on how this is a different scheme from the workers'-accident survivors' compensation benefit.\n\n## What changes in the survivors' employees' pension?\n\nThe heart of the reform is to **remove the gender gap in payment to a spouse without children and align it to a fixed term of 5 years in principle.** Under the current scheme, how a spouse without children receives it differs by sex.\n\n| Category | Current (before the reform) |\n|---|---|\n| Wife without children (bereaved under 30) | Fixed-term benefit for 5 years only |\n| Wife without children (bereaved at 30 or over) | Can receive for life (indefinite) |\n| Husband without children | Only where he was 55 or over at the time of death, with payment starting at 60 (where he can receive the basic survivors' pension, he can receive it even between 55 and 60) |\n\nA woman at 30 or over can receive for life, while a man under 55 cannot receive at all — this gap, under the idea of a period to rebuild one's life through work, is unified to a fixed term of 5 years in principle for both sexes. Alongside, a newly created **fixed-term benefit addition** makes the amount heavier than the current survivors' employees' pension, so the fixed-term amount becomes about 1.3 times the present. Because the survivors' employees' pension links to the earnings-related portion of the old-age employees' pension based on in-service remuneration, it is one of the revisions in the 2025 pension reform act, the same as [the in-service old-age pension](/en/labor/column/nenkin-jukyuchu-koyo-zaishoku-rorei) and [raising the upper limit of the standard monthly remuneration for the employees' pension](/en/labor/column/kousei-nenkin-hyojun-hoshu-getsugaku-jogen-hikiage-2027).\n\n## From when, and to whom, does it apply?\n\nThe survivors' employees' pension revision is scheduled to take effect in April 2028 (Reiwa 10). Not everyone moves to a fixed term at once; newly subject to the fixed term of 5 years in principle are the following people without a child up to the end of the fiscal year they turn 18 at the time of bereavement.\n\n| Sex | Newly subject to the fixed-term benefit |\n|---|---|\n| Women | Without a child up to the end of the 18th-year, and under 40 as of the end of fiscal 2028 |\n| Men | Without a child up to the end of the 18th-year, and under 60 (a layer who could not receive before is now covered) |\n\nConversely, the following are not affected by this revision: (1) those already receiving the survivors' employees' pension, (2) those whose entitlement arises at 60 or over, (3) those in the period of raising a child up to the end of the 18th-year, and (4) women who become 40 or over in fiscal 2028. That is, the amount of those already receiving will not be cut, and for women a transitional measure is placed that widens coverage in stages by an age cut-off. The age brackets of the transitional measure and the concrete schedule of the move are settled toward enforcement, so confirm the settled treatment at the time of enforcement with the Japan Pension Service and the Ministry of Health, Labour and Welfare (**unverified**).\n\n## In what cases does payment continue even with the fixed term?\n\nEven \"5 years in principle\" does not cut everyone off uniformly at 5 years. As a consideration measure, a mechanism for payment to continue beyond 5 years is prepared.\n\n| Case it continues | Content |\n|---|---|\n| Those in a state of disability | Those with an entitlement to a disability pension and the like can continue to receive the increased survivors' employees' pension |\n| Those with insufficient income (continued payment) | If single, those whose employment income is about 100,000 yen a month (1.22 million yen a year) or less receive the continued payment in full. Full payment stops roughly above 200,000–300,000 yen a month |\n\nIn addition, the reform act also includes a mechanism of \"death splitting\" that splits the deceased spouse's employees'-pension record and reflects it in one's own pension, and a phased review of the mid-age widow addition. The amount of the income standard for continued payment (the projected figure reflecting the tax reform, the amount where one is a widow, and so on) and the details of death splitting and the mid-age widow addition are made concrete toward enforcement, so confirmation against the material published at the time of enforcement is needed (**unverified**).\n\n## What should a company's labour staff prepare to explain?\n\nThe survivors' employees' pension is a social-insurance (employees' pension) scheme; the application and the determination are made by the person or the survivors to the Japan Pension Service. What a company should do is pay premiums accurately and be ready to explain the scheme's framework to general enquiries from employees. Keeping the following in mind gives an explanation neither too much nor too little.\n\n| Point | Explanation point |\n|---|---|\n| Before enforcement, as before | Bereavement before the April 2028 enforcement is under the current scheme. Even after enforcement, those already receiving and those outside the coverage above are not affected |\n| A scheme separate from workers' accident | Death from a work-related or commuting accident has a separate survivors' compensation benefit under workers'-accident insurance. The ground for payment and the window differ from the survivors' employees' pension |\n| Specific amount and eligibility to the Service | Because the conclusion changes with the enrolment record, livelihood maintenance and age, have the individual amount or eligibility confirmed at a pension office of the Japan Pension Service |\n\nThe company-side procedures when an employee dies (the loss-of-qualification notification, unpaid wages, the workers'-accident survivors' compensation benefit and so on) are gathered in [the procedures when an employee dies and the workers'-accident survivors' compensation benefit](/en/labor/column/jugyoin-shibo-tetsuzuki-mibarai-chingin-izoku-kyufu). This article is a commentary on the reform of the survivors' \"employees' pension,\" and does not judge any individual eligibility or amount.\n\nYour first consultation is free. Please see the [fee schedule](/en/labor/ryokin), the [services](/en/labor/services) and [how we work](/en/labor/nagare).\n\n## This article's basis\n\n- Act Partially Amending the National Pension Act and Others for Strengthening the Function of the Pension System in Light of Socio-Economic Change (Act No. 74 of 2025; enacted on 13 June 2025 and promulgated on 20 June of the same year) — includes the revision of the survivors' employees' pension (making payment to a spouse without children a fixed term of 5 years in principle for men and women alike, creating the fixed-term benefit addition, continued payment, death splitting, a phased review of the mid-age widow addition, and so on). Ministry of Health, Labour and Welfare, \"The pension reform act has been enacted\" (accessed 16 December 2026)\n- The revision of the survivors' employees' pension (scheduled to take effect in April 2028 (Reiwa 10). Newly subject to the fixed term are those without a child up to the end of the 18th-year: women under 40 as of the end of fiscal 2028, and men under 60. The fixed-term amount is about 1.3 times the present. If single, those with employment income of about 100,000 yen a month (1.22 million yen a year) or less receive the continued payment in full. Those already receiving, those whose entitlement arises at 60 or over, those raising a child, and women who become 40 or over in fiscal 2028 are not affected) — Ministry of Health, Labour and Welfare, \"On the revision of the survivors' employees' pension\" (accessed 16 December 2026)\n- The current eligibility for the survivors' employees' pension (a wife without children under 30 receives for 5 years only; a husband without children can receive only where he is 55 or over, with payment starting at 60 (where he can receive the basic survivors' pension, even between 55 and 60)) — Japan Pension Service, \"Survivors' employees' pension (eligibility, beneficiaries, amount)\" (accessed 16 December 2026)\n- Matters settled toward enforcement — the age brackets and schedule of the transitional measure, the settled amount of the income standard for continued payment, and the concrete content of the death-splitting and mid-age-widow-addition reviews — must be confirmed as settled operation at the time of enforcement. This article gives no individual conclusion (**unverified**).\n\nThis article is general information. An individual judgment on eligibility or amount is made by a qualified professional after checking the enrolment record and the state of livelihood maintenance, and the determination is made by the Japan Pension Service. At the Yotsuba Shakai Hoken Roumushi Office we take on general explanations of the scheme to employees and survivors, the social-insurance and labour-insurance procedures on death, and consultation on claiming the workers'-accident survivors' compensation benefit. An individual estimate of the pension amount, the claimant's own determination procedure, and tax are each engaged and consulted under separate contracts as separate, independent entities and windows, with no referral fee. Common questions are gathered in the [FAQ](/en/labor/faq). Written by [Joji Uramatsu](/en/about/uramatsu) (Shakai Hoken Roumushi, Gyoseishoshi, Licensed Real Estate Transaction Agent).\n\n## Frequently asked questions\n\n**Q. If a spouse died before April 2028, will it also be cut off at 5 years?**\nA. No. The survivors' employees' pension revision is scheduled to take effect in April 2028, and bereavement before that is judged under the current scheme. Even after enforcement, those already receiving the survivors' employees' pension are not affected by this revision.\n\n**Q. How does the reform change things for a husband without children?**\nA. Under the current scheme, a husband without children can receive only where he was 55 or over at the time of death, with payment starting at 60. After the reform, a husband under 60 without a child up to the end of the 18th-year is also subject to the fixed term of 5 years in principle common to men and women. A layer who could not receive before is newly covered, while it is a fixed term of 5 years in principle rather than for life.\n\n**Q. After 5 years, does payment always stop?**\nA. It does not stop uniformly. Those in a state of disability, and those with insufficient income, have continued payment. If single, those with employment income of about 100,000 yen a month (1.22 million yen a year) or less receive the continued payment in full, and full payment is said to stop roughly above 200,000–300,000 yen a month. Confirm the settled amount of the income standard at the time of enforcement.\n\n**Q. Are the survivors' employees' pension and the workers'-accident survivors' compensation benefit the same thing?**\nA. They are separate schemes. The survivors' employees' pension is a benefit of the employees' pension, judged by the enrolment record and livelihood maintenance including death outside work. The workers'-accident survivors' compensation benefit is a benefit of workers'-accident insurance for death from a work-related or commuting cause; the ground for payment and the claim window differ. The company-side procedures on death are gathered in a separate article.",
+        "category": "Social insurance",
+        "keywords": [
+          "survivors employees pension 2025 reform",
+          "spouse without children 5 years fixed term",
+          "2028 April enforcement pension",
+          "removing the gender gap pension",
+          "continued payment income requirement",
+          "survivors pension labour staff explanation"
+        ],
+        "tags": [
+          "Survivors employees pension",
+          "Pension reform",
+          "Fixed-term benefit",
+          "Gender gap",
+          "Social insurance",
+          "2028"
+        ],
+        "author": {
+          "name": "Joji Uramatsu",
+          "title": "Shakai Hoken Roumushi (Certified Social Insurance and Labor Consultant), Gyoseishoshi (Certified Administrative Procedures Legal Specialist), Registered Real Estate Transaction Specialist — 四葉社会保険労務士事務所／四葉行政書士事務所"
+        },
+        "faq": [
+          {
+            "question": "If a spouse died before April 2028, will it also be cut off at 5 years?",
+            "answer": "No. The survivors' employees' pension revision is scheduled to take effect in April 2028, and bereavement before that is judged under the current scheme. Even after enforcement, those already receiving the survivors' employees' pension are not affected by this revision."
+          },
+          {
+            "question": "How does the reform change things for a husband without children?",
+            "answer": "Under the current scheme, a husband without children can receive only where he was 55 or over at the time of death, with payment starting at 60. After the reform, a husband under 60 without a child up to the end of the 18th-year is also subject to the fixed term of 5 years in principle common to men and women. A layer who could not receive before is newly covered, while it is a fixed term of 5 years in principle rather than for life."
+          },
+          {
+            "question": "After 5 years, does payment always stop?",
+            "answer": "It does not stop uniformly. Those in a state of disability, and those with insufficient income, have continued payment. If single, those with employment income of about 100,000 yen a month (1.22 million yen a year) or less receive the continued payment in full, and full payment is said to stop roughly above 200,000–300,000 yen a month. Confirm the settled amount of the income standard at the time of enforcement."
+          },
+          {
+            "question": "Are the survivors' employees' pension and the workers'-accident survivors' compensation benefit the same thing?",
+            "answer": "They are separate schemes. The survivors' employees' pension is a benefit of the employees' pension, judged by the enrolment record and livelihood maintenance including death outside work. The workers'-accident survivors' compensation benefit is a benefit of workers'-accident insurance for death from a work-related or commuting cause; the ground for payment and the claim window differ. The company-side procedures on death are gathered in a separate article."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "遺族厚生年金的2025年改正——對無子配偶的給付原則改為5年有期（2028年4月起分階段施行）",
+        "excerpt": "2025年（令和7年）年金制度改正法將對無子配偶的遺族厚生年金，男女共通地改為原則5年的有期給付。施行為2028年（令和10年）4月預定，女性設有依年齡區分的經過措施。並非5年即打斷，對有障礙或收入不足者設有繼續給付。確定的運用請於施行時確認。",
+        "content": "**結論（先講重點）**：2025年（令和7年）年金制度改正法將對無子配偶的遺族厚生年金，男女共通地改為原則5年的有期給付。施行為2028年（令和10年）4月預定，女性設有依年齡區分的經過措施。並非5年即打斷，對有障礙或收入不足者設有繼續給付。確定的運用請於施行時確認。\n\n遺族厚生年金與員工本人及家屬的生活直接相關，但2025年的改正大幅改變了無子配偶的領取方式。本文面向說明員工遺族保障的企業勞務負責人，以及想了解制度的在職者，整理現時可知的範圍。並觸及其與勞災遺族補償給付屬不同制度這一點。\n\n## 遺族厚生年金有何改變？\n\n改正的核心，是**消除對無子配偶給付的男女差，統一為原則5年的有期給付**。現行制度下，無子配偶的領取方式有男女差。\n\n| 區分 | 現行（改正前） |\n|---|---|\n| 無子之妻（未滿30歲時喪偶） | 僅5年的有期給付 |\n| 無子之妻（30歲以上時喪偶） | 可終身（無期）領取 |\n| 無子之夫 | 僅死亡當時55歲以上者可領取，支給自60歲起（若可領遺族基礎年金，55〜60歲間亦可領） |\n\n女性30歲以上即可終身領取，男性未滿55歲則完全不能領取——此一差距，以「透過就勞重建生活的期間」的思路，男女均統一為原則5年的有期給付。同時新設使額度較現行遺族厚生年金更厚的**有期給付加算**，有期給付的額度成為現行的約1.3倍。遺族厚生年金與以在職報酬為基礎的老齡厚生年金報酬比例部分連動，故與[在職老齡年金](/zh-tw/labor/column/nenkin-jukyuchu-koyo-zaishoku-rorei)、[厚生年金標準報酬月額上限的引上](/zh-tw/labor/column/kousei-nenkin-hyojun-hoshu-getsugaku-jogen-hikiage-2027)同為2025年年金制度改正法所含的見直之一。\n\n## 自何時起、對誰適用？\n\n遺族厚生年金見直的施行為2028年（令和10年）4月預定。並非所有人一齊轉為有期給付，新成為原則5年有期給付對象者，為喪偶當時無18歲年度末前之子的下列人。\n\n| 性別 | 新成為有期給付對象者 |\n|---|---|\n| 女性 | 無18歲年度末前之子，且2028年度末時未滿40歲者 |\n| 男性 | 無18歲年度末前之子，且未滿60歲者（以往不能領取的族群也成為對象） |\n\n反之，下列者不受本次見直影響：(1)已領取遺族厚生年金者、(2)於60歲以後發生受給權者、(3)正撫養18歲年度末前之子期間者、(4)於2028年度滿40歲以上的女性。亦即，已領取者的額度不會減少，女性則以年齡區分分階段擴大對象的經過措施。經過措施的年齡區分與移行的具體日程，將於施行前定下，故確定的取扱請於施行時向日本年金機構・厚生勞動省的案內確認（**未驗證**）。\n\n## 即使有期化，給付仍持續的是哪種情形？\n\n即使「原則5年」，也非5年一律打斷。作為配慮措施，備有5年經過後給付仍持續的機制。\n\n| 持續的情形 | 內容 |\n|---|---|\n| 處於障礙狀態者 | 有障礙年金受給權者等，可繼續領取增額後的遺族厚生年金 |\n| 收入不足者（繼續給付） | 單身時，就勞收入在月額約10萬日圓（年122萬日圓）以下者，繼續給付全額支給。大致月額超過20〜30萬日圓則全額停止支給 |\n\n此外，改正法還含將亡故配偶的厚生年金記錄分割並反映至自身年金的死亡分割機制，以及中高齡寡婦加算的分階段見直。繼續給付的所得基準金額（反映稅制改正的見込額、符合寡婦時的額度等），以及死亡分割・中高齡寡婦加算的詳情，將於施行前具體化，故需依施行時點的公表資料確認（**未驗證**）。\n\n## 企業的勞務負責人該為何種說明做準備？\n\n遺族厚生年金為社會保險（厚生年金保險）的制度，申請與裁定由本人・遺族向日本年金機構提出。企業應做的，是正確繳納保險費，並具備能向員工的一般詢問說明制度框架的準備。把握下列整理，便能作不多不少的說明。\n\n| 論點 | 說明重點 |\n|---|---|\n| 施行前依舊 | 於2028年4月施行前喪偶者為現行制度。施行後，已領取者與上述對象外者亦不受影響 |\n| 與勞災為不同制度 | 業務上・通勤災害致死，另有勞災保險的遺族補償給付。與遺族厚生年金的支給事由與窗口均不同 |\n| 具體受給額・可否交機構 | 因加入記錄・生計維持・年齡而結論不同，個別的受給額與可否請於日本年金機構的年金事務所確認 |\n\n員工亡故時公司一側的手續（資格喪失申報、未付工資、勞災遺族補償給付等），整理於[員工亡故時的手續與勞災遺族補償給付](/zh-tw/labor/column/jugyoin-shibo-tetsuzuki-mibarai-chingin-izoku-kyufu)。本文僅為遺族「厚生年金」制度改正的解說，不判斷個別的受給可否・金額。\n\n諮詢免費。費用請見[報酬額表](/zh-tw/labor/ryokin)，並參閱[服務內容](/zh-tw/labor/services)與[諮詢流程](/zh-tw/labor/nagare)。\n\n## 本文根據\n\n- 因應社會經濟變化強化年金制度機能之國民年金法等部分修正等法律（令和7年法律第74號；令和7年6月13日成立、同年6月20日公布）── 含遺族厚生年金的見直（將對無子配偶的給付男女共通改為原則5年有期給付、新設有期給付加算、繼續給付、死亡分割、中高齡寡婦加算的分階段見直等）。厚生勞動省「年金制度改正法已成立」（2026年12月16日參照）\n- 遺族厚生年金的見直（2028年〈令和10年〉4月施行預定。新成為有期給付對象者為無18歲年度末前之子，女性為2028年度末時未滿40歲、男性為未滿60歲者。有期給付的額度為現行約1.3倍。單身時就勞收入在月額約10萬日圓〈年122萬日圓〉以下者繼續給付全額支給。已領取者・於60歲以後發生受給權者・撫養子女者・於2028年度滿40歲以上的女性不受影響）── 厚生勞動省「關於遺族厚生年金的見直」（2026年12月16日參照）\n- 現行遺族厚生年金的受給要件（無子之30歲未滿妻僅領5年。無子之夫僅55歲以上者可領取且支給自60歲起〈若可領遺族基礎年金則55〜60歲間亦可〉）── 日本年金機構「遺族厚生年金（受給要件・對象者・年金額）」（2026年12月16日參照）\n- 經過措施的年齡區分與移行日程、繼續給付所得基準的確定額、死亡分割・中高齡寡婦加算見直的具體內容等，將於施行前定下的事項，需於施行時確認確定運用。本文不作個別結論（**未驗證**）\n\n本文為一般性資訊提供。依個別的受給可否或金額的判斷，由資格者於確認加入記錄與生計維持狀況後進行，裁定由日本年金機構進行。四葉社会保険労務士事務所可承接向員工與遺族的一般制度說明、死亡時的社會保險・勞動保險手續、勞災遺族補償給付的請求諮詢。個別的年金額試算與裁定請求的本人手續、稅務，各為獨立事業體・窗口另行簽約・諮詢，本事務所不收取介紹費。常見問題整理於[常見問答](/zh-tw/labor/faq)。撰文為[浦松丈二](/zh-tw/about/uramatsu)（社會保險勞務士・行政書士・宅地建物取引士）。\n\n## 常見問題\n\n**Q. 在2028年4月之前配偶亡故，也會5年打斷嗎？**\nA. 不會。遺族厚生年金見直的施行為2028年4月預定，在此之前喪偶者依現行制度判斷。且施行後，已領取遺族厚生年金者亦不受本次見直影響。\n\n**Q. 無子之夫，因改正會如何改變？**\nA. 現行下，無子之夫僅死亡當時55歲以上者可領取，支給自60歲起。改正後，無18歲年度末前之子且未滿60歲之夫，亦成為男女共通之原則5年有期給付的對象。以往不能領取的族群新成為對象，但並非終身而為原則5年的有期給付。\n\n**Q. 過了5年，給付必定停止嗎？**\nA. 並非一律停止。對處於障礙狀態者、收入不足者設有繼續給付。單身時就勞收入在月額約10萬日圓（年122萬日圓）以下者繼續給付全額支給，大致月額超過20〜30萬日圓則全額停止支給。所得基準的確定額請於施行時確認。\n\n**Q. 遺族厚生年金與勞災遺族補償給付是同一回事嗎？**\nA. 為不同制度。遺族厚生年金為厚生年金保險的給付，含業務外死亡，依加入記錄與生計維持判斷。勞災遺族補償給付為以業務上・通勤致死為對象的勞災保險給付，支給事由與請求窗口均不同。公司一側的死亡時手續，另有專文整理。",
+        "category": "社會保險",
+        "keywords": [
+          "遺族厚生年金 2025 改正",
+          "無子配偶 5年 有期",
+          "2028年4月 施行 年金",
+          "男女差 解消 年金",
+          "繼續給付 收入要件",
+          "遺族厚生年金 勞務負責人"
+        ],
+        "tags": [
+          "遺族厚生年金",
+          "年金制度改正",
+          "有期給付",
+          "男女差",
+          "社會保險",
+          "2028"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社會保險勞務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "在2028年4月之前配偶亡故，也會5年打斷嗎？",
+            "answer": "不會。遺族厚生年金見直的施行為2028年4月預定，在此之前喪偶者依現行制度判斷。且施行後，已領取遺族厚生年金者亦不受本次見直影響。"
+          },
+          {
+            "question": "無子之夫，因改正會如何改變？",
+            "answer": "現行下，無子之夫僅死亡當時55歲以上者可領取，支給自60歲起。改正後，無18歲年度末前之子且未滿60歲之夫，亦成為男女共通之原則5年有期給付的對象。以往不能領取的族群新成為對象，但並非終身而為原則5年的有期給付。"
+          },
+          {
+            "question": "過了5年，給付必定停止嗎？",
+            "answer": "並非一律停止。對處於障礙狀態者、收入不足者設有繼續給付。單身時就勞收入在月額約10萬日圓（年122萬日圓）以下者繼續給付全額支給，大致月額超過20〜30萬日圓則全額停止支給。所得基準的確定額請於施行時確認。"
+          },
+          {
+            "question": "遺族厚生年金與勞災遺族補償給付是同一回事嗎？",
+            "answer": "為不同制度。遺族厚生年金為厚生年金保險的給付，含業務外死亡，依加入記錄與生計維持判斷。勞災遺族補償給付為以業務上・通勤致死為對象的勞災保險給付，支給事由與請求窗口均不同。公司一側的死亡時手續，另有專文整理。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "遗族厚生年金的2025年改正——对无子配偶的给付原则改为5年有期（2028年4月起分阶段施行）",
+        "excerpt": "2025年（令和7年）年金制度改正法将对无子配偶的遗族厚生年金，男女共通地改为原则5年的有期给付。施行为2028年（令和10年）4月预定，女性设有依年龄区分的经过措施。并非5年即打断，对有障碍或收入不足者设有继续给付。确定的运用请于施行时确认。",
+        "content": "**结论（先讲重点）**：2025年（令和7年）年金制度改正法将对无子配偶的遗族厚生年金，男女共通地改为原则5年的有期给付。施行为2028年（令和10年）4月预定，女性设有依年龄区分的经过措施。并非5年即打断，对有障碍或收入不足者设有继续给付。确定的运用请于施行时确认。\n\n遗族厚生年金与员工本人及家属的生活直接相关，但2025年的改正大幅改变了无子配偶的领取方式。本文面向说明员工遗族保障的企业劳务负责人，以及想了解制度的在职者，整理现时可知的范围。并触及其与劳灾遗族补偿给付属不同制度这一点。\n\n## 遗族厚生年金有何改变？\n\n改正的核心，是**消除对无子配偶给付的男女差，统一为原则5年的有期给付**。现行制度下，无子配偶的领取方式有男女差。\n\n| 区分 | 现行（改正前） |\n|---|---|\n| 无子之妻（未满30岁时丧偶） | 仅5年的有期给付 |\n| 无子之妻（30岁以上时丧偶） | 可终身（无期）领取 |\n| 无子之夫 | 仅死亡当时55岁以上者可领取，支给自60岁起（若可领遗族基础年金，55〜60岁间亦可领） |\n\n女性30岁以上即可终身领取，男性未满55岁则完全不能领取——此一差距，以「透过就劳重建生活的期间」的思路，男女均统一为原则5年的有期给付。同时新设使额度较现行遗族厚生年金更厚的**有期给付加算**，有期给付的额度成为现行的约1.3倍。遗族厚生年金与以在职报酬为基础的老龄厚生年金报酬比例部分连动，故与[在职老龄年金](/zh/labor/column/nenkin-jukyuchu-koyo-zaishoku-rorei)、[厚生年金标准报酬月额上限的引上](/zh/labor/column/kousei-nenkin-hyojun-hoshu-getsugaku-jogen-hikiage-2027)同为2025年年金制度改正法所含的见直之一。\n\n## 自何时起、对谁适用？\n\n遗族厚生年金见直的施行为2028年（令和10年）4月预定。并非所有人一齐转为有期给付，新成为原则5年有期给付对象者，为丧偶当时无18岁年度末前之子的下列人。\n\n| 性别 | 新成为有期给付对象者 |\n|---|---|\n| 女性 | 无18岁年度末前之子，且2028年度末时未满40岁者 |\n| 男性 | 无18岁年度末前之子，且未满60岁者（以往不能领取的族群也成为对象） |\n\n反之，下列者不受本次见直影响：(1)已领取遗族厚生年金者、(2)于60岁以后发生受给权者、(3)正抚养18岁年度末前之子期间者、(4)于2028年度满40岁以上的女性。亦即，已领取者的额度不会减少，女性则以年龄区分分阶段扩大对象的经过措施。经过措施的年龄区分与移行的具体日程，将于施行前定下，故确定的取扱请于施行时向日本年金机构・厚生劳动省的案内确认（**未验证**）。\n\n## 即使有期化，给付仍持续的是哪种情形？\n\n即使「原则5年」，也非5年一律打断。作为配虑措施，备有5年经过后给付仍持续的机制。\n\n| 持续的情形 | 内容 |\n|---|---|\n| 处于障碍状态者 | 有障碍年金受给权者等，可继续领取增额后的遗族厚生年金 |\n| 收入不足者（继续给付） | 单身时，就劳收入在月额约10万日元（年122万日元）以下者，继续给付全额支给。大致月额超过20〜30万日元则全额停止支给 |\n\n此外，改正法还含将亡故配偶的厚生年金记录分割并反映至自身年金的死亡分割机制，以及中高龄寡妇加算的分阶段见直。继续给付的所得基准金额（反映税制改正的见込额、符合寡妇时的额度等），以及死亡分割・中高龄寡妇加算的详情，将于施行前具体化，故需依施行时点的公表资料确认（**未验证**）。\n\n## 企业的劳务负责人该为何种说明做准备？\n\n遗族厚生年金为社会保险（厚生年金保险）的制度，申请与裁定由本人・遗族向日本年金机构提出。企业应做的，是正确缴纳保险费，并具备能向员工的一般询问说明制度框架的准备。把握下列整理，便能作不多不少的说明。\n\n| 论点 | 说明重点 |\n|---|---|\n| 施行前依旧 | 于2028年4月施行前丧偶者为现行制度。施行后，已领取者与上述对象外者亦不受影响 |\n| 与劳灾为不同制度 | 业务上・通勤灾害致死，另有劳灾保险的遗族补偿给付。与遗族厚生年金的支给事由与窗口均不同 |\n| 具体受给额・可否交机构 | 因加入记录・生计维持・年龄而结论不同，个别的受给额与可否请于日本年金机构的年金事务所确认 |\n\n员工亡故时公司一侧的手续（资格丧失申报、未付工资、劳灾遗族补偿给付等），整理于[员工亡故时的手续与劳灾遗族补偿给付](/zh/labor/column/jugyoin-shibo-tetsuzuki-mibarai-chingin-izoku-kyufu)。本文仅为遗族「厚生年金」制度改正的解说，不判断个别的受给可否・金额。\n\n咨询免费。费用请见[报酬额表](/zh/labor/ryokin)，并参阅[服务内容](/zh/labor/services)与[咨询流程](/zh/labor/nagare)。\n\n## 本文根据\n\n- 因应社会经济变化强化年金制度机能之国民年金法等部分修正等法律（令和7年法律第74号；令和7年6月13日成立、同年6月20日公布）── 含遗族厚生年金的见直（将对无子配偶的给付男女共通改为原则5年有期给付、新设有期给付加算、继续给付、死亡分割、中高龄寡妇加算的分阶段见直等）。厚生劳动省「年金制度改正法已成立」（2026年12月16日参照）\n- 遗族厚生年金的见直（2028年〈令和10年〉4月施行预定。新成为有期给付对象者为无18岁年度末前之子，女性为2028年度末时未满40岁、男性为未满60岁者。有期给付的额度为现行约1.3倍。单身时就劳收入在月额约10万日元〈年122万日元〉以下者继续给付全额支给。已领取者・于60岁以后发生受给权者・抚养子女者・于2028年度满40岁以上的女性不受影响）── 厚生劳动省「关于遗族厚生年金的见直」（2026年12月16日参照）\n- 现行遗族厚生年金的受给要件（无子之30岁未满妻仅领5年。无子之夫仅55岁以上者可领取且支给自60岁起〈若可领遗族基础年金则55〜60岁间亦可〉）── 日本年金机构「遗族厚生年金（受给要件・对象者・年金额）」（2026年12月16日参照）\n- 经过措施的年龄区分与移行日程、继续给付所得基准的确定额、死亡分割・中高龄寡妇加算见直的具体内容等，将于施行前定下的事项，需于施行时确认确定运用。本文不作个别结论（**未验证**）\n\n本文为一般性信息提供。依个别的受给可否或金额的判断，由资格者于确认加入记录与生计维持状况后进行，裁定由日本年金机构进行。四葉社会保険労務士事務所可承接向员工与遗族的一般制度说明、死亡时的社会保险・劳动保险手续、劳灾遗族补偿给付的请求咨询。个别的年金额试算与裁定请求的本人手续、税务，各为独立事业体・窗口另行签约・咨询，本事务所不收取介绍费。常见问题整理于[常见问答](/zh/labor/faq)。撰文为[浦松丈二](/zh/about/uramatsu)（社会保险劳务士・行政书士・宅地建物取引士）。\n\n## 常见问题\n\n**Q. 在2028年4月之前配偶亡故，也会5年打断吗？**\nA. 不会。遗族厚生年金见直的施行为2028年4月预定，在此之前丧偶者依现行制度判断。且施行后，已领取遗族厚生年金者亦不受本次见直影响。\n\n**Q. 无子之夫，因改正会如何改变？**\nA. 现行下，无子之夫仅死亡当时55岁以上者可领取，支给自60岁起。改正后，无18岁年度末前之子且未满60岁之夫，亦成为男女共通之原则5年有期给付的对象。以往不能领取的族群新成为对象，但并非终身而为原则5年的有期给付。\n\n**Q. 过了5年，给付必定停止吗？**\nA. 并非一律停止。对处于障碍状态者、收入不足者设有继续给付。单身时就劳收入在月额约10万日元（年122万日元）以下者继续给付全额支给，大致月额超过20〜30万日元则全额停止支给。所得基准的确定额请于施行时确认。\n\n**Q. 遗族厚生年金与劳灾遗族补偿给付是同一回事吗？**\nA. 为不同制度。遗族厚生年金为厚生年金保险的给付，含业务外死亡，依加入记录与生计维持判断。劳灾遗族补偿给付为以业务上・通勤致死为对象的劳灾保险给付，支给事由与请求窗口均不同。公司一侧的死亡时手续，另有专文整理。",
+        "category": "社会保险",
+        "keywords": [
+          "遗族厚生年金 2025 改正",
+          "无子配偶 5年 有期",
+          "2028年4月 施行 年金",
+          "男女差 解消 年金",
+          "继续给付 收入要件",
+          "遗族厚生年金 劳务负责人"
+        ],
+        "tags": [
+          "遗族厚生年金",
+          "年金制度改正",
+          "有期给付",
+          "男女差",
+          "社会保险",
+          "2028"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社会保险劳务士・行政书士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "在2028年4月之前配偶亡故，也会5年打断吗？",
+            "answer": "不会。遗族厚生年金见直的施行为2028年4月预定，在此之前丧偶者依现行制度判断。且施行后，已领取遗族厚生年金者亦不受本次见直影响。"
+          },
+          {
+            "question": "无子之夫，因改正会如何改变？",
+            "answer": "现行下，无子之夫仅死亡当时55岁以上者可领取，支给自60岁起。改正后，无18岁年度末前之子且未满60岁之夫，亦成为男女共通之原则5年有期给付的对象。以往不能领取的族群新成为对象，但并非终身而为原则5年的有期给付。"
+          },
+          {
+            "question": "过了5年，给付必定停止吗？",
+            "answer": "并非一律停止。对处于障碍状态者、收入不足者设有继续给付。单身时就劳收入在月额约10万日元（年122万日元）以下者继续给付全额支给，大致月额超过20〜30万日元则全额停止支给。所得基准的确定额请于施行时确认。"
+          },
+          {
+            "question": "遗族厚生年金与劳灾遗族补偿给付是同一回事吗？",
+            "answer": "为不同制度。遗族厚生年金为厚生年金保险的给付，含业务外死亡，依加入记录与生计维持判断。劳灾遗族补偿给付为以业务上・通勤致死为对象的劳灾保险给付，支给事由与请求窗口均不同。公司一侧的死亡时手续，另有专文整理。"
+          }
+        ]
+      }
+    }
   }
 ];

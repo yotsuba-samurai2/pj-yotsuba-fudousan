@@ -6151,5 +6151,215 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-12-14",
     "validThrough": "2026-12-16"
+  },
+  {
+    "key": "realestate:neko-dobutsu-cafe-bukken-tenji-inshoku-nijyu-kyoninka",
+    "fingerprint": "e7d8a93b403e9719e4c9432196a7b0b7a0aa6a76fb760d5a1165a50dc771c4cd",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/law/348AC0000000105",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "動物の愛護及び管理に関する法律第10条＝第一種動物取扱業の登録（販売・保管・貸出し・訓練・展示その他）。猫カフェ・動物カフェは「展示」で登録、有効期間5年・更新制、事業所ごとに動物取扱責任者を選任。",
+        "verified": true
+      },
+      {
+        "url": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/tekisei/h29_01/ref01.pdf",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "細目：犬猫の展示は原則午前8時〜午後8時、生後1年以上の成猫は休息設備へ自由移動できる状態で午後10時まで、1日の展示時間合計12時間以内、幼齢は適用外。本文の記載と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://www.env.go.jp/press/102542.html",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "飼養管理基準省令は令和3年6月1日施行。ケージ・運動スペース・温度管理・従業者数に応じた飼養頭数（猫は1人30頭・うち繁殖猫25頭）等の数値基準。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49729090573"
+    },
+    "reviewedAt": "2026-12-16",
+    "validThrough": "2026-12-18"
+  },
+  {
+    "key": "realestate:souzoku-genya-shoho-nijihigai-baikyaku-tehanashi",
+    "fingerprint": "727fd9c3e95bad545e4d60979bac3a09a2dd83b09946bd5020491dfe2048029c",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.kokusen.go.jp/news/data/n-20180125_1.html",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "国民生活センター『より深刻に！「原野商法の二次被害」トラブル』報道発表 平成30年1月25日（=2018-01-25、URL日付と一致）。買い取り・下取り勧誘で測量・広告等の費用を前払いさせる手口、相談者に高齢者が多い、と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/403AC0000000025",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "相続土地国庫帰属法（令和3年法律第25号）は令和5年4月27日施行。審査手数料1筆14,000円、負担金（原則10年分管理費相当、一定の土地は一律20万円）、却下要件・不承認要件は法務省案内と整合（周知の制度事実）。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/416AC0000000123",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "不動産登記法第76条の2＝相続登記の申請義務（令和6年4月1日施行、取得を知った日から3年以内）、第76条の3＝相続人申告登記、第164条＝正当な理由なく怠った場合10万円以下の過料。本文の記載と一致。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49729090573"
+    },
+    "reviewedAt": "2026-12-16",
+    "validThrough": "2026-12-18"
+  },
+  {
+    "key": "legal:manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha",
+    "fingerprint": "d9b04bc731b200cb3d92ab821cbf268e63b9b46445b82123ff058b4a41a56b39",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.ktr.mlit.go.jp/kensan/kensan00000035.html",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "マンション管理業者登録：基準資産額300万円以上（法第47条第11号、施行規則第54・55号。繰延資産・営業権を除く資産総額−負債総額）、有効期間5年、更新申請は満了90日前〜30日前（施行規則第50条）、管理業務主任者は管理組合30組合につき1名以上（施行規則第61条）。本文と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/412AC0000000149",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "マンション管理適正化法 第2条（基幹事務の定義）・第44条（登録）・第47条（拒否事由）・第48条（変更届30日以内）・第56条（成年者である専任の管理業務主任者の設置・第3項2週間以内の是正）・第72条（重要事項説明）・第77条（管理事務報告）。賃貸住宅管理業とは別法・別登録。本文と一致。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49729090573"
+    },
+    "reviewedAt": "2026-12-16",
+    "validThrough": "2026-12-18"
+  },
+  {
+    "key": "legal:souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki",
+    "fingerprint": "d457bf97691a967766118da2c997b9e04fa833c23be13ecd9e89a5ec125caf80",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "民法第909条の2＝遺産分割前の預貯金債権の行使。相続開始時の債権額の3分の1に法定相続分を乗じた額を単独で払戻し可、金融機関ごとに法務省令で定める額を限度（150万円＝平成30年法務省令第29号）、施行2019年7月1日。本文と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://houmukyoku.moj.go.jp/homu/page7_000013.html",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "法定相続情報証明制度：戸籍一式と一覧図を登記所に提出し認証文付き写しを無料交付、各種相続手続で戸籍束の代替に使用可、保管5年・再交付可、運用開始2017年5月29日。本文と一致。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49729090573"
+    },
+    "reviewedAt": "2026-12-16",
+    "validThrough": "2026-12-18"
+  },
+  {
+    "key": "labor:age-friendly-konenrei-roudosha-anzen-eisei-tento-saigai-boshi",
+    "fingerprint": "0266a673c7e375ee1e23c003d3ce5b8767392c231d0bad868d535c2e06f3ae8a",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/anzen/newpage_00010.html",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "「高年齢者の労働災害防止のための指針」は令和8年2月10日公示第1号、労働安全衛生法第62条の2第2項に基づき令和8年4月1日適用。第62条の2第1項により高齢者特性に配慮した措置は事業者の努力義務。指針は5本柱（安全衛生管理体制・職場環境改善・健康体力把握・状況対応・安全衛生教育）。本文と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/stf/newpage_58198.html",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "令和6年の労働災害：休業4日以上の死傷者に占める60歳以上の割合30.0%、雇用者に占める60歳以上の割合19.1%。本文の数値と一致。発生率は若年層比で男性約2倍・女性約4倍という厚労省の整理と整合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49729090573"
+    },
+    "reviewedAt": "2026-12-16",
+    "validThrough": "2026-12-18"
+  },
+  {
+    "key": "labor:izoku-kosei-nenkin-2025-kaisei-danjosa-5nen-yuki-2028",
+    "fingerprint": "56c324f8531d19a7835457136cd25623ea41e0a2d7f8e97e7ed029211ca2168c",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000147284_00020.html",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "遺族厚生年金の見直し：2028年4月施行予定、子のない配偶者は男女共通で原則5年の有期給付、新規対象は18歳年度末までの子がいない女性（2028年度末時点40歳未満）・男性（60歳未満）、有期給付加算で額は約1.3倍、障害者・低収入者には継続給付、既受給者等は影響なし。本文と一致。継続給付の所得基準（月約10万円=年122万円）は見解資料ベースで政省令で確定＝本文も『未検証』と明記。",
+        "verified": true
+      },
+      {
+        "url": "https://www.nenkin.go.jp/service/jukyu/izoku-nenkin/jukyu-yoken/20150401-01.html",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "現行の遺族厚生年金：子のない30歳未満の妻は5年の有期、30歳以上は終身、子のない夫は死亡当時55歳以上に限り受給・支給開始60歳から。本文の現行制度の記載と一致。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49729090573"
+    },
+    "reviewedAt": "2026-12-16",
+    "validThrough": "2026-12-18"
   }
 ];
