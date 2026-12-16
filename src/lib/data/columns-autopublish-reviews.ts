@@ -6361,5 +6361,44 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-12-16",
     "validThrough": "2026-12-18"
+  },
+  {
+    "key": "realestate:chugokugo-pro-takkengyo-menkyo-hosho-kyokai-partner-kakunin",
+    "fingerprint": "827c6a4859395ae886abd4feb79acbfe168497070528e4d41706970c6635a1bf",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/327AC1000000176",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "宅地建物取引業法第3条＝免許（2以上の都道府県に事務所は国土交通大臣・1の都道府県は知事、有効期間5年・更新制）、第34条＝取引態様の明示（広告時・注文時）、第46条＝報酬は国交大臣の定める額が上限で超過受領禁止・事務所ごと掲示、第50条第1項＝標識の掲示、第64条の8第1項＝弁済業務保証金の還付は『宅地建物取引業者に該当する者を除く』取引の相手方が対象で上限は社員でなければ供託すべき営業保証金の額の範囲内。いずれも原文(e-Gov Law API)で確認",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/339CO0000000383",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "宅地建物取引業法施行令第2条の4＝営業保証金は主たる事務所1000万円・その他の事務所ごと500万円、第7条＝弁済業務保証金分担金は主たる事務所60万円・その他の事務所ごと30万円。いずれも原文で確認（本文の金額と一致）",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/totikensangyo/const/sosei_const_tk3_000111.html",
+        "checkedAt": "2026-12-16",
+        "relevantClaim": "売買媒介の報酬上限の速算式（代金400万円超の部分は代金の3％＋6万円＋消費税）は宅建業法第46条に基づく国交大臣告示による上限であり、本文も『上限の目安』と適切に表現。告示由来の周知事項で、法第46条の上限・掲示義務は原文で確認済み",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/49902638343"
+    },
+    "reviewedAt": "2026-12-17",
+    "validThrough": "2026-12-19"
   }
 ];
