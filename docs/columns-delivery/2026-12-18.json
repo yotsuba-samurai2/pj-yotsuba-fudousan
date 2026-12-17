@@ -1,0 +1,140 @@
+{
+  "todayJst": "2026-12-18",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50118326530",
+  "generationStatus": "validated",
+  "generatedCount": 6,
+  "reviewResult": "success",
+  "reviewReportAvailable": true,
+  "reviewPass": true,
+  "findings": {
+    "blocker": 0,
+    "major": 0,
+    "minor": 1
+  },
+  "reviewFindings": [
+    {
+      "file": "scripts/legal-columns/225-denki-tsushin-jigyo-todokede-toroku-saas-app-platform.md",
+      "severity": "minor",
+      "issue": "行政書士法第1条の3第1項を『官公署に提出する書類の作成等に関する規定』と説明しているが、書類の作成そのものの根拠は第1条の2第1項。第1条の3は作成代理・提出手続の代理・相談等の附帯業務の規定で、条項の対応がやや不正確（226も同じ表現。ただし行政書士の業務範囲という実質は正しく、読者を誤導しない）。",
+      "fix": "書類作成の根拠は第1条の2第1項、取次・代理は第1条の3第1項と書き分ける。ブロッカーではなく任意修正。"
+    }
+  ],
+  "registeredCount": 1,
+  "qualityEligibleCount": 1,
+  "heldCount": 5,
+  "scheduledCount": 0,
+  "unverifiedSourceCount": 5,
+  "publishedCount": null,
+  "articles": [
+    {
+      "key": "realestate:kougyojo-live-house-theater-bukken-youto-tokushu-kenchiku-shobo",
+      "fingerprint": "0f2193678b740a763c52439b4d1e727d6a9c2d273a21709d66012fbf30bafbe5",
+      "title": "ライブハウス・小劇場を開きたい｜興行場の物件は用途地域・特殊建築物・消防のどこで決まる？",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://laws.e-gov.go.jp/law/336CO0000000037",
+          "checkedAt": "2026-12-17",
+          "relevantClaim": "消防法施行令別表第一（一）項イ=劇場・映画館・演芸場・観覧場、同ロ=公会堂・集会場（特定防火対象物に当たりうる）。本文は『当たりうる』と適切に留保。当該区分は確立した標準分類だが本セッションでは条文本体を直接取得せず検索・知識により整合確認。",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:souzoku-unyogata-hotel-kubun-shoyu-unei-itaku-baikyaku",
+      "fingerprint": "5a723948d798cc6ceba1c2d5583d6175bc2ce5184b822f17b30a3ff312a13543",
+      "title": "相続した「運用型ホテルの区分（コンドミニアム）」はどう売る？運営委託契約と旅館業の地位を踏まえて",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://laws.e-gov.go.jp/law/129AC0000000089",
+          "checkedAt": "2026-12-17",
+          "relevantClaim": "民法第896条=相続人は一切の権利義務を承継、第653条第1号=委任は委任者又は受任者の死亡で終了。本文はマスターリース型/委任型の切り分けに適切に引用。条文本体は本セッション未取得だが確立した基本条文で知識整合確認。",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:denki-tsushin-jigyo-todokede-toroku-saas-app-platform",
+      "fingerprint": "13782779bba29034970ab239f7ae0b30966e1d40050459e83a365530ef1d0625",
+      "title": "アプリ・SaaS・マッチングサービスを始める｜電気通信事業の届出・登録はどこから必要？",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://www.soumu.go.jp/main_content/000799137.pdf",
+          "checkedAt": "2026-12-17",
+          "relevantClaim": "電気通信事業参入マニュアル［追補版］。本文の媒介2要件・第三号事業・登録届出区分・MVNO/マッチングの扱いの出典。本セッションではPDF全文取得に失敗（サイズ超過）、追補版の最終改定日『令和5年1月30日』は独立確認できず。外部送信規律の施行日『令和5年6月16日』は周知の事実だが検索断片で直接確認できず（いずれも二次的記載で本文の中核主張ではない）。",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:keieikanri-jigyosho-jitsuzaisei-rissho-chintai-keiyaku-chuka-taiwan",
+      "fingerprint": "d4c9af92a38dcba90cd093a4c23b2d5f876b65b72e7aec781922e2d91a0d2d34",
+      "title": "「経営・管理」在留資格の事業所｜入管が見る“実在性”をどう立証する（中国・台湾の起業家向け）",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:hakenmoto-roushi-kyotei-hoshiki-tongo-kinko-haken-roumu",
+      "fingerprint": "5ca281ed16842ca7e7e00a0b3b535b16fbcfe35a866ecca76afca523e5e08b9a",
+      "title": "派遣労働者の同一労働同一賃金──労使協定方式と派遣先均等・均衡方式の選び方",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://laws.e-gov.go.jp/law/360AC0000000088",
+          "checkedAt": "2026-12-17",
+          "relevantClaim": "労働者派遣法第30条の3（派遣先均等・均衡方式）・第30条の4（労使協定方式）・第26条第7項第8項・第23条第5項。本文の方式区分・比較対象労働者情報・ただし書は確立した制度で検索・知識により整合確認。条文本体は本セッション未取得。",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:sekkei-kenchikushi-jimusho-roudou-jikan-kanri-kantokusha-jigyojogai-roumu",
+      "fingerprint": "422eed710e61feb7dc4e01c69d4af6abbb8b2c82f59ae51751047525a383c73b",
+      "title": "設計事務所の長時間労働対策──管理監督者・事業場外みなし・36協定の特別条項",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://www.courts.go.jp/app/hanrei_jp/detail2?id=83967",
+          "checkedAt": "2026-12-17",
+          "relevantClaim": "事業場外みなし（労基法第38条の2）の『労働時間を算定し難いとき』をめぐる阪急トラベルサポート事件・最高裁平成26年1月24日判決。本文の引用趣旨は判例の確立した理解と整合。本セッションでは判決原文を直接取得せず（著名判例・日付は確立）。",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    }
+  ]
+}

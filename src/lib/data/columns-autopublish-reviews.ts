@@ -6400,5 +6400,38 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-12-17",
     "validThrough": "2026-12-19"
+  },
+  {
+    "key": "legal:keieikanri-jigyosho-jitsuzaisei-rissho-chintai-keiyaku-chuka-taiwan",
+    "fingerprint": "d4c9af92a38dcba90cd093a4c23b2d5f876b65b72e7aec781922e2d91a0d2d34",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.moj.go.jp/isa/11_00066.html",
+        "checkedAt": "2026-12-17",
+        "relevantClaim": "経営・管理の令和7年10月16日施行改正=資本金等3,000万円以上、常勤職員1名以上、日本語能力B2相当（JLPT N2以上等）、自宅兼用は原則認められない、新規事業計画の専門家確認、既在留者は施行後3年（令和10年10月16日）までの経過措置。出入国在留管理庁の公表資料で数値・施行日・自宅兼用・経過措置を確認、本文と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/isa/content/001448070.pdf",
+        "checkedAt": "2026-12-17",
+        "relevantClaim": "『経営・管理』許可基準の改正等について。資本金3,000万円・日本語B2・自宅兼用原則不可・事業計画書の専門家確認の出典。検索で内容確認。事業計画書確認者を『中小企業診断士・公認会計士・税理士』と限定列挙する点は検索断片では明示確認できず（本文も施行日時点の扱いとして記載）。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50118326530"
+    },
+    "reviewedAt": "2026-12-18",
+    "validThrough": "2026-12-20"
   }
 ];

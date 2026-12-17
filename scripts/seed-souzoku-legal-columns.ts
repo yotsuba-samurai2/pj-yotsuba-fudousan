@@ -82,6 +82,21 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "denki-tsushin-jigyo-todokede-toroku-saas-app-platform": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/denki-koji-gyo-touroku-eigyosho-shunin",
+    "/legal/column/tsushin-hanbai-shurui-kouri-menkyo-ec-toriatsukai-shurui",
+  ],
+  "keieikanri-jigyosho-jitsuzaisei-rissho-chintai-keiyaku-chuka-taiwan": [
+    "/legal/services",
+    "/legal/services/visa",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/keieikanri-zairyu-chuka-kigyousha-kaisha-setsuritsu",
+    "/legal/column/keiei-kanri-zairyu-2025-kaisei-shihonkin-joukin-shokuin-chuka-taiwan",
+  ],
   "tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan": [
     "/legal/services",
     "/legal/services/visa",
@@ -1900,6 +1915,37 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "denki-tsushin-jigyo-todokede-toroku-saas-app-platform": [
+    "電気通信事業法",
+    "他人の通信を媒介",
+    "第三号事業",
+    "第9条",
+    "第16条第1項",
+    "第164条第1項",
+    "通信の秘密",
+    "外部送信",
+    "総務大臣",
+    "総合通信局",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "keieikanri-jigyosho-jitsuzaisei-rissho-chintai-keiyaku-chuka-taiwan": [
+    "経営・管理",
+    "上陸基準省令",
+    "出入国管理及び難民認定法",
+    "事業所の確保",
+    "一区画",
+    "令和7年10月16日",
+    "3,000万円",
+    "常勤職員",
+    "出入国在留管理庁",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan": [
     "特定技能",
     "自動車運送業",
@@ -5397,6 +5443,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "denki-tsushin-jigyo-todokede-toroku-saas-app-platform": [],
+  "keieikanri-jigyosho-jitsuzaisei-rissho-chintai-keiyaku-chuka-taiwan": [],
   "tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan": [],
   "kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan": [],
   "jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo": [],
@@ -5684,6 +5732,60 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "225-denki-tsushin-jigyo-todokede-toroku-saas-app-platform.md",
+    slug: "denki-tsushin-jigyo-todokede-toroku-saas-app-platform",
+    date: "2026-12-17",
+    title:
+      "アプリ・SaaS・マッチングサービスを始める｜電気通信事業の届出・登録はどこから必要？",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "アプリやSaaSが「他人の通信を媒介」する機能を持つと、電気通信事業法（昭和59年法律第86号）の届出または登録が必要になります。チャット・メッセージ・メール転送・マッチング機能がその典型で、自社でサーバを持たずクラウドを使っていても判断は変わりません。総務省の電気通信事業参入マニュアル［追補版］に沿って、加工・編集を行わず送信時の宛先に受信者を指定するかという「媒介」の考え方、登録（第9条）と届出（第16条第1項）の分かれ目、第三号事業（第164条第1項第3号）の適用除外、通信の秘密や外部送信規律などの義務を整理します。該当性や要否の最終判断は総務省（総合通信局）です。利用規約・通信の秘密の設計は弁護士、労務は社労士、税務は税理士、登記は司法書士、物件は別事業体の不動産で、それぞれ独立した事業体として別々にご契約いただきます。",
+    keywords: [
+      "電気通信事業 届出 登録 SaaS アプリ マッチング 他人の通信を媒介 電気通信事業法",
+      "電気通信事業法 第9条 登録 第16条第1項 届出 第164条第1項 適用除外 第三号事業 昭和59年法律第86号",
+      "電気通信事業参入マニュアル 追補版 総務省 総合通信局 加工編集 宛先 受信者 指定 媒介相当電気通信役務",
+      "SaaS ASP チャット メッセージ メール転送 オンライン会議 MVNO 登録 届出 要否",
+      "通信の秘密 第4条 検閲の禁止 第3条 外部送信規律 第27条の12 令和4年法律第70号 利用者情報",
+      "電気通信事業 業際 行政書士 弁護士 社労士 税理士 司法書士 不動産 分離受任 紹介料",
+    ],
+    tags: [
+      "電気通信事業",
+      "届出",
+      "登録",
+      "SaaS",
+      "マッチングサービス",
+      "電気通信事業法",
+      "行政書士",
+    ],
+  },
+  {
+    file: "226-keieikanri-jigyosho-jitsuzaisei-rissho-chintai-keiyaku-chuka-taiwan.md",
+    slug: "keieikanri-jigyosho-jitsuzaisei-rissho-chintai-keiyaku-chuka-taiwan",
+    date: "2026-12-17",
+    title:
+      "「経営・管理」在留資格の事業所｜入管が見る“実在性”をどう立証する（中国・台湾の起業家向け）",
+    category: "在留資格の手続き（行政書士の実務から）",
+    excerpt:
+      "「経営・管理」では、事業を営むための事業所が本邦に確保（存在）していることが上陸基準省令の要件です。入管は法人登記上の住所という形式ではなく、一区画の占有・人と設備・継続性という実態を見ます。バーチャルオフィスや自宅兼用（令和7年10月16日施行の改正で原則不可と明確化）、レンタル・シェアオフィス、JETRO IBSC等のインキュベーションオフィスの扱い、事業用・法人名義の賃貸借契約や平面図・写真といった立証資料を整理します。資本金等3,000万円以上・常勤職員・事業計画書の専門家確認など2025年改正の全体像とも切り分けます。許否の最終判断は出入国在留管理庁です。設立登記は司法書士、資本金・税務は税理士、物件は別事業体の不動産で、それぞれ独立した事業体として別々にご契約いただきます。",
+    keywords: [
+      "経営・管理 事業所 実在性 独立性 バーチャルオフィス 自宅兼用 レンタルオフィス 立証 中国 台湾",
+      "出入国管理及び難民認定法 別表第一の二 経営・管理 上陸基準省令 第7条第1項第2号 事業所の確保",
+      "経営管理 事業所 一区画 使用権原 賃貸借契約 事業用 法人名義 平面図 写真 看板 JETRO IBSC インキュベーション",
+      "経営・管理 2025年改正 令和7年10月16日 資本金 3000万円 常勤職員 日本語能力 B2 JLPT N2 事業計画書 専門家確認",
+      "経営管理 経過措置 令和10年10月16日 更新 出入国在留管理庁 許否 明確化ガイドライン",
+      "経営・管理 業際 行政書士 司法書士 税理士 不動産 弁護士 分離受任 紹介料 起業家",
+    ],
+    tags: [
+      "経営・管理",
+      "事業所",
+      "在留資格",
+      "中国",
+      "台湾",
+      "起業家",
+      "行政書士",
+    ],
+  },
   {
     file: "221-tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan.md",
     slug: "tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan",
