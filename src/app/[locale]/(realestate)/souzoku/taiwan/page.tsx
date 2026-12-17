@@ -18,6 +18,7 @@ import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/getRequestLocale";
 import { addLocalePrefix } from "@/lib/locale";
+import { getLegalColumnBySlug, isLocaleAllowed } from "@/lib/columns";
 import { RealestateServicePage, ReH2 } from "@/components/shared/RealestateServicePage";
 import { CannotHandle } from "@/components/shared/CannotHandle";
 import { Faq, type FaqItem } from "@/components/shared/Faq";
@@ -212,6 +213,16 @@ export default async function Page() {
   const locale = await getRequestLocale();
   const l = pickPageLocale(locale);
   const isTw = l === "zh-tw";
+  const firstWeekLinks = isTw
+    ? (await Promise.all([
+      { slug: "taiwan-souzoku-sougi-shiharai", label: "日本的銀行帳戶凍結後，喪葬費怎麼付？" },
+      { slug: "taiwan-souzoku-hiyo-mitsumori", label: "繼承要花多少錢？看懂三種報價" },
+      { slug: "taiwan-souzoku-akiya-shodo", label: "繼承了日本的房子，第一週先做什麼？" },
+    ].map(async (item) => {
+      const article = await getLegalColumnBySlug(item.slug).catch(() => undefined);
+      return article && isLocaleAllowed(article, "zh-tw") ? item : null;
+    }))).filter((item) => item !== null)
+    : [];
 
   return (
     <RealestateServicePage
@@ -289,13 +300,26 @@ export default async function Page() {
     >
       {isTw && (
         <div>
-          <ReH2>在台灣開始準備日本繼承手續</ReH2>
+          <ReH2>開始準備日本繼承手續</ReH2>
+          <p className="mt-3 leading-relaxed text-text">
+            不論您住在東京，還是在台灣協助家人，都可以先用繁體中文詢問日本的繼承文件怎麼準備。
+          </p>
           <p className="mt-3 leading-relaxed text-text">
             先記下親人最後的居住地、您得知親人過世的時間，以及已知的日本房屋、存款等財產。第一次詢問時，請先不用傳送身分證件或帳戶資料。
           </p>
+          {firstWeekLinks.length > 0 && (
+            <nav aria-label="繼承後的第一週" className="mt-5">
+              <h3 className="font-semibold">繼承後的第一週：按您目前的問題閱讀</h3>
+              <ul className="mt-2 list-disc space-y-2 pl-5">
+                {firstWeekLinks.map(({ slug, label }) => (
+                  <li key={slug}><Link href={addLocalePrefix(`/legal/column/${slug}`, locale)} className="text-primary underline">{label}</Link></li>
+                ))}
+              </ul>
+            </nav>
+          )}
           <ul className="mt-3 list-disc space-y-2 pl-5">
             <li><Link href={addLocalePrefix("/legal/column/taiwan-inkan-shomei-isan-bunkatsu", locale)} className="text-primary underline">先了解印鑑證明與簽名證明</Link></li>
-            <li><Link href={addLocalePrefix("/legal/contact", locale)} className="text-primary underline">用中文詢問繼承文件｜四葉行政書士事務所</Link></li>
+            <li><Link href={addLocalePrefix("/legal/contact?intent=souzoku-legal", locale)} className="text-primary underline">用中文詢問繼承文件｜四葉行政書士事務所</Link></li>
             <li><Link href={addLocalePrefix("/contact", locale)} className="text-primary underline">詢問房屋管理、出租或出售｜四葉不動産株式会社</Link></li>
           </ul>
           <p className="mt-3 leading-relaxed text-text">
