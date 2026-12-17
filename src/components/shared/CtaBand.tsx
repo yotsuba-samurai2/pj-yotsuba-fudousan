@@ -81,6 +81,8 @@ type Props = {
   heading?: string;
   /** リード文の上書き（省略時はvariant→テナント既定の順で解決） */
   subtext?: string;
+  /** LINEボタンの表示文言のみ上書き。リンク先は維持する。 */
+  lineLabel?: string;
   /** CTA帯バリアント（2026-07-24）。省略時は従来のテナント既定 */
   variant?: CtaBandVariant;
   /**
@@ -102,6 +104,7 @@ export async function CtaBand({
   businessKey,
   heading,
   subtext,
+  lineLabel,
   variant,
   intent: intentProp,
   contactHref: contactHrefProp,
@@ -179,7 +182,7 @@ export async function CtaBand({
           ブロック対策）。内部リンク＝ここで1回だけ接頭辞付与（contactHrefと同じ規約） */}
       <CtaBandActions
         lineHref={addLocalePrefix("/line", locale)}
-        lineLabel={vLineLabel ?? l.line}
+        lineLabel={lineLabel ?? vLineLabel ?? l.line}
         contactHref={contactHref}
         contactLabel={l.contact}
         telHref={OFFICE.telHref}

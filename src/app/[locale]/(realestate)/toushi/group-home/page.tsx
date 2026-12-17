@@ -17,6 +17,7 @@ import { RealestateServicePage, ReH2 } from "@/components/shared/RealestateServi
 import { CannotHandle } from "@/components/shared/CannotHandle";
 import { Faq } from "@/components/shared/Faq";
 import { pickFaqJa } from "@/data/faqJa";
+import { CtaBand } from "@/components/shared/CtaBand";
 import { InlineCtaProperty } from "@/components/shared/InlineCtaProperty";
 import type { LangCode } from "@/config/languages";
 import { SR_ENTITY_LABEL, SR_BIO } from "@/lib/shared/sr-label";
@@ -237,6 +238,8 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
+const GROUP_HOME_LINE_LABEL = "開設用の物件をLINEで相談";
+
 export default async function Page() {
   const locale = await getRequestLocale();
   const c = COPY[locale] ?? COPY.ja;
@@ -264,6 +267,9 @@ export default async function Page() {
       authorLabel={c.authorLabel}
       authorBio={c.authorBio}
       ctaVariant="property-gh"
+      footerContent={isJa ? (
+        <CtaBand businessKey="realestate" variant="property-gh" lineLabel={GROUP_HOME_LINE_LABEL} />
+      ) : undefined}
     >
       {isJa ? (
         <>
@@ -308,7 +314,12 @@ export default async function Page() {
           </div>
 
           {/* 中間CTA（2026-07-24 CTA刷新v2）：事前相談セクション直後＝高意欲の瞬間に1か所のみ */}
-          <InlineCtaProperty gh page="/toushi/group-home" />
+          <InlineCtaProperty
+            gh
+            page="/toushi/group-home"
+            lineLabel={GROUP_HOME_LINE_LABEL}
+            notice="入居先のご紹介は行っておりません。"
+          />
 
           {/* §3 賃貸契約の注意点。根拠＝民法の用法遵守義務（616条準用594条1項）・無断転貸の制限（612条）・原状回復（621条）＝条文番号は本文に出さない */}
           <div>
