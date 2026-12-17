@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { subtotalLabel } from "@/lib/property-search-facts";
 import type { LangCode } from "@/config/languages";
 import type { PublicProperty } from "@/lib/property-shared";
 import { getLocalizedProperty } from "@/lib/property-shared";
@@ -12,6 +13,7 @@ export function PropertyCard({ p, locale }: { p: PublicProperty; locale: LangCod
   const original = p;
   p = getLocalizedProperty(p, locale);
   const hero = p.images[0];
+  const subtotal = subtotalLabel(p, locale);
   const ui = propertyUi(locale);
   return (
     <Link
@@ -53,6 +55,7 @@ export function PropertyCard({ p, locale }: { p: PublicProperty; locale: LangCod
           )}
         </p>
         {brokerFeeAmountLabel(p, locale) && <p className="mt-2 text-sm font-semibold text-primary">{brokerFeeAmountLabel(p, locale)}</p>}
+        {subtotal && <p className="mt-1 text-sm font-medium text-ink">{subtotal}</p>}
         {p.spec.dealType === "rental" && <p className="mt-2 text-xs leading-6 text-text-muted">
           {ui.dealType.rental} · {p.spec.layout} · {p.spec.exclusiveAreaSqm}㎡<br />
           {{ ja: "管理費・共益費", en: "Management fee", "zh-tw": "管理費", zh: "管理费" }[locale]}：{p.spec.managementFee}<br />

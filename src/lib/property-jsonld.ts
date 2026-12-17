@@ -1,6 +1,6 @@
 import { brokerFeeAmountLabel, brokerFeeLine } from "@/lib/broker-fee";
 import type { LangCode } from "@/config/languages";
-import { walkMinutes, type PublicProperty } from "@/lib/property-shared";
+import { type PublicProperty } from "@/lib/property-shared";
 import { buildLocalizedDisplayRows, propertyUi } from "@/lib/property-i18n";
 
 /**
@@ -85,10 +85,15 @@ export function buildRealEstateListingJsonLd(p: PublicProperty, locale: LangCode
     ...(additional.length > 0 ? { additionalProperty: additional } : {}),
   };
 
-  const accessText = p.access
-    .map((a) => `${a.line}${a.station}${locale === "ja" ? "駅 徒歩" : " "}${walkMinutes(a.distanceM)}${locale === "ja" ? "分" : " min"}`)
-    .join("・");
-  const description = [location, accessText].filter(Boolean).join("／");
+  // Use the same localized, settled rows as the public page, including listings
+  // with accessText only. Never infer availability or include fees in offers.price.
+  const accessText = row("accessText")?.value || row("access")?.value;
+  const description = [
+    location,
+    row("layout")?.value,
+    row("exclusiveArea")?.value,
+    accessText,
+  ].filter(Boolean).join(" ／ ");
 
   const isRental = p.dealType === "rental";
   const offers: Json = {

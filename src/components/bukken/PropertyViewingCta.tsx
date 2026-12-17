@@ -2,16 +2,17 @@
 
 import { createContactSubmission, isContactReceipt, CONTACT_RECEIPT_COPY } from "@/lib/shared/contact-submission";
 import { useState } from "react";
+import { gaEvent } from "@/lib/gtag";
 import type { FormEvent } from "react";
 import type { LangCode } from "@/config/languages";
 import { propertyViewingLabels } from "@/lib/property-viewing-labels";
 
-type Props = { propertyTitle: string; propertyUrl: string; locale: LangCode };
+type Props = { propertyId?: string; propertyTitle: string; propertyUrl: string; locale: LangCode };
 
 const inputClass =
   "mt-1 w-full rounded-lg border border-border bg-white px-3 py-2.5 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-primary/20";
 
-export function PropertyViewingCta({ propertyTitle, propertyUrl, locale }: Props) {
+export function PropertyViewingCta({ propertyId, propertyTitle, propertyUrl, locale }: Props) {
   const text = propertyViewingLabels[locale];
   const [submitContact] = useState(createContactSubmission);
   const [receiptNo, setReceiptNo] = useState("");
@@ -42,6 +43,7 @@ export function PropertyViewingCta({ propertyTitle, propertyUrl, locale }: Props
       const response = await submitContact({ name: form.name, email: form.email, phone: form.phone, category: "rental", source: "", message: details, business: "realestate", locale, sourcePath: window.location.pathname });
       const data = await response.json();
       if (!response.ok || !isContactReceipt(data)) throw new Error("receipt unconfirmed");
+      if (propertyId) gaEvent("property_viewing_submit", { property_id: propertyId, locale });
       setReceiptNo(data.receiptNo);
       setState("sent");
     } catch {
@@ -54,7 +56,7 @@ export function PropertyViewingCta({ propertyTitle, propertyUrl, locale }: Props
   }
 
   return (
-    <section className="mt-10 rounded-2xl border border-primary/30 bg-primary-tint p-5 sm:p-7" aria-labelledby="viewing-cta-title">
+    <section id="viewing-request" className="mt-10 scroll-mt-24 rounded-2xl border border-primary/30 bg-primary-tint p-5 sm:p-7" aria-labelledby="viewing-cta-title">
       <p className="text-xs font-semibold tracking-wide text-primary">{text.eyebrow}</p>
       <h2 id="viewing-cta-title" className="mt-1 font-serif text-2xl font-semibold text-ink">{text.heading}</h2>
       <p className="mt-2 text-sm leading-6 text-text-muted">{text.intro}</p>

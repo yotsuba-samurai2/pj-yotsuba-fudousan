@@ -90,3 +90,26 @@ describe("物件一覧の駅名互換", () => {
     expect(html).not.toContain('data-listing="' + other.slug + '"');
   });
 });
+
+describe("掲載中の物件で使われる駅表記と副駅", () => {
+  const text = "東京メトロ有楽町線「護国寺」駅 徒歩2分／東京メトロ丸ノ内線 新大塚駅 徒歩13分・「茗荷谷」駅 徒歩16分";
+  const p = rental("sub-stations", [{ line: "丸ノ内線", station: "茗荷谷駅", distanceM: 1280 }], text);
+  it.each(["茗荷谷", "護国寺", "新大塚"])("%s の旧リンクと別表記から同じ物件を発見できる", (station) => {
+    for (const name of [station, station+"駅"]) expect(filterProperties([p], {station:name})).toEqual([p]);
+    expect(rentalStations(p).filter(s => s.startsWith(station))).toEqual([station]);
+    expect(p.spec).toMatchObject({accessText:text});
+  });
+  it("新大塚を大塚と誤認せず、駅前・バス所要時間を徒歩の駅として追加しない", () => {
+    expect(filterProperties([p], {station:"大塚"})).toEqual([]);
+    expect(rentalStations(rental("bus", [], "春日駅前 徒歩2分／茗荷谷駅 バス15分"))).toEqual([]);
+  });
+});
+
+it("一致なしのとき条件を保持する案内のみ表示し、任意の入力を問い合わせに転載しない", async () => {
+  readListings.mockResolvedValueOnce([legacy]);
+  const html = renderToStaticMarkup(await BukkenListPage({ searchParams: Promise.resolve({station:"後楽園駅",layout:"2LDK", school:"kubomachi", maxMonthly:"200000", other:"free-text"}) }));
+  expect(html).toContain("gakku-kubomachi-rental");
+  expect(html).toContain("layout=2LDK");
+  expect(html).toContain("maxMonthly=200000");
+  expect(html).not.toContain("free-text");
+});

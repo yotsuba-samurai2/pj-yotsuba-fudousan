@@ -1,3 +1,4 @@
+import { stationFilterKey } from "./property-stations";
 import type { LangCode } from "@/config/languages";
 import {
   buildRequiredDisplayRows,
@@ -205,10 +206,10 @@ export function formatYmL(ym: string, locale: LangCode): string | null {
 /** 路線名・駅名は固有表記のまま。徒歩分は80m=1分の算出値（規則第9条(9)） */
 export function formatAccessL(a: PropertyAccess, locale: LangCode): string {
   const min = walkMinutes(a.distanceM);
-  if (locale === "en") return `${a.line} "${a.station}" Station, ${min}-minute walk (${a.distanceM} m by road)`;
-  if (locale === "zh-tw") return `${a.line}「${a.station}」站 步行${min}分鐘（道路距離${a.distanceM}m）`;
-  if (locale === "zh") return `${a.line}「${a.station}」站 步行${min}分钟（道路距离${a.distanceM}m）`;
-  return `${a.line}「${a.station}」駅 徒歩${min}分（道路距離${a.distanceM}m）`;
+  if (locale === "en") return `${a.line} "${stationFilterKey(a.station)}" Station, ${min}-minute walk (${a.distanceM} m by road)`;
+  if (locale === "zh-tw") return `${a.line}「${stationFilterKey(a.station)}」站 步行${min}分鐘（道路距離${a.distanceM}m）`;
+  if (locale === "zh") return `${a.line}「${stationFilterKey(a.station)}」站 步行${min}分钟（道路距离${a.distanceM}m）`;
+  return `${a.line}「${stationFilterKey(a.station)}」駅 徒歩${min}分（道路距離${a.distanceM}m）`;
 }
 
 // ── 定型値（値全体の完全一致のみ） ──

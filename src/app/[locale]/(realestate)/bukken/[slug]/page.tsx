@@ -1,4 +1,6 @@
 import { PropertyCard } from "@/components/bukken/PropertyCard";
+import { propertySearchText, subtotalLabel } from "@/lib/property-search-facts";
+import { ListingInquiryLinks } from "@/components/bukken/ListingInquiryLinks";
 import { RentalCampaignCta } from "@/components/bukken/RentalCampaignCta";
 import { rentalSchoolDistrict, schoolRentalPath } from "@/lib/rental-school-district";
 // Property data changes independently of deploys, so resolve it on each request.
@@ -78,10 +80,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
   if (!isPropertyLocaleAllowed(base, locale)) notFound();
   const p = getLocalizedProperty(base, locale);
+  const search = propertySearchText(p, locale);
   return buildPageMetadata({
     businessKey: "realestate",
-    title: p.title,
-    description: [brokerFeeLine(p, locale), brokerFeeAmountLabel(p, locale), summarize(p.description)].filter(Boolean).join("。"),
+    title: search.title,
+    description: [search.summary, summarize(p.description)].filter(Boolean).join(" · ").slice(0, 180),
     path: `/bukken/${p.slug}`,
     ...(p.images[0] ? { image: p.images[0].url } : {}),
     locale,
@@ -110,6 +113,9 @@ export default async function BukkenDetailPage({ params }: Props) {
   const school = district?.status === "determined" ? district.school : null;
   const hero = p.images[0];
   const rows = buildLocalizedDisplayRows(p, locale);
+  const monthly = subtotalLabel(p, locale);
+  const rental = p.dealType === "rental";
+  const inquiryHref = addLocalePrefix("/contact", locale) + "?intent=" + (rental ? "rental" : "sale") + "&listing=" + encodeURIComponent(p.slug) + "#contact-form";
   const note = usageNote(p, locale);
   const related = relatedLinksFor(p, locale);
   const priceNote = p.priceNote
@@ -159,6 +165,11 @@ export default async function BukkenDetailPage({ params }: Props) {
             {formatPropertyPriceL(p, locale)}
             {priceNote && <span className="ml-2 text-xs font-normal text-text-muted">（{priceNote}）</span>}
           </p>
+          {monthly && <p className="mt-2 text-sm font-semibold text-ink">{monthly}</p>}
+          {rental && <p className="mt-2 text-sm leading-6 text-text-muted">
+            {["layout", "exclusiveArea", "accessText"].map(key => rows.find(row => row.key === key && !row.untranslated)?.value).filter(Boolean).join(" · ")}
+          </p>}
+          <ListingInquiryLinks id={p.slug} locale={locale} rental={rental} href={inquiryHref} />
           {brokerFeeLine(p, locale) && (
             <p className="mt-1 flex flex-wrap items-center gap-2 text-sm text-text">
               {brokerFeeBadge(p, locale) && (
@@ -249,11 +260,11 @@ export default async function BukkenDetailPage({ params }: Props) {
         <PropertyLegalBlock property={p} locale={locale} />
         <PropertyQa property={p} locale={locale} />
         {p.dealType === "rental" && <RentalCampaignCta locale={locale} kind="property" sourcePage={`/bukken/${p.slug}`} propertyId={p.slug} propertyName={p.title} school={school?.slug} rent={p.priceYen} feeType={brokerFeeOf(p) ?? "unknown"} />}
-        <PropertyViewingCta propertyTitle={p.title} propertyUrl={addLocalePrefix(`/bukken/${p.slug}`, locale)} locale={locale} />
+        <PropertyViewingCta propertyId={p.slug} propertyTitle={p.title} propertyUrl={addLocalePrefix(`/bukken/${p.slug}`, locale)} locale={locale} />
       </article>
 
       <div className="mx-auto max-w-3xl px-4">
-        <CtaBand businessKey="realestate" variant={p.category === "gh" ? "property-gh" : "property"} />
+        <CtaBand businessKey="realestate" contactHref={p.category === "gh" ? undefined : inquiryHref} variant={p.category === "gh" ? "property-gh" : "property"} />
       </div>
     </>
   );

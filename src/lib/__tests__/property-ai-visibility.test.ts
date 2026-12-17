@@ -158,3 +158,12 @@ describe("関連リンク対応表", () => {
     expect(relatedLinksFor({ category: "toushi", dealType: "condo" }, "ja")[0].path).toBe("/toushi");
   });
 });
+
+it("検索結果用の説明には公表済みの間取り・面積・交通を含め、月額賃料と管理費を混同しない", () => {
+  const listing = buildRealEstateListingJsonLd(toPublicProperty(rental()), "ja", {url:"https://luck428.com/bukken/a", siteUrl:"https://luck428.com", inLanguage:"ja", images:[]});
+  expect(listing.description).toContain("1SLDK");
+  expect(listing.description).toContain("45.5");
+  expect(listing.description).toContain("架空線「架空」駅 徒歩5分");
+  expect(listing.offers).toMatchObject({price:105000,priceCurrency:"JPY"});
+  expect(JSON.stringify(listing)).not.toContain(SECRET);
+});

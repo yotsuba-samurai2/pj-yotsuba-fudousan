@@ -1,3 +1,4 @@
+import { stationFilterKey } from "./property-stations";
 import type { LangCode } from "@/config/languages";
 import { publicScalars, publicSpec, publicTranslation } from "@/lib/property-public-projection";
 
@@ -283,7 +284,7 @@ export function walkMinutes(distanceM: number): number {
 
 /** 交通表示の文字列（例「東京メトロ丸ノ内線「茗荷谷」駅 徒歩5分（道路距離400m）」） */
 export function formatAccess(a: PropertyAccess): string {
-  return `${a.line}「${a.station}」駅 徒歩${walkMinutes(a.distanceM)}分（道路距離${a.distanceM}m）`;
+  return `${a.line}「${stationFilterKey(a.station)}」駅 徒歩${walkMinutes(a.distanceM)}分（道路距離${a.distanceM}m）`;
 }
 
 // ── 鮮度（おとり広告の構造的回避） ──
