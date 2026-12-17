@@ -30,7 +30,10 @@ export function publicScalars<T extends object, K extends keyof T>(source: T, ke
 
 export function publicSpec(spec: PropertySpec): PropertySpec {
   if (!spec || !Object.prototype.hasOwnProperty.call(SPEC_FIELDS, spec.dealType)) throw new Error("公開物件のデータ形式が不正です");
-  return publicScalars(spec, Object.keys(SPEC_FIELDS[spec.dealType]) as (keyof PropertySpec)[]) as PropertySpec;
+  const result = publicScalars(spec, Object.keys(SPEC_FIELDS[spec.dealType]) as (keyof PropertySpec)[]) as PropertySpec;
+  // Strip the retired key on the copy so the public API and hydrated data match the page.
+  if (result.dealType === "rental" && result.brokerFee === "p033") delete result.brokerFee;
+  return result;
 }
 
 export function publicTranslation(translation: PropertyTranslation, displayKeys: readonly string[]): PropertyTranslation {

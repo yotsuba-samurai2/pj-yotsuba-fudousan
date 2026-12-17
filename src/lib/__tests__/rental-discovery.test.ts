@@ -23,19 +23,19 @@ function record(advertising: FeedRecord["advertising"], building = "非公開機
 function feed(records: FeedRecord[]): RentalFeed { return { version: 1, provider: "reins", scope: "bunkyo-rent-175000-area-48", checkedAt: "2026-09-20T00:00:00Z", complete: true, records }; }
 
 describe("school discovery counts", () => {
-  it("counts all 20 schools using the same public arrays and p033 source", () => {
+  it("counts all 20 schools using the same public arrays without retired fee counts", () => {
     const p = property(), full = property("202"); if (full.spec.dealType === "rental") full.spec.brokerFee = "full";
     const result = compileRentalDiscovery([p, full, { ...property("203"), status: "closed" }], [], "ja", null, NOW);
     expect(result.schools).toHaveLength(20);
-    expect(result.schools.find(s => s.slug === "nezu")).toMatchObject({ publicListings: 2, fee033Listings: 1, privateAvailableListings: null, totalAvailableListings: null, updatedAt: "2026-09-25" });
+    expect(result.schools.find(s => s.slug === "nezu")).toMatchObject({ publicListings: 2, privateAvailableListings: null, totalAvailableListings: null, updatedAt: "2026-09-25" });
     expect(result.totalPublicListings).toBe(2);
-    expect(result.totalFee033Listings).toBe(1);
+    expect(result).not.toHaveProperty("totalFee033Listings");
   });
   it("deduplicates confirmed identities across registered properties and feeds", () => {
     const p = property("301"); const r = record("allowed", "公開住宅");
     const summaries = compileRentalSummaries([feed([r])], [], NOW).summaries;
     const result = compileRentalDiscovery([p, { ...p, slug: "duplicate-registration" }], summaries, "ja", null, NOW);
-    expect(result.totalPublicListings).toBe(1); expect(result.totalFee033Listings).toBe(1); expect(result.summaries).toHaveLength(0);
+    expect(result.totalPublicListings).toBe(1); expect(result).not.toHaveProperty("totalFee033Listings"); expect(result.summaries).toHaveLength(0);
   });
   it("does not collapse different rooms or infer missing room identities", () => {
     const a = property("301"), b = property("302");

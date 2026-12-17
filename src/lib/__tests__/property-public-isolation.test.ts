@@ -45,7 +45,9 @@ describe("公開データ境界", () => {
   it.each(specs)("$dealType: ネストした非公開項目を除き既存の公開値を保つ", (spec) => {
     const clean = property(spec);
     const pub = toPublicProperty(contaminate(structuredClone(clean)));
-    expect(pub.spec).toEqual(clean.spec);
+    const expectedSpec = { ...clean.spec };
+    if (expectedSpec.dealType === "rental" && expectedSpec.brokerFee === "p033") delete expectedSpec.brokerFee;
+    expect(pub.spec).toEqual(expectedSpec);
     expect(pub.access).toEqual(clean.access);
     expect(pub.images).toEqual(clean.images);
     expect(pub.translations?.en).toEqual(clean.translations?.en);

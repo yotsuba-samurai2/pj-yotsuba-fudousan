@@ -1,5 +1,5 @@
 import type { PublicProperty } from "./property-shared";
-import { brokerFeeOf, isDiscountedBrokerFee } from "./broker-fee";
+import { isDiscountedBrokerFee } from "./broker-fee";
 import { rentalSchoolDistrict } from "./rental-school-district";
 export type PropertyFilters = { fee?: string; school?: string; layout?: string; station?: string; pets?: string };
 
@@ -19,7 +19,6 @@ export function stationFilterKey(label: string): string {
 export function filterProperties(properties: PublicProperty[], f: PropertyFilters) {
   const station = stationFilterKey(f.station ?? "");
   return properties.filter(p => {
-    if (f.fee === "p033" && brokerFeeOf(p) !== "p033") return false;
     if (f.fee === "discount" && !isDiscountedBrokerFee(p)) return false;
     if (f.school) { const d = rentalSchoolDistrict(p); if (d?.status !== "determined" || d.school.slug !== f.school) return false; }
     if (f.layout && (p.spec.dealType !== "rental" || p.spec.layout !== f.layout)) return false;

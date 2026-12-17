@@ -53,14 +53,14 @@ export function brokerIncomeYen(quote: string, rentYen: number): number | null {
 export const SUBTRACK_INCOME_THRESHOLD_YEN = 400_000;
 /**
  * 過去の写真付き個別掲載（2026-09-27 浦松指示）の履歴再現専用：
- * 借主の仲介手数料を0.33ヶ月（税込）とした報酬「AD＋賃料×0.33」がこの額以上。
+ * 旧方針の取込記録を再検証する場合のみ使用。
  */
 export const P033_INCOME_THRESHOLD_YEN = 300_000;
 export type TenantBrokerFee = BrokerFee;
 
-/** 借主の仲介手数料（税込）。満額＝賃料1か月＋税、半額＝0.5か月＋税（旧）、0.33ヶ月＝0.3か月＋税、無料＝0。 */
+/** Only used to replay historical intake policies. Public estimates must use brokerFeeAmount. */
 export function tenantFeeYen(rentYen: number, fee: TenantBrokerFee): number {
-  return Math.round(rentYen * BROKER_FEE_PERCENT[fee] / 100);
+  return Math.round(rentYen * (fee === "p033" ? 33 : BROKER_FEE_PERCENT[fee]) / 100);
 }
 
 /**

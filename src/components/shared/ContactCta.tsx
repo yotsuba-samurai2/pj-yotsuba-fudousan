@@ -28,7 +28,7 @@ function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacem
   const hrefs = contactCtaHrefs(businessKey);
   const base = contactBasePath(pathname) ?? "/";
   const mainlandContact = businessKey === "legal" ? getMainlandInheritanceContact(base, locale) : null;
-  const rentalKind: RentalCampaignKind | null = businessKey !== "realestate" ? null : base.startsWith("/bunkyo/chukai-033") ? "fee033" : base.startsWith("/gakku") ? "gakku" : base.startsWith("/bukken") ? "property" : null;
+  const rentalKind: RentalCampaignKind | null = businessKey !== "realestate" ? null : base.startsWith("/gakku") ? "gakku" : base.startsWith("/bukken") ? "property" : null;
   if (rentalKind) hrefs.line = rentalLineHref({ sourcePage: base, kind: rentalKind, ...(base.startsWith("/bukken/") ? { propertyId: base.split("/")[2] } : {}), ...(base.startsWith("/gakku/") && !["rentals", "sales"].includes(base.split("/")[2]) ? { school: base.split("/")[2] } : {}) }, "ja");
   const track = (action: ContactCtaAction) => {
     // 1クリック1イベント。旧イベントを重ねて送信しない。

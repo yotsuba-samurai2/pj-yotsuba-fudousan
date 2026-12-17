@@ -2,7 +2,7 @@ import { SchoolEventsTeaser } from "@/components/gakku/SchoolEventsTeaser";
 // Availability counts must be evaluated against the current review deadline.
 export const dynamic = "force-dynamic";
 import { getRentalDiscovery } from "@/lib/rental-discovery-server";
-import { RentalDiscoveryStats, RentalFeeHubLink } from "@/components/gakku/RentalDiscoveryStats";
+import { RentalDiscoveryStats } from "@/components/gakku/RentalDiscoveryStats";
 import { SCHOOL_SALE_COPY, SCHOOL_SALE_INDEX_PATH, schoolSalePath } from "@/lib/sale-school-district";
 // /gakku＝文京区の小学校 通学区域のハブ。
 // 区の公表データ（町丁目・番・号）をそのまま持つ一次データ層の入口で、
@@ -132,7 +132,6 @@ export default async function GakkuHubPage() {
           </div>
         </section>
 
-        <RentalFeeHubLink locale={locale} />
         {/* 2026-09-28 浦松指示：賃貸・売買を分けず「物件を探す」1本（学区ごとに賃貸・売買の件数を並べる /gakku/sales へ） */}
         <Link href={addLocalePrefix(SCHOOL_SALE_INDEX_PATH, locale)} className="mt-4 block rounded-xl bg-primary p-5 text-center font-semibold text-white hover:opacity-90">{SCHOOL_SALE_COPY[locale].indexTitle} →</Link>
 

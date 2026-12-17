@@ -1,6 +1,6 @@
 import { SchoolCalendarLink } from "./SchoolEventsTeaser";
 import { compileRentalDiscovery, type SchoolRentalCount } from "@/lib/rental-discovery";
-import { RentalDiscoveryStats, RentalFeeHubLink } from "./RentalDiscoveryStats";
+import { RentalDiscoveryStats } from "./RentalDiscoveryStats";
 import { RentalCampaignCta, RentalPageAnalytics } from "@/components/bukken/RentalCampaignCta";
 import { SCHOOL_SALE_COPY, SCHOOL_SALE_INDEX_PATH, schoolSalePath } from "@/lib/sale-school-district";
 import Link from "next/link";
@@ -45,7 +45,6 @@ export function SchoolRentalIndex({ properties, locale, summaries = [], market =
         <h1 className="font-serif text-2xl font-semibold text-ink sm:text-3xl">{c.indexTitle}</h1>
         <p className="mt-4 leading-relaxed text-text">{c.lead}</p>
       </header>
-      <RentalFeeHubLink locale={locale} />
       <ul className="mt-6 grid gap-3 sm:grid-cols-2">
         {listSchools().map(school => <li key={school.slug}>
           <Link href={addLocalePrefix(schoolRentalPath(school.slug), locale)} className="flex h-full items-center justify-between gap-3 rounded-xl border border-border bg-surface p-5 transition-colors hover:border-primary">
@@ -84,7 +83,6 @@ export function SchoolRentalListings({ school, properties, locale, summaries = [
         <p className="mt-3 leading-relaxed text-text">{schoolRentalLead(school, locale)}</p>
         <p className="mt-3 text-lg font-semibold text-primary">{c.count.replace("{count}", String(listings.length + schoolSummaries.length))}</p>
         <RentalDiscoveryStats stats={stats} locale={locale} />
-        <RentalFeeHubLink locale={locale} empty={stats.fee033Listings === 0} />
         <DistrictSourceNote locale={locale} />
       </header>
       <SchoolCalendarLink locale={locale} school={school.slug} />
@@ -93,7 +91,7 @@ export function SchoolRentalListings({ school, properties, locale, summaries = [
         : !schoolSummaries.length && <p className="mt-6 rounded-xl border border-border p-6 leading-relaxed text-text">{c.empty}</p>}
       <RentalComparison rows={schoolSummaries} locale={locale} market={market} listedTotal={listedRentalTotal(allGroups, summaries)} />
       <SchoolRentalFaq locale={locale} />
-      <RentalPageAnalytics kind="gakku" /><RentalCampaignCta locale={locale} sourcePage={path} kind="gakku" school={school.formalName} />
+      <RentalPageAnalytics /><RentalCampaignCta locale={locale} sourcePage={path} kind="gakku" school={school.formalName} />
       <Link href={addLocalePrefix(`/contact?intent=gakku-${school.slug}-rental`, locale)} className="mt-6 inline-block rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-white hover:opacity-90">{c.request}</Link>
       <Link href={addLocalePrefix(schoolSalePath(school.slug), locale)} className="mt-4 block text-primary underline">{SCHOOL_SALE_COPY[locale].view}</Link>
       <nav aria-label={c.back} className="mt-6 flex flex-wrap gap-5 text-sm text-primary underline">

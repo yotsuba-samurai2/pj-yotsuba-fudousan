@@ -3,7 +3,6 @@ import { RentalLineMessage } from "@/components/bukken/RentalLineMessage";
 import { getPublicPropertyBySlug, isPropertyLocaleAllowed } from "@/lib/properties";
 import { findSchoolBySlug } from "@/lib/school-district";
 import { HOME_ENTRIES, getHomeLineTopic } from "@/lib/home-conversion";
-import { FEE033_PATH } from "@/lib/rental-campaign";
 // /line — LINE中継ページ（2026-09-01 新設・浦松指示）
 //
 // 背景：X等のアプリ内ブラウザ（WebView）がLINE起動用URL（line://／ユニバーサルリンク）の
@@ -156,13 +155,13 @@ export default async function LineBridgePage({ searchParams }: { searchParams?: 
   const locale = await getRequestLocale();
   const c = COPY[locale] ?? COPY.ja;
   const query = await searchParams ?? {};
-  const campaign = typeof query.campaign === "string" && ["fee033", "gakku", "property", "external"].includes(query.campaign) ? query.campaign : null;
+  const campaign = typeof query.campaign === "string" && ["gakku", "property", "external"].includes(query.campaign) ? query.campaign : null;
   const slug = typeof query.property === "string" && /^[a-z0-9-]{1,180}$/.test(query.property) ? query.property : null;
   const topic = campaign ? null : getHomeLineTopic(query.topic);
   const candidate = campaign && slug ? await getPublicPropertyBySlug(slug) : null;
   const property = candidate && isPropertyLocaleAllowed(candidate, locale) ? candidate : null;
   const school = typeof query.school === "string" ? findSchoolBySlug(query.school) : undefined;
-  const from = typeof query.from === "string" && (/^\/(?:gakku(?:\/[a-z-]+){0,2}|bukken|ryokin)$/.test(query.from) || query.from === FEE033_PATH || query.from === "/") ? query.from : FEE033_PATH;
+  const from = typeof query.from === "string" && (/^\/(?:gakku(?:\/[a-z-]+){0,2}|bukken|ryokin)$/.test(query.from) || query.from === "/") ? query.from : "/bukken";
   const source = property ? `/bukken/${property.slug}` : from;
   const message = campaign ? [
     { ja: "賃貸物件について相談します。募集状況の確認をお願いします。", en: "I would like to ask about a rental. Please check its availability.", "zh-tw": "想諮詢租屋，請確認招租狀況。", zh: "想咨询租房，请确认招租状态。" }[locale],

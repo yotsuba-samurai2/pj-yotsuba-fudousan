@@ -1,5 +1,4 @@
 import { PropertyCard } from "@/components/bukken/PropertyCard";
-import { BrokerFeeDetails } from "@/components/bukken/BrokerFeeDetails";
 import { RentalCampaignCta } from "@/components/bukken/RentalCampaignCta";
 import { rentalSchoolDistrict, schoolRentalPath } from "@/lib/rental-school-district";
 // Property data changes independently of deploys, so resolve it on each request.
@@ -100,7 +99,7 @@ export default async function BukkenDetailPage({ params }: Props) {
     const current = await getPublishedProperties(locale);
     const related = current.filter(p => {
       const d = rentalSchoolDistrict(p);
-      return closed.schoolSlug ? d?.status === "determined" && d.school.slug === closed.schoolSlug : brokerFeeOf(p) === "p033";
+      return closed.schoolSlug ? d?.status === "determined" && d.school.slug === closed.schoolSlug : p.dealType === "rental";
     }).slice(0, 6);
     return <article className="mx-auto max-w-3xl px-4 py-12"><h1 className="font-serif text-2xl font-semibold">{closedCopy(locale)}</h1><Link href={addLocalePrefix(closed.schoolSlug ? schoolRentalPath(closed.schoolSlug) : "/gakku/rentals", locale)} className="mt-5 inline-block text-primary underline">{{ ja: "現在募集中の物件を学区から探す", en: "Find current rentals by school district", "zh-tw": "依學區尋找目前招租物件", zh: "按学区查找目前招租房源" }[locale]}</Link><div className="mt-6 space-y-3">{related.map(p => <PropertyCard key={p.slug} p={p} locale={locale} />)}</div><RentalCampaignCta locale={locale} sourcePage="/gakku/rentals" kind="property" school={closed.schoolSlug ?? undefined} /></article>;
   }
@@ -168,11 +167,10 @@ export default async function BukkenDetailPage({ params }: Props) {
               <span>{brokerFeeLine(p, locale)}</span>
             </p>
           )}
-          {brokerFeeAmountLabel(p, locale) && <p className="mt-3 text-xl font-semibold text-primary">{brokerFeeAmountLabel(p, locale)} {brokerFeeOf(p) === "p033" && <a href="#brokerage-comparison" className="ml-3 text-sm font-normal underline">{{ ja: "計算比較を見る", en: "See calculation", "zh-tw": "查看計算比較", zh: "查看计算比较" }[locale]}</a>}</p>}
+          {brokerFeeAmountLabel(p, locale) && <p className="mt-3 text-xl font-semibold text-primary">{brokerFeeAmountLabel(p, locale)}</p>}
         </header>
 
         <PropertySchoolDistrict property={base} locale={locale} />
-        <BrokerFeeDetails property={p} locale={locale} />
 
         {/* 必要表示事項（規約別表のインターネット広告列＝原本目視2026-09-01）。行は落とさず区分だけ付ける */}
         {sectionOrder(p.dealType).map((sec) => {
