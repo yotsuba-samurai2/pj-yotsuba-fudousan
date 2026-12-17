@@ -640,8 +640,8 @@ export default async function Page() {
             {c.answerBlock}
           </p>
         </header>
-        <section className="mt-6 rounded-xl border border-primary/25 bg-primary-tint p-5"><h2 className="text-xl font-semibold">{locale === "ja" ? "賃貸の仲介手数料" : RENTAL_CAMPAIGN_COPY[locale].fee}</h2><p className="mt-3 leading-7">{RENTAL_CAMPAIGN_COPY[locale].definition}</p>{locale === "ja" && <Link href="/bunkyo/chukai-033" className="mt-3 inline-block text-primary underline">{RENTAL_CAMPAIGN_COPY[locale].fee}</Link>}</section>
-        <RentalCampaignCta locale={locale} kind="fee033" sourcePage="/ryokin" />
+        <section className="mt-6 rounded-xl border border-primary/25 bg-primary-tint p-5"><h2 className="text-xl font-semibold">{locale === "ja" ? "賃貸の仲介手数料" : RENTAL_CAMPAIGN_COPY[locale].fee}</h2><p className="mt-3 leading-7">{RENTAL_CAMPAIGN_COPY[locale].definition}</p></section>
+        <RentalCampaignCta locale={locale} kind="external" sourcePage="/ryokin" />
 
 
         {c.sections.map((s) => (

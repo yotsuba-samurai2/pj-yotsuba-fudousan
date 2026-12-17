@@ -24,12 +24,11 @@ describe("学区のご家族向けQA", () => {
     expect(a).toContain("四葉不動産では");
     expect(a).not.toContain("とされています");
   });
-  it("0.33ヶ月は「表示している物件」に限る書き方", () => {
-    expect(SCHOOL_RENTAL_HUB_FAQ.ja[2].a).toContain("「仲介手数料0.33ヶ月」と表示している物件");
-  });
-  it("法人契約の0.33ヶ月も「表示している物件」に限る書き方", () => {
-    const [it] = pickFaqJa(["法人契約でも、仲介手数料0.33ヶ月の対象になりますか？"]);
-    expect(it.a).toContain("「仲介手数料0.33ヶ月」と表示している物件");
+  it("学区と法人の案内では廃止した料率を提示しない", () => {
+    for (const locale of LOCALES) expect(JSON.stringify(SCHOOL_RENTAL_HUB_FAQ[locale])).not.toMatch(/0\.3/);
+    const [corporate] = pickFaqJa(["法人契約の仲介手数料はどう確認できますか？"]);
+    expect(corporate.a).toContain("内訳");
+    expect(corporate.a).not.toMatch(/0\.3/);
   });
   it("税務・融資の判断は専門家・金融機関に委ねる", () => {
     expect(SCHOOL_SALE_HUB_FAQ.ja.items[0].a).toContain("金融機関の審査で決まります");

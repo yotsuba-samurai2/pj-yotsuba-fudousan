@@ -1,15 +1,16 @@
-import { getColumnSwitchLocales } from "../column-language-links";
 import React from "react";
+import { RENTAL_CAMPAIGN_COPY } from "../rental-campaign";
+import { brokerFeeCopy } from "../broker-fee";
+import { RentalEntry } from "@/components/bukken/RentalEntry";
+import { publicSpec } from "../property-public-projection";
 import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
-import { brokerFeeAmount, brokerFeeBadge, fee033Comparison } from "../broker-fee";
+import { brokerFeeAmount, brokerFeeBadge, brokerFeeRate } from "../broker-fee";
 import { rentalCostYen, rentalFeeFaq, rentalInitialSubtotal } from "../rental-costs";
 import { buildRealEstateListingJsonLd } from "../property-jsonld";
 import { PropertyQa } from "@/components/bukken/PropertyQa";
-import { BrokerFeeDetails } from "@/components/bukken/BrokerFeeDetails";
 import { RentalDiscoveryStats } from "@/components/gakku/RentalDiscoveryStats";
 import { compilePrivateSchoolCounts } from "../rental-discovery";
-import { fee033HubListings } from "../fee033-hub";
 import { filterProperties } from "../property-filters";
 import type { PublicProperty, RentalSpec } from "../property-shared";
 import type { RentalFeed } from "../school-rental-feed";
@@ -23,27 +24,38 @@ const fee = (v?: RentalSpec["brokerFee"]) => ({ ...p, spec: { ...p.spec, brokerF
 const urls = { url: "https://luck428.com/bukken/fee-test-101", siteUrl: "https://luck428.com", inLanguage: "ja", images: [] };
 
 describe("料金の全出力が物件の正本に一致する", () => {
-  it("税込0.33・85,800円がbadge/比較/FAQ/JSON-LDで一致", () => {
-    expect(brokerFeeBadge(p, "ja")).toBe("仲介手数料 0.33ヶ月（税込）");
-    expect(brokerFeeAmount(p)).toBe(85800);
-    expect(fee033Comparison(p)).toEqual({ amount: 85800, reference: 286000, difference: 200200 });
-    const faqHtml = renderToStaticMarkup(<PropertyQa property={p} locale="ja" />);
-    const comparison = renderToStaticMarkup(<BrokerFeeDetails property={p} locale="ja" />);
-    expect(faqHtml).toContain("85,800円（税込）");
-    expect(faqHtml).not.toContain("仲介手数料＝賃料1ヶ月");
-    expect(comparison).toContain("200,200");
-    const json = buildRealEstateListingJsonLd(p, "ja", urls);
-    expect((json.offers as Record<string, unknown>).price).toBe(260000); // rent must not become brokerage fee
-    expect((json.offers as Record<string, unknown>).description).toContain("85,800円（税込）");
-    expect((json.offers as Record<string, unknown>).description).toContain("0.33ヶ月");
-    expect(rentalInitialSubtotal(p)).toBe(885800);
+  it("公開用のコピーだけから旧設定を除去し、他の料金と元データを保つ", () => {
+    expect(publicSpec(p.spec)).not.toHaveProperty("brokerFee");
+    expect(p.spec).toHaveProperty("brokerFee", "p033");
+    for (const current of ["full", "half", "free"] as const) {
+      expect(publicSpec(fee(current).spec)).toHaveProperty("brokerFee", current);
+    }
+  });
+  it("4言語の広告・絞り込み・学区導線に旧販促と旧リンクを出さない", () => {
+    for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
+      const html = renderToStaticMarkup(<RentalEntry locale={locale} />);
+      expect(html).toContain("/gakku/rentals");
+      expect(html + JSON.stringify([brokerFeeCopy(locale), RENTAL_CAMPAIGN_COPY[locale]]))
+        .not.toMatch(/0\.3|p033|chukai-033/);
+    }
+  });
+  it("旧設定は4言語のFAQ、構造化データ、金額、小計に出さず、募集賃料を保つ", () => {
+    expect(brokerFeeAmount(p)).toBeNull();
+    expect(brokerFeeRate("p033")).toBeNull();
+    expect(rentalInitialSubtotal(p)).toBeNull();
+    for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
+      expect(brokerFeeBadge(p, locale)).toBeNull();
+      const faq = renderToStaticMarkup(<PropertyQa property={p} locale={locale} />);
+      const json = buildRealEstateListingJsonLd(p, locale, urls);
+      expect((json.offers as Record<string, unknown>).price).toBe(260000);
+      expect((json.offers as Record<string, unknown>).description).toBeUndefined();
+      expect(faq + JSON.stringify(json)).not.toMatch(/0\.3|85,800|885,800|p033/);
+    }
   });
   it("対象外・無料・未設定で0.33バッジ/比較を出さず、不明を満額へ補完しない", () => {
     for (const value of ["full", "free", "half", undefined] as const) {
       const property = fee(value);
       expect(brokerFeeBadge(property, "ja") ?? "").not.toContain("0.33");
-      expect(fee033Comparison(property)).toBeNull();
-      expect(renderToStaticMarkup(<BrokerFeeDetails property={property} locale="ja" />)).toBe("");
     }
     expect(brokerFeeAmount(fee())).toBeNull();
     expect(rentalInitialSubtotal(fee())).toBeNull();
@@ -52,22 +64,22 @@ describe("料金の全出力が物件の正本に一致する", () => {
   });
   it("4言語すべての物件FAQが同じ料金区分を反映", () => {
     for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
-      expect(rentalFeeFaq(p, locale)[0][1]).toContain("85,800");
+      expect(rentalFeeFaq(p, locale)[0][1]).not.toContain("85,800");
       expect(rentalFeeFaq(fee("free"), locale)[0][1]).not.toContain("0.33");
     }
   });
   it("端数と未確認費用・万円・か月表記を扱い不明を0にしない", () => {
-    expect(brokerFeeAmount({ ...p, priceYen: 100001 })).toBe(33000);
+    expect(brokerFeeAmount({ ...fee("full"), priceYen: 100001 })).toBe(110001);
     expect(rentalCostYen("1.5万円", 260000)).toBe(15000);
     expect(rentalCostYen("1か月", 260000)).toBe(260000);
     expect(rentalCostYen("不要", 260000)).toBe(0);
     for (const v of ["", "未確認", "1ヶ月＋税", "賃料等の50%", "1ヶ月（償却あり）"]) expect(rentalCostYen(v, 260000)).toBeNull();
   });
-  it("ハブは文京区公開対象だけ、同一住戸の重複や終了・他地域を数えない", () => {
-    const data = fee033HubListings([p, { ...p, slug: "duplicate-101" }, { ...p, status: "closed" }, { ...p, locationText: "新宿区西新宿1-1-1" }, { ...fee("full"), title: "別建物 102", slug: "other" }]);
-    expect(data.published).toHaveLength(2); expect(data.eligible).toHaveLength(1);
-    expect(filterProperties(data.published, { fee: "p033" })).toHaveLength(1);
-    expect(filterProperties(data.published, { pets: "allowed" })).toHaveLength(0);
+  it("旧リンクは割引対象を誤認させず、他の検索条件を保つ", () => {
+    const all = [p, fee("full"), fee("free")];
+    expect(filterProperties(all, { fee: "p033" })).toEqual(all);
+    expect(filterProperties(all, { fee: "discount" })).toEqual([fee("free")]);
+    expect(filterProperties(all, { fee: "p033", pets: "allowed" })).toHaveLength(0);
   });
   it("広告不可物件を集計したHTMLに名称・部屋・住所・賃料等が漏れない", () => {
     const secret = "PRIVATE-SECRET-BUILDING";
@@ -78,13 +90,9 @@ describe("料金の全出力が物件の正本に一致する", () => {
     expect(result).not.toBeNull();
     expect(compilePrivateSchoolCounts([feed], [], new Date("2026-09-27T04:00:00Z"))).toBeNull();
     expect(Object.values(result!.counts).reduce((a,b) => a+b, 0)).toBe(1);
-    const html = renderToStaticMarkup(<RentalDiscoveryStats locale="ja" stats={{ slug: "nezu", publicListings: 0, fee033Listings: 0, advertisingAllowedListings: 0, privateAvailableListings: result!.counts.nezu, totalAvailableListings: result!.counts.nezu, updatedAt: result!.checkedAt }} />);
+    const html = renderToStaticMarkup(<RentalDiscoveryStats locale="ja" stats={{ slug: "nezu", publicListings: 0, advertisingAllowedListings: 0, privateAvailableListings: result!.counts.nezu, totalAvailableListings: result!.counts.nezu, updatedAt: result!.checkedAt }} />);
     for (const value of [secret, "909", "299999", summary.address, "secret-id"]) expect(html).not.toContain(value);
     expect(html).toContain("紹介可能物件（非公開）");
     expect(html).not.toContain("広告掲載できない");
   });
-});
-
-it("limits the Japanese fee hub language links to existing translations", () => {
-  expect(getColumnSwitchLocales("/bunkyo/chukai-033", {}, "ja")).toEqual(["ja"]);
 });

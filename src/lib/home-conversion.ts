@@ -34,7 +34,6 @@ export const HOME_ENTRIES = {
     "iguide": "相続不動産の選択肢を見る",
     "iline": "相続した不動産をLINEで相談",
     "global": "日本語・英語・中国語でのお部屋探し",
-    "fee": "対象賃貸の仲介手数料0.33ヶ月（税込）について",
     "reply": "LINEは代表に直接届きます。24時間受付・順次返信。",
     "lines": {
       "family": "文京区の学区で住まいを探しています。\n希望の小学校またはエリア：\n家賃または購入予算：\n入居希望時期：",
@@ -67,7 +66,6 @@ export const HOME_ENTRIES = {
     "iguide": "Explore your options",
     "iline": "Ask about inherited property on LINE",
     "global": "Housing help in Japanese, English and Chinese",
-    "fee": "About the 0.33-month brokerage fee on eligible rentals (tax included)",
     "reply": "LINE goes directly to our representative. Messages are accepted anytime and answered in turn.",
     "lines": {
       "family": "I am looking for a home in a Bunkyo school district.\nSchool or area:\nRent or purchase budget:\nPreferred move-in date:",
@@ -100,7 +98,6 @@ export const HOME_ENTRIES = {
     "iguide": "了解繼承房產的處理方式",
     "iline": "用LINE諮詢繼承房產",
     "global": "日文、英文及中文找房服務",
-    "fee": "適用物件的仲介費為0.33個月租金（含稅）",
     "reply": "LINE訊息由代表親自接收，可隨時留言，按順序回覆。",
     "lines": {
       "family": "我正在按文京區的小學學區找房。\n希望就讀的學校或地區：\n租金或購屋預算：\n預計入住時間：",
@@ -133,7 +130,6 @@ export const HOME_ENTRIES = {
     "iguide": "了解继承房产的选择",
     "iline": "用LINE咨询继承的房产",
     "global": "日语、英语和中文找房服务",
-    "fee": "适用房源的中介费为0.33个月租金（含税）",
     "reply": "LINE消息由代表本人接收。可随时留言，按顺序回复。",
     "lines": {
       "family": "我想按文京区的小学学区找房。\n心仪的学校或地区：\n租金或购房预算：\n希望入住的时间：",

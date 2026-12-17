@@ -142,15 +142,15 @@ export function validateRentalImport(input: unknown, now: Date, mode: "draft" | 
     if (v.source.provider === "eslife" && label === "メール") continue;
     if (p033Policy && label === "取得元") {
       const fee = v.property.spec.dealType === "rental" ? v.property.spec.brokerFee : undefined;
-      if (fee !== "p033") { reasons.push("写真付き個別掲載は借主の仲介手数料を0.33ヶ月に設定してください"); continue; }
+      if (fee !== "p033") { reasons.push("過去の取込方針と手数料条件が一致しません"); continue; }
       const income = subtrackIncomeYen(quote, v.source.rent.yen, "p033");
       if (income === null) reasons.push("取得元の掲載料条件を確定できません");
-      else if (income < P033_INCOME_THRESHOLD_YEN) reasons.push(`ADと借主手数料（0.33ヶ月）の合計が30万円未満です（${income}円）`);
+      else if (income < P033_INCOME_THRESHOLD_YEN) reasons.push(`ADと旧借主手数料の合計が30万円未満です（${income}円）`);
       continue;
     }
     if (subtrackPolicy && label === "取得元") {
       const fee = v.property.spec.dealType === "rental" ? v.property.spec.brokerFee : undefined;
-      if (!fee) { reasons.push("サブトラックは借主の仲介手数料（満額・0.33ヶ月・無料）をアットホームと同じに設定してください"); continue; }
+      if (!fee) { reasons.push("サブトラックは借主の仲介手数料をアットホームと同じに設定してください"); continue; }
       const income = subtrackIncomeYen(quote, v.source.rent.yen, fee);
       if (income === null) reasons.push("取得元の掲載料条件を確定できません");
       else if (income <= SUBTRACK_INCOME_THRESHOLD_YEN) reasons.push(`ADと借主手数料の合計が40万円以下です（${income}円）`);

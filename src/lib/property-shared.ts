@@ -153,7 +153,7 @@ export type RentalSpec = {
   contractType: string;
   contractPeriod: string;
   conditions: string;
-  /** 借主の仲介手数料（満額・0.33ヶ月・無料。半額は旧データのみ）。満額以外は一覧と物件ページに表示（src/lib/broker-fee.ts）。 */
+  /** 借主の仲介手数料。p033 は過去の記録にのみ存在し、公開・新規設定しない。 */
   brokerFee?: "full" | "half" | "p033" | "free";
 };
 

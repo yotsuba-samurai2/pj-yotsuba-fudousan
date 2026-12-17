@@ -1,14 +1,13 @@
 import { isSchoolRentalSnapshotCurrent } from "./school-rental-freshness";
 import type { LangCode } from "@/config/languages";
 import type { PublicProperty } from "./property-shared";
-import { brokerFeeOf } from "./broker-fee";
 import { groupSchoolRentals } from "./rental-school-district";
 import { lookupDistrictByAddress, listSchools } from "./school-district";
 import { sameUnit, feedSchema, splitUnit, SCHOOL_RENTAL_MIN_RENT_YEN, SCHOOL_RENTAL_MIN_AREA_SQM, type RentalFeed, type RentalSummary, type PublicRentalSummary } from "./school-rental-feed";
 import { registeredRentalIdentity } from "./registered-rental-identity";
 
 export type SchoolRentalCount = {
-  slug: string; publicListings: number; fee033Listings: number;
+  slug: string; publicListings: number;
   advertisingAllowedListings: number;
   /** Null means no complete confirmed snapshot is available; it does not mean zero. */
   privateAvailableListings: number | null; totalAvailableListings: number | null;
@@ -44,13 +43,12 @@ export function compileRentalDiscovery(properties: readonly PublicProperty[], su
     const listings = groups.get(school.slug) ?? [];
     const feed = acceptedSummaries.filter(r => r.schoolSlug === school.slug);
     const publicListings = listings.length + feed.length;
-    return { slug: school.slug, publicListings, fee033Listings: listings.filter(p => brokerFeeOf(p) === "p033").length,
+    return { slug: school.slug, publicListings,
       advertisingAllowedListings: publicListings, privateAvailableListings: privateCounts?.counts[school.slug] ?? null, totalAvailableListings: privateCounts ? publicListings + (privateCounts.counts[school.slug] ?? 0) : null,
       updatedAt: latest([checkedAt, privateCounts?.checkedAt, ...listings.map(p => p.infoUpdatedAt), ...feed.map(r => r.checkedAt)]) };
   });
   return { groups, summaries: acceptedSummaries, schools,
     totalPublicListings: schools.reduce((sum, s) => sum + s.publicListings, 0),
-    totalFee033Listings: schools.reduce((sum, s) => sum + s.fee033Listings, 0),
     updatedAt: latest(schools.map(s => s.updatedAt)) };
 }
 

@@ -49,7 +49,7 @@ describe("写真付き個別掲載：借主手数料0.33ヶ月で AD＋賃料×0
     for (const fee of ["full", "free", null] as const) {
       const r = validateRentalImport(candidate(200000, "AD 2ヶ月", fee), NOW, "published");
       expect(r.ok).toBe(false);
-      if (!r.ok) expect(r.reasons.join()).toContain("0.33ヶ月に設定してください");
+      if (!r.ok) expect(r.reasons.join()).toContain("過去の取込方針と手数料条件が一致しません");
     }
   });
   it("ADが確定できない部屋は拒否する", () => {

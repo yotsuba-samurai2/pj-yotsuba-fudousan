@@ -1,5 +1,4 @@
 import { RentalCampaignCta } from "@/components/bukken/RentalCampaignCta";
-import { RENTAL_CAMPAIGN_COPY } from "@/lib/rental-campaign";
 import { filterProperties, rentalStations, stationFilterKey } from "@/lib/property-filters";
 import { listSchools } from "@/lib/school-district";
 // Availability expiry must be evaluated on each request, even if the worker is offline.
@@ -91,7 +90,6 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
-/** ?fee=discount で「仲介手数料 0.33ヶ月・無料」（旧データの半額を含む）の賃貸だけに絞る（ATBB→athome 手数料判定ルール v1.6） */
 export default async function BukkenListPage({ searchParams }: { searchParams?: Promise<Record<string, string | string[] | undefined>> }) {
   const locale = await getRequestLocale();
   const c = COPY[locale] ?? COPY.ja;
@@ -100,7 +98,7 @@ export default async function BukkenListPage({ searchParams }: { searchParams?: 
   const query = await searchParams ?? {};
   const value = (key: string) => typeof query[key] === "string" ? query[key] as string : "";
   const feeFilter = value("fee") === "discount";
-  const filters = { fee: value("fee"), school: value("school"), layout: value("layout"), station: value("station"), pets: value("pets") };
+  const filters = { fee: feeFilter ? "discount" : "", school: value("school"), layout: value("layout"), station: value("station"), pets: value("pets") };
   const published = await getPublishedProperties(locale);
   const discountCount = published.filter(isDiscountedBrokerFee).length;
   const visible = filterProperties(published, filters);
@@ -134,7 +132,7 @@ export default async function BukkenListPage({ searchParams }: { searchParams?: 
 
         <form action={addLocalePrefix("/bukken", locale)} className="mt-5 rounded-xl border border-border p-4">
           <fieldset><legend className="font-semibold">{labels[0]}</legend><div className="mt-3 grid gap-3 sm:grid-cols-2">
-            <label className="text-sm">{labels[2]}<select name="fee" defaultValue={filters.fee} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option><option value="p033">{RENTAL_CAMPAIGN_COPY[locale].fee}</option><option value="discount">{fee.filter}</option></select></label>
+            <label className="text-sm">{labels[2]}<select name="fee" defaultValue={filters.fee} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option><option value="discount">{fee.filter}</option></select></label>
             <label className="text-sm">{labels[3]}<select name="school" defaultValue={filters.school} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option>{listSchools().map(s => <option key={s.slug} value={s.slug}>{s.formalName}</option>)}</select></label>
             <label className="text-sm">{labels[4]}<select name="layout" defaultValue={filters.layout} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option>{layouts.map(v => <option key={v}>{v}</option>)}</select></label>
             <label className="text-sm">{labels[5]}<select name="station" defaultValue={stationFilterKey(filters.station)} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option>{stations.map(v => <option key={v} value={v}>{v}</option>)}</select></label>
