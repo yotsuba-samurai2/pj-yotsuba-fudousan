@@ -1,8 +1,72 @@
 {
   "dryRun": false,
-  "runAt": "2026-12-16T13:53:27.989Z",
-  "todayJst": "2026-12-16",
-  "targets": [],
+  "runAt": "2026-12-17T09:09:04.545Z",
+  "todayJst": "2026-12-17",
+  "targets": [
+    {
+      "key": "labor:age-friendly-konenrei-roudosha-anzen-eisei-tento-saigai-boshi",
+      "business": "labor",
+      "slug": "age-friendly-konenrei-roudosha-anzen-eisei-tento-saigai-boshi",
+      "title": "70歳就業時代の高年齢労働者の安全——エイジフレンドリーガイドラインと転倒・腰痛・熱中症対策",
+      "date": "2026-12-16",
+      "category": "労働安全衛生",
+      "path": "/labor/column/age-friendly-konenrei-roudosha-anzen-eisei-tento-saigai-boshi"
+    },
+    {
+      "key": "labor:izoku-kosei-nenkin-2025-kaisei-danjosa-5nen-yuki-2028",
+      "business": "labor",
+      "slug": "izoku-kosei-nenkin-2025-kaisei-danjosa-5nen-yuki-2028",
+      "title": "遺族厚生年金の2025年改正——子のない配偶者への給付が原則5年の有期に（2028年4月から段階施行）",
+      "date": "2026-12-16",
+      "category": "社会保険",
+      "path": "/labor/column/izoku-kosei-nenkin-2025-kaisei-danjosa-5nen-yuki-2028"
+    },
+    {
+      "key": "legal:manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha",
+      "business": "legal",
+      "slug": "manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha",
+      "title": "マンション管理業を始めるには｜マンション管理適正化法の登録と管理業務主任者の設置",
+      "date": "2026-12-16",
+      "category": "許認可・開業の手続き（行政書士の実務から）",
+      "path": "/legal/column/manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha"
+    },
+    {
+      "key": "legal:souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki",
+      "business": "legal",
+      "slug": "souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki",
+      "title": "相続した預貯金の手続｜残高証明書・取引履歴の取り寄せと金融機関ごとの必要書類",
+      "date": "2026-12-16",
+      "category": "相続の手続き（行政書士の実務から）",
+      "path": "/legal/column/souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki"
+    },
+    {
+      "key": "realestate:chugokugo-pro-takkengyo-menkyo-hosho-kyokai-partner-kakunin",
+      "business": "realestate",
+      "slug": "chugokugo-pro-takkengyo-menkyo-hosho-kyokai-partner-kakunin",
+      "title": "日本の不動産会社（宅建業者）が合法か、どう確認しますか？免許番号・保証協会・取引態様の見分け方",
+      "date": "2026-12-16",
+      "category": "投資・事業用不動産",
+      "path": "/column/chugokugo-pro-takkengyo-menkyo-hosho-kyokai-partner-kakunin"
+    },
+    {
+      "key": "realestate:neko-dobutsu-cafe-bukken-tenji-inshoku-nijyu-kyoninka",
+      "business": "realestate",
+      "slug": "neko-dobutsu-cafe-bukken-tenji-inshoku-nijyu-kyoninka",
+      "title": "猫カフェ・動物カフェの物件を借りる前に——「展示」の動物取扱業登録と飲食店営業許可、二重の許認可で詰まる点",
+      "date": "2026-12-16",
+      "category": "投資・事業用不動産",
+      "path": "/column/neko-dobutsu-cafe-bukken-tenji-inshoku-nijyu-kyoninka"
+    },
+    {
+      "key": "realestate:souzoku-genya-shoho-nijihigai-baikyaku-tehanashi",
+      "business": "realestate",
+      "slug": "souzoku-genya-shoho-nijihigai-baikyaku-tehanashi",
+      "title": "原野商法で買った山林・別荘地を相続した——「買い取る」勧誘（二次被害）に注意し、出口を考える",
+      "date": "2026-12-16",
+      "category": "相続",
+      "path": "/column/souzoku-genya-shoho-nijihigai-baikyaku-tehanashi"
+    }
+  ],
   "held": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1037,11 +1101,196 @@
       "qualityHoldReasons": [
         "公開レビュー記録が未登録です"
       ]
+    },
+    {
+      "key": "labor:hoikushi-haichi-kijun-2024-tanjikan-jokin-kanzan-roumu",
+      "business": "labor",
+      "slug": "hoikushi-haichi-kijun-2024-tanjikan-jokin-kanzan-roumu",
+      "title": "2024年度の保育士配置基準改正、短時間保育士と常勤換算の労務は？",
+      "date": "2026-12-13",
+      "category": "業種別の労務管理",
+      "path": "/labor/column/hoikushi-haichi-kijun-2024-tanjikan-jokin-kanzan-roumu",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "legal:jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo",
+      "business": "legal",
+      "slug": "jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo",
+      "title": "自筆証書遺言を法務局に預けると検認が要らなくなる？保管制度の使い方",
+      "date": "2026-12-13",
+      "category": "相続の手続き（行政書士の実務から）",
+      "path": "/legal/column/jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "labor:hikkoshi-gyo-hanboki-shuchu-1nen-henkei-kaizen-kijun-roumu",
+      "business": "labor",
+      "slug": "hikkoshi-gyo-hanboki-shuchu-1nen-henkei-kaizen-kijun-roumu",
+      "title": "引越業の繁忙期集中に対応する1年単位の変形労働時間制と改善基準告示の労務",
+      "date": "2026-12-14",
+      "category": "業種別の労務管理",
+      "path": "/labor/column/hikkoshi-gyo-hanboki-shuchu-1nen-henkei-kaizen-kijun-roumu",
+      "qualityHoldReasons": [
+        "公開レビューの確認日または有効期限が不正・期限切れです"
+      ]
+    },
+    {
+      "key": "labor:tokutei-ginou-ringyo-tetsudo-mokuzai-shin4bunya-roumu",
+      "business": "labor",
+      "slug": "tokutei-ginou-ringyo-tetsudo-mokuzai-shin4bunya-roumu",
+      "title": "特定技能の新分野（林業・鉄道・木材産業）で外国人を受け入れるときの労働時間と社会保険の設計",
+      "date": "2026-12-14",
+      "category": "外国人雇用",
+      "path": "/labor/column/tokutei-ginou-ringyo-tetsudo-mokuzai-shin4bunya-roumu",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "legal:kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan",
+      "business": "legal",
+      "slug": "kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan",
+      "title": "高度専門職・高度人材が親を日本に呼ぶときの在留（特定活動）の要件と手続き（中国・台湾籍向け）",
+      "date": "2026-12-14",
+      "category": "在留資格の手続き（行政書士の実務から）",
+      "path": "/legal/column/kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "legal:tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan",
+      "business": "legal",
+      "slug": "tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan",
+      "title": "特定技能に追加された4分野（自動車運送・鉄道・林業・木材産業）の受入れと協議会加入の手続き",
+      "date": "2026-12-14",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan",
+      "qualityHoldReasons": [
+        "公開レビューの確認日または有効期限が不正・期限切れです"
+      ]
+    },
+    {
+      "key": "realestate:chugokugo-buyer-teiki-shakuchiken-mansion-zonzoku-kaitai-dd",
+      "business": "realestate",
+      "slug": "chugokugo-buyer-teiki-shakuchiken-mansion-zonzoku-kaitai-dd",
+      "title": "定期借地権付き分譲マンションを買うときの残存期間・解体準備金・ローンの確認点（中国語投資家向け）",
+      "date": "2026-12-14",
+      "category": "投資・事業用不動産",
+      "path": "/column/chugokugo-buyer-teiki-shakuchiken-mansion-zonzoku-kaitai-dd",
+      "qualityHoldReasons": [
+        "公開レビューの確認日または有効期限が不正・期限切れです"
+      ]
+    },
+    {
+      "key": "realestate:chugokugo-pro-gaikoku-hojin-meigi-touki-sensei-kyojutsu-apostille",
+      "business": "realestate",
+      "slug": "chugokugo-pro-gaikoku-hojin-meigi-touki-sensei-kyojutsu-apostille",
+      "title": "外国法人名義で日本の不動産を登記するとき、宣誓供述書とアポスティーユは？",
+      "date": "2026-12-14",
+      "category": "投資・事業用不動産",
+      "path": "/column/chugokugo-pro-gaikoku-hojin-meigi-touki-sensei-kyojutsu-apostille",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "realestate:souzoku-shikichiken-touki-nashi-kodai-mansion-bunri-shobun-baikyaku",
+      "business": "realestate",
+      "slug": "souzoku-shikichiken-touki-nashi-kodai-mansion-bunri-shobun-baikyaku",
+      "title": "敷地権の登記がない古い区分マンションを相続したときの分離処分と売却の進め方",
+      "date": "2026-12-14",
+      "category": "相続",
+      "path": "/column/souzoku-shikichiken-touki-nashi-kodai-mansion-bunri-shobun-baikyaku",
+      "qualityHoldReasons": [
+        "公開レビューの確認日または有効期限が不正・期限切れです"
+      ]
+    },
+    {
+      "key": "realestate:bouldering-climbing-gym-bukken-youto-henko-kenchiku-kakunin",
+      "business": "realestate",
+      "slug": "bouldering-climbing-gym-bukken-youto-henko-kenchiku-kakunin",
+      "title": "ボルダリング・クライミングジムは、どんな物件で開けますか？用途地域と用途変更の確認申請",
+      "date": "2026-12-16",
+      "category": "投資・事業用不動産",
+      "path": "/column/bouldering-climbing-gym-bukken-youto-henko-kenchiku-kakunin",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
     }
   ],
   "scheduled": [],
   "ok": false,
-  "published": [],
+  "published": [
+    {
+      "key": "labor:age-friendly-konenrei-roudosha-anzen-eisei-tento-saigai-boshi",
+      "business": "labor",
+      "slug": "age-friendly-konenrei-roudosha-anzen-eisei-tento-saigai-boshi",
+      "title": "70歳就業時代の高年齢労働者の安全——エイジフレンドリーガイドラインと転倒・腰痛・熱中症対策",
+      "date": "2026-12-16",
+      "category": "労働安全衛生",
+      "path": "/labor/column/age-friendly-konenrei-roudosha-anzen-eisei-tento-saigai-boshi"
+    },
+    {
+      "key": "labor:izoku-kosei-nenkin-2025-kaisei-danjosa-5nen-yuki-2028",
+      "business": "labor",
+      "slug": "izoku-kosei-nenkin-2025-kaisei-danjosa-5nen-yuki-2028",
+      "title": "遺族厚生年金の2025年改正——子のない配偶者への給付が原則5年の有期に（2028年4月から段階施行）",
+      "date": "2026-12-16",
+      "category": "社会保険",
+      "path": "/labor/column/izoku-kosei-nenkin-2025-kaisei-danjosa-5nen-yuki-2028"
+    },
+    {
+      "key": "legal:manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha",
+      "business": "legal",
+      "slug": "manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha",
+      "title": "マンション管理業を始めるには｜マンション管理適正化法の登録と管理業務主任者の設置",
+      "date": "2026-12-16",
+      "category": "許認可・開業の手続き（行政書士の実務から）",
+      "path": "/legal/column/manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha"
+    },
+    {
+      "key": "legal:souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki",
+      "business": "legal",
+      "slug": "souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki",
+      "title": "相続した預貯金の手続｜残高証明書・取引履歴の取り寄せと金融機関ごとの必要書類",
+      "date": "2026-12-16",
+      "category": "相続の手続き（行政書士の実務から）",
+      "path": "/legal/column/souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki"
+    },
+    {
+      "key": "realestate:chugokugo-pro-takkengyo-menkyo-hosho-kyokai-partner-kakunin",
+      "business": "realestate",
+      "slug": "chugokugo-pro-takkengyo-menkyo-hosho-kyokai-partner-kakunin",
+      "title": "日本の不動産会社（宅建業者）が合法か、どう確認しますか？免許番号・保証協会・取引態様の見分け方",
+      "date": "2026-12-16",
+      "category": "投資・事業用不動産",
+      "path": "/column/chugokugo-pro-takkengyo-menkyo-hosho-kyokai-partner-kakunin"
+    },
+    {
+      "key": "realestate:neko-dobutsu-cafe-bukken-tenji-inshoku-nijyu-kyoninka",
+      "business": "realestate",
+      "slug": "neko-dobutsu-cafe-bukken-tenji-inshoku-nijyu-kyoninka",
+      "title": "猫カフェ・動物カフェの物件を借りる前に——「展示」の動物取扱業登録と飲食店営業許可、二重の許認可で詰まる点",
+      "date": "2026-12-16",
+      "category": "投資・事業用不動産",
+      "path": "/column/neko-dobutsu-cafe-bukken-tenji-inshoku-nijyu-kyoninka"
+    },
+    {
+      "key": "realestate:souzoku-genya-shoho-nijihigai-baikyaku-tehanashi",
+      "business": "realestate",
+      "slug": "souzoku-genya-shoho-nijihigai-baikyaku-tehanashi",
+      "title": "原野商法で買った山林・別荘地を相続した——「買い取る」勧誘（二次被害）に注意し、出口を考える",
+      "date": "2026-12-16",
+      "category": "相続",
+      "path": "/column/souzoku-genya-shoho-nijihigai-baikyaku-tehanashi"
+    }
+  ],
+  "skipped": [],
   "errors": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1386,9 +1635,49 @@
     {
       "key": "legal:startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo",
       "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:hoikushi-haichi-kijun-2024-tanjikan-jokin-kanzan-roumu",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "legal:jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:hikkoshi-gyo-hanboki-shuchu-1nen-henkei-kaizen-kijun-roumu",
+      "message": "品質確認待ち：公開レビューの確認日または有効期限が不正・期限切れです"
+    },
+    {
+      "key": "labor:tokutei-ginou-ringyo-tetsudo-mokuzai-shin4bunya-roumu",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "legal:kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "legal:tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan",
+      "message": "品質確認待ち：公開レビューの確認日または有効期限が不正・期限切れです"
+    },
+    {
+      "key": "realestate:chugokugo-buyer-teiki-shakuchiken-mansion-zonzoku-kaitai-dd",
+      "message": "品質確認待ち：公開レビューの確認日または有効期限が不正・期限切れです"
+    },
+    {
+      "key": "realestate:chugokugo-pro-gaikoku-hojin-meigi-touki-sensei-kyojutsu-apostille",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "realestate:souzoku-shikichiken-touki-nashi-kodai-mansion-bunri-shobun-baikyaku",
+      "message": "品質確認待ち：公開レビューの確認日または有効期限が不正・期限切れです"
+    },
+    {
+      "key": "realestate:bouldering-climbing-gym-bukken-youto-henko-kenchiku-kakunin",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
     }
   ],
-  "blocked": "86本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "held",
+  "blocked": "96本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
+  "outcome": "partial",
   "httpStatus": "409"
 }
