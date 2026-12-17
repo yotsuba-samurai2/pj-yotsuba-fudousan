@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { resolveListingInquiry } from "@/lib/listing-inquiry";
 import { buildPageMetadata } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/getRequestLocale";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
@@ -18,16 +19,21 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
-export default async function ContactPage() {
+type ContactProps = { searchParams?: Promise<Record<string, string | string[] | undefined>> };
+export default async function ContactPage({ searchParams }: ContactProps = {}) {
   const locale = await getRequestLocale();
   const bc = CONTACT_LABELS[locale];
+  const inquiry = await resolveListingInquiry(await searchParams ?? {}, locale, async slug => {
+    const { getPublicPropertyBySlug } = await import("@/lib/properties");
+    return getPublicPropertyBySlug(slug);
+  });
   return (
     <div>
       <BreadcrumbJsonLd businessKey="realestate" locale={locale} items={[
         { name: bc.home, href: "/" },
         { name: bc.title, href: "/contact" },
       ]} />
-      <ContactPageClient />
+      <ContactPageClient inquiry={inquiry} />
     </div>
   );
 }

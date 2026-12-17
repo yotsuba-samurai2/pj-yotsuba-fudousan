@@ -1,24 +1,16 @@
 import type { PublicProperty } from "./property-shared";
 import { isDiscountedBrokerFee } from "./broker-fee";
 import { rentalSchoolDistrict } from "./rental-school-district";
-export type PropertyFilters = { fee?: string; school?: string; layout?: string; station?: string; pets?: string };
+import { rentalSubtotal } from "./property-search-facts";
+import { accessStations, stationFilterKey } from "./property-stations";
+export { stationFilterKey };
 
-// These two recorded legacy labels include a suffix that the quoted access text puts outside
-// the station name. Do not remove "駅" from arbitrary names (e.g. the tram stop "富山駅").
-const STATION_FILTER_ALIASES = new Map([
-  ["後楽園駅", "後楽園"],
-  ["春日駅", "春日"],
-]);
-
-/** A search/selector key only: never use this to rewrite the advertised access or distance. */
-export function stationFilterKey(label: string): string {
-  const name = label.trim();
-  return STATION_FILTER_ALIASES.get(name) ?? name;
-}
+export type PropertyFilters = { maxMonthly?: number; fee?: string; school?: string; layout?: string; station?: string; pets?: string };
 
 export function filterProperties(properties: PublicProperty[], f: PropertyFilters) {
   const station = stationFilterKey(f.station ?? "");
   return properties.filter(p => {
+    if (f.maxMonthly && (rentalSubtotal(p) ?? Infinity) > f.maxMonthly) return false;
     if (f.fee === "discount" && !isDiscountedBrokerFee(p)) return false;
     if (f.school) { const d = rentalSchoolDistrict(p); if (d?.status !== "determined" || d.school.slug !== f.school) return false; }
     if (f.layout && (p.spec.dealType !== "rental" || p.spec.layout !== f.layout)) return false;
@@ -34,8 +26,6 @@ export function filterProperties(properties: PublicProperty[], f: PropertyFilter
 }
 export function rentalStations(p: PublicProperty): string[] {
   const structured = p.access.map(a => a.station);
-  const quoted = p.spec.dealType === "rental"
-    ? Array.from(p.spec.accessText.matchAll(/[「『]([^」』]+)[」』]駅/g), m => m[1])
-    : [];
-  return [...new Set([...structured, ...quoted].map(stationFilterKey).filter(Boolean))];
+  const stations = p.spec.dealType === "rental" ? accessStations(p.spec.accessText) : [];
+  return [...new Set([...structured, ...stations].map(stationFilterKey).filter(Boolean))];
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import type { ListingInquiry } from "@/lib/listing-inquiry";
 import { Phone, Printer, MapPin } from "lucide-react";
 import { TelLink } from "@/components/shared/TelLink";
 import { ContactForm } from "@/components/ui/ContactForm";
@@ -15,7 +16,7 @@ const FAX_LABEL: Record<string, string> = {
   zh: "传真",
 };
 
-export function ContactPageClient() {
+export function ContactPageClient({ inquiry }: { inquiry?: ListingInquiry }) {
   const { t, locale } = useTranslation();
 
   return (
@@ -86,7 +87,9 @@ export function ContactPageClient() {
               </div>
             </div>
 
-            <ContactForm business="realestate" />
+            <div id="contact-form" className="min-w-0 scroll-mt-24">
+              <ContactForm business="realestate" inquiry={inquiry} />
+            </div>
           </div>
         </div>
       </section>

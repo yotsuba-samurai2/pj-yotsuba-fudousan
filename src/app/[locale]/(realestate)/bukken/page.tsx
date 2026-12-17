@@ -1,3 +1,6 @@
+import { MONTHLY_BUDGETS, rentalSearchQuery } from "@/lib/rental-search-criteria";
+import { SUBTOTAL_LABEL } from "@/lib/property-search-facts";
+import { ListingSearchEvents } from "@/components/bukken/ListingSearchEvents";
 import { RentalCampaignCta } from "@/components/bukken/RentalCampaignCta";
 import { filterProperties, rentalStations, stationFilterKey } from "@/lib/property-filters";
 import { listSchools } from "@/lib/school-district";
@@ -47,7 +50,7 @@ function listingGroup(dealType: PropertyDealType): ListingGroup {
 
 const COPY: Record<LangCode, { title: string; description: string; h1: string; lead: string; empty: string }> = {
   ja: {
-    title: "取扱物件のご紹介",
+    title: "文京区・東京の賃貸と売買物件｜駅・学区・間取りから探す",
     description:
       "四葉不動産株式会社（東京都文京区・宅地建物取引業 東京都知事(1)第113304号）の取扱物件一覧。賃貸・売地・マンション・戸建てをご紹介します。",
     h1: "取扱物件のご紹介",
@@ -55,21 +58,21 @@ const COPY: Record<LangCode, { title: string; description: string; h1: string; l
     empty: "現在ご紹介中の物件はありません。ご希望の条件をお聞かせいただければ、お探しします。",
   },
   en: {
-    title: "Property Listings",
+    title: "Tokyo rentals and homes for sale | Browse by station and Bunkyo school district",
     description: "Properties for sale and rent handled by Yotsuba Real Estate (Bunkyo-ku, Tokyo).",
     h1: "Property Listings",
     lead: "Properties currently available for sale and rent.",
     empty: "No listings are available at the moment. Tell us what you are looking for and we will search for you.",
   },
   "zh-tw": {
-    title: "物件介紹",
+    title: "東京出租及出售物件｜依車站、文京區小學學區與格局搜尋",
     description: "四葉不動產株式會社（東京都文京區）的出售及出租物件一覽。",
     h1: "物件介紹",
     lead: "目前可介紹的出售及出租物件一覽。",
     empty: "目前沒有刊登中的物件。歡迎告訴我們您的需求，我們將為您尋找。",
   },
   zh: {
-    title: "物件介绍",
+    title: "东京出租及出售房源｜按车站、文京区小学学区和户型查找",
     description: "四叶不动产株式会社（东京都文京区）的出售及出租物件一览。",
     h1: "物件介绍",
     lead: "目前可介绍的出售及出租物件一览。",
@@ -98,8 +101,17 @@ export default async function BukkenListPage({ searchParams }: { searchParams?: 
   const query = await searchParams ?? {};
   const value = (key: string) => typeof query[key] === "string" ? query[key] as string : "";
   const feeFilter = value("fee") === "discount";
-  const filters = { fee: feeFilter ? "discount" : "", school: value("school"), layout: value("layout"), station: value("station"), pets: value("pets") };
+  const budgets = MONTHLY_BUDGETS;
+  const maxMonthly = budgets.find(n => String(n) === value("maxMonthly"));
+  const filters = { maxMonthly, fee: feeFilter ? "discount" : "", school: value("school"), layout: value("layout"), station: value("station"), pets: value("pets") };
   const published = await getPublishedProperties(locale);
+  const school = listSchools().find(s => s.slug === filters.school);
+  const searchCopy = {
+    ja: { limit:"賃貸の月額上限", note:"上限を指定すると、賃料と管理費・共益費の合計を確認できる賃貸だけを表示します。その他の月額費用は別途ご確認ください。", reset:"条件を解除", count:"該当物件", ask:"希望条件を相談する" },
+    en: { limit:"Maximum monthly rent and fees", note:"A cap shows only rentals with a known rent and management/common fee subtotal. Check other monthly charges separately.", reset:"Reset filters", count:"Matching listings", ask:"Tell us what you need" },
+    "zh-tw": { limit:"租屋每月預算上限", note:"設定上限時，僅顯示可確認租金及管理費、共益費合計的物件。其他月費請另行確認。", reset:"清除條件", count:"符合條件的物件", ask:"洽詢找房條件" },
+    zh: { limit:"租房每月预算上限", note:"设置上限时，仅显示可确认租金及管理费、共益费合计的房源。其他月费请另行确认。", reset:"清除条件", count:"符合条件的房源", ask:"咨询找房需求" },
+  }[locale];
   const discountCount = published.filter(isDiscountedBrokerFee).length;
   const visible = filterProperties(published, filters);
   const layouts = [...new Set(published.flatMap(p => p.spec.dealType === "rental" ? [p.spec.layout] : []))].sort();
@@ -136,8 +148,18 @@ export default async function BukkenListPage({ searchParams }: { searchParams?: 
             <label className="text-sm">{labels[3]}<select name="school" defaultValue={filters.school} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option>{listSchools().map(s => <option key={s.slug} value={s.slug}>{s.formalName}</option>)}</select></label>
             <label className="text-sm">{labels[4]}<select name="layout" defaultValue={filters.layout} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option>{layouts.map(v => <option key={v}>{v}</option>)}</select></label>
             <label className="text-sm">{labels[5]}<select name="station" defaultValue={stationFilterKey(filters.station)} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option>{stations.map(v => <option key={v} value={v}>{v}</option>)}</select></label>
+            <label className="text-sm">{searchCopy.limit}（{SUBTOTAL_LABEL[locale]}）
+              <select name="maxMonthly" aria-describedby="monthly-limit" defaultValue={maxMonthly ?? ""} className="mt-1 block w-full rounded border border-border p-2">
+                <option value="">{labels[1]}</option>
+                {budgets.map(n => <option key={n} value={n}>{locale === "ja" ? n / 10000 + "万円" : "JPY " + n.toLocaleString("en-US")}</option>)}
+              </select>
+            </label>
             <label className="text-sm">{labels[6]}<select name="pets" defaultValue={filters.pets} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option><option value="allowed">{labels[7]}</option><option value="multiple">{labels[8]}</option></select></label>
-          </div><button type="submit" className="mt-4 min-h-11 rounded-lg bg-primary px-5 py-2 text-sm font-semibold text-white">{labels[9]}</button></fieldset>
+          </div>
+          <p id="monthly-limit" className="mt-3 text-xs leading-5 text-text-muted">{searchCopy.note}</p>
+          <button type="submit" className="mt-4 min-h-11 rounded-lg bg-primary px-5 py-2 text-sm font-semibold text-white">{labels[9]}</button>
+          <Link href={addLocalePrefix("/bukken", locale)} className="ml-4 text-sm text-primary underline">{searchCopy.reset}</Link>
+          </fieldset>
         </form>
 
         {(discountCount > 0 || feeFilter) && (
@@ -148,9 +170,14 @@ export default async function BukkenListPage({ searchParams }: { searchParams?: 
         )}
         {feeFilter && <p className="mt-3 text-sm text-text-muted">{fee.filterLead}</p>}
 
+        <ListingSearchEvents count={properties.length} filtered={Object.values(filters).some(Boolean)} />
+        <p className="mt-6 font-semibold text-ink" role="status">{searchCopy.count}　{properties.length}</p>
         {properties.length === 0 ? (
           <p className="mt-8 rounded-xl border border-border bg-surface p-6 text-sm text-text-muted">
             {c.empty}
+            <Link className="mt-3 block font-semibold text-primary underline" href={addLocalePrefix(
+              "/contact?" + rentalSearchQuery(query, school?.slug) + "#contact-form", locale,
+            )}>{school && school.formalName + " · "}{searchCopy.ask}</Link>
           </p>
         ) : (
           <div className="mt-8 space-y-10">

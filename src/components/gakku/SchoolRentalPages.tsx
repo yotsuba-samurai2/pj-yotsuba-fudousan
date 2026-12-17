@@ -70,6 +70,12 @@ export function SchoolRentalListings({ school, properties, locale, summaries = [
   summaries = discovery.summaries;
   const stats = discovery.schools.find(s => s.slug === school.slug)!;
   const listings = allGroups.get(school.slug) ?? [];
+  const layouts = new Map<string, number>();
+  for (const { spec } of listings) {
+    if (spec.dealType === "rental" && /^[0-9０-９]+[SLDKR＋+0-9]*$/i.test(spec.layout)) {
+      layouts.set(spec.layout, (layouts.get(spec.layout) ?? 0) + 1);
+    }
+  }
   const title = schoolRentalTitle(school, locale);
   const schoolSummaries = summaries.filter(r => r.schoolSlug === school.slug);
   const path = schoolRentalPath(school.slug);
@@ -83,8 +89,18 @@ export function SchoolRentalListings({ school, properties, locale, summaries = [
         <p className="mt-3 leading-relaxed text-text">{schoolRentalLead(school, locale)}</p>
         <p className="mt-3 text-lg font-semibold text-primary">{c.count.replace("{count}", String(listings.length + schoolSummaries.length))}</p>
         <RentalDiscoveryStats stats={stats} locale={locale} />
+        {layouts.size > 0 && <p className="mt-3 text-sm leading-6 text-ink">
+          {{ ja: "間取り別の件数（詳細掲載分）", en: "Detailed listings by layout", "zh-tw": "各格局件數（有詳細資料的物件）", zh: "各户型数量（有详细资料的房源）" }[locale]}
+          {"　"}{[...layouts].sort(([a], [b]) => a.localeCompare(b)).map(([layout, count]) => layout + " × " + count).join("　")}
+        </p>}
         <DistrictSourceNote locale={locale} />
       </header>
+      {listings.length > 0 && (
+        <Link href={addLocalePrefix(`/bukken?school=${school.slug}`, locale)}
+          className="mt-4 inline-flex min-h-11 items-center rounded-lg border border-primary px-4 py-2 text-sm font-semibold text-primary">
+          {school.formalName} · {{ ja: "詳細掲載物件を間取り・月額予算で探す", en: "Filter detailed listings by layout and monthly budget", "zh-tw": "依格局及每月預算篩選有詳細資料的物件", zh: "按户型和每月预算筛选有详细资料的房源" }[locale]}
+        </Link>
+      )}
       <SchoolCalendarLink locale={locale} school={school.slug} />
       {schoolRentalShowsDistrict(school.slug) && <SchoolDistrictSection school={school} locale={locale} />}
       {listings.length ? <ul className="mt-6 space-y-3">{listings.map(p => <li key={p.slug}><PropertyCard p={p} locale={locale} /></li>)}</ul>

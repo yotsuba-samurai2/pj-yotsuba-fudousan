@@ -1,5 +1,6 @@
 "use client";
 
+import type { ListingInquiry } from "@/lib/listing-inquiry";
 import { useEffect, useRef, useState } from "react";
 import { createContactSubmission, isContactReceipt, rememberContactReceipt, CONTACT_RECEIPT_COPY } from "@/lib/shared/contact-submission";
 import { useRouter } from "next/navigation";
@@ -26,11 +27,12 @@ const inputClass =
 const errorClass = "mt-1 text-xs text-red-500";
 
 type Props = {
+  inquiry?: ListingInquiry;
   thanksPath?: string;
   business?: string;
 };
 
-export function ContactForm({ thanksPath = "/thanks", business = "realestate" }: Props) {
+export function ContactForm({ inquiry, thanksPath = "/thanks", business = "realestate" }: Props) {
   const router = useRouter();
   const [submitContact] = useState(createContactSubmission);
   const { t, locale } = useTranslation();
@@ -38,10 +40,10 @@ export function ContactForm({ thanksPath = "/thanks", business = "realestate" }:
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
-  const [category, setCategory] = useState("");
+  const [category, setCategory] = useState<string>(inquiry?.category ?? "");
   // 2026-07-27：流入元（任意）。AI検索→受任の接続を測る唯一の結果指標。
   const [source, setSource] = useState("");
-  const [message, setMessage] = useState("");
+  const [message, setMessage] = useState(inquiry?.message ?? "");
 
   const lang = locale as LangCode;
   const [minpakuActive, setMinpakuActive] = useState(false);
@@ -86,7 +88,7 @@ export function ContactForm({ thanksPath = "/thanks", business = "realestate" }:
       return;
     }
     setMessagePlaceholder(undefined);
-    if (!intent) return;
+    if (!intent || inquiry) return;
     const preset = contactIntentPreset(intent, business, lang);
     if (!preset) return;
     setCategory((c) => c || preset.category);
@@ -95,7 +97,7 @@ export function ContactForm({ thanksPath = "/thanks", business = "realestate" }:
     const prefill = takeContactPrefill(intent);
     if (prefill) setMessage((m) => m || prefill);
     else if (preset.message) setMessage((m) => m || preset.message);
-  }, [lang, business]);
+  }, [lang, business, inquiry]);
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -135,6 +137,7 @@ export function ContactForm({ thanksPath = "/thanks", business = "realestate" }:
         category: category || "unset",
         source: source || "unanswered",
         intent: intentParam,
+        ...(inquiry?.propertyId && category === inquiry.category ? { property_id: inquiry.propertyId } : {}),
       });
 
       // 2026-09-22：ロケール接頭辞を付ける。これが無いと /en/・/zh-tw/・/zh/ から送信した人も
