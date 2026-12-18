@@ -6436,25 +6436,73 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
   },
   {
     "key": "realestate:tamokingata-jihatsu-houday-dou-bukken-shidoukunren-kyoyo-teiin",
-    "fingerprint": "df8633cab06f0109c87c4c46b8f368c0face0d956e93b2539c84e4a721dfed3b",
+    "fingerprint": "4df352df0abb95ef494bdfc32ac4bd72a3a554495a66db9cdaca45a4bbf901e6",
     "requiresQualifiedReview": false,
     "sources": [
       {
-        "url": "https://laws.e-gov.go.jp/api/1/lawdata/424M60000100015",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "省令(平成24年厚労省令15号)を直接確認：第9条第1項が『発達支援室』の名称を使用・第3項に『支援に支障がない場合はこの限りでない』ただし書、第68条も同旨、第10条第3項第1号で児童発達支援センターの発達支援室は障害児1人2.47㎡以上、第11条・第69条の利用定員10人以上、第80条が多機能型従業者員数の特例、第82条第1項が『この府令に規定する事業のみを行う多機能型事業所は第11条・第69条にかかわらず全ての指定通所支援を通じて利用定員10人以上とできる』（第39条のみ抜粋範囲外で未読取）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/424M60000100015?asof=2026-12-19&response_format=json",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "指定通所支援基準（令和7年内閣府令80号、2025年10月1日施行版）第2条第13号・第9～11条・第39条・第68～69条・第71条・第80～82条。支援に支障のない共用、センターの2.47㎡と遊戯室1.65㎡、2事業の合計10人以上、20人特例の対象外、主に重症心身障害児を受け入れる場合の5人以上を確認。",
         "verified": true
       },
       {
-        "url": "https://laws.e-gov.go.jp/api/1/lawdata/336CO0000000037",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "消防法施行令を直接確認：第12条第1項第1号はスプリンクラー義務を(六)項ロ系(入所)に限り、(六)項ハは含まない。第21条第1項第1号ロが(六)項ハで入居・宿泊させるもの＝面積不問、第3号ロが(六)項ハで入居・宿泊させないもの＝延べ面積300㎡以上で自火報義務。記事の記載と一致。別表第一(六)項ハ(4)の枝番自体はCIDで未読取だが児発/放デイ通所が(六)項ハである点は自治体公表資料で確認",
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab2618&dataType=0",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "厚労省掲載の指定通所支援基準本文で、センター以外の第9条と第68条に全国共通の発達支援室の数値基準がなく、専用原則に例外があることを照合。",
         "verified": true
       },
       {
-        "url": "https://laws.e-gov.go.jp/api/1/lawdata/325CO0000000338",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "建築基準法施行令第19条第1項『児童福祉施設等』の定義・採光基準、第137条の18(用途変更して特殊建築物とする場合に確認を要しない類似用途)。建築基準法第87条第1項(200㎡超特殊建築物への用途変更で確認準用)。記事は『特定行政庁の判断』『物件ごとに確認』と適切に留保。e-Gov上の現行条文と整合",
+        "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/253aba4f-3ce0-4aa1-a777-3d42440f1ca2/aab3c0af/20240313_policies_shougaijishien_shisaku_hoshukaitei_03.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "こども家庭庁の令和6年内閣府令第5号新旧対照表で、2024年の指導訓練室から発達支援室への名称変更を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.bunkyo.lg.jp/documents/10581/r71201bunkyoukutuusyonyuusyotebiki.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "文京区の手引きで、賃貸借契約前の区への相談、センター以外の児発と放デイで異なる面積の確認項目を確認。自治体への照会が必要との記載に整合。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164?asof=2026-12-19&response_format=json",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "児童福祉法（令和8年法律98号、2026年12月18日施行版）第6条の2の2第2・3項、第7条第1項、第21条の5の3・7・15、第59条の4。種類・事業所ごとの指定と市町村の審査支払、連合会への委託を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.cfa.go.jp/policies/shougaijishien/shisaku/r8hoshukaitei",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "令和8年度のこども家庭庁の報酬改定資料で、指定通所支援の費用算定基準・留意事項・請求時の審査手順を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/326AC1000000004?asof=2026-12-19&response_format=json",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "行政書士法（令和5年法律63号、2026年5月21日施行版）第1条の3第1・2項、第1条の4第1項第1号。ほかの法律で制限される業務を除き、官公署向け書類の作成・提出代理。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/326AC1000000237?asof=2026-12-19&response_format=json",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "税理士法（令和5年法律53号、2025年10月1日施行版）第2条第1項第3号に税務相談。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000338?asof=2026-12-19&response_format=json",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "建築基準法施行令（令和8年政令355号、2026年11月24日施行版）第19条・第115条の3・第137条の18第3号とただし書。有床診療所等との類似用途の扱いは第一種・第二種低層住居専用地域、田園住居地域で適用除外。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000201?asof=2026-12-19&response_format=json",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "建築基準法（令和8年法律23号、2026年11月24日施行版）第6条第1項第1号、第6条の2、第48条、第87条、別表第一・第二。対象用途の合計床面積200㎡超の確認と類似用途例外、用途地域制限を区別。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/336CO0000000037?asof=2026-12-19&response_format=json",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "消防法施行令（令和7年政令85号、2025年10月1日施行版）別表第一（六）項ハ（4）、第10・12・21・26条。地階を除く11階以上等の散水設備、宿泊有無と延べ300㎡、避難階以外の直通階段による自動火災報知設備の条件、誘導灯の例外を照合。",
         "verified": true
       }
     ],
@@ -6468,38 +6516,92 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     "reviewer": {
       "kind": "independent-model",
       "name": "Daily Columns independent review",
-      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50350712540"
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/599"
     },
     "reviewedAt": "2026-12-19",
     "validThrough": "2026-12-21"
   },
   {
     "key": "realestate:souzoku-oya-shakuya-shataku-koei-jutaku-shiyotaishaku-shokei",
-    "fingerprint": "66d6b95af2542efe774998bd5c8b9d11012240456451e2b8f70fe1577e28c53b",
+    "fingerprint": "bc7e421e51b17ff2f2215385efbb355d07a2158a0259f9814fc6d013f0940414",
     "requiresQualifiedReview": false,
     "sources": [
       {
-        "url": "https://laws.e-gov.go.jp/api/1/lawdata/129AC0000000089",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "民法を直接確認：第896条(相続の一般承継・一身専属除く)、第597条第3項(使用貸借は借主の死亡によって終了する)、第599条第1項(収去)・第3項(原状回復)、第622条の2(敷金の定義と残額返還)、第915条第1項(知った時から3箇月以内の承認・放棄)、第939条(放棄者は初めから相続人とならなかったものとみなす)、第940条第1項(放棄時に現に占有する財産の保存義務)。いずれも記事の記載と一致",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089?asof=2026-12-19&response_format=json",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "民法（令和8年法律45号、2026年6月24日施行版）第465条の4・第597・599・612・617・618・621・622条の2・第896・915・921・938～940条。個人根保証、使用貸借の終了、附属物、原状回復、敷金、賃借権と債務の相続、原則3か月、処分と保存の区別、放棄時の現占有と引渡しまでの保存を確認。",
         "verified": true
       },
       {
-        "url": "https://laws.e-gov.go.jp/api/1/lawdata/326AC1000000193",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "公営住宅法を直接確認：第27条第2項(入居の権利の譲渡禁止)、第27条第6項(入居者の死亡・退去時に同居者が国交省令の定めにより事業主体の承認を受けて引き続き居住できる)。記事の承認制度の説明と一致",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/403AC0000000090?asof=2026-12-19&response_format=json",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "借地借家法（令和4年法律48号、2026年5月21日施行版）第36条第1項。居住用建物、相続人がいない、事実上の夫婦・養親子の同居者、知ってから1か月以内の貸主への反対意思表示を確認。",
         "verified": true
       },
       {
-        "url": "https://www.courts.go.jp/app/files/hanrei_jp/333/087333_hanrei.pdf",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "最判平成2年10月18日 民集44巻7号1021頁＝公営住宅の使用権は相続人が当然には承継しない。判決原文PDFは直接確認できなかったが、後の大阪高裁判決等が『最判平成2・10・18民集44巻7号1021頁参照』として正確な引用で援用している事実を確認。記事の判例引用と一致",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/326AC1000000193?asof=2026-12-19&response_format=json",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "公営住宅法（令和4年法律7号、2022年4月1日施行版）第27条第2・6項。入居権譲渡の禁止と、死亡・退去時の同居者の継続居住に必要な事業主体の承認。",
         "verified": true
       },
       {
-        "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000101.html",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "国交省・法務省『残置物の処理等に関するモデル契約条項』は2021年(令和3年)6月策定、原則60歳以上の単身高齢者を想定、賃貸人は利益相反のため受任者にしない、を公表資料で確認。記事の記載と一致",
+        "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-87333.pdf#page=3",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "最高裁2017年12月21日判決3頁が、公営住宅の使用権は当然に承継されないとした1990年10月18日判決（民集44巻7号1021頁）を引用。",
+        "verified": true
+      },
+      {
+        "url": "https://www.ur-net.go.jp/chintai_portal/sumainoshiori/lrmhph000000htlk-att/202610_jp_p35-39.pdf#page=4",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "UR住まいのしおり38頁。契約者死亡等の名義承継願とURの承諾、同居親族の要件と同居期間。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_13/index.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "裁判所の案内第3・4項。自己のために相続が始まったことを知った時から原則3か月以内、申述先は被相続人の最後の住所地を管轄する家庭裁判所。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_25/index.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "調査後も期間内に判断できない場合の家庭裁判所への熟慮期間伸長の申立て。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/wakayama/saiban/tetuzukiannai/index.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "家事手続の窓口は手続案内に限り、個別の法律相談には応じない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/saiban/zinbutu/bengosi/index.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "裁判所が示す弁護士の家事事件の代理、書類作成、法律相談。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000197?asof=2026-12-19&response_format=json",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "司法書士法（令和5年法律63号、2026年5月21日施行版）第3条第1項第1・4号で登記申請代理と裁判所提出書類の作成を確認。家裁の手続代理は弁護士への相談と区別。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/326AC1000000004?asof=2026-12-19&response_format=json",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "行政書士法第1条の3第1・2項。権利義務書類を作成でき、他法による制限あり。全員合意に基づく書類作成に限定し、紛争・裁判所提出・登記・税務を区別。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/report/press/content/001407642.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "国土交通省・法務省による残置物の処理等に関するモデル契約条項の策定発表は2021年6月7日。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/jutakukentiku/house/content/001726434.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "モデル条項本文で、原則60歳以上の単身者を想定すること、推定相続人・居住支援法人等、解約の受任者に貸主を選ぶことを避ける説明を確認。",
         "verified": true
       }
     ],
@@ -6513,32 +6615,104 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     "reviewer": {
       "kind": "independent-model",
       "name": "Daily Columns independent review",
-      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50350712540"
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/599"
     },
     "reviewedAt": "2026-12-19",
     "validThrough": "2026-12-21"
   },
   {
     "key": "legal:digital-nomad-tokutei-katsudo-zairyu-6kagetsu-chuka-taiwan",
-    "fingerprint": "8147eece12ec93c93ee6f7c40d8351992675935b241d2a8fe1b734f39a6e083f",
+    "fingerprint": "10008b86cc6a9f14b0fda4441156b50145c2aa30842e705b72c84c3e303cb761",
     "requiresQualifiedReview": false,
     "sources": [
       {
-        "url": "https://www.moj.go.jp/isa/applications/status/designatedactivities10_00001.html",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "出入国在留管理庁の該当ページ全文を取得し確認：告示53号(本人)・54号(配偶者子)、在留期間6月・更新不可・出国後6か月以降に再滞在可・在留カード交付対象外、必要年収1,000万円以上、民間医療保険の治療費用補償額1,000万円以上、資格外活動許可は原則不可・本邦の公私の機関との雇用契約等に基づく就労活動は不可。記事の記載と一致",
-        "verified": true
-      },
-      {
-        "url": "https://www.moj.go.jp/isa/content/001416527.pdf",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "対象国・地域一覧PDF(告示53/54号)。PDFはCIDフォントで本文抽出不可のため直接読取不能。ただしMOJ本文の『査証免除対象かつ租税条約締約国・地域』要件を確認し、台湾・香港・韓国が対象／中国本土が対象外である点は、同要件と、中国本土が日本の短期滞在査証免除対象でない確定的事実、及びRSM等の一覧再掲で確認。記事(台湾香港韓国=対象/中国本土=対象外)と一致",
+        "url": "https://www.moj.go.jp/isa/content/001417262.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "申請時の本人年収と傷害疾病治療費用補償は各1,000万円以上。1年中6か月以内、更新不可・在留カード対象外。扶養される配偶者・子の条件を確認。",
         "verified": true
       },
       {
         "url": "https://www.mofa.go.jp/mofaj/ca/fna/pagew_000001_00494.html",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "デジタルノマド新設は特定活動告示の改正=令和6年法務省告示第80号により2024年(令和6年)3月31日施行。外務省査証情報・法律事務所解説で施行日と告示番号を確認。記事の記載と一致",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "本人・帯同家族の対象活動、6月・更新不可、収入・保険の資料とカード付帯保険、家族補償、身分関係の資料を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/isa/content/001416527.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "特定活動53号は台湾・香港・韓国を掲載、中国本土は掲載なし。扶養家族用の54号は別の範囲。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/isa/content/001422244.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "問1～3・5・6・9～11。海外向けリモート業務と国内の雇用・請負制限、満了後は出国から6か月経過、一時出国の再入国許可・みなし再入国許可、海外からの直接査証申請を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/isa/content/001382036.pdf?language=jpn",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "日本での経営・管理には事業への実質的な参画が必要。",
+        "verified": true
+      },
+      {
+        "url": "https://www.cas.go.jp/jp/seisakukaigi/kankorikkoku/dai23/gijiyousi.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "法務大臣の発言で制度創設は2024年3月31日、本人と配偶者・子が1年のうち6か月滞在できることを確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/isa/content/001448099.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "申請等取次を行う行政書士は所属会経由で地方出入国在留管理局長に届出。認定証明書での代理人と取次者を区別。",
+        "verified": true
+      },
+      {
+        "url": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000163978",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "特定活動告示の改正は令和6年法務省告示第80号、2024年3月29日公布。",
+        "verified": true
+      },
+      {
+        "url": "https://www.chisou.go.jp/tiiki/kokusentoc_wg/r6/pdf/250129_shiryou_1_1.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "入管法別表第一の五の特定活動の例にデジタルノマドを明記。",
+        "verified": true
+      },
+      {
+        "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000272130",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "所管庁の意見回答1・2。中長期在留者に該当せず、住民票の作成と国民健康保険の対象外。配偶者・子の保険加入も審査。",
+        "verified": true
+      },
+      {
+        "url": "https://www.houston.us.emb-japan.go.jp/itpr_ja/11_000001_00861.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "在外公館の年収証明、現在の勤務状況、書類言語の指定を確認。翻訳の条件は申請先ごとに確認する説明と整合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250613065.htm",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "行政書士法の旧第1条の2を第1条の3に改めた令和7年法律第65号は2026年1月1日施行。",
+        "verified": true
+      },
+      {
+        "url": "https://www.zaimu1.metro.tokyo.lg.jp/zaisei/20260130_reiwa8nendo_yosanan/dantaiyobo/8dantaiyobo_yobo_1125.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "行政書士法第1条の3第1項・第2項。官公署提出・権利義務等の書類作成と他法令による業務制限。2026年1月1日施行版の条文を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=84020000&dataType=0&pageNo=1",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "社会保険労務士法第2条第1項第3号の社会保険に関する相談・指導を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/osirase/9203.htm",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "税務相談、税務代理、税務書類作成は税理士業務。",
         "verified": true
       }
     ],
@@ -6552,26 +6726,104 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     "reviewer": {
       "kind": "independent-model",
       "name": "Daily Columns independent review",
-      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50350712540"
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/599"
     },
     "reviewedAt": "2026-12-19",
     "validThrough": "2026-12-21"
   },
   {
     "key": "legal:houtei-koken-seinenkoken-isanbunkatsu-kyogi-tokubetsu-dairinin-rieki-sohan",
-    "fingerprint": "0a216b750628d561f7172ca5c24d71d2434b2d1601e0e84cf052ed2a229351bf",
+    "fingerprint": "67c213217df650d7bdd269343a61b5998430d4b4f1f4d266f3b9addf16a64493",
     "requiresQualifiedReview": false,
     "sources": [
       {
-        "url": "https://laws.e-gov.go.jp/api/1/lawdata/129AC0000000089",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "民法を直接確認：第7条(後見開始の審判)、第13条第1項第6号(相続の承認・放棄又は遺産の分割)、第859条第1項(後見人は被後見人の財産を管理し財産に関する法律行為について代表)、第860条(第826条を後見人に準用・ただし後見監督人があるときはこの限りでない)、第864条(後見人が被後見人に代わって第13条第1項各号の行為をするには後見監督人があるときその同意)。第851条第4号(利益相反行為で被後見人を代表)は第876条の3第2項の参照で裏付け、第826条は第860条の準用規定で確認。記事の記載と一致",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260624045.htm",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "令和8年法律第45号は2026年6月24日公布。附則第1条で成年後見改正の施行は公布後2年6月以内の政令指定日。公布日施行は附則第9条のみ。",
         "verified": true
       },
       {
-        "url": "https://www.courts.go.jp/saiban/wadai/index.html",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "家庭裁判所の『特別代理人選任(後見人と被後見人の利益相反)』運用=申立権者は後見人・分割案を提出、法定相続分の確保は明文でなく事案ごとの運用、という記事の整理は一般的な実務説明と整合。記事は『明文があるわけではなく事案ごとの判断』と適切に留保",
+        "url": "https://www.courts.go.jp/saiban/koukenp00/koukenp1/index.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "判断能力の程度による後見・保佐・補助の区別。診断名だけを後見開始の判断としない説明と整合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_25_05/index.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "共同相続で利益相反する場合は監督人が代理し、いなければ特別代理人を選任。申立人は後見人等・本人・親族・利害関係人。協議書案を添付。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/data/Act/129AC0000000089/637374_1/129AC0000000089_20260624_508AC0000000045_h1.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "民法第7・8条、第13条第1項第6号、第826条第1項、第851条第4号、第859条第1項、第860条、第864条。4親等、後見人の代理、利益相反時の特別代理人又は監督人、監督人の同意と元本領収の例外を条文で照合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/12000000/001779576.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "成年後見制度の見直しに係る施行は令和10年中の予定とされ、2026年12月19日は施行前。",
+        "verified": true
+      },
+      {
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110525052.htm",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "家事事件手続法第117条、第118条第7号の後見開始・成年被後見人の特別代理人選任の審判手続。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/kanazawa/vc-files/kanazawa/2024/kouken/240711-snkkn-qa2312ver.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "金沢家裁問16・17。法定相続分確保は実務上の原則で事情により事前相談。特別代理人の対象行為と監督人の例外を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/chiba/vc-files/chiba/2025/koken/04koken/05koukenninsennin/040sioriqa.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "千葉家裁問14。利害関係のない候補者、弁護士・司法書士等の選任、本人に不利な分割案の修正を求める場合を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/MINJI/pdf/03/01.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "後見の登記事項証明書の見本で成年後見人と監督人の記載を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/osaka/vc-files/osaka/file/03_0110.setumei.isanbunkatu.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "遺産分割協議の特別代理人選任の申立人、協議書案等の添付、審判書謄本による結果通知を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/okayama/vc-files/okayama/2020/isanbunkatu/isanbunkatusyosiki/02_isanbunkatu.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "相続人全員による遺産分割協議、効力に疑義がある場合と調停・審判の区別を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/kyoto/vc-files/kyoto/file/030410_Bunkatsu_Annai.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "家事調停・審判で依頼する手続代理人は原則として弁護士。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-88489.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "司法書士法第3条に基づく登記手続代理と裁判所提出書類の作成を判決本文で確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.zaimu1.metro.tokyo.lg.jp/zaisei/20260130_reiwa8nendo_yosanan/dantaiyobo/8dantaiyobo_yobo_1125.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "行政書士法第1条の3第1項・第2項。官公署提出・権利義務等の書類作成と他法令による業務制限。2026年1月1日施行版の条文を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/osirase/9203.htm",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "税務相談、税務代理、税務書類作成は税理士業務。",
         "verified": true
       }
     ],
@@ -6585,32 +6837,110 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     "reviewer": {
       "kind": "independent-model",
       "name": "Daily Columns independent review",
-      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50350712540"
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/599"
     },
     "reviewedAt": "2026-12-19",
     "validThrough": "2026-12-21"
   },
   {
     "key": "labor:kaji-daiko-jugyoin-kaji-shiyonin-116jo-2ko-tekiyo-jogai",
-    "fingerprint": "3f441580e6ad1eb20e36f7919d46235b754f59718edf58c52677016730adecd1",
+    "fingerprint": "60efc0c77df1485497ad5b29022b0e442be1e33df72cd4acf323884a45bd65dc",
     "requiresQualifiedReview": false,
     "sources": [
       {
-        "url": "https://www.mhlw.go.jp/stf/newpage_52928.html",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "厚労省『労働基準関係法制研究会報告書』は令和7年(2025年)1月8日公表、家事使用人の適用関係・提供形態別の整理を扱う。記事の公表日・『家事使用人』の定義(個人宅で私家庭と直接労働契約／法人雇用でも役職員家庭で家族の指揮命令下は含む)の引用と一致",
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=73022000&dataType=0",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "労基法9条・116条2項の定義と適用除外、32条の原則1日8時間・週40時間、36条1項の協定と届出、37条1・4項の割増と原則22時～翌5時、39条の年休、89条の常時10人以上の就業規則作成・届出。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/11200000/001725427.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "令和8年法律第60号第4条が労基法115条・143条を改正。附則1条により当該改正は2027年4月1日施行。公布日施行は附則11条・17条。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/11201250/001441226.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "3～4頁で2025年1月8日公表の研究会報告書、会社雇用と私家庭雇用の区別、法人の役職員の家族が指揮する例、紹介経由を含む家事使用人の労基法・労災保険の適用除外及び特別加入を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/keiyaku/index02.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "労働者性の判断では指揮監督と報酬の労務対償性などの実態を考慮。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/stf/newpage_37762.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "家事使用人の雇用ガイドラインは2024年2月8日策定。家庭が直接雇い指揮する家事使用人にも労働契約法が適用。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/kinkyu/dl/151106-06.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "2017年1月20日策定。始業・終業時刻の確認と記録、使用者の指揮命令下の時間及び自由に使えない手待時間の扱い。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/churoi/roushi/dl/R080316-2.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "8頁で三菱重工長崎造船所事件の最高裁2000年3月9日判決、民集54巻3号801頁及び指揮命令下の時間という判断基準を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb5448&dataType=1&pageNo=1",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "訪問介護の行政通達でも業務上命じられ自由に使えない訪問先間の移動と待機を労働時間として扱う。",
         "verified": true
       },
       {
         "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/kanyu_r3.4.1_00009.html",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "家事支援従事者は平成30年(2018年)4月1日から『介護作業従事者及び家事支援従事者』として労災保険特別加入の対象(労災保険法施行規則一部改正・平成30年厚労省令第13号)。記事の記載と一致",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "家事支援従事者は2018年4月1日から労災保険の特別加入対象。加入手続は承認を受けた特別加入団体が行う。",
         "verified": true
       },
       {
-        "url": "https://laws.e-gov.go.jp/law/322AC0000000049",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "労働基準法第116条第2項『同居の親族のみを使用する事業及び家事使用人については、適用しない』、及び第32条/36条/37条/39条/89条(法定労働時間・36協定・割増賃金・年次有給休暇・就業規則作成義務)。三菱重工業長崎造船所事件・最判平成12年3月9日(労働時間=指揮命令下の時間)、家事使用人の雇用ガイドライン(令和6年2月)も確認。記事の記載と一致",
+        "url": "https://www.nenkin.go.jp/service/kounen/tekiyo/jigyosho/20150518.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "法人事業所、一定業種で常時5人以上の個人事業所に健康保険・厚生年金の強制適用。被保険者には別途加入要件あり。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/new-info/kobetu/roudou/gyousei/hoken/kakikata/dl/koyou-06.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "雇用保険は原則として所定週20時間以上かつ31日以上の雇用見込み。",
+        "verified": true
+      },
+      {
+        "url": "https://jsite.mhlw.go.jp/ehime-roudoukyoku/hourei_seido_tetsuzuki/roudou_hoken/hourei_seido/2030105.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "主として家事に従事する家事使用人と、例外に当たらない昼間学生は雇用保険の被保険者にならない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=75001000&dataType=0",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "職業安定法4条1項の職業紹介の定義、30条1・2項の厚生労働大臣の許可と申請書提出。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=75001000&dataType=0&pageNo=2",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "職業安定法に関する令和6年法律第50号附則1条の施行日は2026年4月1日。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/stf/shoukaibosyuukubun.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "雇用成立のあっせんと求人情報の提供のみの場合を区別。区分の相談先は都道府県労働局。",
+        "verified": true
+      },
+      {
+        "url": "https://jsite.mhlw.go.jp/osaka-roudoukyoku/hourei_seido_tetsuzuki/yuryou_muryou_shokugyou/hourei_seido/kyoka.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "有料職業紹介では事業所ごとに必要書類を用意し、本店を管轄する都道府県労働局経由で大臣に提出。事前相談先も労働局。",
         "verified": true
       }
     ],
@@ -6624,32 +6954,128 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     "reviewer": {
       "kind": "independent-model",
       "name": "Daily Columns independent review",
-      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50350712540"
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/599"
     },
     "reviewedAt": "2026-12-19",
     "validThrough": "2026-12-21"
   },
   {
     "key": "labor:judoukitsuen-boshi-shokuba-kenko-zoshinho-kitsuenshitsu-kijun-roumu",
-    "fingerprint": "6b42eef173b166d1fbecd8cffc174aa1a1d9da447313ec3cc3c403269b8c7b58",
+    "fingerprint": "517e568adb1fbfebd14e24e876ba1afd57bce9da324a47b4df5518197ae09a29",
     "requiresQualifiedReview": false,
     "sources": [
       {
-        "url": "https://laws.e-gov.go.jp/api/1/lawdata/414AC0000000103",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "健康増進法を直接確認：第28条で第一種施設(学校・病院・児童福祉施設・行政機関庁舎等)と第二種施設を定義、第33条(喫煙専用室)、第33条第5項(管理権原者等は20歳未満の者を喫煙専用室に立ち入らせてはならない)。記事の記載と一致",
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=78aa3837",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "健康増進法27～29条・33条の施設区分、禁煙範囲、標識、20歳未満の立入禁止。76条2号・77条1号は施設主入口の標識違反と知事の喫煙中止・退出命令違反を過料対象とする。",
         "verified": true
       },
       {
-        "url": "https://www.city.yokohama.lg.jp/kurashi/kenko-iryo/kenkozukuri/tabako-health/taisaku/kizontokutei.html",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "既存特定飲食提供施設の経過措置(改正法附則第2条)＝(1)2020年4月1日時点で営業、(2)個人又は資本金(出資総額)5,000万円以下、(3)客席面積100㎡以下の3要件、標識掲示と保健所への届出、20歳未満立入禁止。全面施行2020年4月1日・第一種施設2019年7月1日。喫煙専用室の技術基準(気流0.2m/s・区画・排気)も公的資料で確認。記事の記載と一致",
+        "url": "https://www.mhlw.go.jp/content/10900000/000482378.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "喫煙時の配慮義務を含む規定は2019年1月24日施行。",
         "verified": true
       },
       {
-        "url": "https://jsite.mhlw.go.jp/kanagawa-hellowork/content/contents/judoukituenboushi.pdf",
-        "checkedAt": "2026-12-18",
-        "relevantClaim": "職業安定法施行規則改正により2020年(令和2年)4月1日から労働者の募集・求人申込時に『就業の場所における受動喫煙を防止するための措置に関する事項』の明示が義務。労安法第68条の2(事業者の努力義務・2015年6月1日施行)、職場における受動喫煙防止のためのガイドライン(2019年7月1日基発0701第1号)も確認。記事の記載と一致",
+        "url": "https://www.mhlw.go.jp/content/10900000/000466496.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "学校・病院・児童福祉施設等及び行政機関は2019年7月1日、全面施行は2020年4月1日。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=78aa4860&dataType=0&pageNo=1",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "施行規則16条1・2項と17条で入口の内向き気流0.2m/s以上、区画、排気、階全体の場合の別基準、標識を確認。平成31年厚労省令第17号附則2条1・4・6項で喫煙可能室の基準、書類、速やかな届出を確認。2020年4月1日施行。",
+        "verified": true
+      },
+      {
+        "url": "https://jsite.mhlw.go.jp/shiga-roudoukyoku/content/contents/000962272.pdf#page=12",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "11～12頁で扉を全開にし開口面中央の上・中・下3点とも0.2m/s以上を確認する測定例、のれん等で開口部を狭める工夫を確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=78aa3837&dataType=0&pageNo=2",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "平成30年法律第78号附則2条1～3項・3条1項。既存店、客席100㎡以下、会社の資本金等5,000万円以下、大規模会社による1社2分の1以上又は複数合計3分の2以上の保有除外、書類保存と指定たばこの経過措置。",
+        "verified": true
+      },
+      {
+        "url": "https://jyudokitsuen.mhlw.go.jp/smoking_room/",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "第二種施設での喫煙専用室は飲食不可。加熱式たばこ専用喫煙室・既存小規模飲食店の喫煙可能室には経過措置あり。",
+        "verified": true
+      },
+      {
+        "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00004964.html",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "東京都条例2条6号・8条1項・9条2項及び4項。従業員のいない既存特定飲食提供施設の条件、証明書類の保存、保育所・小中高等で特定屋外喫煙場所を設けない努力義務。2020年4月1日全面施行、最終改正は令和4年条例第39号。",
+        "verified": true
+      },
+      {
+        "url": "https://www.hokeniryo.metro.tokyo.lg.jp/shisetsu/jigyosyo/hokenjyo/tamakodaira/tabako/judoukitsuen/shokibo_inshokuten_tokurei",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "東京都内の喫煙可能店・室は2020年4月1日時点で営業、客席100㎡以下、経営規模要件、従業員なしが条件。同居親族のみの場合は可。20歳未満の立入りは禁止。",
+        "verified": true
+      },
+      {
+        "url": "https://www.city.chuo.lg.jp/documents/3268/200729qa.pdf#page=4",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "東京都の従業員要件にはアルバイト・パートも含まれ、同居親族のみを使用する場合は除かれる。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=74001000&dataType=0&pageNo=2",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "安衛法68条の2は室内等の労働者の受動喫煙防止について事業者・事業場の実情に応じた措置を講じる努力義務。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=74001000&dataType=0&pageNo=3",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "安衛法の罰則規定には68条の2に直接適用される罰則なし。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/11303000/001438200.pdf",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "6頁で安衛法68条の2の施行日が2015年6月1日であることを確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19620180725078.htm",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "平成30年法律第78号附則11・12条による安衛法68条の2の受動喫煙の定義と参照条文の改正。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc4773&dataType=1&pageNo=1",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "2019年7月1日基発0701第1号。事業者の努力義務と管理権原者等の措置を区別し、20歳未満の労働者を清掃業務でも喫煙専用室等に立ち入らせない。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=73022000&dataType=0",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "労基法61条1項の満18歳未満の深夜業制限と89条の常時10人以上の就業規則作成・届出。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=74002000&dataType=0",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "安衛法施行令4・5・9条で衛生管理者・産業医・衛生委員会の事業場要件は常時50人以上。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=75003000",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "職業安定法施行規則4条の2第3項9号は就業場所の受動喫煙防止措置を明示事項とする。同条の改正履歴に令和5年厚生労働省令第89号あり。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/001617158.pdf#page=1",
+        "checkedAt": "2026-12-19",
+        "relevantClaim": "2020年4月1日から労働者募集・求人申込み時に受動喫煙防止措置の明示が必要。求人事業所と就業場所が異なる場合は実際の就業場所の状況を明示。",
         "verified": true
       }
     ],
@@ -6663,7 +7089,7 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     "reviewer": {
       "kind": "independent-model",
       "name": "Daily Columns independent review",
-      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50350712540"
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/599"
     },
     "reviewedAt": "2026-12-19",
     "validThrough": "2026-12-21"
