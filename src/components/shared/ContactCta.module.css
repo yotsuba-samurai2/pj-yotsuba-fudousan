@@ -157,6 +157,43 @@
     bottom: calc(var(--yotsuba-contact-height, 70px) + 28px);
   }
 }
+/* 案内を読む間はAI相談を固定バー内の右端に置き、業務リンクを覆わない。 */
+@media (max-width: 1023px) {
+  :global(body:has([data-guide-in-view])) .sticky:has(~ .linkaOffset[data-yotsuba-linka-open="false"]) {
+    padding-right: 72px;
+  }
+  :global(body:has([data-guide-in-view])) .sticky ~ .linkaOffset[data-yotsuba-linka-open="false"] {
+    bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+    right: 12px;
+  }
+  :global(body:has([data-guide-in-view])) .linkaOffset .linkaAvatar {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+  }
+  :global(body:has([data-guide-in-view])) .linkaOffset .linkaChip { display: none; }
+  :global(body:has([data-guide-in-view])) .sticky > a {
+    padding-inline: 6px;
+    gap: 4px;
+  }
+}
+@media (max-width: 359px) {
+  :global(body:has([data-guide-in-view])) .sticky {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  :global(body:has([data-guide-in-view])) .sticky {
+    inset: auto 0 0 auto;
+    width: 456px;
+    max-width: 100%;
+    grid-template-columns: 1fr 1fr;
+    padding-block: 8px calc(8px + env(safe-area-inset-bottom, 0px));
+    border-radius: 16px 0 0;
+  }
+  :global(body:has([data-guide-in-view])) .sticky > a { min-height: 48px; }
+  :global(body:has([data-guide-in-view])) .sticky .topic { display: none; }
+}
 .linkaTrigger:focus-visible {
   outline: 3px solid var(--color-primary);
   outline-offset: 4px;

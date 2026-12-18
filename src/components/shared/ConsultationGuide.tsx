@@ -6,7 +6,7 @@ import { SR_LAUNCHED, TENANT, type BusinessKey } from "@/lib/shared/office";
 import { SR_OFFICE_NAME_ZH, SR_OFFICE_NAME_ZH_TW } from "@/lib/shared/sr-name";
 import { guideHref, GUIDE_LABEL, GUIDE_TOPICS, guideRoutes, type GuideOrigin, type GuideTopic } from "@/lib/shared/consultation-guide";
 import { brandVar } from "@/lib/tenant-theme";
-import { GuideLink, GuideTopicPanel } from "./GuideLink";
+import { GuideLink, GuideSection, GuideTopicPanel } from "./GuideLink";
 
 type Service = typeof guideRoutes[number]["service"];
 type Copy = {
@@ -106,7 +106,7 @@ export function ConsultationGuide({ source, locale, launched = SR_LAUNCHED }: Pr
   const c = copy[locale];
   const note = (launched ? INDEPENDENT_NOTES_TRIPLE : INDEPENDENT_NOTES)[locale];
   return (
-    <section id="consultation-guide" aria-labelledby="guide-heading" className="mt-10 scroll-mt-24">
+    <GuideSection>
       <h2 id="guide-heading" className="font-serif text-2xl font-semibold leading-snug text-ink">{GUIDE_LABEL[locale]}</h2>
       <p className="mt-2 text-sm leading-6 text-text-muted">{c.lead}</p>
       <div className="mt-4 divide-y divide-border border-y border-border">
@@ -148,6 +148,6 @@ export function ConsultationGuide({ source, locale, launched = SR_LAUNCHED }: Pr
         })}
       </div>
       <p className="mt-3 text-xs leading-6 text-text-muted">{note}</p>
-    </section>
+    </GuideSection>
   );
 }

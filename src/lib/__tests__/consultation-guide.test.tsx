@@ -135,3 +135,27 @@ it("separates clicks to navigate from opening an actual topic", () => {
     expect(menu).not.toContain("consultation_guide_open");
   }
 });
+
+it("docks the floating trigger only while the guide is on screen and disconnects on unmount", async () => {
+  const { observeGuide } = await import("@/components/shared/GuideLink");
+  const observe = vi.fn();
+  const disconnect = vi.fn();
+  let notify!: (changes: { isIntersecting: boolean }[]) => void;
+  vi.stubGlobal("IntersectionObserver", class {
+    constructor(callback: typeof notify) { notify = callback; }
+    observe = observe;
+    disconnect = disconnect;
+  });
+  const element = { toggleAttribute: vi.fn(), removeAttribute: vi.fn() };
+  const cleanup = observeGuide(element as unknown as HTMLElement);
+  expect(observe).toHaveBeenCalledWith(element);
+  notify([{ isIntersecting: true }]);
+  expect(element.toggleAttribute).toHaveBeenLastCalledWith("data-guide-in-view", true);
+  notify([{ isIntersecting: true }, { isIntersecting: false }]);
+  expect(element.toggleAttribute).toHaveBeenLastCalledWith("data-guide-in-view", false);
+  cleanup?.();
+  expect(disconnect).toHaveBeenCalledOnce();
+  expect(element.removeAttribute).toHaveBeenCalledWith("data-guide-in-view");
+  vi.stubGlobal("IntersectionObserver", undefined);
+  expect(observeGuide(element as unknown as HTMLElement)).toBeUndefined();
+});
