@@ -1,5 +1,6 @@
 "use client";
 
+import { clearGuideService, guideAttribution, GUIDE_TOPICS, takeGuideService, type GuideVisit } from "@/lib/shared/consultation-guide";
 import type { ListingInquiry } from "@/lib/listing-inquiry";
 import { useEffect, useRef, useState } from "react";
 import { createContactSubmission, isContactReceipt, rememberContactReceipt, CONTACT_RECEIPT_COPY } from "@/lib/shared/contact-submission";
@@ -71,6 +72,9 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
   const [submitting, setSubmitting] = useState(false);
   const [serverError, setServerError] = useState("");
   // 来訪元（?intent=）。送信完了イベントに付け、どのページから来た相談かを GA4 で数える（2026-09-23）
+  const [guide, setGuide] = useState<GuideVisit | null>(null);
+  // Cache only on this mounted form, including React's development effect replay.
+  const serviceVisit = useRef<ReturnType<typeof takeGuideService> | undefined>(undefined);
   const [intentParam, setIntentParam] = useState("none");
   const [messagePlaceholder, setMessagePlaceholder] = useState<string>();
 
@@ -78,8 +82,17 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
   // Use window inside the effect to keep static rendering; preserve already-entered values.
   useEffect(() => {
     const sp = new URLSearchParams(window.location.search);
-    const intent = sp.get("intent") ?? "";
+    const guideEntry = inquiry ? null : guideAttribution(sp, business);
+    if (sp.has("guide") || inquiry) {
+      clearGuideService();
+      serviceVisit.current = null;
+    } else if (serviceVisit.current === undefined) {
+      serviceVisit.current = takeGuideService(window.location.pathname, business, sp);
+    }
+    const service = serviceVisit.current;
+    const intent = service?.intent ?? sp.get("intent") ?? "";
     setIntentParam(contactIntentParam(intent));
+    setGuide(guideEntry ? { ...guideEntry, guide_step: "direct" } : service?.visit ?? null);
     const purchase = business === "realestate" && lang === "ja" && intent === MINPAKU_PURCHASE_INTENT;
     setMinpakuActive(purchase);
     if (purchase) {
@@ -93,6 +106,11 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
     if (!preset) return;
     setCategory((c) => c || preset.category);
     setMessagePlaceholder(preset.placeholder);
+    // A guide link carries only a topic. Do not import an earlier form's stored text.
+    if (sp.has("guide") || service) {
+      if (preset.message) setMessage((m) => m || preset.message);
+      return;
+    }
     // A sender's saved draft takes precedence over a blank template. Never overwrite user input.
     const prefill = takeContactPrefill(intent);
     if (prefill) setMessage((m) => m || prefill);
@@ -126,6 +144,7 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
 
       if (!isContactReceipt(data)) throw new Error("receipt unconfirmed");
       rememberContactReceipt(data.receiptNo, business);
+      clearGuideService();
 
       // 保存した受付番号を確認してから成功を計測する。
       // 本フォームは React の状態から fetch で送るため、GA4 の自動計測（form_submit）が
@@ -137,6 +156,7 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
         category: category || "unset",
         source: source || "unanswered",
         intent: intentParam,
+        ...guide,
         ...(inquiry?.propertyId && category === inquiry.category ? { property_id: inquiry.propertyId } : {}),
       });
 
@@ -158,6 +178,12 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
         {t("contact.form.description")}
       </p>
 
+      {guide && (
+        <p className="mt-3 rounded-lg bg-primary-tint px-4 py-3 text-sm font-medium text-ink">
+          {t(business + ".name")}　／　{GUIDE_TOPICS[lang][guide.guide_topic]}
+        </p>
+      )}
+
       {serverError && (
         <div role="status" className="mt-4 rounded-lg border border-border bg-bg p-3 text-sm text-ink">
           {serverError}
@@ -166,7 +192,10 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
 
       {minpakuActive && <p className="mt-4 rounded-lg bg-primary-tint p-4 text-sm leading-relaxed">民泊対応マンションの購入相談です。売買仲介の相談は行政書士業務の委任ではありません。お問い合わせ内容には、ご質問やご希望を追記いただけます。</p>}
       <form onSubmit={handleSubmit} noValidate className="mt-6 space-y-5" onFocusCapture={() => {
-        if (minpakuActive && !formStarted.current) {
+        if (guide && !formStarted.current) {
+          formStarted.current = true;
+          gaEvent("contact_form_start", { business, intent: intentParam, ...guide });
+        } else if (minpakuActive && !formStarted.current) {
           formStarted.current = true;
           gaEvent("contact_form_start", { business, intent: MINPAKU_PURCHASE_INTENT });
         }

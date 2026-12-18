@@ -55,6 +55,7 @@ describe.each([true, false])("group menu with SR_LAUNCHED=%s", (launched) => {
       }
       const currentPath = prefix && current.path === "/" ? "" : current.path;
       expect(section).not.toContain(`href="https://luck428.com${prefix}${currentPath}"`);
+      expect(html.split(`href="${prefix}${currentPath}#consultation-guide"`).length - 1).toBeGreaterThanOrEqual(3);
       expect(section).not.toMatch(/(?:realestate|legal|labor)\.name/);
       expect(section).toContain('href="https://www.samurai.co.jp/"');
       expect(section).toMatch(/士[業业]ドットコム/);

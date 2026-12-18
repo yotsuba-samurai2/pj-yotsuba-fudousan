@@ -14,6 +14,8 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // Use the deployment target, not NODE_ENV (which is also production for previews).
+  env: { NEXT_PUBLIC_GUIDE_CANONICAL: process.env.VERCEL_ENV === "production" ? "1" : "0" },
   ...(process.env.INVESTOR_LOCAL_DEMO === "1" ? { devIndicators: false as const } : {}),
   images: {
     // Allow opt-in lighter hero images; other images keep the default 75.

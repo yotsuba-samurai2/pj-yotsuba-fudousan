@@ -25,6 +25,7 @@
 //   - FAQPage（3問）＝Faq部品 withJsonLd。※既存規則「FAQPage は各サイト1本＝/faq のみ」（委任§4-6）の
 //     例外＝タスクB-2指示による（B-1 /ryokin と同じ扱い）。
 //   - BreadcrumbList＝Breadcrumb部品（ホーム＞会社概要＞代表プロフィール）。
+import { ConsultationGuide } from "@/components/shared/ConsultationGuide";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -689,6 +690,8 @@ export default async function Page() {
             />
           </div>
         </header>
+
+        <ConsultationGuide source="profile" locale={locale} />
 
         {c.sections.map((s) => (
           <section key={s.h2} className="mt-8">
