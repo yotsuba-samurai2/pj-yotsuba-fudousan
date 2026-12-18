@@ -1,3 +1,5 @@
+import { guideHref } from "@/lib/shared/consultation-guide";
+import { ConsultationGuide } from "@/components/shared/ConsultationGuide";
 import { CustomerVoicesPreview } from "@/components/shared/CustomerVoices";
 import Image from "next/image";
 // /labor（型F・社労士トップ・開業版）＝原稿_社労士 #1
@@ -602,7 +604,7 @@ export default async function LaborTopPage() {
               {c.repBody2}
             </p>
             <p className="mt-2 text-xs">
-              {c.repProfile}
+              {c.repProfile} <Link href={guideHref(addLocalePrefix("/about/uramatsu", locale))} className="text-primary underline">{c.repName}</Link> ／
               <a
                 href="https://www.samurai.co.jp/samurai/reserve/uramatsu-joji"
                 target="_blank"
@@ -623,6 +625,8 @@ export default async function LaborTopPage() {
             </p>
           </div>
         </section>
+
+        <ConsultationGuide source="labor" locale={locale} />
 
         {/* 3つの事務所の役割分担（分離受任の明示） */}
         <section className="mt-10 rounded-2xl border border-border bg-surface p-5">

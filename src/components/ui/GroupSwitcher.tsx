@@ -1,5 +1,7 @@
 "use client";
 
+import { guideMenuHref, GUIDE_LABEL } from "@/lib/shared/consultation-guide";
+import { gaEvent } from "@/lib/gtag";
 import { useState, useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import Image from "next/image";
@@ -15,7 +17,7 @@ export function GroupSwitcher() {
   const pathname = usePathname();
   // ロケールセグメント（/ja 含む）を剥がしてから事業体判定（2026-09-02・二重ロケール是正と同根）
   const currentBiz = getBusinessByPath(stripLocalePrefix(pathname));
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
@@ -41,6 +43,7 @@ export function GroupSwitcher() {
       <button
         onClick={() => setIsOpen(!isOpen)}
         className="flex h-8 w-8 items-center justify-center rounded-lg text-text-muted transition-colors hover:bg-surface-dim hover:text-text"
+        aria-expanded={isOpen}
         aria-label={t("common.navigation.showGroupBusinesses")}
       >
         <Grid3X3 size={16} />
@@ -60,6 +63,14 @@ export function GroupSwitcher() {
           <p className="text-sm font-bold">{t("brand.groupName")}</p>
         </div>
 
+        <a href={guideMenuHref(currentBiz.key, locale)}
+          onClick={() => {
+            setIsOpen(false);
+            gaEvent("consultation_guide_open", { business: currentBiz.key, location: "group_menu" });
+          }}
+          className="flex min-h-11 items-center border-b border-border px-4 py-2 text-sm font-semibold text-primary-dark underline underline-offset-4">
+          {GUIDE_LABEL[locale]}
+        </a>
         <div className="py-1">
           {groupBusinesses.map((biz) => {
             const isCurrent = biz.key === currentBiz.key;

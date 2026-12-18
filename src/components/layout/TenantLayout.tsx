@@ -1,5 +1,6 @@
 "use client";
 
+import { guideMenuHref, GUIDE_LABEL, enterGuidePage } from "@/lib/shared/consultation-guide";
 import Image from "next/image";
 import { LocaleLink as Link } from "@/components/ui/LocaleLink";
 import { useState, useEffect, useCallback, useMemo, useRef } from "react";
@@ -704,6 +705,16 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
               ),
             )}
           </div>
+          <a
+            href={guideMenuHref(businessKey, locale)}
+            onClick={() => {
+              setIsOpen(false);
+              gaEvent("consultation_guide_open", { business: businessKey, location: "mobile_menu" });
+            }}
+            className="mt-3 flex min-h-12 items-center px-4 text-sm font-semibold text-primary-dark underline underline-offset-4"
+          >
+            {GUIDE_LABEL[locale]}
+          </a>
           <section aria-labelledby="mobile-group-sites-title" className="mt-4 border-t border-border pt-4">
             <h2 id="mobile-group-sites-title" className="px-4 text-xs font-semibold text-text-muted">
               {t("common.navigation.groupSites")}
@@ -993,6 +1004,13 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
               );
             })}
           </div>
+          <div className="mt-3 text-center">
+            <a href={guideMenuHref(businessKey, locale)}
+              onClick={() => gaEvent("consultation_guide_open", { business: businessKey, location: "footer" })}
+              className="inline-flex min-h-11 items-center text-sm font-semibold text-primary-dark underline underline-offset-4">
+              {GUIDE_LABEL[locale]}
+            </a>
+          </div>
           {/* 独立受任注記（業法分離＝ページ割v2 §3-3）。B1：Firestoreに頼らずコード内4ロケールで表示 */}
           <p className="mt-4 text-center text-[10px] leading-relaxed text-text-muted">
             {INDEPENDENT_NOTE[locale] ?? INDEPENDENT_NOTE.ja}
@@ -1159,6 +1177,9 @@ export function TenantLayoutShell({
   children: React.ReactNode;
 }) {
   const pathname = usePathname();
+  useEffect(() => {
+    enterGuidePage(pathname, businessKey, new URLSearchParams(window.location.search));
+  }, [pathname, businessKey]);
   // 【1ページ1LINKA】不動産トップ（各locale含む）は本文の60秒診断がLINKA＝FABを出さない
   const isRealestateTop =
     businessKey === "realestate" && normalizePath(pathname ?? "/") === "/";

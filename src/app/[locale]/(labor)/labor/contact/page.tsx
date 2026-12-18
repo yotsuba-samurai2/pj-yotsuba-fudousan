@@ -119,7 +119,9 @@ export default async function LaborContactPage() {
               </div>
             </div>
 
-            <ContactForm thanksPath="/labor/thanks" business="labor" />
+            <div id="contact-form" className="min-w-0 scroll-mt-24">
+              <ContactForm thanksPath="/labor/thanks" business="labor" />
+            </div>
           </div>
         </div>
       </section>

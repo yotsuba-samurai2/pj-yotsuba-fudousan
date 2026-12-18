@@ -1,3 +1,5 @@
+import { guideHref } from "@/lib/shared/consultation-guide";
+import { ConsultationGuide } from "@/components/shared/ConsultationGuide";
 import { CustomerVoicesPreview } from "@/components/shared/CustomerVoices";
 import Image from "next/image";
 // /legal（型F・士業トップ）＝原稿_行政書士 #10（D-4改修）＋フェーズI多言語化（2026-07-10）
@@ -237,7 +239,7 @@ export default async function LegalPage() {
             <h2 className="font-serif text-lg font-semibold text-ink">{c.repName}</h2>
             <p className="mt-1 text-sm leading-relaxed text-text-muted">{c.repBio}</p>
             <p className="mt-2 text-xs">
-              {c.profileLabel}
+              {c.profileLabel} <Link href={guideHref(addLocalePrefix("/about/uramatsu", locale))} className="text-primary underline">{c.repName}</Link> ／
               <a
                 href="https://www.samurai.co.jp/samurai/reserve/uramatsu-joji"
                 target="_blank"
@@ -258,6 +260,8 @@ export default async function LegalPage() {
             </p>
           </div>
         </section>
+
+        <ConsultationGuide source="legal" locale={locale} />
 
         <section className="mt-10 max-w-3xl">
           <h2 className="font-serif text-2xl font-semibold text-ink">{v.laborTitle}</h2>

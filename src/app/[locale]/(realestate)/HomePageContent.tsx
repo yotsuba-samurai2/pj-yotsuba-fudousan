@@ -1,3 +1,4 @@
+import { ConsultationGuide } from "@/components/shared/ConsultationGuide";
 import { SR_LAUNCHED } from "@/lib/shared/office";
 import { srCredentialLabel } from "@/lib/shared/sr-registration";
 import { SchoolEventsTeaser } from "@/components/gakku/SchoolEventsTeaser";
@@ -329,6 +330,8 @@ export default async function HomePageContent() {
             </p>
           </div>
         </section>
+
+        <ConsultationGuide source="realestate" locale={locale} />
 
         {/* 疑問文H2直答（AIクエリ形・FAQPage JSON-LDは/faq専用＝表示のみ） */}
         <section aria-label="direct answers" className="mt-10 space-y-6">

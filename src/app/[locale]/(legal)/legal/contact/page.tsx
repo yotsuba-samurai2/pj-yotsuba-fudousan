@@ -90,7 +90,9 @@ export default async function LegalContactPage() {
               </div>
             </div>
 
-            <ContactForm thanksPath="/legal/thanks" business="legal" />
+            <div id="contact-form" className="min-w-0 scroll-mt-24">
+              <ContactForm thanksPath="/legal/thanks" business="legal" />
+            </div>
           </div>
         </div>
       </section>
