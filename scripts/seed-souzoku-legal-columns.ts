@@ -120,7 +120,7 @@ const REQUIRED_HUB_LINKS: Record<string, string[]> = {
     "/legal/nagare",
     "/legal/ryokin",
     "/legal/column/keieikanri-zairyu-chuka-kigyousha-kaisha-setsuritsu",
-    "/legal/column/startup-visa-gaikokujin-kigyo-katsudo-sokushin-tokutei-katsudo",
+    "/legal/contact",
     "/legal/column/kodo-senmonshoku-1go-point-keisan-chuka-taiwan",
   ],
   "houtei-koken-seinenkoken-isanbunkatsu-kyogi-tokubetsu-dairinin-rieki-sohan": [
@@ -5819,7 +5819,7 @@ const ARTICLES: Array<{
       "相続人に成年被後見人がいる遺産分割｜後見人が代わりに協議できる？特別代理人・後見監督人・家庭裁判所の関わり",
     category: "相続の手続き（行政書士の実務から）",
     excerpt:
-      "認知症などで判断能力が低下した相続人がいると、本人は遺産分割協議に参加できず、成年後見人が代理します（民法第859条）。ただし後見人自身も同じ相続の相続人だと利益相反になり、民法第860条・第826条により、後見監督人がいなければ特別代理人の選任を家庭裁判所に請求する必要があります。後見監督人がいれば、民法第851条第4号によりその後見監督人が本人を代理します。利益相反がなくても、遺産分割は民法第864条・第13条第1項第6号で後見監督人の同意が必要です。家裁の関わりや法定相続分の確保、協議書に添える後見登記事項証明書・特別代理人選任審判書まで整理します。審判申立て・調停の代理は弁護士、相続登記は司法書士、相続税は税理士、不動産の売却は別事業体の不動産で、それぞれ独立した事業体として別々にご契約いただきます。",
+      "相続人が後見開始の審判を受けて成年被後見人となっている場合、原則として成年後見人が本人を代理して遺産分割協議に参加します。成年後見人が代理する場合、後見監督人がいればその同意が必要です。後見人と本人が共同相続人で利益が相反するときは、後見監督人が本人を代理し、いなければ家庭裁判所が選任した特別代理人が代理します。",
     keywords: [
       "成年被後見人 遺産分割 成年後見人 特別代理人 後見監督人 利益相反 認知症 相続人",
       "民法第7条 後見開始の審判 民法第859条 財産の管理及び代表 民法第826条 民法第860条 特別代理人",
