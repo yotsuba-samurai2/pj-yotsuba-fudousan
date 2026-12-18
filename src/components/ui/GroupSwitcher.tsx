@@ -11,12 +11,12 @@ import { groupBusinesses, getBusinessByPath } from "@/config/group";
 import { stripLocalePrefix } from "@/lib/locale";
 import { useTranslation } from "@/hooks/useTranslation";
 
-export function GroupSwitcher() {
+export function GroupSwitcher({ businessKey }: { businessKey?: string }) {
   const [isOpen, setIsOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
   // ロケールセグメント（/ja 含む）を剥がしてから事業体判定（2026-09-02・二重ロケール是正と同根）
-  const currentBiz = getBusinessByPath(stripLocalePrefix(pathname));
+  const currentBiz = groupBusinesses.find(b => b.key === businessKey) ?? getBusinessByPath(stripLocalePrefix(pathname));
   const { t, locale } = useTranslation();
 
   useEffect(() => {
@@ -66,7 +66,7 @@ export function GroupSwitcher() {
         <a href={guideMenuHref(currentBiz.key, locale)}
           onClick={() => {
             setIsOpen(false);
-            gaEvent("consultation_guide_open", { business: currentBiz.key, location: "group_menu" });
+            gaEvent("consultation_guide_nav", { business: currentBiz.key, location: "group_menu" });
           }}
           className="flex min-h-11 items-center border-b border-border px-4 py-2 text-sm font-semibold text-primary-dark underline underline-offset-4">
           {GUIDE_LABEL[locale]}

@@ -23,3 +23,16 @@ export function GuideLink({ href, children, className, label, event }: Props) {
     </Link>
   );
 }
+
+export function GuideTopicPanel({ event, children }: {
+  event: GuideAttribution & { language: LangCode };
+  children: ReactNode;
+}) {
+  return (
+    <details className="group" onToggle={e => {
+      if (e.currentTarget.open) gaEvent("consultation_guide_open", event);
+    }}>
+      {children}
+    </details>
+  );
+}

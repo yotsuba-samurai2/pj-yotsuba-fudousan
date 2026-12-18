@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { ConsultationGuide } from "@/components/shared/ConsultationGuide";
-import { clearGuideService, guideAttribution, guideHref, guideRoutes, readGuideService, enterGuidePage } from "@/lib/shared/consultation-guide";
+import { clearGuideService, guideAttribution, guideHref, guideRoutes, takeGuideService, enterGuidePage } from "@/lib/shared/consultation-guide";
 import { contactIntentPreset } from "@/lib/shared/contact-intent-preset";
 import { contactIntentParam } from "@/lib/gtag";
 import { addLocalePrefix } from "@/lib/locale";
@@ -88,16 +88,18 @@ it("only credits a matching detail, receiving office and intent within 15 minute
   } });
   const empty = new URLSearchParams();
   const visit = () => enterGuidePage("/zh-tw/legal/services/visa", "legal", new URLSearchParams("via=labor.hiring"));
-  const read = (query = "") => readGuideService("/zh-tw/legal/contact", "legal", new URLSearchParams(query));
+  const read = (query = "") => takeGuideService("/zh-tw/legal/contact", "legal", new URLSearchParams(query));
   visit();
   expect(Object.keys(JSON.parse(saved))).toEqual(["code", "expires"]);
   enterGuidePage("/zh-tw/legal/contact", "legal", empty);
   expect(read()).toEqual({
     visit: { guide_source: "labor", guide_topic: "hiring", guide_step: "service" }, intent: "visa",
   });
+  expect(read()).toBeNull(); // a later unrelated form must keep its own preset and draft
+  visit();
   expect(read("intent=kyoninka")).toBeNull();
   visit();
-  expect(readGuideService("/legal/contact", "realestate", empty)).toBeNull();
+  expect(takeGuideService("/legal/contact", "realestate", empty)).toBeNull();
   for (const other of ["/contact", "/legal/services/company", "/en/labor/contact", "/legal"]) {
     visit();
     enterGuidePage(other, "legal", empty);
@@ -109,10 +111,11 @@ it("only credits a matching detail, receiving office and intent within 15 minute
   }
   const housing = () => enterGuidePage("/shataku", "realestate", new URLSearchParams("via=legal.hiring"));
   housing();
-  expect(readGuideService("/contact", "realestate", new URLSearchParams("intent=bukken"))?.intent).toBe("bukken-general");
-  expect(readGuideService("/contact", "realestate", new URLSearchParams("intent=bukken-gh"))).toBeNull();
+  expect(takeGuideService("/contact", "realestate", new URLSearchParams("intent=bukken"))?.intent).toBe("bukken-general");
   housing();
-  expect(readGuideService("/contact", "legal", empty)).toBeNull();
+  expect(takeGuideService("/contact", "realestate", new URLSearchParams("intent=bukken-gh"))).toBeNull();
+  housing();
+  expect(takeGuideService("/contact", "legal", empty)).toBeNull();
   visit();
   clearGuideService();
   expect(read()).toBeNull();
@@ -121,4 +124,14 @@ it("only credits a matching detail, receiving office and intent within 15 minute
   expect(read()).toBeNull();
   saved = "not JSON";
   expect(read()).toBeNull();
+});
+
+it("separates clicks to navigate from opening an actual topic", () => {
+  const panel = readFileSync("src/components/shared/GuideLink.tsx", "utf8");
+  expect(panel).toContain('if (e.currentTarget.open) gaEvent("consultation_guide_open", event)');
+  for (const path of ["src/components/ui/GroupSwitcher.tsx", "src/components/layout/TenantLayout.tsx"]) {
+    const menu = readFileSync(path, "utf8");
+    expect(menu).toContain("consultation_guide_nav");
+    expect(menu).not.toContain("consultation_guide_open");
+  }
 });

@@ -69,10 +69,11 @@ export function enterGuidePage(pathname: string, business: BusinessKey, params: 
   } catch { /* Private mode must not prevent navigation. */ }
 }
 
-export function readGuideService(pathname: string, business: string, params: URLSearchParams) {
+export function takeGuideService(pathname: string, business: string, params: URLSearchParams) {
   try {
     const raw = window.sessionStorage.getItem(trailKey);
     if (!raw) return null;
+    window.sessionStorage.removeItem(trailKey); // One form per detail visit.
     const { code, expires } = JSON.parse(raw) ?? {};
     const path = stripLocalePrefix(pathname);
     const now = Date.now();
@@ -93,7 +94,6 @@ export function readGuideService(pathname: string, business: string, params: URL
       }
     }
   } catch { /* Ignore malformed or inaccessible storage. */ }
-  clearGuideService();
   return null;
 }
 

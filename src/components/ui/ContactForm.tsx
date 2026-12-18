@@ -1,6 +1,6 @@
 "use client";
 
-import { clearGuideService, guideAttribution, GUIDE_TOPICS, readGuideService, type GuideVisit } from "@/lib/shared/consultation-guide";
+import { clearGuideService, guideAttribution, GUIDE_TOPICS, takeGuideService, type GuideVisit } from "@/lib/shared/consultation-guide";
 import type { ListingInquiry } from "@/lib/listing-inquiry";
 import { useEffect, useRef, useState } from "react";
 import { createContactSubmission, isContactReceipt, rememberContactReceipt, CONTACT_RECEIPT_COPY } from "@/lib/shared/contact-submission";
@@ -73,6 +73,8 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
   const [serverError, setServerError] = useState("");
   // 来訪元（?intent=）。送信完了イベントに付け、どのページから来た相談かを GA4 で数える（2026-09-23）
   const [guide, setGuide] = useState<GuideVisit | null>(null);
+  // Cache only on this mounted form, including React's development effect replay.
+  const serviceVisit = useRef<ReturnType<typeof takeGuideService> | undefined>(undefined);
   const [intentParam, setIntentParam] = useState("none");
   const [messagePlaceholder, setMessagePlaceholder] = useState<string>();
 
@@ -81,8 +83,13 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
   useEffect(() => {
     const sp = new URLSearchParams(window.location.search);
     const guideEntry = inquiry ? null : guideAttribution(sp, business);
-    if (sp.has("guide") || inquiry) clearGuideService();
-    const service = sp.has("guide") || inquiry ? null : readGuideService(window.location.pathname, business, sp);
+    if (sp.has("guide") || inquiry) {
+      clearGuideService();
+      serviceVisit.current = null;
+    } else if (serviceVisit.current === undefined) {
+      serviceVisit.current = takeGuideService(window.location.pathname, business, sp);
+    }
+    const service = serviceVisit.current;
     const intent = service?.intent ?? sp.get("intent") ?? "";
     setIntentParam(contactIntentParam(intent));
     setGuide(guideEntry ? { ...guideEntry, guide_step: "direct" } : service?.visit ?? null);

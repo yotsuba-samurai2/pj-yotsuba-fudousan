@@ -588,7 +588,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:h-20 sm:px-6 lg:px-8">
           <div className="relative z-50 flex shrink-0 items-center gap-2">
             <div className="hidden md:block">
-              <GroupSwitcher />
+              <GroupSwitcher businessKey={businessKey} />
             </div>
             <Link href={biz.href} className="flex items-center">
               <Image
@@ -709,7 +709,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
             href={guideMenuHref(businessKey, locale)}
             onClick={() => {
               setIsOpen(false);
-              gaEvent("consultation_guide_open", { business: businessKey, location: "mobile_menu" });
+              gaEvent("consultation_guide_nav", { business: businessKey, location: "mobile_menu" });
             }}
             className="mt-3 flex min-h-12 items-center px-4 text-sm font-semibold text-primary-dark underline underline-offset-4"
           >
@@ -1006,7 +1006,7 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
           </div>
           <div className="mt-3 text-center">
             <a href={guideMenuHref(businessKey, locale)}
-              onClick={() => gaEvent("consultation_guide_open", { business: businessKey, location: "footer" })}
+              onClick={() => gaEvent("consultation_guide_nav", { business: businessKey, location: "footer" })}
               className="inline-flex min-h-11 items-center text-sm font-semibold text-primary-dark underline underline-offset-4">
               {GUIDE_LABEL[locale]}
             </a>

@@ -6,7 +6,7 @@ import { SR_LAUNCHED, TENANT, type BusinessKey } from "@/lib/shared/office";
 import { SR_OFFICE_NAME_ZH, SR_OFFICE_NAME_ZH_TW } from "@/lib/shared/sr-name";
 import { guideHref, GUIDE_LABEL, GUIDE_TOPICS, guideRoutes, type GuideOrigin, type GuideTopic } from "@/lib/shared/consultation-guide";
 import { brandVar } from "@/lib/tenant-theme";
-import { GuideLink } from "./GuideLink";
+import { GuideLink, GuideTopicPanel } from "./GuideLink";
 
 type Service = typeof guideRoutes[number]["service"];
 type Copy = {
@@ -110,11 +110,11 @@ export function ConsultationGuide({ source, locale, launched = SR_LAUNCHED }: Pr
       <h2 id="guide-heading" className="font-serif text-2xl font-semibold leading-snug text-ink">{GUIDE_LABEL[locale]}</h2>
       <p className="mt-2 text-sm leading-6 text-text-muted">{c.lead}</p>
       <div className="mt-4 divide-y divide-border border-y border-border">
-        {order[source].map((topic, index) => {
+        {order[source].map(topic => {
           const Icon = icons[topic];
           const rows = guideRoutes.filter(r => r.topic === topic && (launched || r.business !== "labor"));
           return (
-            <details key={topic} className="group" open={source === "profile" && index === 0}>
+            <GuideTopicPanel key={topic} event={{ guide_source: source, guide_topic: topic, language: locale }}>
               <summary className="flex min-h-14 cursor-pointer list-none items-center gap-3 py-3 font-semibold leading-6 text-ink hover:text-primary-dark focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden">
                 <Icon aria-hidden="true" size={21} strokeWidth={1.6} className="shrink-0 text-primary-dark" />
                 {GUIDE_TOPICS[locale][topic]}
@@ -143,7 +143,7 @@ export function ConsultationGuide({ source, locale, launched = SR_LAUNCHED }: Pr
                   );
                 })}
               </ul>
-            </details>
+            </GuideTopicPanel>
           );
         })}
       </div>
