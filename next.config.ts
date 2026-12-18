@@ -13,18 +13,7 @@ const securityHeaders = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
 ];
 
-// Compile the generated article payloads as data. Their original TypeScript
-// declarations still govern tsc, scripts and tests. No changes to publication.
-const columnData = { loaders: ["./scripts/column-data-loader.cjs"], as: "*.js" };
-
 const nextConfig: NextConfig = {
-  turbopack: {
-    rules: {
-      "labor-columns-seed.ts": columnData,
-      "realestate-columns-daily-seed.ts": columnData,
-      "souzoku-legal-columns-seed.ts": columnData,
-    },
-  },
   // Use the deployment target, not NODE_ENV (which is also production for previews).
   env: { NEXT_PUBLIC_GUIDE_CANONICAL: process.env.VERCEL_ENV === "production" ? "1" : "0" },
   ...(process.env.INVESTOR_LOCAL_DEMO === "1" ? { devIndicators: false as const } : {}),
