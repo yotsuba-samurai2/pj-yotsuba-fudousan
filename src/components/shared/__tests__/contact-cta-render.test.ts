@@ -109,6 +109,23 @@ describe("mainland inheritance article contact", () => {
   });
 });
 
+describe("inheritance contact scope", () => {
+  it.each(["ja", "en", "zh", "zh-tw"] as const)("keeps phone and LINE on the service page in %s", (locale) => {
+    state.locale = locale;
+    state.pathname = addLocalePrefix("/legal/services/inheritance", locale);
+    const render = () => renderToStaticMarkup(createElement(StickyContactCta, { businessKey: "legal" }));
+    const html = render();
+    expect(html).toContain(addLocalePrefix("/legal/contact?intent=souzoku-legal", locale));
+    expect(html).toContain(addLocalePrefix("/line", locale));
+    expect(html).toContain(OFFICE.telHref);
+    expect(html).not.toContain(CONTACT_CTA_COPY[locale].topic.legal);
+    state.pathname = addLocalePrefix("/legal/column/gyoseishoshi-fudosan-betsubetsu-tanomu-to", locale);
+    expect(render().includes("intent=souzoku-legal")).toBe(locale === "ja");
+    state.pathname = addLocalePrefix("/legal/column/taiwan-kika-souzoku-koseki-other", locale);
+    expect(render()).not.toContain("intent=souzoku-legal");
+  });
+});
+
 describe("Taiwan seal article inline contact", () => {
   const slug = "taiwan-inkan-shomei-isan-bunkatsu";
   const seed = TAIWAN_LEGAL_COLUMNS_SEED.find((article) => article.slug === slug)!;
@@ -131,6 +148,11 @@ describe("Taiwan seal article inline contact", () => {
     expect(html.match(/data-contact-cta="mid_article"/g)).toHaveLength(1);
     expect(html).toContain('href="/zh-tw/legal/contact?intent=souzoku-legal"');
     expect(html).toContain("請勿傳送戶籍影本");
+    const sticky = renderToStaticMarkup(createElement(StickyContactCta, { businessKey: "legal" }));
+    expect(sticky).toContain("日本繼承文件諮詢");
+    expect(sticky).toContain('href="/zh-tw/legal/contact?intent=souzoku-legal"');
+    expect(sticky).toContain('href="/zh-tw/line"');
+    expect(sticky).toContain(OFFICE.telHref);
     expect(html).not.toContain(CONTACT_CTA_COPY["zh-tw"].inlineBody.legal);
     for (const locale of ["ja", "zh", "en"] as const) {
       const other = renderArticle(locale, { ...getLocalizedColumn(seed, locale), slug });
