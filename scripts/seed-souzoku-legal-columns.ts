@@ -82,6 +82,23 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "kinosei-hyoji-shokuhin-todokede-tokuho-chigai": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/keshohin-seizo-hanbaigyo-seizogyo-kyoka-yakkiho",
+    "/legal/column/iyakuhin-tenpo-hanbaigyo-drugstore-kozo-setsubi-touroku-hanbaisha",
+  ],
+  "souzokubun-houki-souzoku-houki-chigai-tetsuzuki": [
+    "/legal/services/inheritance",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/souzoku",
+    "/legal/column/souzoku-hoki-gentei-shonin",
+    "/legal/column/souzokubun-joto-tokubetsu-jueki-shomei",
+    "/legal/column/souzokubun-torimodoshiken-minpo-905jo-daisansha-joto",
+    "/legal/column/houtei-souzoku-bun",
+  ],
   "denki-tsushin-jigyo-todokede-toroku-saas-app-platform": [
     "/legal/services",
     "/legal/nagare",
@@ -1934,6 +1951,37 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "kinosei-hyoji-shokuhin-todokede-tokuho-chigai": [
+    "機能性表示食品",
+    "特定保健用食品",
+    "栄養機能食品",
+    "食品表示法",
+    "食品表示基準",
+    "消費者庁長官",
+    "健康増進法第43条",
+    "景品表示法第5条",
+    "医薬品医療機器等法第68条",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "souzokubun-houki-souzoku-houki-chigai-tetsuzuki": [
+    "相続分の放棄",
+    "相続放棄",
+    "相続分の譲渡",
+    "民法第915条",
+    "民法第938条",
+    "民法第939条",
+    "民法第899条",
+    "民法第905条",
+    "民法第909条",
+    "民法第940条",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "denki-tsushin-jigyo-todokede-toroku-saas-app-platform": [
     "電気通信事業法",
     "他人の通信を媒介",
@@ -5493,6 +5541,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "kinosei-hyoji-shokuhin-todokede-tokuho-chigai": [],
+  "souzokubun-houki-souzoku-houki-chigai-tetsuzuki": [],
   "denki-tsushin-jigyo-todokede-toroku-saas-app-platform": [],
   "keieikanri-jigyosho-jitsuzaisei-rissho-chintai-keiyaku-chuka-taiwan": [],
   "tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan": [],
@@ -5784,6 +5834,60 @@ const ARTICLES: Array<{
   keywords: string[];
   tags: string[];
 }> = [
+  {
+    file: "229-kinosei-hyoji-shokuhin-todokede-tokuho-chigai.md",
+    slug: "kinosei-hyoji-shokuhin-todokede-tokuho-chigai",
+    date: "2026-12-19",
+    title:
+      "機能性表示食品の届出は何をそろえるのか｜トクホ・栄養機能食品との違いと、広告で言えること",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "機能性表示食品は、国の審査（許可）を受けずに、事業者が自らの責任で科学的根拠に基づき機能性を表示できる食品です。食品表示法に基づく食品表示基準（平成27年内閣府令第10号）第2条第1項第10号で定められ、販売しようとする日の原則60日前までに、必要な資料をそろえて消費者庁長官へ届け出ます。国が製品ごとに有効性・安全性を審査して許可するトクホ（特定保健用食品。健康増進法第43条第1項）とも、規格基準を満たせば届出のいらない栄養機能食品とも仕組みが異なります。届出で表示できるのは届け出た機能性の範囲で、承認を受けていない食品に医薬品的な効能効果を表示すれば医薬品医療機器等法第68条、根拠なく著しく優良と見せれば景品表示法第5条第1号の問題になります。科学的根拠の評価は専門の研究機関、広告の適法性をめぐる係争は弁護士、製造所・店舗の物件は別事業体の不動産で、それぞれ独立した事業体として別々にご契約いただきます。",
+    keywords: [
+      "機能性表示食品 届出 消費者庁長官 食品表示法 食品表示基準 60日前 トクホ 栄養機能食品",
+      "機能性表示食品 特定保健用食品 トクホ 健康増進法第43条 許可 栄養機能食品 規格基準型 保健機能食品",
+      "機能性表示食品 科学的根拠 システマティックレビュー 研究レビュー 臨床試験 機能性関与成分 安全性",
+      "機能性表示食品 広告 優良誤認 景品表示法第5条 医薬品的 効能効果 医薬品医療機器等法第68条 承認前",
+      "機能性表示食品 差し戻し 不備 届出ガイドライン 消費者庁 データベース 販売前",
+      "機能性表示食品 業際 行政書士 研究機関 弁護士 不動産 製造所 店舗 分離受任 紹介料 独立した事業体",
+    ],
+    tags: [
+      "機能性表示食品",
+      "食品表示法",
+      "トクホ",
+      "届出",
+      "許認可",
+      "消費者庁",
+      "行政書士",
+    ],
+  },
+  {
+    file: "230-souzokubun-houki-souzoku-houki-chigai-tetsuzuki.md",
+    slug: "souzokubun-houki-souzoku-houki-chigai-tetsuzuki",
+    date: "2026-12-19",
+    title:
+      "「相続分の放棄」と「相続放棄」はどう違うのか｜借金は消えるのか、書面はどう整えるのか",
+    category: "相続の手続き（行政書士の実務から）",
+    excerpt:
+      "「相続分の放棄」は、遺産分割の中で自分の取り分（プラスの財産の取り分）を辞退する実務上の取扱いで、家庭裁判所の手続は要りませんが、相続人の地位は失わず、被相続人の借金（債務）の負担は当然には消えません（民法第899条）。一方「相続放棄」は、家庭裁判所への申述により初めから相続人でなかったものとみなす制度で（民法第938条・第939条）、プラスの財産もマイナスの債務も引き継ぎません。熟慮期間は原則3か月（民法第915条）。相続分の譲渡（民法第905条の取戻権・民法第909条）とも効果が異なります。相続放棄の選択や債務をめぐる判断・調停は弁護士、相続登記は司法書士、相続税は税理士、相続不動産の売却は別事業体の不動産で、それぞれ独立した事業体として別々にご契約いただきます。",
+    keywords: [
+      "相続分の放棄 相続放棄 違い 借金 債務 遺産分割 民法第938条 民法第939条",
+      "相続分の放棄 債務 民法第899条 法定相続分 債権者 内部的な取り決め 対抗できない",
+      "相続放棄 家庭裁判所 申述 熟慮期間 3か月 民法第915条 相続分の放棄 手続不要",
+      "相続分の譲渡 相続分の放棄 違い 指定 無償 民法第905条 取戻権 民法第909条 遡及効",
+      "相続分の放棄 書面 署名 実印 印鑑登録証明書 遺産分割協議書 民法第940条 保存義務 令和3年改正",
+      "相続 業際 行政書士 弁護士 司法書士 税理士 不動産 相続登記 分離受任 紹介料 独立した事業体",
+    ],
+    tags: [
+      "相続分の放棄",
+      "相続放棄",
+      "遺産分割",
+      "相続分の譲渡",
+      "債務",
+      "相続",
+      "行政書士",
+    ],
+  },
   {
     file: "227-digital-nomad-tokutei-katsudo-zairyu-6kagetsu-chuka-taiwan.md",
     slug: "digital-nomad-tokutei-katsudo-zairyu-6kagetsu-chuka-taiwan",

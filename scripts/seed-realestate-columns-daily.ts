@@ -4886,6 +4886,48 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/souzoku"],
   },
+  {
+    file: "259-dobutsu-byoin-juuiryo-bukken-youto-haisui-boon.md",
+    slug: "dobutsu-byoin-juuiryo-bukken-youto-haisui-boon",
+    title:
+      "動物病院の物件は、契約前に何を確認するのか──用途地域・用途変更・排水と、開設届の主体",
+    publishedAt: "2026-12-19",
+    category: "投資・事業用不動産",
+    excerpt:
+      "動物病院の物件でまず効くのは、人の診療所とは別枠で「店舗・事務所」として用途地域の制限を受けること、居抜き・テナントで200㎡超の用途変更なら確認申請が要り得ること、そして診療排水・薬品・動物の遺体を物件側で処理できるかの3点です。診療施設の開設届は獣医師が都道府県知事へ、トリミングやペットホテルを預かりで併設するなら第一種動物取扱業の登録が別に加わります。東京都文京区の宅地建物取引士が、契約前に確認できる物件側の論点を条文と公的資料から整理します。",
+    keywords: [
+      "動物病院 物件",
+      "動物病院 用途地域 店舗",
+      "動物病院 用途変更 確認申請 200㎡",
+      "動物病院 診療排水 下水道条例",
+      "ペットホテル トリミング 第一種動物取扱業 登録",
+    ],
+    tags: ["事業用不動産", "許認可", "用途地域", "動物病院"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/toushi", "/office"],
+  },
+  {
+    file: "260-souzoku-seisan-ryokuchi-tokutei-nozei-yuyo-kaitori-baikyaku.md",
+    slug: "souzoku-seisan-ryokuchi-tokutei-nozei-yuyo-kaitori-baikyaku",
+    title:
+      "相続した農地が「生産緑地」だった──特定生産緑地・納税猶予・買取申出と、売る順番",
+    publishedAt: "2026-12-19",
+    category: "相続",
+    excerpt:
+      "相続した農地が「生産緑地」かどうかは、市区町村の都市計画図と生産緑地台帳で調べます。特定生産緑地に移行済みか未移行かで、買取りの申出ができる時期が変わります。相続税の納税猶予を受けているなら、買取りの申出や特定生産緑地の指定解除が猶予の打ち切り事由になり得るため、売る前の順番が特に重要です。生産緑地の指定解除・買取り申出の受理は市区町村、税額の判断は税理士で、東京都文京区の宅地建物取引士が、宅地化・売却の順番を条文と公的資料から整理します。",
+    keywords: [
+      "生産緑地 相続 売却",
+      "特定生産緑地 移行 2022年問題",
+      "生産緑地 買取りの申出 生産緑地法10条",
+      "農地 相続税 納税猶予 打ち切り 70条の6",
+      "生産緑地 行為制限 解除 宅地化",
+    ],
+    tags: ["相続", "農地", "生産緑地", "納税猶予", "売却"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/souzoku"],
+  },
 ];
 
 function toPlainText(md: string): string {
