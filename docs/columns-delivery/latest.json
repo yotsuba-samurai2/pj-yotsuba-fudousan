@@ -1,6 +1,6 @@
 {
   "todayJst": "2026-12-19",
-  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50350712540",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/599",
   "generationStatus": "validated",
   "generatedCount": 6,
   "reviewResult": "success",
@@ -21,7 +21,7 @@
   "articles": [
     {
       "key": "realestate:tamokingata-jihatsu-houday-dou-bukken-shidoukunren-kyoyo-teiin",
-      "fingerprint": "df8633cab06f0109c87c4c46b8f368c0face0d956e93b2539c84e4a721dfed3b",
+      "fingerprint": "4df352df0abb95ef494bdfc32ac4bd72a3a554495a66db9cdaca45a4bbf901e6",
       "title": "児童発達支援と放課後等デイを同じ物件で（多機能型）始めるには—指導訓練室の共用・面積・定員の考え方",
       "registered": true,
       "state": "quality-eligible",
@@ -31,7 +31,7 @@
     },
     {
       "key": "realestate:souzoku-oya-shakuya-shataku-koei-jutaku-shiyotaishaku-shokei",
-      "fingerprint": "66d6b95af2542efe774998bd5c8b9d11012240456451e2b8f70fe1577e28c53b",
+      "fingerprint": "bc7e421e51b17ff2f2215385efbb355d07a2158a0259f9814fc6d013f0940414",
       "title": "親が借りて住んでいた家を相続したら—借家権は引き継げる？社宅・公営住宅・使用貸借はどうなる？",
       "registered": true,
       "state": "quality-eligible",
@@ -41,7 +41,7 @@
     },
     {
       "key": "legal:digital-nomad-tokutei-katsudo-zairyu-6kagetsu-chuka-taiwan",
-      "fingerprint": "8147eece12ec93c93ee6f7c40d8351992675935b241d2a8fe1b734f39a6e083f",
+      "fingerprint": "10008b86cc6a9f14b0fda4441156b50145c2aa30842e705b72c84c3e303cb761",
       "title": "日本のデジタルノマド在留（特定活動）とは｜6か月の滞在・帯同家族・できる仕事の範囲（中国・台湾向け）",
       "registered": true,
       "state": "quality-eligible",
@@ -51,7 +51,7 @@
     },
     {
       "key": "legal:houtei-koken-seinenkoken-isanbunkatsu-kyogi-tokubetsu-dairinin-rieki-sohan",
-      "fingerprint": "0a216b750628d561f7172ca5c24d71d2434b2d1601e0e84cf052ed2a229351bf",
+      "fingerprint": "67c213217df650d7bdd269343a61b5998430d4b4f1f4d266f3b9addf16a64493",
       "title": "相続人に成年被後見人がいる遺産分割｜後見人が代わりに協議できる？特別代理人・後見監督人・家庭裁判所の関わり",
       "registered": true,
       "state": "quality-eligible",
@@ -61,7 +61,7 @@
     },
     {
       "key": "labor:kaji-daiko-jugyoin-kaji-shiyonin-116jo-2ko-tekiyo-jogai",
-      "fingerprint": "3f441580e6ad1eb20e36f7919d46235b754f59718edf58c52677016730adecd1",
+      "fingerprint": "60efc0c77df1485497ad5b29022b0e442be1e33df72cd4acf323884a45bd65dc",
       "title": "家事代行サービスの従業員に労働基準法は適用される？──「家事使用人」との違いと使用者の義務",
       "registered": true,
       "state": "quality-eligible",
@@ -71,7 +71,7 @@
     },
     {
       "key": "labor:judoukitsuen-boshi-shokuba-kenko-zoshinho-kitsuenshitsu-kijun-roumu",
-      "fingerprint": "6b42eef173b166d1fbecd8cffc174aa1a1d9da447313ec3cc3c403269b8c7b58",
+      "fingerprint": "517e568adb1fbfebd14e24e876ba1afd57bce9da324a47b4df5518197ae09a29",
       "title": "職場の受動喫煙対策はどこまで義務？──改正健康増進法と喫煙室の基準、就業規則での定め方",
       "registered": true,
       "state": "quality-eligible",

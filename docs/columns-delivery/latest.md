@@ -21,4 +21,4 @@
 - 家事代行サービスの従業員に労働基準法は適用される？──「家事使用人」との違いと使用者の義務：quality-eligible（labor:kaji-daiko-jugyoin-kaji-shiyonin-116jo-2ko-tekiyo-jogai）
 - 職場の受動喫煙対策はどこまで義務？──改正健康増進法と喫煙室の基準、就業規則での定め方：quality-eligible（labor:judoukitsuen-boshi-shokuba-kenko-zoshinho-kitsuenshitsu-kijun-roumu）
 
-実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50350712540
+実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/pull/599
