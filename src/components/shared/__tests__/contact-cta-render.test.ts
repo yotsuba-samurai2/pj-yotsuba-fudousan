@@ -120,6 +120,25 @@ describe("Taiwan seal article inline contact", () => {
       illustration: { src: "/illustration.png", alt: "", source: "test", theme: "test" },
     }));
   }
+  it.each([
+    "taiwan-kika-souzoku-koseki",
+    "taiwan-souzoku-sougi-shiharai",
+    "taiwan-souzoku-akiya-shodo",
+    "taiwan-souzoku-hiyo-mitsumori",
+  ])("offers inheritance intake only in the Taiwan edition of %s", (slug) => {
+    const article = { ...getLocalizedColumn(seed, "zh-tw"), slug };
+    const html = renderArticle("zh-tw", article);
+    expect(html.match(/data-contact-cta="mid_article"/g)).toHaveLength(1);
+    expect(html).toContain('href="/zh-tw/legal/contact?intent=souzoku-legal"');
+    expect(html).toContain("請勿傳送戶籍影本");
+    expect(html).not.toContain(CONTACT_CTA_COPY["zh-tw"].inlineBody.legal);
+    for (const locale of ["ja", "zh", "en"] as const) {
+      const other = renderArticle(locale, { ...getLocalizedColumn(seed, locale), slug });
+      expect(other).toContain(CONTACT_CTA_COPY[locale].inlineBody.legal);
+      expect(other).not.toContain("intent=souzoku-legal");
+    }
+  });
+
   it("replaces just the generic mid-article block, directly after the recipient distinction", () => {
     const html = renderArticle("zh-tw", getLocalizedColumn(seed, "zh-tw"));
     const blocks = html.match(/<section [^>]*data-contact-cta="mid_article"[\s\S]*?<\/section>/g) ?? [];
