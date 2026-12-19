@@ -1,3 +1,4 @@
+import { InheritanceExamples } from "@/components/shared/InheritanceExamples";
 import Image from "next/image";
 import { LocaleLink as Link } from "@/components/ui/LocaleLink";
 import { Building2, TrendingUp, KeyRound, ArrowRight, MessageCircle } from "lucide-react";
@@ -920,6 +921,10 @@ export default async function SouzokuPageContent() {
           </p>
         </div>
       </section>
+
+      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <InheritanceExamples locale={locale} />
+      </div>
 
       {/* ─── H2疑問文FAQ（一問一答） ─── */}
       <section className="py-14 sm:py-20 md:py-28">
