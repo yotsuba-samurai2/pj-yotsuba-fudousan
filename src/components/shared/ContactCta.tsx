@@ -21,12 +21,37 @@ import { RENTAL_CAMPAIGN_COPY, rentalLineHref, type RentalCampaignKind } from "@
 import { getMainlandInheritanceContact } from "@/lib/legal/mainland-inheritance-contact";
 import styles from "./ContactCta.module.css";
 
+const taiwanDocumentPages = new Set([
+  "/legal/column/taiwan-kika-souzoku-koseki",
+  "/legal/column/taiwan-souzoku-sougi-shiharai",
+  "/legal/column/taiwan-souzoku-akiya-shodo",
+  "/legal/column/taiwan-souzoku-hiyo-mitsumori",
+]);
+
+const documentTopic = {
+  ja: "相続書類のご相談",
+  "zh-tw": "日本繼承文件諮詢",
+  zh: "日本继承文件咨询",
+  en: "Inheritance documents in Japan",
+};
+
 function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacement) {
   const { locale } = useLanguage();
   const pathname = usePathname();
-  const copy = CONTACT_CTA_COPY[locale] ?? CONTACT_CTA_COPY.ja;
+  const defaults = CONTACT_CTA_COPY[locale] ?? CONTACT_CTA_COPY.ja;
   const hrefs = contactCtaHrefs(businessKey);
   const base = contactBasePath(pathname) ?? "/";
+  const documents = businessKey === "legal" && (
+    base === "/legal/services/inheritance" ||
+    (locale === "zh-tw" && taiwanDocumentPages.has(base)) ||
+    (locale === "ja" && base === "/legal/column/gyoseishoshi-fudosan-betsubetsu-tanomu-to")
+  );
+  const copy = documents ? {
+    ...defaults,
+    topic: { ...defaults.topic, legal: documentTopic[locale] },
+    inlineBody: { ...defaults.inlineBody, legal: documentTopic[locale] },
+  } : defaults;
+  if (documents) hrefs.contact = "/legal/contact?intent=souzoku-legal";
   const mainlandContact = businessKey === "legal" ? getMainlandInheritanceContact(base, locale) : null;
   const rentalKind: RentalCampaignKind | null = businessKey !== "realestate" ? null : base.startsWith("/gakku") ? "gakku" : base.startsWith("/bukken") ? "property" : null;
   if (rentalKind) hrefs.line = rentalLineHref({ sourcePage: base, kind: rentalKind, ...(base.startsWith("/bukken/") ? { propertyId: base.split("/")[2] } : {}), ...(base.startsWith("/gakku/") && !["rentals", "sales"].includes(base.split("/")[2]) ? { school: base.split("/")[2] } : {}) }, "ja");
