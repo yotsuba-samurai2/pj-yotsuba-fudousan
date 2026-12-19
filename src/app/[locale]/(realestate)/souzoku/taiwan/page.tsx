@@ -215,6 +215,7 @@ export default async function Page() {
   const isTw = l === "zh-tw";
   const firstWeekLinks = isTw
     ? (await Promise.all([
+      { slug: "taiwan-kika-souzoku-koseki", label: "四葉行政書士事務所的實例：歸化前後的台日戶籍怎麼銜接？" },
       { slug: "taiwan-souzoku-sougi-shiharai", label: "日本的銀行帳戶凍結後，喪葬費怎麼付？" },
       { slug: "taiwan-souzoku-hiyo-mitsumori", label: "繼承要花多少錢？看懂三種報價" },
       { slug: "taiwan-souzoku-akiya-shodo", label: "繼承了日本的房子，第一週先做什麼？" },
@@ -308,8 +309,8 @@ export default async function Page() {
             先記下親人最後的居住地、您得知親人過世的時間，以及已知的日本房屋、存款等財產。第一次詢問時，請先不用傳送身分證件或帳戶資料。
           </p>
           {firstWeekLinks.length > 0 && (
-            <nav aria-label="繼承後的第一週" className="mt-5">
-              <h3 className="font-semibold">繼承後的第一週：按您目前的問題閱讀</h3>
+            <nav aria-label="台日繼承實例與家屬常見問題" className="mt-5">
+              <h3 className="font-semibold">台日繼承實例與家屬常見問題</h3>
               <ul className="mt-2 list-disc space-y-2 pl-5">
                 {firstWeekLinks.map(({ slug, label }) => (
                   <li key={slug}><Link href={addLocalePrefix(`/legal/column/${slug}`, locale)} className="text-primary underline">{label}</Link></li>
