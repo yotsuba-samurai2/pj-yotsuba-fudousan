@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T09:04:34.778Z",
+  "generatedAt": "2026-12-19T03:57:11.385Z",
   "siteUrl": "sc-domain:luck428.com",
   "windowDays": 45,
   "urls": {
@@ -1765,72 +1765,6 @@
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-05T21:11:07Z",
       "googleCanonical": "https://luck428.com/legal/column/gaikokuseki-souzokunin-houtei-souzoku-ichiran-zu-kahi"
-    },
-    "https://luck428.com/column/reizo-reito-souko-butsuryu-bukken-youken": {
-      "verdict": "PASS",
-      "lastmod": "2026-11-03",
-      "firstSeenAt": "2026-11-04T10:20:09.654Z",
-      "checkedAt": "2026-12-15T22:39:42.613Z",
-      "coverageState": "送信して登録されました",
-      "indexingState": "INDEXING_ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "robotsTxtState": "ALLOWED",
-      "lastCrawlTime": "2026-12-10T20:25:19Z",
-      "googleCanonical": "https://luck428.com/column/reizo-reito-souko-butsuryu-bukken-youken"
-    },
-    "https://luck428.com/column/souzokunin-fuzai-seisannin-fudosan-baikyaku-kengengai-kyoka": {
-      "verdict": "PASS",
-      "lastmod": "2026-11-03",
-      "firstSeenAt": "2026-11-04T10:20:09.654Z",
-      "checkedAt": "2026-12-15T22:39:49.156Z",
-      "coverageState": "送信して登録されました",
-      "indexingState": "INDEXING_ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "robotsTxtState": "ALLOWED",
-      "lastCrawlTime": "2026-12-11T12:55:08Z",
-      "googleCanonical": "https://luck428.com/column/souzokunin-fuzai-seisannin-fudosan-baikyaku-kengengai-kyoka"
-    },
-    "https://luck428.com/labor/column/gaikokujin-zairyu-shinseichu-shuro-tokurei-2kagetsu": {
-      "verdict": "NEUTRAL",
-      "lastmod": "2026-11-03",
-      "firstSeenAt": "2026-11-04T10:20:09.654Z",
-      "checkedAt": "2026-12-18T09:10:40.436Z",
-      "coverageState": "URL が Google に認識されていません",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
-    },
-    "https://luck428.com/labor/column/reizo-reito-souko-teion-sagyo-roumu-anzeneisei": {
-      "verdict": "NEUTRAL",
-      "lastmod": "2026-11-03",
-      "firstSeenAt": "2026-11-04T10:20:09.654Z",
-      "checkedAt": "2026-12-18T09:10:46.784Z",
-      "coverageState": "URL が Google に認識されていません",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
-    },
-    "https://luck428.com/legal/column/koatsugas-hanbai-daiisshu-furon-juten-kaishu-touroku": {
-      "verdict": "PASS",
-      "lastmod": "2026-11-03",
-      "firstSeenAt": "2026-11-04T10:20:09.654Z",
-      "checkedAt": "2026-12-12T17:46:55.761Z",
-      "coverageState": "送信して登録されました",
-      "indexingState": "INDEXING_ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "robotsTxtState": "ALLOWED",
-      "lastCrawlTime": "2026-12-05T07:54:22Z",
-      "googleCanonical": "https://luck428.com/legal/column/koatsugas-hanbai-daiisshu-furon-juten-kaishu-touroku"
-    },
-    "https://luck428.com/legal/column/kodo-senmonshoku-2go-ikou-youken-chuka-taiwan": {
-      "verdict": "NEUTRAL",
-      "lastmod": "2026-11-03",
-      "firstSeenAt": "2026-11-04T10:20:09.654Z",
-      "checkedAt": "2026-12-18T09:10:53.216Z",
-      "coverageState": "検出 - インデックス未登録",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     }
   }
 }

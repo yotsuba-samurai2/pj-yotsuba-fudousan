@@ -1,8 +1,63 @@
 {
-  "dryRun": false,
-  "runAt": "2026-12-18T09:03:17.057Z",
-  "todayJst": "2026-12-18",
-  "targets": [],
+  "dryRun": true,
+  "runAt": "2026-12-19T03:56:14.659Z",
+  "todayJst": "2026-12-19",
+  "targets": [
+    {
+      "key": "labor:judoukitsuen-boshi-shokuba-kenko-zoshinho-kitsuenshitsu-kijun-roumu",
+      "business": "labor",
+      "slug": "judoukitsuen-boshi-shokuba-kenko-zoshinho-kitsuenshitsu-kijun-roumu",
+      "title": "職場の受動喫煙対策はどこまで義務？──改正健康増進法と喫煙室の基準、就業規則での定め方",
+      "date": "2026-12-18",
+      "category": "安全衛生",
+      "path": "/labor/column/judoukitsuen-boshi-shokuba-kenko-zoshinho-kitsuenshitsu-kijun-roumu"
+    },
+    {
+      "key": "labor:kaji-daiko-jugyoin-kaji-shiyonin-116jo-2ko-tekiyo-jogai",
+      "business": "labor",
+      "slug": "kaji-daiko-jugyoin-kaji-shiyonin-116jo-2ko-tekiyo-jogai",
+      "title": "家事代行サービスの従業員に労働基準法は適用される？──「家事使用人」との違いと使用者の義務",
+      "date": "2026-12-18",
+      "category": "労働基準法",
+      "path": "/labor/column/kaji-daiko-jugyoin-kaji-shiyonin-116jo-2ko-tekiyo-jogai"
+    },
+    {
+      "key": "legal:digital-nomad-tokutei-katsudo-zairyu-6kagetsu-chuka-taiwan",
+      "business": "legal",
+      "slug": "digital-nomad-tokutei-katsudo-zairyu-6kagetsu-chuka-taiwan",
+      "title": "日本のデジタルノマド在留（特定活動）とは｜6か月の滞在・帯同家族・できる仕事の範囲（中国・台湾向け）",
+      "date": "2026-12-18",
+      "category": "在留資格の手続き（行政書士の実務から）",
+      "path": "/legal/column/digital-nomad-tokutei-katsudo-zairyu-6kagetsu-chuka-taiwan"
+    },
+    {
+      "key": "legal:houtei-koken-seinenkoken-isanbunkatsu-kyogi-tokubetsu-dairinin-rieki-sohan",
+      "business": "legal",
+      "slug": "houtei-koken-seinenkoken-isanbunkatsu-kyogi-tokubetsu-dairinin-rieki-sohan",
+      "title": "相続人に成年被後見人がいる遺産分割｜後見人が代わりに協議できる？特別代理人・後見監督人・家庭裁判所の関わり",
+      "date": "2026-12-18",
+      "category": "相続の手続き（行政書士の実務から）",
+      "path": "/legal/column/houtei-koken-seinenkoken-isanbunkatsu-kyogi-tokubetsu-dairinin-rieki-sohan"
+    },
+    {
+      "key": "realestate:souzoku-oya-shakuya-shataku-koei-jutaku-shiyotaishaku-shokei",
+      "business": "realestate",
+      "slug": "souzoku-oya-shakuya-shataku-koei-jutaku-shiyotaishaku-shokei",
+      "title": "親が借りて住んでいた家を相続したら—借家権は引き継げる？社宅・公営住宅・使用貸借はどうなる？",
+      "date": "2026-12-18",
+      "category": "相続",
+      "path": "/column/souzoku-oya-shakuya-shataku-koei-jutaku-shiyotaishaku-shokei"
+    },
+    {
+      "key": "realestate:tamokingata-jihatsu-houday-dou-bukken-shidoukunren-kyoyo-teiin",
+      "business": "realestate",
+      "slug": "tamokingata-jihatsu-houday-dou-bukken-shidoukunren-kyoyo-teiin",
+      "title": "児童発達支援と放課後等デイを同じ物件で（多機能型）始めるには—指導訓練室の共用・面積・定員の考え方",
+      "date": "2026-12-18",
+      "category": "投資・事業用不動産",
+      "path": "/column/tamokingata-jihatsu-houday-dou-bukken-shidoukunren-kyoyo-teiin"
+    }
+  ],
   "held": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1629,6 +1684,6 @@
     }
   ],
   "blocked": "101本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "held",
+  "outcome": "dry-run",
   "httpStatus": "409"
 }
