@@ -1,3 +1,4 @@
+import { InheritanceExamples } from "@/components/shared/InheritanceExamples";
 // ★参考ページ（型A）＝ /legal/services/inheritance　※原稿_行政書士 #3・共通シェル使用
 // 配置＝src/app/(legal)/legal/services/inheritance/page.tsx。クロスリンク＝C1(→/souzoku)がpathで自動表示。
 // フェーズI多言語化（2026-07-10）：方式＝COPY: Record<LangCode,…>＋getRequestLocale（手本=/legal/page.tsx）。
@@ -292,6 +293,10 @@ export default async function Page() {
       </div>
 
       <div>
+        <InheritanceExamples locale={locale} />
+      </div>
+
+      <div>
         <H2>{c.fudosanHeading}</H2>
         <p className="mt-3 leading-relaxed text-text">{c.fudosanBody}</p>
         <p className="mt-2 text-sm">
@@ -310,7 +315,10 @@ export default async function Page() {
         <H2>{c.gaikokujinHeading}</H2>
         <p className="mt-3 leading-relaxed text-text">{c.gaikokujinBody}</p>
         <p className="mt-2 text-sm">
-          → <Link href={addLocalePrefix("/souzoku/chinese", locale)} className="text-primary underline">{c.chineseGuideLabel}</Link>
+          → <Link href={locale === "zh-tw" ? "/zh-tw/souzoku/taiwan" : "/souzoku/chinese"} className="text-primary underline">
+            {locale === "zh-tw" ? "台灣家屬辦理日本繼承的第一步" : c.chineseGuideLabel}
+            {locale === "en" ? " (Japanese)" : locale === "zh" ? "（日文）" : ""}
+          </Link>
         </p>
         <p className="mt-2 text-xs text-text-muted">{c.gaikokujinNote}</p>
       </div>

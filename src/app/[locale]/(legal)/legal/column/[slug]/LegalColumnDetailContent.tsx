@@ -30,6 +30,26 @@ const TAIWAN_SEAL_CONTACT = {
   href: CONTACT_HREF.legal,
 };
 
+const taiwanHeadings = new Map([
+  ["taiwan-kika-souzoku-koseki", "日本房屋和銀行存款，要分開問什麼？"],
+  ["taiwan-souzoku-sougi-shiharai", "每筆支出都能抵稅嗎？"],
+  ["taiwan-souzoku-akiya-shodo", "賣房之前，要怎麼理解入帳金額？"],
+  ["taiwan-souzoku-hiyo-mitsumori", "誰負責哪一段？"],
+]);
+
+function taiwanContact(slug: string) {
+  if (slug === "taiwan-inkan-shomei-isan-bunkatsu") return TAIWAN_SEAL_CONTACT;
+  const beforeHeading = taiwanHeadings.get(slug);
+  if (!beforeHeading) return undefined;
+  return {
+    beforeHeading,
+    heading: "用繁體中文詢問日本繼承文件",
+    details: "四葉行政書士事務所可以協助整理繼承文件。第一次聯絡時，請告訴我們想辦理的手續、收件單位與目前缺少的文件。請勿傳送戶籍影本、證件號碼或銀行帳號。",
+    label: "向四葉行政書士事務所詢問繼承文件",
+    href: "/legal/contact?intent=souzoku-legal",
+  };
+}
+
 export default function LegalColumnDetailContent({ column: col, prev, next, illustration, afterBody }: Props) {
   const { t, locale } = useTranslation();
 
@@ -64,8 +84,7 @@ export default function LegalColumnDetailContent({ column: col, prev, next, illu
           <p className="article-summary sr-only">{col.excerpt}</p>
           <ColumnBody
             content={col.content}
-            inlineContact={locale === "zh-tw" && col.slug === "taiwan-inkan-shomei-isan-bunkatsu"
-              ? TAIWAN_SEAL_CONTACT : undefined}
+            inlineContact={locale === "zh-tw" ? taiwanContact(col.slug) : undefined}
           />
           {afterBody}
           <div className="mt-16 grid gap-4 border-t border-border pt-8 sm:grid-cols-2">
