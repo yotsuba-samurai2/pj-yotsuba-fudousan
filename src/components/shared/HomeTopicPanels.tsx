@@ -53,6 +53,9 @@ export function HomeTopicPanels({locale}: {locale: LangCode}) {
         <div className="mt-5 flex flex-col items-stretch gap-2">
           <HomeLineLink href={homeLineHref("inheritance",locale)} className={lineButton} topic="inheritance" placement="home_topic" locale={locale}>{c.iline}</HomeLineLink>
           <Link className={navLink} href={l("/souzoku")}>{c.iguide} →</Link>
+          <Link className={navLink} href={l("/souzoku#inheritance-examples")}>
+            {{ ja: "四葉の相続支援例を見る｜日台の戸籍と実家の査定", "zh-tw": "看四葉的繼承案例｜台日戶籍與老屋估價", zh: "查看四葉的继承案例｜日台户籍与房屋估价", en: "How Yotsuba helps with family registers and inherited homes" }[locale]} →
+          </Link>
           <Link className={navLink} href={inheritanceArticle}>{t.inheritanceArticle}{locale !== "ja" && ` (${t.japaneseArticle})`} →</Link>
         </div>
         <div className="mt-6 border-t border-primary/20 pt-4">
