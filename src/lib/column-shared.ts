@@ -131,13 +131,13 @@ export function getLocalizedColumn(column: ColumnSummary, locale: LangCode): Col
 export function getLocalizedColumn(column: Column | ColumnSummary, locale: LangCode): Column | ColumnSummary {
   // 一覧は既にSQL側でローカライズ済み。
   if (!("content" in column)) return column;
-  if (locale === "ja" || !column.translations) return column;
-
-  const trans = column.translations[locale as keyof typeof column.translations];
-  if (!trans) return column;
+  // 表示用データに全言語の翻訳を含めない。元の column は他言語の生成でも使う。
+  const { translations, ...base } = column;
+  const trans = locale === "ja" ? undefined : translations?.[locale];
+  if (!trans) return base;
 
   return {
-    ...column,
+    ...base,
     title: trans.title || column.title,
     excerpt: trans.excerpt || column.excerpt,
     content: trans.content || column.content,
