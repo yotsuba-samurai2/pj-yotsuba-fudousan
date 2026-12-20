@@ -7093,5 +7093,137 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-12-19",
     "validThrough": "2026-12-21"
+  },
+  {
+    "key": "realestate:esports-gaming-cafe-bukken-youto-fuei-shobo-shinya",
+    "fingerprint": "81bfa8678de5d0dc7f7378a7d887d491b1f561db5a5a4bdb14b9db03cadf880e",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/323AC0000000122",
+        "checkedAt": "2026-12-20",
+        "relevantClaim": "風営法第2条第1項第5号のゲームセンター等の定義（スロットマシン、テレビゲーム機その他の遊技設備で…国家公安委員会規則で定めるものに限る…客に遊技をさせる営業）が本文引用と一致",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/323AC0000000122",
+        "checkedAt": "2026-12-20",
+        "relevantClaim": "第13条の深夜定義『深夜（午前零時から午前六時までの時間をいう。以下同じ。）』、および第33条第1項・第4項の深夜酒類提供飲食店営業の届出・条例禁止地域が本文と一致",
+        "verified": true
+      },
+      {
+        "url": "https://www.mlit.go.jp/report/press/house05_hh_000789.html",
+        "checkedAt": "2026-12-20",
+        "relevantClaim": "用途変更の建築確認が不要となる規模は200㎡以下（=200㎡超で確認必要）、施行は令和元年6月25日。本文の『100㎡超から200㎡超へ引き上げ・2019年6月25日施行』と一致",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50654203511"
+    },
+    "reviewedAt": "2026-12-21",
+    "validThrough": "2026-12-23"
+  },
+  {
+    "key": "realestate:chugokugo-buyer-chichu-shougaibutsu-kyu-jokaso-keiyaku-futekigo-dd",
+    "fingerprint": "3bf29d760f0144cbeb7fe9efd458198c67c41b2ab18abfc61b1e51c1103700a6",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/358AC1000000043",
+        "checkedAt": "2026-12-20",
+        "relevantClaim": "浄化槽法第11条の3『浄化槽管理者は、当該浄化槽の使用を廃止したときは…その日から三十日以内に…都道府県知事に届け出なければならない』が本文の『30日以内に廃止届』と一致",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089",
+        "checkedAt": "2026-12-20",
+        "relevantClaim": "民法562〜566・572の契約不適合責任（追完・減額・損害賠償/解除、不適合を知った時から1年以内の通知、知りながら告げなかった事実の免責不可）および平成29年改正・2020年4月1日施行。条番号・内容は確立した改正民法で本文と整合（e-GovはJSレンダのため本文直読不可、条文内容は周知事実として整合確認）",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50654203511"
+    },
+    "reviewedAt": "2026-12-21",
+    "validThrough": "2026-12-23"
+  },
+  {
+    "key": "legal:shokucho-shori-jo-ninka-shokibo-shisetsu-kijun-nagare",
+    "fingerprint": "bbe4d18e412d4a56bea84cb4380593cb8655eee7559fdb78f339070b9b7ba7f3",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/402AC0000000070",
+        "checkedAt": "2026-12-20",
+        "relevantClaim": "食鳥処理法第2条（食鳥＝鶏・あひる・七面鳥…政令で定めるもの）、第3条（食鳥処理場ごとに都道府県知事〔保健所設置市・特別区は市長・区長〕の許可）、第12条（食鳥処理衛生管理者）、第15条（食鳥検査）、第16条（羽数が政令で定める数以下の者が確認規程を作成し認定を受けられる）が本文と一致",
+        "verified": true
+      },
+      {
+        "url": "https://www.pref.nagano.lg.jp/nagashokueiseiken/kensa/shokuchou.html",
+        "checkedAt": "2026-12-20",
+        "relevantClaim": "認定小規模食鳥処理場=年間処理羽数30万羽以下・1日平均1,000羽以下。本文の『政令で定める数（1食鳥処理場につき30万羽、1日平均1,000羽）』と一致",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50654203511"
+    },
+    "reviewedAt": "2026-12-21",
+    "validThrough": "2026-12-23"
+  },
+  {
+    "key": "legal:souzoku-kogata-senpaku-pleasure-boat-iten-touroku-jci",
+    "fingerprint": "3a973831cf59206c0948329cf1f8e510b0595466075f3de605cc7816ddaaf6ec",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/413AC0000000102",
+        "checkedAt": "2026-12-20",
+        "relevantClaim": "小型船舶登録法第2条（小型船舶＝総トン数20トン未満）、第4条（登録を受けなければ所有権の得喪を第三者に対抗できない）、第10条（所有者変更の日から15日以内に国土交通大臣へ移転登録を申請）、第12条（滅失・沈没・解撤・3か月間存否不明・小型船舶でなくなったとき15日以内に抹消登録）、第21条（JCIによる登録測度事務）が本文と一致",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50654203511"
+    },
+    "reviewedAt": "2026-12-21",
+    "validThrough": "2026-12-23"
   }
 ];

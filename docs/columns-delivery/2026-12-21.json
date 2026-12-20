@@ -1,0 +1,102 @@
+{
+  "todayJst": "2026-12-21",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50654203511",
+  "generationStatus": "validated",
+  "generatedCount": 6,
+  "reviewResult": "success",
+  "reviewReportAvailable": true,
+  "reviewPass": true,
+  "findings": {
+    "blocker": 0,
+    "major": 0,
+    "minor": 2
+  },
+  "reviewFindings": [
+    {
+      "file": "scripts/labor-columns/266-kogaku-ryoyohi-gendogaku-nintei-tasukai-gassan-roumu.md",
+      "severity": "minor",
+      "issue": "本文が扱う令和8年(2026年)8月診療分からの改定で、協会けんぽ公式ページが同時に新設と明記する『年間上限額（ア168万・イ111万・ウ/エ53万・オ29万）』に一切触れていない。記載金額は正確で虚偽はないが、同一改定日を論じる記事としては網羅性にわずかな欠落。",
+      "fix": "月額限度額の表または末尾に、同改定で年間上限額が新設された旨を一文追加すると完全。公開ブロッカーではない。"
+    },
+    {
+      "file": "scripts/seed-labor-columns.ts",
+      "severity": "minor",
+      "issue": ".tmp/plan.json のタイトルと slug（rosai-merit-sei-hokenryoritsu-fufuku-2023-roumu）が最高裁を『2023年』としているが、本文は正しく最高裁を2024年(令和6年7月4日 あんしん財団事件)、2023年を厚労省通達(基発0131第2号)と区別している。本文は一次確認と一致し正確。plan/slug 側の年表記のみのずれ。",
+      "fix": "本文は正確なため修正不要。slug の2023は通達年の参照として許容範囲。ファイルは変更しない方針どおり無修正で可。"
+    }
+  ],
+  "registeredCount": 4,
+  "qualityEligibleCount": 4,
+  "heldCount": 2,
+  "scheduledCount": 0,
+  "unverifiedSourceCount": 0,
+  "publishedCount": null,
+  "articles": [
+    {
+      "key": "realestate:esports-gaming-cafe-bukken-youto-fuei-shobo-shinya",
+      "fingerprint": "81bfa8678de5d0dc7f7378a7d887d491b1f561db5a5a4bdb14b9db03cadf880e",
+      "title": "eスポーツ施設・ゲーミングカフェの物件選び――用途地域・風営法該当性・消防・深夜営業の確認点",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:chugokugo-buyer-chichu-shougaibutsu-kyu-jokaso-keiyaku-futekigo-dd",
+      "fingerprint": "3bf29d760f0144cbeb7fe9efd458198c67c41b2ab18abfc61b1e51c1103700a6",
+      "title": "【簡体字・買主向け】古家付き土地の地中障害物・旧浄化槽と契約不適合責任――解体前デューデリジェンス",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:shokucho-shori-jo-ninka-shokibo-shisetsu-kijun-nagare",
+      "fingerprint": "bbe4d18e412d4a56bea84cb4380593cb8655eee7559fdb78f339070b9b7ba7f3",
+      "title": "食鳥処理場の許可と認定小規模食鳥処理業者の認定｜施設基準と手続の流れ",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:souzoku-kogata-senpaku-pleasure-boat-iten-touroku-jci",
+      "fingerprint": "3a973831cf59206c0948329cf1f8e510b0595466075f3de605cc7816ddaaf6ec",
+      "title": "相続した小型船舶・プレジャーボートの名義変更｜移転登録の手続・費用・必要書類",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:kogaku-ryoyohi-gendogaku-nintei-tasukai-gassan-roumu",
+      "fingerprint": "50cc9ab36e28e4870855e255ab9e7b40b0bbcdcf3cc75ffeaa785fc3d3591444",
+      "title": "高額療養費制度の実務──限度額適用認定証・多数回該当・世帯合算のしくみ",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:rosai-merit-sei-hokenryoritsu-fufuku-2023-roumu",
+      "fingerprint": "635f932e707b6f41683e5bdf11ec9ce35590bd3b9caeb1011e6b2c422c52f2af",
+      "title": "労災保険のメリット制──保険料率が増減するしくみと、事業主が争える範囲（2023年通達・2024年最高裁）",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    }
+  ]
+}
