@@ -4,7 +4,7 @@ import { addLocalePrefix } from "@/lib/locale";
 import type { LangCode } from "@/config/languages";
 import {
   CUSTOMER_VOICES, VOICE_BUSINESSES, VOICE_COPY, VOICE_SERVICE_PATHS,
-  localizeVoice, type CustomerVoice, type VoiceBusiness,
+  getVoiceCopy, localizeVoice, VOICE_SUMMARY_COPY, type CustomerVoice, type VoiceBusiness,
 } from "@/lib/customer-voices";
 
 const focus = "rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-dark";
@@ -16,21 +16,22 @@ export function CustomerVoiceCard({ voice, locale, headingLevel = 3, servicePath
   servicePath?: string;
 }) {
   const copy = VOICE_COPY[locale];
+  const summary = voice.isSummary ? VOICE_SUMMARY_COPY[locale] : undefined;
   const text = localizeVoice(voice, locale);
   const Heading = headingLevel === 2 ? "h2" : "h3";
   return (
     <article id={voice.id} aria-labelledby={`${voice.id}-title`} className="min-w-0 scroll-mt-28 rounded-2xl border border-border bg-surface p-5 sm:p-6">
       <Heading id={`${voice.id}-title`} className="font-serif text-lg font-semibold leading-relaxed text-ink">{text.service}</Heading>
       <figure className="mt-4">
-        <figcaption lang="ja" className="mb-4 border-l-2 border-primary pl-3 text-sm font-medium leading-relaxed text-text">{voice.name}</figcaption>
-        {locale !== "ja" && <p className="mb-2 text-xs font-medium text-text-muted">{copy.translation}</p>}
+        <figcaption lang={summary ? undefined : "ja"} className="mb-4 border-l-2 border-primary pl-3 text-sm font-medium leading-relaxed text-text">{summary?.attribution ?? voice.name}</figcaption>
+        {(summary || locale !== "ja") && <p className="mb-2 text-xs font-medium text-text-muted">{summary?.label ?? copy.translation}</p>}
         <blockquote className="text-sm leading-7 text-text [overflow-wrap:anywhere]">
           <p>{text.body}</p>
         </blockquote>
       </figure>
       {locale !== "ja" && (
         <details className="mt-5 border-t border-border pt-3">
-          <summary className={`cursor-pointer py-2 text-sm font-medium text-primary-dark ${focus}`}>{copy.original}</summary>
+          <summary className={`cursor-pointer py-2 text-sm font-medium text-primary-dark ${focus}`}>{summary?.japanese ?? copy.original}</summary>
           <div lang="ja" className="mt-3 text-sm leading-7 text-text [overflow-wrap:anywhere]">
             <p className="font-medium">{voice.service}</p>
             <blockquote className="mt-2"><p>{voice.body}</p></blockquote>
@@ -45,7 +46,7 @@ export function CustomerVoiceCard({ voice, locale, headingLevel = 3, servicePath
 export function CustomerVoicesPreview({ businessKey, locale }: { businessKey: VoiceBusiness; locale: LangCode }) {
   if (businessKey === "labor" && !SR_LAUNCHED) return null;
   const business = VOICE_BUSINESSES[businessKey];
-  const copy = VOICE_COPY[locale];
+  const copy = getVoiceCopy(locale, businessKey);
   return (
     <section aria-labelledby={`${businessKey}-voices-heading`} className="mt-12 border-t border-border pt-10">
       <div className="flex flex-wrap items-end justify-between gap-3">

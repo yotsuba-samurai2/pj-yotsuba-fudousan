@@ -8,10 +8,11 @@ export type CustomerVoice = {
   name: string;
   service: string;
   body: string;
+  isSummary?: boolean;
   translations: Record<Exclude<LangCode, "ja">, { service: string; body: string }>;
 };
 
-// Japanese text and anonymous attribution are preserved as supplied via LINE.
+// Keep identifying details out of public testimonials and label summaries explicitly.
 // Translations are reference translations, never additional testimonials.
 export const CUSTOMER_VOICES: Record<VoiceBusiness, CustomerVoice[]> = voices;
 export const VOICE_BUSINESSES = {
@@ -22,7 +23,7 @@ export const VOICE_BUSINESSES = {
 
 export const VOICE_SERVICE_PATHS: Record<VoiceBusiness, readonly string[]> = {
   realestate: ["/souzoku", "/group-home", "/services", "/souzoku", "/shataku", "/souzoku/akiya", "/services"],
-  legal: ["/legal/services/inheritance", "/legal/services/inheritance", "/legal/services/shogai-fukushi", "/legal/services/visa", "/legal/services/company", "/legal/services/company", "/legal/services/inheritance"],
+  legal: ["/legal/services/inheritance", "/legal/services/inheritance", "/legal/services/shogai-fukushi", "/legal/services/visa", "/legal/services/company", "/legal/services/company", "/legal/services/inheritance", "/legal/services/inheritance"],
   labor: ["/labor/services/shogai-nenkin", "/labor/ryokin#work-rules", "/labor/services#standalone-services", "/labor/services#payroll", "/labor/services/shogu-kaizen", "/labor/services/gaikokujin-koyo", "/labor/ryokin"],
 };
 
@@ -110,6 +111,34 @@ export const VOICE_COPY: Record<LangCode, VoiceCopy> = {
     },
   },
 };
+
+const LEGAL_VOICE_OVERRIDES: Record<LangCode, Pick<VoiceCopy, "intro" | "translatedNote">> = {
+  ja: { intro: "ご相談・ご依頼いただいたお客様からお寄せいただいた声をご紹介します。", translatedNote: "" },
+  en: { intro: "Experiences shared by clients who consulted us or used our services.", translatedNote: "Translations are provided for reference. Summaries are labeled." },
+  "zh-tw": { intro: "以下分享曾向我們諮詢或委託服務的客戶心得。", translatedNote: "譯文僅供參考。經整理的內容會標示為摘要。" },
+  zh: { intro: "以下分享曾向我们咨询或委托服务的客户心得。", translatedNote: "译文仅供参考。经过整理的内容会注明为摘要。" },
+};
+
+export const VOICE_SUMMARY_COPY: Record<LangCode, { label: string; japanese: string; attribution: string }> = {
+  ja: { label: "ご感想の要約", japanese: "日本語の要約を読む", attribution: "相続手続きをご依頼された方（匿名）" },
+  en: { label: "Summary of client feedback", japanese: "Read the Japanese summary", attribution: "Inheritance client (anonymous)" },
+  "zh-tw": { label: "客戶心得摘要", japanese: "閱讀日文摘要", attribution: "委託辦理繼承手續的客戶（匿名）" },
+  zh: { label: "客户心得摘要", japanese: "阅读日文摘要", attribution: "委托办理继承手续的客户（匿名）" },
+};
+
+export function getVoiceCopy(locale: LangCode, business: VoiceBusiness): VoiceCopy {
+  const copy = VOICE_COPY[locale];
+  if (business !== "legal") return copy;
+  const count = CUSTOMER_VOICES.legal.length;
+  return {
+    ...copy,
+    ...LEGAL_VOICE_OVERRIDES[locale],
+    all: copy.all.replace("7", String(count)),
+    count: copy.count.replace("7", String(count)),
+  };
+}
+
+export const INHERITANCE_VOICE = CUSTOMER_VOICES.legal.find((voice) => voice.id === "legal-8");
 
 export function localizeVoice(voice: CustomerVoice, locale: LangCode) {
   return locale === "ja" ? voice : voice.translations[locale];

@@ -4,7 +4,7 @@ import { SR_LAUNCHED } from "@/lib/shared/office";
 import { getRequestLocale } from "@/lib/getRequestLocale";
 import { addLocalePrefix } from "@/lib/locale";
 import { BCP47_BY_LOCALE, buildPageMetadata, canonicalUrl } from "@/lib/seo";
-import { CUSTOMER_VOICES, VOICE_BUSINESSES, VOICE_COPY, localizeVoice, type VoiceBusiness } from "@/lib/customer-voices";
+import { CUSTOMER_VOICES, VOICE_BUSINESSES, getVoiceCopy, localizeVoice, type VoiceBusiness } from "@/lib/customer-voices";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { CtaBand } from "@/components/shared/CtaBand";
@@ -14,7 +14,7 @@ export async function customerVoicesMetadata(businessKey: VoiceBusiness) {
   if (businessKey === "labor" && !SR_LAUNCHED) notFound();
   const locale = await getRequestLocale();
   const business = VOICE_BUSINESSES[businessKey];
-  const copy = VOICE_COPY[locale];
+  const copy = getVoiceCopy(locale, businessKey);
   return buildPageMetadata({
     businessKey,
     path: business.path,
@@ -31,7 +31,7 @@ export async function CustomerVoicesPage({ businessKey }: { businessKey: VoiceBu
   if (businessKey === "labor" && !SR_LAUNCHED) notFound();
   const locale = await getRequestLocale();
   const business = VOICE_BUSINESSES[businessKey];
-  const copy = VOICE_COPY[locale];
+  const copy = getVoiceCopy(locale, businessKey);
   const voices = CUSTOMER_VOICES[businessKey];
   const url = canonicalUrl(businessKey, business.path, locale);
   return (

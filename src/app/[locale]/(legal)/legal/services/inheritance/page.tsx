@@ -1,3 +1,5 @@
+import { CustomerVoiceCard } from "@/components/shared/CustomerVoices";
+import { INHERITANCE_VOICE, VOICE_COPY } from "@/lib/customer-voices";
 import { InheritanceExamples } from "@/components/shared/InheritanceExamples";
 // ★参考ページ（型A）＝ /legal/services/inheritance　※原稿_行政書士 #3・共通シェル使用
 // 配置＝src/app/(legal)/legal/services/inheritance/page.tsx。クロスリンク＝C1(→/souzoku)がpathで自動表示。
@@ -334,6 +336,17 @@ export default async function Page() {
           <Placeholder reason="浦松＝各ステップの実運用・標準期間" />
         </p>
       </div>
+      {INHERITANCE_VOICE && (
+        <section aria-labelledby="inheritance-voice-heading">
+          <div id="inheritance-voice-heading"><H2>{VOICE_COPY[locale].title}</H2></div>
+          <div className="mt-4">
+            <CustomerVoiceCard voice={INHERITANCE_VOICE} locale={locale} />
+          </div>
+          <Link href={addLocalePrefix("/legal/voices#legal-8", locale)} className="mt-3 inline-flex min-h-11 items-center text-sm text-primary underline">
+            {VOICE_COPY[locale].title}
+          </Link>
+        </section>
+      )}
     </LegalServicePage>
   );
 }

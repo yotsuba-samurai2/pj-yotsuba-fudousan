@@ -281,6 +281,27 @@
           "body": "我只委托他们收集户籍资料。他们通过云端共享文件，方便又让人安心。而且很快。"
         }
       }
+    },
+    {
+      "id": "legal-8",
+      "name": "相続手続きをご依頼された方（匿名）",
+      "service": "相続手続きの流れと進捗の共有",
+      "body": "手続き全体の流れと進み具合をオンラインで確認できて助かりました。役所や金融機関に問い合わせるときも、何を用意し、何をどの順番で確認すればよいか、具体的に教えていただけたのがありがたかったです。",
+      "isSummary": true,
+      "translations": {
+        "en": {
+          "service": "Understanding the steps and tracking progress",
+          "body": "It was helpful to see the overall process and check its progress online. I also appreciated the specific guidance on what to prepare and what to ask, in what order, when contacting government offices and financial institutions."
+        },
+        "zh-tw": {
+          "service": "確認繼承手續的流程與進度",
+          "body": "能在線上掌握整體流程和進度，對我很有幫助。聯絡政府機關或金融機構時，事務所也具體告訴我該準備什麼、該按照什麼順序確認哪些事項，讓我很感謝。"
+        },
+        "zh": {
+          "service": "了解继承手续的流程和进度",
+          "body": "能在线上了解整体流程和进度，对我很有帮助。联系政府部门或金融机构时，事务所也具体告诉我该准备什么、该按什么顺序确认哪些事项，我很感谢。"
+        }
+      }
     }
   ],
   "labor": [
