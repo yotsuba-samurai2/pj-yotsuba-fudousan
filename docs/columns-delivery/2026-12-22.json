@@ -1,0 +1,96 @@
+{
+  "todayJst": "2026-12-22",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50897252855",
+  "generationStatus": "validated",
+  "generatedCount": 6,
+  "reviewResult": "success",
+  "reviewReportAvailable": true,
+  "reviewPass": true,
+  "findings": {
+    "blocker": 0,
+    "major": 0,
+    "minor": 2
+  },
+  "reviewFindings": [
+    {
+      "file": "scripts/labor-columns/zh-tw/268-shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu.md",
+      "severity": "minor",
+      "issue": "日本語原稿の『障害者雇用促進法第86条第3号』を、zh-tw訳で『第86條第3項』と訳出している（号→項の取り違え）。指す罰則規定（文書提出拒否・虚偽記載文書の30万円以下の罰金）は同一で実害は小さいが、条項番号の種別が不一致。",
+      "fix": "zh-tw の該当箇所を『第86條第3款』または『第86條第3號』に修正し、日本語の『号』と整合させる。"
+    },
+    {
+      "file": "scripts/realestate-columns/263-wedding-hiroen-kaijo-bukken-youto-chiiki-inshoku-shobo.md",
+      "severity": "minor",
+      "issue": "本文で飲食店営業許可の『有効期間（5年を下らない期間）』を食品衛生法第55条第1項の文脈に含めて記述しているが、有効期間の根拠は厳密には第55条第3項。出典一覧も第55条第1項のみを引用。",
+      "fix": "有効期間の根拠として第55条第3項を補記するか、本文の条項帰属を明確化する（内容自体は正確なため軽微）。"
+    }
+  ],
+  "registeredCount": 6,
+  "qualityEligibleCount": 6,
+  "heldCount": 0,
+  "scheduledCount": 0,
+  "unverifiedSourceCount": 0,
+  "publishedCount": null,
+  "articles": [
+    {
+      "key": "realestate:wedding-hiroen-kaijo-bukken-youto-chiiki-inshoku-shobo",
+      "fingerprint": "29b771a2b1230c40990684ffc714ab5008b25b9e703e70fde807deeccd9abd1a",
+      "title": "結婚式場・ゲストハウスウェディング会場を開くとき、物件は何を確認する？用途地域・用途変更・飲食と消防",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:souzoku-nochi-bank-chukan-kanri-kiko-riyoken-shoukei-kaiyaku-baikyaku",
+      "fingerprint": "b6e6bd669c475fcc00cffcdb38bd9a6e1d761704e907c930a26e01f5bc84a2da",
+      "title": "農地バンク（農地中間管理機構）に貸している農地を相続したら？契約の承継・中途解約・売却の進め方",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken",
+      "fingerprint": "1231334af727bc419c9bfd88f0ddaffa9e293584d18f4f63c423ac264e0d4ec9",
+      "title": "民泊の『住宅宿泊管理業者』『住宅宿泊仲介業者』の登録とは｜届出家主が委託するときの要件",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:golf-resort-kaiinken-souzoku-meigi-kakikae-taikai-takuchokin",
+      "fingerprint": "23a802233cc3b93e4fbf4b74a0474a52668200556cfbbc32a2b2c159405fe6f8",
+      "title": "ゴルフ会員権・リゾート会員権を相続したら｜名義書換・退会・預託金返還の進め方",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu",
+      "fingerprint": "20b15e83810c059e3651164fcb363ab030b16bcd9ab4d9d5bf4048d2dc3bb0dd",
+      "title": "障害者雇用納付金・調整金・報奨金の申告はどうする？法定雇用率2.7%引上げ後の実務",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:nou-shinzou-shikkan-karoshi-rosai-nintei-kijun-choujikan-roumu",
+      "fingerprint": "c166af2ea847c421063e94656b1afbc5aff4f2e8fdbef0c28ef156d7116c9e4b",
+      "title": "脳・心臓疾患（過労死）の労災はどう認定される？認定基準と長時間労働の企業対策",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    }
+  ]
+}

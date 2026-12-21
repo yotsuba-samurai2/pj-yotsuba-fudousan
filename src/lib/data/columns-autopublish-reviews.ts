@@ -7225,5 +7225,227 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-12-21",
     "validThrough": "2026-12-23"
+  },
+  {
+    "key": "realestate:wedding-hiroen-kaijo-bukken-youto-chiiki-inshoku-shobo",
+    "fingerprint": "29b771a2b1230c40990684ffc714ab5008b25b9e703e70fde807deeccd9abd1a",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/common/001299734.pdf",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "建築基準法第87条第1項の用途変更の確認申請は、別表第一（い）欄の特殊建築物でその用途部分の床面積合計が200平方メートル超の場合に必要（2019年6月25日施行の改正で100㎡超→200㎡超）。類似用途相互間は不要、200㎡以下も原則不要。本文の記述と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta6016&dataType=1&pageNo=1",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "食品衛生法第55条第1項は都道府県知事等の営業許可、第55条第3項で許可に『5年を下らない有効期間』を付せる旨をMHLW通達が確認。本文の飲食店営業許可・有効期間の記述と一致（期間根拠は厳密には3項）。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/323AC0000000122",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "風俗営業等の規制及び業務の適正化等に関する法律第33条第1項は、深夜（午前0時から日の出まで）に酒類提供飲食店営業を営む者が営業所ごとに所在地管轄の公安委員会へ届け出る規定。本文と一致（e-Gov掲載・法令番号323AC0000000122を確認）。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50897252855"
+    },
+    "reviewedAt": "2026-12-22",
+    "validThrough": "2026-12-24"
+  },
+  {
+    "key": "realestate:souzoku-nochi-bank-chukan-kanri-kiko-riyoken-shoukei-kaiyaku-baikyaku",
+    "fingerprint": "b6e6bd669c475fcc00cffcdb38bd9a6e1d761704e907c930a26e01f5bc84a2da",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4147.htm",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "相続税の納税猶予の対象農地等。特定貸付け等（農地中間管理事業法等に基づく一定の貸付け）を行っている場合に猶予が継続する枠組みを確認。記事の『特定貸付けは打ち切り対象外（措置法70条の6の2）』の制度所在と整合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/sozoku-zoyo/annai/meisaipdf/kisai_a08.pdf",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "国税庁の記載要領で『特定貸付けに関する届出書は特定貸付けを行った日から2月以内に所轄税務署長へ提出』を確認。本文の『特定貸付けを行った日から2か月以内に税務署へ届出』と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/327AC0000000229",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "農地法（法令番号327AC0000000229）第3条の3の相続等による権利取得の届出、第18条の賃貸借解約等の制限、第3条の権利移動許可の所在をe-Gov掲載で確認。相続届出『おおむね10か月』の目安は農水省・農業委員会運用に依拠と本文も明記。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50897252855"
+    },
+    "reviewedAt": "2026-12-22",
+    "validThrough": "2026-12-24"
+  },
+  {
+    "key": "legal:jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken",
+    "fingerprint": "1231334af727bc419c9bfd88f0ddaffa9e293584d18f4f63c423ac264e0d4ec9",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/kankocho/minpaku/content/001622384.pdf",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "住宅宿泊事業法施行要領（ガイドライン）で、法第11条の委託義務＝届出住宅の居室数が国交省・厚労省令で定める数（5）を超える場合または家主不在型、一の住宅宿泊管理業者に全部委託（分割委託・一部自己管理不可）を確認。本文と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://www.kkr.mlit.go.jp/kensei/kensetsu/fudousanjyounado/syukuhakukanri/index.html",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "地方整備局の案内で、住宅宿泊管理業の登録は国土交通大臣、有効期間5年、新規登録の登録免許税9万円を確認。本文の登録先・有効期間5年・登録免許税9万円と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/429AC0000000065",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "住宅宿泊事業法（平成29年法律第65号、法令番号429AC0000000065）の施行は平成30年（2018年）6月15日。第2条（提供日数180日・定義）、第11条・第22条・第46条の体系をe-Gov掲載で確認。本文と一致。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50897252855"
+    },
+    "reviewedAt": "2026-12-22",
+    "validThrough": "2026-12-24"
+  },
+  {
+    "key": "legal:golf-resort-kaiinken-souzoku-meigi-kakikae-taikai-takuchokin",
+    "fingerprint": "23a802233cc3b93e4fbf4b74a0474a52668200556cfbbc32a2b2c159405fe6f8",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/hyoka/4647.htm",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "国税庁タックスアンサーNo.4647。取引相場のあるゴルフ会員権は課税時期の通常の取引価格の70%で評価、取引価格に含まれない預託金等を加算、取引相場のない会員権は株式・預託金部分を区分評価。根拠は評価基本通達211。本文の記述と一致（本文URLは未掲載だがNo.4647の内容一致）。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "民法（法令番号129AC0000000089）第896条：相続人は相続開始時から被相続人の一切の権利義務を承継（本文）、一身専属権は承継しない（ただし書）。会員権相続の承継可否が会則に依存する旨の本文の前提と整合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50897252855"
+    },
+    "reviewedAt": "2026-12-22",
+    "validThrough": "2026-12-24"
+  },
+  {
+    "key": "labor:shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu",
+    "fingerprint": "20b15e83810c059e3651164fcb363ab030b16bcd9ab4d9d5bf4048d2dc3bb0dd",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.jeed.go.jp/disability/about_levy_grant_system.html",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "JEED案内で、納付金は常用100人超・不足1人月額50,000円、調整金は超過1人月額29,000円（支給対象が年120人=月10人相当を超える部分23,000円）、報奨金は月額21,000円（年420人月=月35人相当を超える部分16,000円）、申告申請令和8年度4/1〜5/15を確認。本文の金額・支給調整・期間と一致（『10人/35人超』は月換算の等価表現で正確）。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/001446698.pdf",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "厚労省資料で、民間企業の法定雇用率は2024年4月2.5%→2026年7月1日2.7%、雇用義務の企業規模目安が40人以上→37.5人以上に拡大。本文の2.7%引上げ・対象規模の記述と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/335AC0000000123",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "障害者雇用促進法（法令番号335AC0000000123）の第53条・56条・58条・60条・86条の体系をe-Gov掲載で確認。本文の追徴金10%・延滞金年14.5%・30万円以下の罰金（第86条第3号）の引用条項と整合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50897252855"
+    },
+    "reviewedAt": "2026-12-22",
+    "validThrough": "2026-12-24"
+  },
+  {
+    "key": "labor:nou-shinzou-shikkan-karoshi-rosai-nintei-kijun-choujikan-roumu",
+    "fingerprint": "c166af2ea847c421063e94656b1afbc5aff4f2e8fdbef0c28ef156d7116c9e4b",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.mhlw.go.jp/stf/newpage_21017.html",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "厚労省『脳・心臓疾患の労災認定基準を改正しました』。令和3年9月14日基発0914第1号で、長期過重業務の目安=発症前1か月おおむね100時間または2〜6か月月平均おおむね80時間超で関連性が強い、月45時間超で漸次強まる、対象疾病に『重篤な心不全』追加を確認。本文と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/347AC0000000057",
+        "checkedAt": "2026-12-21",
+        "relevantClaim": "労働安全衛生法（法令番号347AC0000000057）第66条の8の3（労働時間の状況の客観的把握）、第66条の8（月80時間超＋疲労蓄積者の申出による面接指導）、66条の8の2・66条の8の4の体系をe-Gov掲載で確認。本文の会社の義務の記述と一致。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50897252855"
+    },
+    "reviewedAt": "2026-12-22",
+    "validThrough": "2026-12-24"
   }
 ];

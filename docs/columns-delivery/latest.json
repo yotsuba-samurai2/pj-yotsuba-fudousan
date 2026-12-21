@@ -1,6 +1,6 @@
 {
-  "todayJst": "2026-12-21",
-  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50654203511",
+  "todayJst": "2026-12-22",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50897252855",
   "generationStatus": "validated",
   "generatedCount": 6,
   "reviewResult": "success",
@@ -13,29 +13,29 @@
   },
   "reviewFindings": [
     {
-      "file": "scripts/labor-columns/266-kogaku-ryoyohi-gendogaku-nintei-tasukai-gassan-roumu.md",
+      "file": "scripts/labor-columns/zh-tw/268-shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu.md",
       "severity": "minor",
-      "issue": "本文が扱う令和8年(2026年)8月診療分からの改定で、協会けんぽ公式ページが同時に新設と明記する『年間上限額（ア168万・イ111万・ウ/エ53万・オ29万）』に一切触れていない。記載金額は正確で虚偽はないが、同一改定日を論じる記事としては網羅性にわずかな欠落。",
-      "fix": "月額限度額の表または末尾に、同改定で年間上限額が新設された旨を一文追加すると完全。公開ブロッカーではない。"
+      "issue": "日本語原稿の『障害者雇用促進法第86条第3号』を、zh-tw訳で『第86條第3項』と訳出している（号→項の取り違え）。指す罰則規定（文書提出拒否・虚偽記載文書の30万円以下の罰金）は同一で実害は小さいが、条項番号の種別が不一致。",
+      "fix": "zh-tw の該当箇所を『第86條第3款』または『第86條第3號』に修正し、日本語の『号』と整合させる。"
     },
     {
-      "file": "scripts/seed-labor-columns.ts",
+      "file": "scripts/realestate-columns/263-wedding-hiroen-kaijo-bukken-youto-chiiki-inshoku-shobo.md",
       "severity": "minor",
-      "issue": ".tmp/plan.json のタイトルと slug（rosai-merit-sei-hokenryoritsu-fufuku-2023-roumu）が最高裁を『2023年』としているが、本文は正しく最高裁を2024年(令和6年7月4日 あんしん財団事件)、2023年を厚労省通達(基発0131第2号)と区別している。本文は一次確認と一致し正確。plan/slug 側の年表記のみのずれ。",
-      "fix": "本文は正確なため修正不要。slug の2023は通達年の参照として許容範囲。ファイルは変更しない方針どおり無修正で可。"
+      "issue": "本文で飲食店営業許可の『有効期間（5年を下らない期間）』を食品衛生法第55条第1項の文脈に含めて記述しているが、有効期間の根拠は厳密には第55条第3項。出典一覧も第55条第1項のみを引用。",
+      "fix": "有効期間の根拠として第55条第3項を補記するか、本文の条項帰属を明確化する（内容自体は正確なため軽微）。"
     }
   ],
-  "registeredCount": 4,
-  "qualityEligibleCount": 4,
-  "heldCount": 2,
+  "registeredCount": 6,
+  "qualityEligibleCount": 6,
+  "heldCount": 0,
   "scheduledCount": 0,
   "unverifiedSourceCount": 0,
   "publishedCount": null,
   "articles": [
     {
-      "key": "realestate:esports-gaming-cafe-bukken-youto-fuei-shobo-shinya",
-      "fingerprint": "81bfa8678de5d0dc7f7378a7d887d491b1f561db5a5a4bdb14b9db03cadf880e",
-      "title": "eスポーツ施設・ゲーミングカフェの物件選び――用途地域・風営法該当性・消防・深夜営業の確認点",
+      "key": "realestate:wedding-hiroen-kaijo-bukken-youto-chiiki-inshoku-shobo",
+      "fingerprint": "29b771a2b1230c40990684ffc714ab5008b25b9e703e70fde807deeccd9abd1a",
+      "title": "結婚式場・ゲストハウスウェディング会場を開くとき、物件は何を確認する？用途地域・用途変更・飲食と消防",
       "registered": true,
       "state": "quality-eligible",
       "reasons": [],
@@ -43,9 +43,9 @@
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "realestate:chugokugo-buyer-chichu-shougaibutsu-kyu-jokaso-keiyaku-futekigo-dd",
-      "fingerprint": "3bf29d760f0144cbeb7fe9efd458198c67c41b2ab18abfc61b1e51c1103700a6",
-      "title": "【簡体字・買主向け】古家付き土地の地中障害物・旧浄化槽と契約不適合責任――解体前デューデリジェンス",
+      "key": "realestate:souzoku-nochi-bank-chukan-kanri-kiko-riyoken-shoukei-kaiyaku-baikyaku",
+      "fingerprint": "b6e6bd669c475fcc00cffcdb38bd9a6e1d761704e907c930a26e01f5bc84a2da",
+      "title": "農地バンク（農地中間管理機構）に貸している農地を相続したら？契約の承継・中途解約・売却の進め方",
       "registered": true,
       "state": "quality-eligible",
       "reasons": [],
@@ -53,9 +53,9 @@
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "legal:shokucho-shori-jo-ninka-shokibo-shisetsu-kijun-nagare",
-      "fingerprint": "bbe4d18e412d4a56bea84cb4380593cb8655eee7559fdb78f339070b9b7ba7f3",
-      "title": "食鳥処理場の許可と認定小規模食鳥処理業者の認定｜施設基準と手続の流れ",
+      "key": "legal:jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken",
+      "fingerprint": "1231334af727bc419c9bfd88f0ddaffa9e293584d18f4f63c423ac264e0d4ec9",
+      "title": "民泊の『住宅宿泊管理業者』『住宅宿泊仲介業者』の登録とは｜届出家主が委託するときの要件",
       "registered": true,
       "state": "quality-eligible",
       "reasons": [],
@@ -63,9 +63,9 @@
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "legal:souzoku-kogata-senpaku-pleasure-boat-iten-touroku-jci",
-      "fingerprint": "3a973831cf59206c0948329cf1f8e510b0595466075f3de605cc7816ddaaf6ec",
-      "title": "相続した小型船舶・プレジャーボートの名義変更｜移転登録の手続・費用・必要書類",
+      "key": "legal:golf-resort-kaiinken-souzoku-meigi-kakikae-taikai-takuchokin",
+      "fingerprint": "23a802233cc3b93e4fbf4b74a0474a52668200556cfbbc32a2b2c159405fe6f8",
+      "title": "ゴルフ会員権・リゾート会員権を相続したら｜名義書換・退会・預託金返還の進め方",
       "registered": true,
       "state": "quality-eligible",
       "reasons": [],
@@ -73,28 +73,22 @@
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "labor:kogaku-ryoyohi-gendogaku-nintei-tasukai-gassan-roumu",
-      "fingerprint": "50cc9ab36e28e4870855e255ab9e7b40b0bbcdcf3cc75ffeaa785fc3d3591444",
-      "title": "高額療養費制度の実務──限度額適用認定証・多数回該当・世帯合算のしくみ",
-      "registered": false,
-      "state": "held",
-      "reasons": [
-        "公開レビュー記録が未登録です",
-        "確認済みの公的な一次根拠が不足しています"
-      ],
+      "key": "labor:shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu",
+      "fingerprint": "20b15e83810c059e3651164fcb363ab030b16bcd9ab4d9d5bf4048d2dc3bb0dd",
+      "title": "障害者雇用納付金・調整金・報奨金の申告はどうする？法定雇用率2.7%引上げ後の実務",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
       "sourceFailures": [],
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "labor:rosai-merit-sei-hokenryoritsu-fufuku-2023-roumu",
-      "fingerprint": "635f932e707b6f41683e5bdf11ec9ce35590bd3b9caeb1011e6b2c422c52f2af",
-      "title": "労災保険のメリット制──保険料率が増減するしくみと、事業主が争える範囲（2023年通達・2024年最高裁）",
-      "registered": false,
-      "state": "held",
-      "reasons": [
-        "公開レビュー記録が未登録です",
-        "確認済みの公的な一次根拠が不足しています"
-      ],
+      "key": "labor:nou-shinzou-shikkan-karoshi-rosai-nintei-kijun-choujikan-roumu",
+      "fingerprint": "c166af2ea847c421063e94656b1afbc5aff4f2e8fdbef0c28ef156d7116c9e4b",
+      "title": "脳・心臓疾患（過労死）の労災はどう認定される？認定基準と長時間労働の企業対策",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
       "sourceFailures": [],
       "sourceEvidenceAvailable": true
     }

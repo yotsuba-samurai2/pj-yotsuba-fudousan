@@ -82,6 +82,22 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/minpaku-jutaku-shukuhaku-todokede-yoken",
+    "/legal/column/chintai-jutaku-kanrigyo-touroku-sublease-kanyu",
+  ],
+  "golf-resort-kaiinken-souzoku-meigi-kakikae-taikai-takuchokin": [
+    "/legal/services/inheritance",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/souzoku",
+    "/legal/column/souzoku-hoki-gentei-shonin",
+    "/legal/column/souzoku-jojo-kabushiki-toshin-shoken-koza-meigi-henko",
+    "/legal/column/souzoku-hijojo-kabushiki-isanbunkatsu-kyogi",
+  ],
   "kinosei-hyoji-shokuhin-todokede-tokuho-chigai": [
     "/legal/services",
     "/legal/nagare",
@@ -1966,6 +1982,31 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken": [
+    "住宅宿泊事業法",
+    "住宅宿泊管理業者",
+    "住宅宿泊仲介業者",
+    "住宅宿泊管理業務",
+    "国土交通大臣",
+    "観光庁長官",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "golf-resort-kaiinken-souzoku-meigi-kakikae-taikai-takuchokin": [
+    "民法第896条",
+    "ゴルフ会員権",
+    "預託金会員制",
+    "株主会員制",
+    "名義書換",
+    "預託金返還請求権",
+    "財産評価基本通達",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "kinosei-hyoji-shokuhin-todokede-tokuho-chigai": [
     "機能性表示食品",
     "特定保健用食品",
@@ -5583,6 +5624,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken": [],
+  "golf-resort-kaiinken-souzoku-meigi-kakikae-taikai-takuchokin": [],
   "kinosei-hyoji-shokuhin-todokede-tokuho-chigai": [],
   "souzokubun-houki-souzoku-houki-chigai-tetsuzuki": [],
   "shokucho-shori-jo-ninka-shokibo-shisetsu-kijun-nagare": [],
@@ -11826,6 +11869,60 @@ const ARTICLES: Array<{
       "残高証明書",
       "法定相続情報証明制度",
       "民法909条の2",
+      "行政書士",
+    ],
+  },
+  {
+    file: "233-jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken.md",
+    slug: "jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken",
+    date: "2026-12-21",
+    title:
+      "民泊の『住宅宿泊管理業者』『住宅宿泊仲介業者』の登録とは｜届出家主が委託するときの要件",
+    category: "許認可の手続き（行政書士の実務から）",
+    excerpt:
+      "民泊（住宅宿泊事業）を始めても自ら管理できないときは、住宅宿泊事業法（平成29年法律第65号。平成30年〈2018年〉6月15日施行）に基づき、国土交通大臣の登録を受けた「住宅宿泊管理業者」に管理業務を委託します。届出住宅の居室の数が5を超える場合、又は人を宿泊させる間に不在となる家主不在型の場合は委託が必要です（同法第11条第1項）。宿泊者の予約を取り次ぐ事業は、観光庁長官の登録を受けた「住宅宿泊仲介業者」が担い、旅行業法第3条の規定にかかわらず届出住宅について営めます。いずれも登録の有効期間は5年で、欠格事由は同法第25条・第49条に定めがあります。賃貸住宅管理業（賃貸住宅の管理業務等の適正化に関する法律）や宅地建物取引業とは根拠法も所管も別です。民泊物件の賃貸借・売買は別事業体の四葉不動産株式会社、建築・消防の適合確認は建築士・消防、宿泊の税務は税理士で、それぞれ独立した事業体として別々にご契約いただきます。",
+    keywords: [
+      "住宅宿泊管理業者 住宅宿泊仲介業者 登録 住宅宿泊事業法 国土交通大臣 観光庁長官 民泊 委託",
+      "住宅宿泊事業 届出 第3条 180日 住宅宿泊管理業務 第2条 住宅宿泊管理業 住宅宿泊仲介業",
+      "住宅宿泊管理業務 委託 第11条第1項 居室数5を超える 家主不在型 全部委託 再委託",
+      "住宅宿泊管理業 登録 第22条 有効期間5年 欠格事由 第25条 登録免許税9万円 必要書類",
+      "住宅宿泊仲介業 登録 第46条 観光庁長官 旅行業法第3条 届出住宅 第49条 第12条",
+      "民泊 業際 行政書士 不動産 建築士 消防 税理士 賃貸住宅管理業 宅地建物取引業 分離受任 紹介料 独立した事業体",
+    ],
+    tags: [
+      "民泊",
+      "住宅宿泊事業法",
+      "住宅宿泊管理業者",
+      "住宅宿泊仲介業者",
+      "登録",
+      "許認可",
+      "行政書士",
+    ],
+  },
+  {
+    file: "234-golf-resort-kaiinken-souzoku-meigi-kakikae-taikai-takuchokin.md",
+    slug: "golf-resort-kaiinken-souzoku-meigi-kakikae-taikai-takuchokin",
+    date: "2026-12-21",
+    title:
+      "ゴルフ会員権・リゾート会員権を相続したら｜名義書換・退会・預託金返還の進め方",
+    category: "相続の手続き（行政書士の実務から）",
+    excerpt:
+      "ゴルフ会員権・リゾート会員権は、財産的価値のある権利として相続の対象になります（民法第896条）。ただし会員たる地位を引き継げるか、名義書換ができるかは各クラブの会則（会員規約）で決まり、預託金会員制と株主会員制で手続が変わります。預託金会員制では会員たる地位（プレー権・預託金返還請求権など）を一体として承継してクラブの名義書換の承認を受け、株主会員制ではさらに株式の名義書換（株主名簿）が必要です。引き継がないなら退会の意思表示で会員契約を終了し、据置期間など会則に従って預託金の返還を請求します。相続税評価は財産評価基本通達211（取引相場のある会員権＝課税時期の取引価格の70%＋取引価格に含まれない預託金等。国税庁タックスアンサーNo.4647）で、税理士の領域です。名義書換の書類整備は行政書士、預託金返還や退会の紛争は弁護士、不動産所有権付クラブの相続登記は司法書士、相続不動産の売却は別事業体の四葉不動産株式会社で、それぞれ独立した事業体として別々にご契約いただきます。",
+    keywords: [
+      "ゴルフ会員権 リゾート会員権 相続 名義書換 退会 預託金返還 民法第896条 会則",
+      "預託金会員制 株主会員制 違い プレー権 預託金返還請求権 年会費 株主名簿 名義書換",
+      "ゴルフ会員権 名義書換 必要書類 戸籍 遺産分割協議書 印鑑登録証明書 名義書換料 会員証券",
+      "ゴルフ会員権 退会 据置期間 預託金返還 相続放棄 限定承認 家庭裁判所 熟慮期間",
+      "ゴルフ会員権 相続税 評価 財産評価基本通達211 70% 国税庁 タックスアンサー No.4647 評価基本通達4-4",
+      "会員権 相続 業際 行政書士 弁護士 税理士 司法書士 不動産 分離受任 紹介料 独立した事業体",
+    ],
+    tags: [
+      "ゴルフ会員権",
+      "リゾート会員権",
+      "相続",
+      "名義書換",
+      "預託金",
+      "財産評価基本通達",
       "行政書士",
     ],
   },
