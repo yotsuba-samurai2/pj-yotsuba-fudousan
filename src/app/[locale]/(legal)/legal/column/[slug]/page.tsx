@@ -11,6 +11,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { BlogPostingJsonLd } from "@/components/seo/BlogPostingJsonLd";
 import { FAQJsonLd } from "@/components/seo/FAQJsonLd";
 import { SpeakableJsonLd } from "@/components/seo/SpeakableJsonLd";
+import { consultationCopy } from "@/lib/shared/consultation-copy";
 import { CtaBand } from "@/components/shared/CtaBand";
 import { getColumnIllustrationAlt, resolveColumnIllustration } from "@/lib/column-illustrations";
 import { getColumnConsultWindows } from "@/lib/column-consult-windows";
@@ -83,6 +84,7 @@ export default async function LegalColumnDetailPage({ params }: Props) {
 
   // 2026-09-24：コラム→受け皿ページの「この記事に関係する相談窓口」（対応表＝column-consult-windows.ts・ja のみ）
   const mainlandContact = getMainlandInheritanceContact("/legal/column/" + slug, locale);
+  const consult = consultationCopy("/legal/column/" + slug, locale);
   const consultWindows = locale === "ja" && !mainlandContact ? getColumnConsultWindows("legal", slug) : null;
 
   return (
@@ -127,7 +129,8 @@ export default async function LegalColumnDetailPage({ params }: Props) {
             </Link>
           </section>
         ) : (
-          <CtaBand businessKey="legal" variant={slug === NONRESIDENT_ARTICLE_SLUG ? "company" : undefined} />
+          <CtaBand businessKey="legal" variant={slug === NONRESIDENT_ARTICLE_SLUG ? "company" : undefined}
+            consultation={consult} />
         )}
       </div>
     </div>

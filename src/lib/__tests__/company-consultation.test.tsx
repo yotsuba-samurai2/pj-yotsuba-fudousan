@@ -4,7 +4,7 @@ import { describe, expect, it, vi } from "vitest";
 import type { LangCode } from "@/config/languages";
 import { COMPANY_TEMPLATE, COMPANY_CTA, COMPANY_CONTACT_INTENT } from "@/lib/shared/company-intake";
 import { contactIntentPreset } from "@/lib/shared/contact-intent-preset";
-import { PROPERTY_TEMPLATE, PROPERTY_TEMPLATE_GENERAL, PROPERTY_TEMPLATE_GH_JA } from "@/lib/shared/property-intake";
+import { PROPERTY_TEMPLATE, PROPERTY_TEMPLATE_GENERAL, PROPERTY_TEMPLATE_GH } from "@/lib/shared/property-intake";
 import { addLocalePrefix } from "@/lib/locale";
 
 const state = vi.hoisted(() => ({ locale: "ja" as LangCode }));
@@ -56,7 +56,7 @@ for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
         expect(html).toContain(`href="${addLocalePrefix("/contact", locale)}?intent=${intent}"`);
         expect(contactIntentPreset(intent, "realestate", locale)).toEqual({ category: "bukken", message: template });
       }
-      expect(contactIntentPreset("bukken-gh", "realestate", locale)).toEqual({ category: "bukken", message: PROPERTY_TEMPLATE_GH_JA });
+      expect(contactIntentPreset("bukken-gh", "realestate", locale)).toEqual({ category: "bukken", message: PROPERTY_TEMPLATE_GH[locale] });
       expect(contactIntentPreset("visa", "legal", locale)).toEqual({ category: "visa", message: "" });
       expect(contactIntentPreset("sale", "legal", locale)).toBeNull();
       expect(contactIntentPreset("unrecognized", "legal", locale)).toBeNull();

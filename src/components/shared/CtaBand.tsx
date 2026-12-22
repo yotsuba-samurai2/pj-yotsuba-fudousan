@@ -79,6 +79,8 @@ type Props = {
   businessKey: BusinessKey;
   /** 見出しの上書き（省略時はvariant→テナント既定の順で解決） */
   heading?: string;
+  /** Local paths are prefixed here, once, just like the default contact link. */
+  consultation?: { heading: string; details: string; label: string; href: string; alternative?: { label: string; href: string } };
   /** リード文の上書き（省略時はvariant→テナント既定の順で解決） */
   subtext?: string;
   /** LINEボタンの表示文言のみ上書き。リンク先は維持する。 */
@@ -103,6 +105,7 @@ type Props = {
 export async function CtaBand({
   businessKey,
   heading,
+  consultation,
   subtext,
   lineLabel,
   variant,
@@ -169,14 +172,15 @@ export async function CtaBand({
   if (variant === "sale" && intent === "management") vLineLabel = undefined;
 
   const copyLabels = TEMPLATE_COPY_LABELS[locale] ?? TEMPLATE_COPY_LABELS.ja;
-  const lead = subtext ?? vLead ?? c.ctaLead;
+  const lead = subtext ?? consultation?.details ?? vLead ?? c.ctaLead;
   // 内部リンク＝ここで1回だけ接頭辞付与（二重適用禁止）。intent時はフォームのプリセット用クエリを付与
   const contactHref =
-    contactHrefProp ?? addLocalePrefix(t.contactHref, locale) + (intent ? `?intent=${intent}` : "");
+    contactHrefProp ?? (consultation ? addLocalePrefix(consultation.href, locale)
+      : addLocalePrefix(t.contactHref, locale) + (intent ? `?intent=${intent}` : ""));
 
   return (
     <section aria-label={l.aria} className="my-6 rounded-2xl bg-primary-tint px-6 py-8 text-center">
-      <h2 className="font-serif text-xl font-semibold text-ink">{heading ?? vHeading ?? c.ctaHeading}</h2>
+      <h2 className="font-serif text-xl font-semibold text-ink">{heading ?? consultation?.heading ?? vHeading ?? c.ctaHeading}</h2>
       {lead && <p className="mx-auto mt-2 max-w-xl text-sm text-text-muted">{lead}</p>}
       {/* 2026-09-01 LINE中継ページ化：LINE直リンクをやめ内部 /line を経由（WebViewのLINE起動
           ブロック対策）。内部リンク＝ここで1回だけ接頭辞付与（contactHrefと同じ規約） */}
@@ -184,7 +188,10 @@ export async function CtaBand({
         lineHref={addLocalePrefix("/line", locale)}
         lineLabel={lineLabel ?? vLineLabel ?? l.line}
         contactHref={contactHref}
-        contactLabel={l.contact}
+        contactLabel={consultation?.label ?? l.contact}
+        alternative={consultation?.alternative && {
+          label: consultation.alternative.label, href: addLocalePrefix(consultation.alternative.href, locale),
+        }}
         telHref={OFFICE.telHref}
         telLabel={`${l.tel} ${OFFICE.tel}`}
         template={template}

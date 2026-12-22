@@ -4,7 +4,6 @@ import { LocaleLink as Link } from "@/components/ui/LocaleLink";
 import Image from "next/image";
 import { useTranslation } from "@/hooks/useTranslation";
 import ColumnBody from "@/components/column/ColumnBody";
-import { CONTACT_HREF } from "@/lib/shared/office-public";
 import {
   ColumnArticleHero,
   type ColumnArticleHeroIllustration,
@@ -21,15 +20,6 @@ type Props = {
   afterBody?: ReactNode;
 };
 
-// 本文は再投入せず、この繁体字記事の既存の中間CTAだけを差し替える。
-const TAIWAN_SEAL_CONTACT = {
-  beforeHeading: "順序應如何進行？",
-  heading: "用台灣印鑑證明辦理日本的繼承手續",
-  details: "第一次來信時，請說明收件單位（例如日本的銀行或法務局）、要辦理的手續，以及對方指定的文件名稱（如有）。請勿提供證件號碼、銀行帳號或文件影本。",
-  label: "詢問印鑑證明的準備方式",
-  href: CONTACT_HREF.legal,
-};
-
 const taiwanHeadings = new Map([
   ["taiwan-kika-souzoku-koseki", "日本房屋和銀行存款，要分開問什麼？"],
   ["taiwan-souzoku-sougi-shiharai", "每筆支出都能抵稅嗎？"],
@@ -38,7 +28,6 @@ const taiwanHeadings = new Map([
 ]);
 
 function taiwanContact(slug: string) {
-  if (slug === "taiwan-inkan-shomei-isan-bunkatsu") return TAIWAN_SEAL_CONTACT;
   const beforeHeading = taiwanHeadings.get(slug);
   if (!beforeHeading) return undefined;
   return {

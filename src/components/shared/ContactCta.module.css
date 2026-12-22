@@ -222,6 +222,14 @@
   :global(footer):has(~ .sticky):has(~ .linkaOffset) .footerEnd { padding-right: 392px; }
 }
 
+/* Targeted pages keep LINE and phone alongside the form on small screens. */
+@media (max-width: 767px) {
+  .sticky[data-topic] { grid-template-columns: 1.2fr 1.1fr 1fr; gap: 5px; }
+  .sticky[data-topic] > a { padding-inline: 4px; font-size: 13px; gap: 4px; }
+  .sticky[data-topic] > a svg { display: none; }
+  .sticky > a:only-of-type { grid-column: 1 / -1; }
+  .inline[data-contextual] .inlineActions > a { width: 100%; }
+}
 @media print {
   :global(footer) .footerEnd { padding: 24px !important; }
   .sticky,

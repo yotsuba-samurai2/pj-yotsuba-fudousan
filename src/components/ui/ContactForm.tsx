@@ -9,6 +9,7 @@ import type { FormEvent } from "react";
 import { useTranslation } from "@/hooks/useTranslation";
 import { addLocalePrefix } from "@/lib/locale";
 import { BUKKEN_CATEGORY_LABEL, PROPERTY_TEMPLATE_GENERAL } from "@/lib/shared/property-intake";
+import { contactErrors, contactFailure } from "@/lib/shared/contact-feedback";
 import { contactIntentPreset } from "@/lib/shared/contact-intent-preset";
 import {
   CATEGORY_ORDER_BY_BUSINESS,
@@ -24,7 +25,7 @@ import { takeContactPrefill } from "@/lib/shared/contact-prefill";
 import { MINPAKU_PURCHASE_INTENT, MINPAKU_REGIONS, MINPAKU_BUDGETS, MINPAKU_PURPOSES, minpakuPurchaseMessage } from "@/lib/shared/minpaku-purchase";
 
 const inputClass =
-  "mt-1 w-full rounded-lg bg-surface px-4 py-3 text-sm outline-none transition-all duration-300 gradient-border-input";
+  "scroll-mt-24 mt-1 w-full rounded-lg bg-surface px-4 py-3 text-sm outline-none transition-all duration-300 gradient-border-input";
 const errorClass = "mt-1 text-xs text-red-500";
 
 type Props = {
@@ -68,7 +69,7 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
     return t(`contact.form.categoryOptions.${key}`);
   };
 
-  const [errors, setErrors] = useState<Record<string, string[]>>({});
+  const [errors, setErrors] = useState<Record<string, string>>({});
   const [submitting, setSubmitting] = useState(false);
   const [serverError, setServerError] = useState("");
   // 来訪元（?intent=）。送信完了イベントに付け、どのページから来た相談かを GA4 で数える（2026-09-23）
@@ -117,6 +118,13 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
     else if (preset.message) setMessage((m) => m || preset.message);
   }, [lang, business, inquiry]);
 
+  const formRef = useRef<HTMLFormElement>(null);
+  const statusRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (serverError) statusRef.current?.focus();
+    else if (Object.keys(errors).length) formRef.current?.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus();
+  }, [errors, serverError]);
+
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setErrors({});
@@ -130,13 +138,15 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
 
       if (!res.ok) {
         if (data.errors) {
-          setErrors(data.errors);
+          const fields = contactErrors(lang, data.errors, { name, email, phone, category, source, message });
+          if (Object.keys(fields).length) setErrors(fields);
+          else setServerError(contactFailure(lang));
           // 入力エラーで止まった回数。どの項目で詰まるかは送らない（自由記述を出さないため）。
           // GA4のform_startが1ユーザー9.1回（2026-08-13時点の28日実測）と異常に多く、
           // 記入途中の離脱が疑われるため、その切り分け用に残す。
           gaEvent("contact_submit_error", { business, kind: "validation" });
         } else {
-          setServerError(data.error ?? t("contact.form.error"));
+          setServerError(contactFailure(lang, res.status));
           gaEvent("contact_submit_error", { business, kind: "server" });
         }
         return;
@@ -164,7 +174,7 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
       // 一律で日本語版の完了画面（/labor/thanks 等）に落ち、言語が最後の1画面で切り替わっていた。
       router.push(addLocalePrefix(thanksPath, locale));
     } catch {
-      setServerError(t("contact.form.error"));
+      setServerError(contactFailure(lang));
       gaEvent("contact_submit_error", { business, kind: "network" });
     } finally {
       setSubmitting(false);
@@ -185,13 +195,13 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
       )}
 
       {serverError && (
-        <div role="status" className="mt-4 rounded-lg border border-border bg-bg p-3 text-sm text-ink">
+        <div ref={statusRef} tabIndex={-1} role="alert" className="mt-4 scroll-mt-24 rounded-lg border border-border bg-bg p-3 text-sm text-ink">
           {serverError}
         </div>
       )}
 
       {minpakuActive && <p className="mt-4 rounded-lg bg-primary-tint p-4 text-sm leading-relaxed">民泊対応マンションの購入相談です。売買仲介の相談は行政書士業務の委任ではありません。お問い合わせ内容には、ご質問やご希望を追記いただけます。</p>}
-      <form onSubmit={handleSubmit} noValidate className="mt-6 space-y-5" onFocusCapture={() => {
+      <form ref={formRef} onSubmit={handleSubmit} noValidate className="mt-6 space-y-5" onFocusCapture={() => {
         if (guide && !formStarted.current) {
           formStarted.current = true;
           gaEvent("contact_form_start", { business, intent: intentParam, ...guide });
@@ -221,41 +231,49 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
           </label>
           <input
             id="name"
+            aria-invalid={errors.name ? true : undefined}
+            aria-describedby={errors.name ? "name-error" : undefined}
             type="text"
             required
             value={name}
             onChange={(e) => setName(e.target.value)}
             className={inputClass}
           />
-          {errors.name && <p className={errorClass}>{errors.name[0]}</p>}
+          {errors.name && <p id="name-error" className={errorClass}>{errors.name}</p>}
         </div>
 
         <div>
           <label htmlFor="email" className="block text-sm font-medium">
-            {t("contact.form.fields.email")} <span className="text-red-500">*</span>
+            {t("contact.form.fields.email")} {category !== "gh-owner" && <span className="text-red-500">*</span>}
           </label>
           <input
             id="email"
+            aria-invalid={errors.email ? true : undefined}
+            aria-describedby={errors.email ? "email-error" : undefined}
             type="email"
-            required
+            required={category !== "gh-owner"}
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             className={inputClass}
           />
-          {errors.email && <p className={errorClass}>{errors.email[0]}</p>}
+          {errors.email && <p id="email-error" className={errorClass}>{errors.email}</p>}
         </div>
 
         <div>
           <label htmlFor="phone" className="block text-sm font-medium">
-            {t("contact.form.fields.phone")}
+            {t("contact.form.fields.phone")} {category === "rental" && <span className="text-red-500">*</span>}
           </label>
           <input
             id="phone"
+            aria-invalid={errors.phone ? true : undefined}
+            aria-describedby={errors.phone ? "phone-error" : undefined}
             type="tel"
+            required={category === "rental"}
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             className={inputClass}
           />
+          {errors.phone && <p id="phone-error" className={errorClass}>{errors.phone}</p>}
         </div>
 
         <div>
@@ -264,6 +282,8 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
           </label>
           <select
             id="category"
+            aria-invalid={errors.category ? true : undefined}
+            aria-describedby={errors.category ? "category-error" : undefined}
             required
             value={category}
             onChange={(e) => {
@@ -289,7 +309,7 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
               </option>
             ))}
           </select>
-          {errors.category && <p className={errorClass}>{errors.category[0]}</p>}
+          {errors.category && <p id="category-error" className={errorClass}>{errors.category}</p>}
         </div>
 
         {/* 2026-07-27：流入元（任意）。AI検索の効果を測るため「AIに聞いて」と
@@ -300,6 +320,8 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
           </label>
           <select
             id="source"
+            aria-invalid={errors.source ? true : undefined}
+            aria-describedby={errors.source ? "source-error" : undefined}
             value={source}
             onChange={(e) => setSource(e.target.value)}
             className={inputClass}
@@ -311,6 +333,7 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
               </option>
             ))}
           </select>
+          {errors.source && <p id="source-error" className={errorClass}>{errors.source}</p>}
         </div>
 
         <div>
@@ -319,6 +342,8 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
           </label>
           <textarea
             id="message"
+            aria-invalid={errors.message ? true : undefined}
+            aria-describedby={errors.message ? "message-error" : undefined}
             rows={5}
             required
             value={message}
@@ -326,7 +351,7 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
             onChange={(e) => setMessage(e.target.value)}
             className={inputClass}
           />
-          {errors.message && <p className={errorClass}>{errors.message[0]}</p>}
+          {errors.message && <p id="message-error" className={errorClass}>{errors.message}</p>}
         </div>
 
         <button

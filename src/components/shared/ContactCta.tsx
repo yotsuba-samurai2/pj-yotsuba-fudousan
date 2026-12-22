@@ -19,6 +19,7 @@ import {
 } from "@/lib/shared/contact-cta";
 import { RENTAL_CAMPAIGN_COPY, rentalLineHref, type RentalCampaignKind } from "@/lib/rental-campaign";
 import { getMainlandInheritanceContact } from "@/lib/legal/mainland-inheritance-contact";
+import { consultationPath } from "@/lib/shared/consultation-path";
 import styles from "./ContactCta.module.css";
 
 const taiwanDocumentPages = new Set([
@@ -41,6 +42,8 @@ function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacem
   const defaults = CONTACT_CTA_COPY[locale] ?? CONTACT_CTA_COPY.ja;
   const hrefs = contactCtaHrefs(businessKey);
   const base = contactBasePath(pathname) ?? "/";
+  const route = consultationPath(base, locale);
+  if (route) hrefs.contact = route.href;
   const documents = businessKey === "legal" && (
     base === "/legal/services/inheritance" ||
     (locale === "zh-tw" && taiwanDocumentPages.has(base)) ||
@@ -60,12 +63,12 @@ function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacem
     if (action === "line" && rentalKind) { gaEvent(`click_line_${rentalKind}`, { source_page: base, location: placement }); return; }
     gaEvent(contactEventName(placement, action), contactEventParams(businessKey, locale, pathname, placement));
   };
-  return { copy: rentalKind ? { ...copy, line: RENTAL_CAMPAIGN_COPY[locale].consult } : copy, hrefs, track, pathname, mainlandContact };
+  return { copy: rentalKind ? { ...copy, line: RENTAL_CAMPAIGN_COPY[locale].consult } : copy, hrefs, track, pathname, mainlandContact, route };
 }
 
 /** TenantLayoutShellの既存マウントを再利用し、3事業×4言語を共通実装。 */
 export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) {
-  const { copy, hrefs, track, pathname, mainlandContact } = useContactActions(businessKey, "sticky");
+  const { copy, hrefs, track, pathname, mainlandContact, route } = useContactActions(businessKey, "sticky");
   const visible = shouldShowContactCta(pathname, businessKey);
   const navRef = useRef<HTMLDivElement>(null);
 
@@ -96,7 +99,7 @@ export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) 
   return (
     <>
       <div className={styles.spacer} aria-hidden="true" />
-      <div ref={navRef} role="navigation" aria-label={copy.nav} className={styles.sticky} data-contact-cta="sticky" data-nosnippet="">
+      <div ref={navRef} role="navigation" aria-label={copy.nav} className={styles.sticky} data-topic={route?.topic} data-contact-cta="sticky" data-nosnippet="">
         {mainlandContact ? (
           <>
             <p className={styles.topic}>{mainlandContact.heading}</p>
@@ -107,8 +110,14 @@ export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) 
           </>
         ) : (
           <>
-            <p className={styles.topic}>{copy.topic[businessKey]}</p>
-            <Link href={hrefs.line} onClick={() => track("line")} className={styles.primary}>
+            <p className={styles.topic}>{route?.title ?? copy.topic[businessKey]}</p>
+            {route && (
+              <Link href={hrefs.contact} onClick={() => track("contact")} className={styles.primary}>
+                <Mail size={18} aria-hidden="true" />
+                <span>{copy.contact}</span>
+              </Link>
+            )}
+            <Link href={hrefs.line} onClick={() => track("line")} className={route ? styles.secondary : styles.primary}>
               <MessageCircle size={20} aria-hidden="true" />
               <span>{copy.line}</span>
             </Link>
@@ -116,10 +125,12 @@ export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) 
               <Phone size={18} aria-hidden="true" />
               <span>{copy.phone}</span>
             </a>
-            <Link href={hrefs.contact} onClick={() => track("contact")} className={`${styles.secondary} ${styles.desktopContact}`}>
-              <Mail size={18} aria-hidden="true" />
-              <span>{copy.contact}</span>
-            </Link>
+            {!route && (
+              <Link href={hrefs.contact} onClick={() => track("contact")} className={`${styles.secondary} ${styles.desktopContact}`}>
+                <Mail size={18} aria-hidden="true" />
+                <span>{copy.contact}</span>
+              </Link>
+            )}
           </>
         )}
       </div>
@@ -127,15 +138,18 @@ export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) 
   );
 }
 
-export type InlineContact = { heading: string; details: string; label: string; href: string };
+export type InlineContact = {
+  heading: string; details: string; label: string; href: string;
+  alternative?: { label: string; href: string };
+};
 
 /** 記事中の1か所に置く補助導線。料金・無料・即時返信は約束しない。 */
 export function InlineContactCta({ businessKey, articleContact }: { businessKey: BusinessKey; articleContact?: InlineContact }) {
   const { copy, hrefs, track, mainlandContact } = useContactActions(businessKey, "mid_article");
-  const contact = articleContact ?? mainlandContact;
+  const contact: InlineContact | null = articleContact ?? mainlandContact;
   if (contact) {
     return (
-      <section className={"not-prose " + styles.inline} aria-label={contact.heading} data-contact-cta="mid_article" data-nosnippet="">
+      <section className={"not-prose " + styles.inline} aria-label={contact.heading} data-contextual="" data-contact-cta="mid_article" data-nosnippet="">
         <p className={styles.inlineHeading}>{contact.heading}</p>
         <p className={styles.inlineBody}>{contact.details}</p>
         <div className={styles.inlineActions}>
@@ -143,6 +157,11 @@ export function InlineContactCta({ businessKey, articleContact }: { businessKey:
             <Mail size={20} aria-hidden="true" />
             <span>{contact.label}</span>
           </Link>
+          {contact.alternative && (
+            <Link href={contact.alternative.href} onClick={() => track("contact")} className={styles.secondary}>
+              {contact.alternative.label}
+            </Link>
+          )}
         </div>
       </section>
     );

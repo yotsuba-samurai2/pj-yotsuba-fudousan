@@ -76,7 +76,7 @@ describe("mainland inheritance article contact", () => {
     it("uses the existing inheritance category in both CTAs for " + locale, () => {
       state.locale = locale;
       state.pathname = addLocalePrefix(MAINLAND_INHERITANCE_COLUMN_PATH, locale);
-      const expectedHref = addLocalePrefix("/legal/contact?intent=souzoku-legal", locale);
+      const expectedHref = addLocalePrefix("/legal/contact?intent=souzoku-legal#contact-form", locale);
       const routeContact = getMainlandInheritanceContact(MAINLAND_INHERITANCE_COLUMN_PATH, locale);
       expect(routeContact?.label).toBeTruthy();
       const sticky = renderToStaticMarkup(createElement(StickyContactCta, { businessKey: "legal" }));
@@ -91,9 +91,17 @@ describe("mainland inheritance article contact", () => {
     });
   }
 
-  it("leaves zh-tw and superficially similar paths on the existing CTA", () => {
+  it("retains LINE and phone alongside the inheritance form for Taiwan readers", () => {
+    state.locale = "zh-tw";
+    state.pathname = addLocalePrefix(MAINLAND_INHERITANCE_COLUMN_PATH, "zh-tw");
+    const html = renderToStaticMarkup(createElement(StickyContactCta, { businessKey: "legal" }));
+    expect(html).toContain('href="/zh-tw/line"');
+    expect(html).toContain(OFFICE.telHref);
+    expect(html).toContain('href="/zh-tw/legal/contact?intent=souzoku-legal#contact-form"');
+  });
+
+  it("leaves superficially similar paths on the existing CTA", () => {
     for (const [locale, path] of [
-      ["zh-tw", MAINLAND_INHERITANCE_COLUMN_PATH],
       ["zh", MAINLAND_INHERITANCE_COLUMN_PATH + "-different"],
       ["en", "/legal/column/test"],
     ] as const) {
@@ -165,7 +173,7 @@ describe("Taiwan seal article inline contact", () => {
     const html = renderArticle("zh-tw", getLocalizedColumn(seed, "zh-tw"));
     const blocks = html.match(/<section [^>]*data-contact-cta="mid_article"[\s\S]*?<\/section>/g) ?? [];
     expect(blocks).toHaveLength(1);
-    expect(blocks[0]?.match(/href="[^"]+"/g)).toEqual(['href="/zh-tw/legal/contact"']);
+    expect(blocks[0]?.match(/href="[^"]+"/g)).toEqual(['href="/zh-tw/legal/contact?intent=souzoku-legal#contact-form"']);
     expect(blocks[0]).toContain("請勿提供證件號碼、銀行帳號或文件影本");
     expect(html).toMatch(/接受何者而定。<\/p>\s*<section [^>]*data-contact-cta="mid_article"/);
     expect(html).toMatch(/<\/section>\s*<h2>順序應如何進行？<\/h2>/);
@@ -179,13 +187,15 @@ describe("Taiwan seal article inline contact", () => {
     expect(html).toContain("詢問印鑑證明的準備方式");
     expect(html).toContain("<h2>辦理步驟</h2>");
   });
-  it("preserves the original rendered body for other editions and the other Taiwan article", () => {
+  it("routes both Taiwan articles to inheritance intake in all four languages", () => {
     const other = TAIWAN_LEGAL_COLUMNS_SEED.find((article) => article.slug !== slug)!;
-    for (const [locale, source] of [["ja", seed], ["en", seed], ["zh", seed], ["zh-tw", other]] as const) {
+    for (const source of [seed, other]) for (const locale of ["ja", "zh-tw", "en", "zh"] as const) {
       const article = getLocalizedColumn(source, locale);
       const html = renderArticle(locale, article);
       expect(html).toContain(renderToStaticMarkup(createElement(ColumnBody, { content: article.content })));
-      expect(html).toContain(CONTACT_CTA_COPY[locale].inlineBody.legal);
+      expect(html).not.toContain(CONTACT_CTA_COPY[locale].inlineBody.legal);
+      expect(html).toContain(addLocalePrefix("/legal/contact?intent=souzoku-legal", locale));
+      expect(html.match(/data-contact-cta="mid_article"/g)).toHaveLength(1);
     }
   });
 });
