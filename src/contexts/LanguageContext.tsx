@@ -8,6 +8,7 @@ import {
   LOCALE_COOKIE,
   addLocalePrefix,
   localeSwitchBasePath,
+  consultationLocaleSuffix,
 } from "@/lib/locale";
 
 type LanguageContextType = {
@@ -85,7 +86,8 @@ export function LanguageProvider({
     const currentPath =
       typeof window !== "undefined" ? window.location.pathname : pathname;
     const basePath = localeSwitchBasePath(currentPath);
-    const newPath = addLocalePrefix(basePath, newLocale);
+    const newPath = addLocalePrefix(basePath, newLocale)
+      + consultationLocaleSuffix(basePath, window.location.search, window.location.hash);
 
     // Cookie を設定
     document.cookie = `${LOCALE_COOKIE}=${newLocale}; path=/; max-age=${60 * 60 * 24 * 365}; samesite=lax`;

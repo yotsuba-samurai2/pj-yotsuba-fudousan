@@ -11,6 +11,7 @@ import { addLocalePrefix } from "@/lib/locale";
 import { CONTACT_HREF, OFFICE } from "@/lib/shared/office-public";
 import { StickyContactCta, InlineContactCta } from "../ContactCta";
 import ColumnBody from "@/components/column/ColumnBody";
+import ColumnDetailContent from "@/app/[locale]/(realestate)/column/[slug]/ColumnDetailContent";
 import LegalColumnDetailContent from "@/app/[locale]/(legal)/legal/column/[slug]/LegalColumnDetailContent";
 import { TAIWAN_LEGAL_COLUMNS_SEED } from "@/lib/data/taiwan-legal-columns-seed";
 import { getLocalizedColumn, type Column } from "@/lib/column-shared";
@@ -98,6 +99,10 @@ describe("mainland inheritance article contact", () => {
     expect(html).toContain('href="/zh-tw/line"');
     expect(html).toContain(OFFICE.telHref);
     expect(html).toContain('href="/zh-tw/legal/contact?intent=souzoku-legal#contact-form"');
+    const content = "First paragraph. ".repeat(45) + "\n\n## Next\n\n" + "Second paragraph. ".repeat(45);
+    const inline = renderToStaticMarkup(createElement(ColumnBody, { content }));
+    expect(inline).toContain('href="/zh-tw/line"');
+    expect(inline).toContain('href="/zh-tw/legal/contact?intent=souzoku-legal#contact-form"');
   });
 
   it("leaves superficially similar paths on the existing CTA", () => {
@@ -180,6 +185,13 @@ describe("Taiwan seal article inline contact", () => {
     expect(html).not.toContain(CONTACT_CTA_COPY["zh-tw"].inlineBody.legal);
     expect(renderToStaticMarkup(createElement(StickyContactCta, { businessKey: "legal" }))).toContain('href="/zh-tw/line"');
   });
+  it("keeps wide tables within the English household record article", () => {
+    const entry = TAIWAN_LEGAL_COLUMNS_SEED.find((article) => article.slug === "taiwan-koseki-jokoseki-shutoku")!;
+    const html = renderArticle("en", getLocalizedColumn(entry, "en"));
+    expect(html).toContain('class="max-w-full overflow-x-auto"><table>');
+    expect(html).toContain("Acquisition Method");
+    expect(html).toContain('href="/en/legal/contact?intent=souzoku-legal#contact-form"');
+  });
   it("still renders one contextual block if the editor renames the heading", () => {
     const article = getLocalizedColumn(seed, "zh-tw");
     const html = renderArticle("zh-tw", { ...article, content: article.content.replace("## 順序應如何進行？", "## 辦理步驟") });
@@ -198,4 +210,35 @@ describe("Taiwan seal article inline contact", () => {
       expect(html.match(/data-contact-cta="mid_article"/g)).toHaveLength(1);
     }
   });
+});
+
+describe("topic-specific article paths", () => {
+  for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
+    it("offers both operator destinations and keeps LINE in " + locale, () => {
+      state.locale = locale;
+      state.pathname = addLocalePrefix("/legal/column/group-home-bukken-sagashikata-youto-chiiki", locale);
+      const content = "Paragraph. ".repeat(60) + "\n\n## Next\n\n" + "Details. ".repeat(70);
+      for (const html of [
+        renderToStaticMarkup(createElement(StickyContactCta, { businessKey: "legal" })),
+        renderToStaticMarkup(createElement(ColumnBody, { content })),
+      ]) {
+        expect(html).toContain(addLocalePrefix("/line", locale));
+        expect(html).toContain(addLocalePrefix("/legal/contact?intent=shogai-fukushi#contact-form", locale));
+        expect(html).toContain(addLocalePrefix("/contact?intent=bukken-gh#contact-form", locale));
+      }
+    });
+    it("keeps the general real estate button only on untargeted articles in " + locale, () => {
+      state.locale = locale;
+      const seed = getLocalizedColumn(TAIWAN_LEGAL_COLUMNS_SEED[0], locale);
+      for (const slug of ["kodate-akiya-group-home-ni-kasu", "taiwan-souzoku-japan-fudosan", "another-article"]) {
+        state.pathname = addLocalePrefix("/column/" + slug, locale);
+        const html = renderToStaticMarkup(createElement(ColumnDetailContent, {
+          col: { ...seed, slug }, prev: null, next: null, related: [],
+          illustration: { src: "/illustration.png", alt: "", source: "test", theme: "test" },
+        }));
+        const generic = 'href="' + addLocalePrefix("/contact", locale) + '"';
+        expect(html.includes(generic)).toBe(slug === "another-article");
+      }
+    });
+  }
 });

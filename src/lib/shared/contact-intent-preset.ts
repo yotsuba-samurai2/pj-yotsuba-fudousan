@@ -1,7 +1,7 @@
 import type { LangCode } from "@/config/languages";
 import { CATEGORY_ORDER_BY_BUSINESS, CATEGORY_ORDER_DEFAULT } from "./contact-intake";
 import { COMPANY_CONTACT_INTENT, COMPANY_TEMPLATE } from "./company-intake";
-import { PROPERTY_TEMPLATE, PROPERTY_TEMPLATE_GENERAL, PROPERTY_TEMPLATE_GH } from "./property-intake";
+import { PROPERTY_TEMPLATE, PROPERTY_TEMPLATE_GENERAL, PROPERTY_TEMPLATE_GH, SCHOOL_TEMPLATE } from "./property-intake";
 
 const AKIYA_EXAMPLE: Record<LangCode, string> = {
   ja: "例：文京区小石川。家具や荷物が残っています。",
@@ -13,7 +13,7 @@ const AKIYA_EXAMPLE: Record<LangCode, string> = {
 /** Resolve only categories shown by the destination form; preserve each property's template. */
 export function contactIntentPreset(intent: string, business: string, locale: LangCode) {
   if (business === "realestate" && intent === "gakku") {
-    return { category: "bukken", message: "", placeholder: undefined };
+    return { category: "bukken", message: "", placeholder: SCHOOL_TEMPLATE[locale] };
   }
   const keys = CATEGORY_ORDER_BY_BUSINESS[business] ?? CATEGORY_ORDER_DEFAULT;
   const propertyIntent = ["bukken", "bukken-general", "bukken-gh"].includes(intent);

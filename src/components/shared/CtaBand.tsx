@@ -31,9 +31,11 @@ import {
   PROPERTY_TEMPLATE_GENERAL,
   PROPERTY_TEMPLATE_GH_JA,
   TEMPLATE_COPY_LABELS,
+  SCHOOL_TEMPLATE,
 } from "@/lib/shared/property-intake";
 import { COMPANY_CTA, COMPANY_TEMPLATE, COMPANY_CONTACT_INTENT } from "@/lib/shared/company-intake";
 import { CtaBandActions } from "@/components/shared/CtaBandActions";
+import { guideHref } from "@/lib/shared/consultation-guide";
 import { getRequestLocale } from "@/lib/getRequestLocale";
 import { addLocalePrefix } from "@/lib/locale";
 import type { LangCode } from "@/config/languages";
@@ -80,7 +82,7 @@ type Props = {
   /** 見出しの上書き（省略時はvariant→テナント既定の順で解決） */
   heading?: string;
   /** Local paths are prefixed here, once, just like the default contact link. */
-  consultation?: { heading: string; details: string; label: string; href: string; alternative?: { label: string; href: string } };
+  consultation?: { intent: string; heading: string; details: string; label: string; href: string; alternative?: { label: string; href: string } };
   /** リード文の上書き（省略時はvariant→テナント既定の順で解決） */
   subtext?: string;
   /** LINEボタンの表示文言のみ上書き。リンク先は維持する。 */
@@ -190,11 +192,11 @@ export async function CtaBand({
         contactHref={contactHref}
         contactLabel={consultation?.label ?? l.contact}
         alternative={consultation?.alternative && {
-          label: consultation.alternative.label, href: addLocalePrefix(consultation.alternative.href, locale),
+          label: consultation.alternative.label, href: guideHref(addLocalePrefix(consultation.alternative.href, locale)),
         }}
         telHref={OFFICE.telHref}
         telLabel={`${l.tel} ${OFFICE.tel}`}
-        template={template}
+        template={consultation?.intent === "gakku" ? SCHOOL_TEMPLATE[locale] : template}
         copyLabel={variant === "company" ? COMPANY_CTA[locale].copy : copyLabels.copy}
         copiedLabel={copyLabels.copied}
         trustNote={TRUST_I18N[locale] ?? TRUST_I18N.ja}

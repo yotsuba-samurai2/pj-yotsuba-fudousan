@@ -4,6 +4,7 @@ import { LocaleLink as Link } from "@/components/ui/LocaleLink";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { useTranslation } from "@/hooks/useTranslation";
+import { consultationPath } from "@/lib/shared/consultation-path";
 import ColumnBody from "@/components/column/ColumnBody";
 import {
   ColumnArticleHero,
@@ -35,6 +36,7 @@ const RELATED_HEADING: Record<string, string> = {
 
 export default function ColumnDetailContent({ col, prev, next, related, illustration, wakeariHubSlug, afterBody }: Props) {
   const { t, locale } = useTranslation();
+  const articleContact = consultationPath("/column/" + col.slug, locale);
 
   return (
     <>
@@ -127,26 +129,28 @@ export default function ColumnDetailContent({ col, prev, next, related, illustra
         heading={RELATED_HEADING[locale] ?? RELATED_HEADING.ja}
       />
 
-      {/* ─── CTA ─── */}
-      <section className="border-t border-border bg-surface-dim py-14 sm:py-20 md:py-28">
-        <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-          <h2 className="text-xl font-bold sm:text-2xl md:text-3xl">
-            {t("common.cta.feelFreeToContact")}
-          </h2>
-          <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-text-muted">
-            {t("realestate.columnDetail.ctaDescription")}
-          </p>
-          <div className="mt-10">
-            <Link
-              href="/contact"
-              className="gradient-line inline-flex items-center gap-2 rounded-md px-10 py-4 text-sm font-semibold text-white shadow-lg transition-all duration-200 hover:shadow-xl hover:brightness-110"
-            >
-              {t("common.cta.contactUs")}
-              <ArrowRight size={16} />
-            </Link>
+      {/* 対象記事は直後の専用 CtaBand に集約し、区分なしの汎用フォームと競合させない。 */}
+      {!articleContact && (
+        <section className="border-t border-border bg-surface-dim py-14 sm:py-20 md:py-28">
+          <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+            <h2 className="text-xl font-bold sm:text-2xl md:text-3xl">
+              {t("common.cta.feelFreeToContact")}
+            </h2>
+            <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-text-muted">
+              {t("realestate.columnDetail.ctaDescription")}
+            </p>
+            <div className="mt-10">
+              <Link
+                href="/contact"
+                className="gradient-line inline-flex items-center gap-2 rounded-md px-10 py-4 text-sm font-semibold text-white shadow-lg transition-all duration-200 hover:shadow-xl hover:brightness-110"
+              >
+                {t("common.cta.contactUs")}
+                <ArrowRight size={16} />
+              </Link>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
     </>
   );
 }

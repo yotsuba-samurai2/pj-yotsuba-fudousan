@@ -1,5 +1,5 @@
 import type { LangCode } from "@/config/languages";
-import { consultationPath, type ConsultationTopic } from "./consultation-path";
+import { ghPropertyHref, consultationPath, type ConsultationTopic } from "./consultation-path";
 
 type Copy = [heading: string, details: string, label: string, beforeHeading?: string];
 const copy: Record<ConsultationTopic, Record<LangCode, Copy>> = {
@@ -40,7 +40,7 @@ const copy: Record<ConsultationTopic, Record<LangCode, Copy>> = {
     zh: ["开办团体家屋前的居民说明会", "请提供计划开办的市区町村、预计人数和与当地政府沟通的进度，无需提供邻居姓名。", "咨询居民说明会的准备工作"],
   },
   operator: {
-    ja: ["契約前に、開設候補の物件を確認したい方へ", "市区町村、予定定員、候補物件の有無をお知らせください。物件探しと指定申請の窓口を選べます。", "指定申請の準備を相談する"],
+    ja: ["開設候補の物件を契約する前に", "市区町村、予定定員、候補物件の有無をお知らせください。物件探しと指定申請の窓口を選べます。", "指定申請の準備を相談する"],
     en: ["Checking a group home site before signing a lease", "Tell us the municipality, planned capacity and whether you have a site in mind. Choose a property search or an application inquiry.", "Ask about provider approval"],
     "zh-tw": ["簽約前確認團體家屋的開設條件", "請說明市區町村、預計名額及是否已有候選物件。可分別洽詢物件搜尋或指定申請。", "詢問指定申請的準備方式"],
     zh: ["签约前确认团体家屋的开办条件", "请说明市区町村、计划人数和是否已有备选房源。可分别咨询房源或指定申请。", "咨询指定申请的准备工作"],
@@ -65,6 +65,8 @@ export function consultationCopy(base: string, locale: LangCode) {
   const route = consultationPath(base, locale);
   if (!route) return undefined;
   const [heading, details, label, beforeHeading] = copy[route.topic][locale];
-  const alternative = route.topic === "operator" ? { href: "/contact?intent=bukken-gh#contact-form", label: search[locale] } : undefined;
-  return { ...route, heading, details, label, beforeHeading, alternative };
+  const alternative = route.topic === "operator" ? { href: ghPropertyHref, label: search[locale] } : undefined;
+  // Preserve existing mid-article LINE links. The Taiwan seal article already had a single form.
+  const showLine = route.topic !== "school" && !(route.topic === "seal" && locale === "zh-tw");
+  return { ...route, heading, details, label, beforeHeading, alternative, showLine };
 }

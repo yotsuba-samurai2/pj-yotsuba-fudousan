@@ -29,11 +29,17 @@ const topics = {
   gakku: { ja: "学区から住まいを探す", en: "Homes by school district", "zh-tw": "依學區找房", zh: "按学区找房" },
 };
 
+const operatorLabels = {
+  ja: ["指定申請", "物件探し"], en: ["Provider approval", "Find a property"],
+  "zh-tw": ["指定申請", "尋找物件"], zh: ["指定申请", "寻找房源"],
+};
+export const ghPropertyHref = "/contact?intent=bukken-gh#contact-form";
+
 export function consultationPath(base: string, locale: LangCode) {
   // The other three editions have dedicated mainland wording and a form-only layout.
   if (base === MAINLAND_INHERITANCE_COLUMN_PATH && locale !== "zh-tw") return null;
   if (!Object.hasOwn(paths, base)) return null;
   const [topic, intent] = paths[base as keyof typeof paths];
   const business: BusinessKey = base.startsWith("/legal/") ? "legal" : "realestate";
-  return { topic, business, intent, title: topics[intent][locale], href: CONTACT_HREF[business] + "?intent=" + intent + "#contact-form" };
+  return { topic, business, intent, operator: topic === "operator" ? operatorLabels[locale] : undefined, title: topics[intent][locale], href: CONTACT_HREF[business] + "?intent=" + intent + "#contact-form" };
 }

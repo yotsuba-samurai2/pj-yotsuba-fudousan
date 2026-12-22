@@ -17,6 +17,7 @@ import { getRequestLocale } from "@/lib/getRequestLocale";
 import { addLocalePrefix } from "@/lib/locale";
 import { Breadcrumb } from "@/components/shared/Breadcrumb";
 import { consultationCopy } from "@/lib/shared/consultation-copy";
+import { InlineContactCta } from "@/components/shared/ContactCta";
 import { CtaBand } from "@/components/shared/CtaBand";
 import {
   DISTRICT_SOURCE,
@@ -170,13 +171,7 @@ export default async function GakkuHubPage() {
           })}
         </ul>
 
-        <aside className="my-6 rounded-xl border border-border bg-surface p-5" data-nosnippet="">
-          <p className="font-semibold">{consult.heading}</p>
-          <p className="my-3 text-sm leading-relaxed">{consult.details}</p>
-          <Link className="inline-flex min-h-11 items-center rounded-lg bg-primary-dark px-4 py-3 text-sm font-semibold text-white" href={addLocalePrefix(consult.href, locale)}>
-            {consult.label}
-          </Link>
-        </aside>
+        <InlineContactCta businessKey="realestate" articleContact={consult} />
         <h2 className="mt-10 font-serif text-xl font-semibold text-ink">{c.hub.allSchoolsH2}</h2>
         <p className="mt-3 text-sm leading-relaxed text-text-muted">{c.hub.allSchoolsLead}</p>
         <div className="mt-4 overflow-x-auto">

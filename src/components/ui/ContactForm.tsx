@@ -9,7 +9,7 @@ import type { FormEvent } from "react";
 import { useTranslation } from "@/hooks/useTranslation";
 import { addLocalePrefix } from "@/lib/locale";
 import { BUKKEN_CATEGORY_LABEL, PROPERTY_TEMPLATE_GENERAL } from "@/lib/shared/property-intake";
-import { contactErrors, contactFailure } from "@/lib/shared/contact-feedback";
+import { contactErrors, contactFailure, ownerContactHint } from "@/lib/shared/contact-feedback";
 import { contactIntentPreset } from "@/lib/shared/contact-intent-preset";
 import {
   CATEGORY_ORDER_BY_BUSINESS,
@@ -118,27 +118,32 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
     else if (preset.message) setMessage((m) => m || preset.message);
   }, [lang, business, inquiry]);
 
+  const focusError = useRef(false);
   const formRef = useRef<HTMLFormElement>(null);
   const statusRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
+    if (!focusError.current || (!serverError && !Object.keys(errors).length)) return;
+    focusError.current = false;
     if (serverError) statusRef.current?.focus();
     else if (Object.keys(errors).length) formRef.current?.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus();
   }, [errors, serverError]);
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    focusError.current = true;
     setErrors({});
     setServerError("");
     setSubmitting(true);
 
     try {
-      const res = await submitContact({ name, email, phone, category, source, message: minpakuActive && message.trim() ? minpakuPurchaseMessage({ regions, budget, purpose }, message) : message, business, locale, sourcePath: window.location.pathname });
+      const submittedMessage = minpakuActive && message.trim() ? minpakuPurchaseMessage({ regions, budget, purpose }, message) : message;
+      const res = await submitContact({ name, email, phone, category, source, message: submittedMessage, business, locale, sourcePath: window.location.pathname });
 
       const data = await res.json();
 
       if (!res.ok) {
         if (data.errors) {
-          const fields = contactErrors(lang, data.errors, { name, email, phone, category, source, message });
+          const fields = contactErrors(lang, data.errors, { name, email, phone, category, source, message: submittedMessage });
           if (Object.keys(fields).length) setErrors(fields);
           else setServerError(contactFailure(lang));
           // 入力エラーで止まった回数。どの項目で詰まるかは送らない（自由記述を出さないため）。
@@ -201,7 +206,18 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
       )}
 
       {minpakuActive && <p className="mt-4 rounded-lg bg-primary-tint p-4 text-sm leading-relaxed">民泊対応マンションの購入相談です。売買仲介の相談は行政書士業務の委任ではありません。お問い合わせ内容には、ご質問やご希望を追記いただけます。</p>}
-      <form ref={formRef} onSubmit={handleSubmit} noValidate className="mt-6 space-y-5" onFocusCapture={() => {
+      <form ref={formRef} onSubmit={handleSubmit} noValidate className="mt-6 space-y-5" onChangeCapture={(event) => {
+        const control = event.target;
+        if (!(control instanceof HTMLElement) || !control.id || !Object.keys(errors).length) return;
+        const next = { ...errors };
+        delete next[control.id];
+        if (control.id === "category") {
+          if (!phone.trim()) delete next.phone;
+          if (!email.trim()) delete next.email;
+        }
+        if (control.id === "phone" && category === "gh-owner" && !email.trim()) delete next.email;
+        setErrors(next);
+      }} onFocusCapture={() => {
         if (guide && !formStarted.current) {
           formStarted.current = true;
           gaEvent("contact_form_start", { business, intent: intentParam, ...guide });
@@ -243,13 +259,16 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
         </div>
 
         <div>
+          {category === "gh-owner" && (
+            <p id="owner-contact-hint" className="mb-2 text-sm text-text-muted">{ownerContactHint(lang)}</p>
+          )}
           <label htmlFor="email" className="block text-sm font-medium">
             {t("contact.form.fields.email")} {category !== "gh-owner" && <span className="text-red-500">*</span>}
           </label>
           <input
             id="email"
             aria-invalid={errors.email ? true : undefined}
-            aria-describedby={errors.email ? "email-error" : undefined}
+            aria-describedby={[category === "gh-owner" && "owner-contact-hint", errors.email && "email-error"].filter(Boolean).join(" ") || undefined}
             type="email"
             required={category !== "gh-owner"}
             value={email}
@@ -266,7 +285,7 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
           <input
             id="phone"
             aria-invalid={errors.phone ? true : undefined}
-            aria-describedby={errors.phone ? "phone-error" : undefined}
+            aria-describedby={[category === "gh-owner" && "owner-contact-hint", errors.phone && "phone-error"].filter(Boolean).join(" ") || undefined}
             type="tel"
             required={category === "rental"}
             value={phone}
@@ -289,6 +308,7 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
             onChange={(e) => {
               const v = e.target.value;
               setCategory(v);
+              setMessagePlaceholder(undefined);
               // v2.2：手動で「物件を探してほしい」を選んだ場合も、本文が空ならテンプレを挿入
               // （ページ文脈がないため最も広い一般テンプレ＝住まい／店舗／事務所を用途欄で受け分け）
               if (v === "bukken") {
@@ -347,7 +367,7 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
             rows={5}
             required
             value={message}
-            placeholder={category === "akiya" ? messagePlaceholder : undefined}
+            placeholder={category === "akiya" || category === "bukken" ? messagePlaceholder : undefined}
             onChange={(e) => setMessage(e.target.value)}
             className={inputClass}
           />

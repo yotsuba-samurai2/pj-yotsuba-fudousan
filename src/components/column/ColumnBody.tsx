@@ -27,6 +27,9 @@ export default function ColumnBody({ content, linkOverrides = {}, inlineContact 
       <ReactMarkdown remarkPlugins={businessKey
         ? [remarkGfm, remarkBreaks, [remarkContactCta, { beforeHeading: contact?.beforeHeading }]]
         : [remarkGfm, remarkBreaks]} components={{
+        table: ({ children }) => contact
+          ? <div className="max-w-full overflow-x-auto"><table>{children}</table></div>
+          : <table>{children}</table>,
         a: ({ href, children, title }) => {
           const replacement = href ? linkOverrides[href] : undefined;
           return <a href={replacement?.href ?? href} title={title}>{children}{replacement && ` (${replacement.language})`}</a>;

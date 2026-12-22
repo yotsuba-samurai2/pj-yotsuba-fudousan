@@ -19,7 +19,10 @@ import {
 } from "@/lib/shared/contact-cta";
 import { RENTAL_CAMPAIGN_COPY, rentalLineHref, type RentalCampaignKind } from "@/lib/rental-campaign";
 import { getMainlandInheritanceContact } from "@/lib/legal/mainland-inheritance-contact";
-import { consultationPath } from "@/lib/shared/consultation-path";
+import NextLink from "next/link";
+import { addLocalePrefix } from "@/lib/locale";
+import { guideHref } from "@/lib/shared/consultation-guide";
+import { consultationPath, ghPropertyHref } from "@/lib/shared/consultation-path";
 import styles from "./ContactCta.module.css";
 
 const taiwanDocumentPages = new Set([
@@ -63,12 +66,12 @@ function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacem
     if (action === "line" && rentalKind) { gaEvent(`click_line_${rentalKind}`, { source_page: base, location: placement }); return; }
     gaEvent(contactEventName(placement, action), contactEventParams(businessKey, locale, pathname, placement));
   };
-  return { copy: rentalKind ? { ...copy, line: RENTAL_CAMPAIGN_COPY[locale].consult } : copy, hrefs, track, pathname, mainlandContact, route };
+  return { locale, copy: rentalKind ? { ...copy, line: RENTAL_CAMPAIGN_COPY[locale].consult } : copy, hrefs, track, pathname, mainlandContact, route };
 }
 
 /** TenantLayoutShellの既存マウントを再利用し、3事業×4言語を共通実装。 */
 export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) {
-  const { copy, hrefs, track, pathname, mainlandContact, route } = useContactActions(businessKey, "sticky");
+  const { locale, copy, hrefs, track, pathname, mainlandContact, route } = useContactActions(businessKey, "sticky");
   const visible = shouldShowContactCta(pathname, businessKey);
   const navRef = useRef<HTMLDivElement>(null);
 
@@ -114,8 +117,13 @@ export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) 
             {route && (
               <Link href={hrefs.contact} onClick={() => track("contact")} className={styles.primary}>
                 <Mail size={18} aria-hidden="true" />
-                <span>{copy.contact}</span>
+                <span>{route.operator?.[0] ?? copy.contact}</span>
               </Link>
+            )}
+            {route?.operator && (
+              <NextLink href={guideHref(addLocalePrefix(ghPropertyHref, locale))} onClick={() => track("contact")} className={styles.secondary}>
+                {route.operator[1]}
+              </NextLink>
             )}
             <Link href={hrefs.line} onClick={() => track("line")} className={route ? styles.secondary : styles.primary}>
               <MessageCircle size={20} aria-hidden="true" />
@@ -140,12 +148,13 @@ export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) 
 
 export type InlineContact = {
   heading: string; details: string; label: string; href: string;
+  showLine?: boolean;
   alternative?: { label: string; href: string };
 };
 
 /** 記事中の1か所に置く補助導線。料金・無料・即時返信は約束しない。 */
 export function InlineContactCta({ businessKey, articleContact }: { businessKey: BusinessKey; articleContact?: InlineContact }) {
-  const { copy, hrefs, track, mainlandContact } = useContactActions(businessKey, "mid_article");
+  const { locale, copy, hrefs, track, mainlandContact } = useContactActions(businessKey, "mid_article");
   const contact: InlineContact | null = articleContact ?? mainlandContact;
   if (contact) {
     return (
@@ -158,8 +167,14 @@ export function InlineContactCta({ businessKey, articleContact }: { businessKey:
             <span>{contact.label}</span>
           </Link>
           {contact.alternative && (
-            <Link href={contact.alternative.href} onClick={() => track("contact")} className={styles.secondary}>
+            <NextLink href={guideHref(addLocalePrefix(contact.alternative.href, locale))} onClick={() => track("contact")} className={styles.secondary}>
               {contact.alternative.label}
+            </NextLink>
+          )}
+          {contact.showLine && (
+            <Link href={hrefs.line} onClick={() => track("line")} className={styles.secondary}>
+              <MessageCircle size={18} aria-hidden="true" />
+              <span>{copy.line}</span>
             </Link>
           )}
         </div>

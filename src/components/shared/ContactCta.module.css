@@ -226,6 +226,8 @@
 @media (max-width: 767px) {
   .sticky[data-topic] { grid-template-columns: 1.2fr 1.1fr 1fr; gap: 5px; }
   .sticky[data-topic] > a { padding-inline: 4px; font-size: 13px; gap: 4px; }
+  .sticky[data-topic="operator"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sticky[data-topic="operator"] > a { min-height: 44px; padding-block: 4px; }
   .sticky[data-topic] > a svg { display: none; }
   .sticky > a:only-of-type { grid-column: 1 / -1; }
   .inline[data-contextual] .inlineActions > a { width: 100%; }

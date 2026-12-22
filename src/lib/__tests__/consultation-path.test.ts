@@ -6,7 +6,8 @@ import { consultationCopy } from "@/lib/shared/consultation-copy";
 import { contactErrors, contactFailure } from "@/lib/shared/contact-feedback";
 import { contactIntentPreset } from "@/lib/shared/contact-intent-preset";
 import { contactIntentParam } from "@/lib/gtag";
-import { addLocalePrefix } from "@/lib/locale";
+import { SCHOOL_TEMPLATE } from "@/lib/shared/property-intake";
+import { addLocalePrefix, consultationLocaleSuffix } from "@/lib/locale";
 import { contactBasePath } from "@/lib/shared/contact-cta";
 import { categoryLabels } from "@/lib/inquiries/contact-schema";
 
@@ -40,6 +41,9 @@ for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
       expect(categoryLabels[category]).toBeTruthy();
       expect(consultationCopy(base + "-other", locale)).toBeUndefined();
       expect([entry.heading, entry.details, entry.label].every(Boolean)).toBe(true);
+      if (entry.topic === "school") {
+        expect(contactIntentPreset(entry.intent, business, locale)?.placeholder).toBe(SCHOOL_TEMPLATE[locale]);
+      }
       if (entry.topic === "operator") {
         expect(entry.alternative?.href).toBe("/contact?intent=bukken-gh#contact-form");
         const preset = contactIntentPreset("bukken-gh", "realestate", locale)!;
@@ -70,3 +74,12 @@ for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
     });
   });
 }
+
+it("carries only a single known choice when changing the form language", () => {
+  expect(consultationLocaleSuffix("/legal/contact", "?extra=omit&intent=souzoku-legal", "#contact-form")).toBe("?intent=souzoku-legal#contact-form");
+  expect(consultationLocaleSuffix("/contact", "?intent=gh-owner", "#contact-form")).toBe("?intent=gh-owner#contact-form");
+  for (const input of ["?intent=souzoku-legal", "?intent=other", "?intent=gakku&intent=sale", "?intent=sale%26extra"]) {
+    expect(consultationLocaleSuffix("/contact", input, "#contact-form")).toBe("");
+  }
+  expect(consultationLocaleSuffix("/contact", "?intent=sale", "#other")).toBe("");
+});
