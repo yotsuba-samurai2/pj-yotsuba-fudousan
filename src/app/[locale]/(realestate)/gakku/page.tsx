@@ -16,6 +16,8 @@ import { buildPageMetadata } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/getRequestLocale";
 import { addLocalePrefix } from "@/lib/locale";
 import { Breadcrumb } from "@/components/shared/Breadcrumb";
+import { consultationCopy } from "@/lib/shared/consultation-copy";
+import { InlineContactCta } from "@/components/shared/ContactCta";
 import { CtaBand } from "@/components/shared/CtaBand";
 import {
   DISTRICT_SOURCE,
@@ -75,6 +77,7 @@ export default async function GakkuHubPage() {
   const locale = await getRequestLocale();
   const c = gakkuCopy(locale);
   const ui = propertyUi(locale);
+  const consult = consultationCopy("/gakku", locale)!;
   const featured = getFeaturedSchools();
   const discovery = await getRentalDiscovery(locale);
 
@@ -168,6 +171,7 @@ export default async function GakkuHubPage() {
           })}
         </ul>
 
+        <InlineContactCta businessKey="realestate" articleContact={consult} />
         <h2 className="mt-10 font-serif text-xl font-semibold text-ink">{c.hub.allSchoolsH2}</h2>
         <p className="mt-3 text-sm leading-relaxed text-text-muted">{c.hub.allSchoolsLead}</p>
         <div className="mt-4 overflow-x-auto">
@@ -247,7 +251,7 @@ export default async function GakkuHubPage() {
       </article>
 
       <div className="mx-auto max-w-3xl px-4">
-        <CtaBand businessKey="realestate" variant="property" intent="gakku" />
+        <CtaBand businessKey="realestate" consultation={consult} />
       </div>
     </>
   );

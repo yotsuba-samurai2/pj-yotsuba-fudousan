@@ -31,6 +31,20 @@ export const PROPERTY_TEMPLATE_GENERAL: Record<LangCode, string> = {
   zh: "车站・区域：\n租金上限：\n面积・户型：\n用途（自住／店铺／办公室等）：\n希望入住时期：",
 };
 
+export const SCHOOL_TEMPLATE: Record<LangCode, string> = {
+  ja: "希望学区：\n賃貸・購入：\n予算：\n引っ越し時期：",
+  en: "School district:\nRent or buy:\nBudget:\nMove-in date:",
+  "zh-tw": "希望學區：\n租屋或購屋：\n預算：\n搬家時間：",
+  zh: "意向学区：\n租房或购房：\n预算：\n搬家时间：",
+};
+
+export const PROPERTY_TEMPLATE_GH: Record<LangCode, string> = {
+  ja: PROPERTY_TEMPLATE_GH_JA,
+  en: "Area or station:\nMonthly rent budget:\nFloor area:\nPlanned opening:\nOther requirements:",
+  "zh-tw": "地區或車站：\n每月租金預算：\n面積：\n預計開設時間：\n其他需求：",
+  zh: "区域或车站：\n月租预算：\n面积：\n预计开办时间：\n其他需求：",
+};
+
 /** テンプレートのコピー操作ラベル */
 export const TEMPLATE_COPY_LABELS: Record<LangCode, { copy: string; copied: string }> = {
   ja: { copy: "条件テンプレをコピー", copied: "コピーしました" },

@@ -14,6 +14,7 @@ type Props = {
   /** ロケール接頭辞・intentクエリ付与済みのhrefを受け取る（ここでは変換しない） */
   contactHref: string;
   contactLabel: string;
+  alternative?: { label: string; href: string };
   telHref: string;
   telLabel: string;
   /** コピペ用テンプレート（物件条件・会社設立バリアント） */
@@ -72,6 +73,12 @@ export function CtaBandActions(p: Props) {
         >
           {p.contactLabel}
         </Link>
+        {p.alternative && (
+          <Link href={p.alternative.href} onClick={() => gaEvent("cta_contact_click", { location: "cta_band" })}
+            className="inline-flex min-h-[44px] items-center rounded-lg border border-border px-5 py-3 text-sm font-medium text-text-muted hover:border-primary">
+            {p.alternative.label}
+          </Link>
+        )}
         {/* 補助＝電話＝tel:・変換しない */}
         <a
           href={p.telHref}

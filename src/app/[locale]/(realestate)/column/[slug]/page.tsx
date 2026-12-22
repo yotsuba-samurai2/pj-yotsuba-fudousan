@@ -10,6 +10,7 @@ import { BlogPostingJsonLd } from "@/components/seo/BlogPostingJsonLd";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { FAQJsonLd } from "@/components/seo/FAQJsonLd";
 import { SpeakableJsonLd } from "@/components/seo/SpeakableJsonLd";
+import { consultationCopy } from "@/lib/shared/consultation-copy";
 import { CtaBand } from "@/components/shared/CtaBand";
 import { resolveRealestateColumnCta } from "@/lib/column-shared";
 import { getColumnIllustrationAlt, resolveColumnIllustration } from "@/lib/column-illustrations";
@@ -99,6 +100,7 @@ export default async function ColumnDetailPage({ params }: Props) {
 
   // 2026-09-24：コラム→受け皿ページ（/group-home/ooya 等）の「この記事に関係する相談窓口」。
   // DB の本文は触らず、コードの対応表（column-consult-windows.ts）に slug があるときだけ ja で本文直後に差す。
+  const consult = consultationCopy("/column/" + slug, locale);
   const consultWindows = locale === "ja" ? getColumnConsultWindows("realestate", slug) : null;
 
   return (
@@ -146,7 +148,8 @@ export default async function ColumnDetailPage({ params }: Props) {
           コラムは検索・AIから直接入ってくる入口で、読み終えた直後がいちばん動く。
           contact / thanks には入れない（フォームの前後で導線が割れるため）。 */}
       <div className="mx-auto max-w-3xl px-4">
-        <CtaBand businessKey="realestate" variant={cta?.variant} intent={cta?.intent} />
+        <CtaBand businessKey="realestate" variant={consult ? undefined : cta?.variant}
+          consultation={consult} intent={cta?.intent} />
       </div>
     </div>
   );

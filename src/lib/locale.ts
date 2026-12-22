@@ -45,3 +45,12 @@ export function isValidLocale(code: string): code is LangCode {
 export function localeSwitchBasePath(pathname: string): string {
   return stripLocalePrefix(pathname).replace(/^(\/(?:legal\/|labor\/)?column)\/page\/[1-9]\d*$/, "$1");
 }
+
+/** Carry only known article form choices, never user-entered parameters or arbitrary fragments. */
+export function consultationLocaleSuffix(base: string, search: string, hash: string): string {
+  if (hash !== "#contact-form") return "";
+  const allowed = base === "/legal/contact" ? ["souzoku-legal", "shogai-fukushi"]
+    : base === "/contact" ? ["souzoku", "gh-owner", "bukken-gh", "gakku", "sale"] : [];
+  const intents = new URLSearchParams(search).getAll("intent");
+  return intents.length === 1 && allowed.includes(intents[0]) ? "?intent=" + intents[0] + hash : "";
+}
