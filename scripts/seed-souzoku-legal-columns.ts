@@ -82,6 +82,13 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/jokaso-koji-gyo-touroku-seiso-gyo-kyoka-nagare-youken",
+    "/legal/column/sanpai-shushu-unpan-kyoka-torikata",
+  ],
   "jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken": [
     "/legal/services",
     "/legal/nagare",
@@ -1982,6 +1989,22 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare": [
+    "浄化槽法第48条",
+    "浄化槽法第35条",
+    "浄化槽法第36条",
+    "浄化槽法第45条",
+    "浄化槽管理士",
+    "浄化槽設備士",
+    "技術管理者",
+    "条例",
+    "市町村長",
+    "都道府県知事",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken": [
     "住宅宿泊事業法",
     "住宅宿泊管理業者",
@@ -5624,6 +5647,7 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare": [],
   "jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken": [],
   "golf-resort-kaiinken-souzoku-meigi-kakikae-taikai-takuchokin": [],
   "kinosei-hyoji-shokuhin-todokede-tokuho-chigai": [],
@@ -11923,6 +11947,33 @@ const ARTICLES: Array<{
       "名義書換",
       "預託金",
       "財産評価基本通達",
+      "行政書士",
+    ],
+  },
+  {
+    file: "235-joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare.md",
+    slug: "joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare",
+    date: "2026-12-23",
+    title:
+      "浄化槽の保守点検業登録と清掃業許可はどう取る？条例登録と市町村許可の違い",
+    category: "許認可・開業の手続き（行政書士の実務から）",
+    excerpt:
+      "浄化槽の「保守点検」と「清掃」は、設置（工事）とは別の維持管理の局面で、根拠も窓口も分かれます。保守点検を業として行う者は、都道府県が条例で登録制度を設けている区域では、その条例に基づく都道府県知事の登録を受けなければ業にできません（浄化槽法第48条第1項。条例を設けるかは都道府県の裁量）。清掃を業として行う者は、業を行う区域を管轄する市町村長の許可を受けなければなりません（同法第35条第1項）。つまり保守点検は「条例に基づく登録（都道府県）」、清掃は「許可（市町村）」で、保守点検の登録制は条例がある区域にしか存在しない点が、設置工事の全国一律の登録（同法第21条）と異なります。登録を受けた保守点検業者は浄化槽管理士を業務に従事させ（同法第48条第3項）、清掃業の許可は施設・能力が技術上の基準に適合すること等が基準です（同法第36条）。浄化槽管理士（保守点検）・浄化槽設備士（工事）・技術管理者（処理対象人員501人以上の浄化槽の管理者が選任）の役割の違いも整理しました。登録・許可の申請代行は行政書士、保守点検の実務は浄化槽管理士、設置工事は浄化槽設備士を擁する建設・設備業者、登記は司法書士、税務は税理士へ振り分け、四葉グループの行政書士が独立した事業体として受任する枠組みです。",
+    keywords: [
+      "浄化槽 保守点検業 登録 清掃業 許可 違い",
+      "浄化槽保守点検業 登録 条例 都道府県知事 浄化槽法48条",
+      "浄化槽清掃業 許可 市町村長 浄化槽法35条 許可の基準 36条",
+      "浄化槽管理士 浄化槽設備士 技術管理者 違い 役割",
+      "技術管理者 処理対象人員 501人以上 浄化槽法施行令1条",
+      "浄化槽 維持管理 保守点検 清掃 委託 行政書士 分離受任",
+    ],
+    tags: [
+      "浄化槽法",
+      "浄化槽保守点検業",
+      "浄化槽清掃業",
+      "浄化槽管理士",
+      "登録",
+      "許可",
       "行政書士",
     ],
   },

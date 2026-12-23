@@ -1,95 +1,101 @@
 {
-  "todayJst": "2026-12-22",
-  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50897252855",
+  "todayJst": "2026-12-24",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/51411606541",
   "generationStatus": "validated",
-  "generatedCount": 6,
+  "generatedCount": 3,
   "reviewResult": "success",
   "reviewReportAvailable": true,
-  "reviewPass": true,
+  "reviewPass": false,
   "findings": {
     "blocker": 0,
-    "major": 0,
+    "major": 1,
     "minor": 2
   },
   "reviewFindings": [
     {
-      "file": "scripts/labor-columns/zh-tw/268-shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu.md",
-      "severity": "minor",
-      "issue": "日本語原稿の『障害者雇用促進法第86条第3号』を、zh-tw訳で『第86條第3項』と訳出している（号→項の取り違え）。指す罰則規定（文書提出拒否・虚偽記載文書の30万円以下の罰金）は同一で実害は小さいが、条項番号の種別が不一致。",
-      "fix": "zh-tw の該当箇所を『第86條第3款』または『第86條第3號』に修正し、日本語の『号』と整合させる。"
+      "file": "scripts/realestate-columns/265-ninkagai-hoiku-kigyoshudo-baby-hotel-bukken-todokede-kijun.md",
+      "severity": "major",
+      "issue": "認可外保育施設指導監督基準の根拠通知が廃止済みの旧通知。本文・出典節（9行目・88行目）および en/zh-tw/zh 全訳が『厚生労働省通知 平成13年3月29日雇児発第177号、最終改正 令和2年5月8日子発0508第1号』を現行の根拠として引用しているが、同通知は令和6年4月1日施行の『こ成保第206号（令和6年3月29日。第1次改正こ成保第230号、第2次改正こ成保第317号）』により廃止されている。施行日・最終改正の記載が誤りで一次資料の裏取り不備にあたる。",
+      "fix": "根拠通知をこども家庭庁『認可外保育施設指導監督の指針・指導監督基準（こ成保第206号 令和6年3月29日、最終改正 こ成保第317号）』に差し替える。1.65㎡・保育従事者3分の1・2階以上の条件は現行通知に承継されており実体は維持可。日英中4言語すべてを同時修正する。"
     },
     {
-      "file": "scripts/realestate-columns/263-wedding-hiroen-kaijo-bukken-youto-chiiki-inshoku-shobo.md",
+      "file": "scripts/legal-columns/235-joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare.md",
       "severity": "minor",
-      "issue": "本文で飲食店営業許可の『有効期間（5年を下らない期間）』を食品衛生法第55条第1項の文脈に含めて記述しているが、有効期間の根拠は厳密には第55条第3項。出典一覧も第55条第1項のみを引用。",
-      "fix": "有効期間の根拠として第55条第3項を補記するか、本文の条項帰属を明確化する（内容自体は正確なため軽微）。"
+      "issue": "出典節（74行目ほか4言語）が浄化槽法を『令和八年法律第九十八号による改正を含む現行』と記すが、環境省の浄化槽法令ページでは現行の改正表示が令和元年までで、令和8年法律第98号が浄化槽法を改正した事実を公的一次資料で確認できなかった。",
+      "fix": "e-Gov法令検索または官報で浄化槽法を改正した最新の法律番号・公布日を確認し、確認できた番号に置換するか、特定の改正番号の記載を削除して『現行(参照日2026-12-23)』に留める。"
+    },
+    {
+      "file": "scripts/realestate-columns/en/266-chugokugo-pro-genjo-kaifuku-shikikin-seisan-guideline-chintai.md",
+      "severity": "minor",
+      "issue": "英語版（9行目）が日本語本文（3行目）にある内部リンク2本—『賃貸借契約書のどこを読むか』と『海外居住オーナーの不動産管理(/column/kaigai-kyoju-fudosan-kanri-chinese)』—を欠落させている。zh-tw/zh は後者を保持するが前者のリンクは3言語とも欠落。虚偽の主張追加ではなく内部リンクの不一致。",
+      "fix": "英語版の導入段落に定期借家リンクと並べて海外居住オーナー管理の絶対URLリンクを補う。可能なら賃貸借契約書リンクも各言語に追加し、4言語の内部リンクを揃える。"
     }
   ],
-  "registeredCount": 6,
-  "qualityEligibleCount": 6,
-  "heldCount": 0,
+  "registeredCount": 0,
+  "qualityEligibleCount": 0,
+  "heldCount": 3,
   "scheduledCount": 0,
-  "unverifiedSourceCount": 0,
+  "unverifiedSourceCount": 3,
   "publishedCount": null,
   "articles": [
     {
-      "key": "realestate:wedding-hiroen-kaijo-bukken-youto-chiiki-inshoku-shobo",
-      "fingerprint": "29b771a2b1230c40990684ffc714ab5008b25b9e703e70fde807deeccd9abd1a",
-      "title": "結婚式場・ゲストハウスウェディング会場を開くとき、物件は何を確認する？用途地域・用途変更・飲食と消防",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
+      "key": "realestate:ninkagai-hoiku-kigyoshudo-baby-hotel-bukken-todokede-kijun",
+      "fingerprint": "0815905ee7069ced18111b9021b8fefd780e90612997406665368ded61568bb8",
+      "title": "認可外保育施設（企業主導型・ベビーホテル）の物件はどこまで確認すればよい？用途地域・指導監督基準・59条の2の届出",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "候補指紋と修正後原稿が一致しません",
+        "独立レビューの証跡不足、重複、またはレビュー後の原稿変更"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://www.city.sapporo.jp/kodomo/kosodate/ninkagai/documents/shidoukantoku20260402.pdf",
+          "checkedAt": "2026-12-23",
+          "relevantClaim": "認可外保育施設指導監督の指針・基準の現行通知はこ成保第206号(令和6年3月29日、第2次改正こ成保第317号)で令和6年4月1日施行。これに伴い本文が根拠として引用する『平成13年3月29日雇児発第177号』は廃止済み=本文の施行日・最終改正の記載と不一致(官公庁PDF直読はWebFetch404のため拡張検索が引用した通知本文で確認)。",
+          "verified": false
+        },
+        {
+          "url": "https://www.mhlw.go.jp/file/05-Shingikai-11901000-Koyoukintoujidoukateikyoku-Soumuka/2r9852000002ugn7.pdf",
+          "checkedAt": "2026-12-23",
+          "relevantClaim": "指導監督基準の実体要件(保育室は乳幼児1人当たり概ね1.65㎡以上、保育従事者の概ね3分の1以上が保育士・看護師)。本文の数値と一致し現行通知にも承継。検索経由の公的資料で確認(直接WebFetch未了)。",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:chugokugo-pro-genjo-kaifuku-shikikin-seisan-guideline-chintai",
+      "fingerprint": "5a27ceaa6da909b72cab53b9acffbf2526e76f88f6aa20fc6100022e8d0b6057",
+      "title": "中文・海外オーナーが日本で賃貸を貸すとき、原状回復と敷金精算はどう扱う？退去時のガイドライン局面を貸主目線で整理",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
       "sourceFailures": [],
       "sourceEvidenceAvailable": true
     },
     {
-      "key": "realestate:souzoku-nochi-bank-chukan-kanri-kiko-riyoken-shoukei-kaiyaku-baikyaku",
-      "fingerprint": "b6e6bd669c475fcc00cffcdb38bd9a6e1d761704e907c930a26e01f5bc84a2da",
-      "title": "農地バンク（農地中間管理機構）に貸している農地を相続したら？契約の承継・中途解約・売却の進め方",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "legal:jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken",
-      "fingerprint": "1231334af727bc419c9bfd88f0ddaffa9e293584d18f4f63c423ac264e0d4ec9",
-      "title": "民泊の『住宅宿泊管理業者』『住宅宿泊仲介業者』の登録とは｜届出家主が委託するときの要件",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "legal:golf-resort-kaiinken-souzoku-meigi-kakikae-taikai-takuchokin",
-      "fingerprint": "23a802233cc3b93e4fbf4b74a0474a52668200556cfbbc32a2b2c159405fe6f8",
-      "title": "ゴルフ会員権・リゾート会員権を相続したら｜名義書換・退会・預託金返還の進め方",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "labor:shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu",
-      "fingerprint": "20b15e83810c059e3651164fcb363ab030b16bcd9ab4d9d5bf4048d2dc3bb0dd",
-      "title": "障害者雇用納付金・調整金・報奨金の申告はどうする？法定雇用率2.7%引上げ後の実務",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
-      "sourceEvidenceAvailable": true
-    },
-    {
-      "key": "labor:nou-shinzou-shikkan-karoshi-rosai-nintei-kijun-choujikan-roumu",
-      "fingerprint": "c166af2ea847c421063e94656b1afbc5aff4f2e8fdbef0c28ef156d7116c9e4b",
-      "title": "脳・心臓疾患（過労死）の労災はどう認定される？認定基準と長時間労働の企業対策",
-      "registered": true,
-      "state": "quality-eligible",
-      "reasons": [],
-      "sourceFailures": [],
+      "key": "legal:joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare",
+      "fingerprint": "a240d35bb5d2a62b7ae5c9442fb877be1161251c8dcc586997195e91d5c82c21",
+      "title": "浄化槽の保守点検業登録と清掃業許可はどう取る？条例登録と市町村許可の違い",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "独立レビューに未解決の重大な指摘があります"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://www.env.go.jp/recycle/jokaso/law/",
+          "checkedAt": "2026-12-23",
+          "relevantClaim": "出典節が記す『令和八年法律第九十八号による改正を含む現行』について、環境省浄化槽法令ページの現行改正表示は令和元年までで、令和8年法律第98号が浄化槽法を改正した事実を公的一次資料で確認できなかった(令和8年は環境省告示第1号等の告示改正は存在)。",
+          "verified": false
+        }
+      ],
       "sourceEvidenceAvailable": true
     }
   ]

@@ -1,29 +1,37 @@
-# コラム生成・レビュー・公開判定（2026-12-22）
+# コラム生成・レビュー・公開判定（2026-12-24）
 
-- 生成・機械検証：成功 6本
-- レビュー処理：success ／ 判定：true
-- レビュー指摘：blocker 0／major 0／minor 2
-- 今回の候補指紋に対応する公開証跡登録：6本
-- 自動公開の品質候補：6本
-- 品質保留：0本 ／ 公開日待ち：0本
-- 未確認の一次資料：0件
+- 生成・機械検証：成功 3本
+- レビュー処理：success ／ 判定：false
+- レビュー指摘：blocker 0／major 1／minor 2
+- 今回の候補指紋に対応する公開証跡登録：0本
+- 自動公開の品質候補：0本
+- 品質保留：3本 ／ 公開日待ち：0本
+- 未確認の一次資料：3件
 - 本番公開：この処理では実行していません。公開済み件数は未照会です。
 
-6本は品質確認済み候補です。手動保留・既存DB・公開日・有効期限を公開実行時に再判定します。公開完了は実行結果で確認してください。
+正午の自動公開に渡せる品質候補は0本です。3本は保留、0本は公開日待ちです。
 未確認記事の品質保留はforceでも解除しません。
 
 ## 記事別の判定
 
-- 結婚式場・ゲストハウスウェディング会場を開くとき、物件は何を確認する？用途地域・用途変更・飲食と消防：quality-eligible（realestate:wedding-hiroen-kaijo-bukken-youto-chiiki-inshoku-shobo）
-- 農地バンク（農地中間管理機構）に貸している農地を相続したら？契約の承継・中途解約・売却の進め方：quality-eligible（realestate:souzoku-nochi-bank-chukan-kanri-kiko-riyoken-shoukei-kaiyaku-baikyaku）
-- 民泊の『住宅宿泊管理業者』『住宅宿泊仲介業者』の登録とは｜届出家主が委託するときの要件：quality-eligible（legal:jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken）
-- ゴルフ会員権・リゾート会員権を相続したら｜名義書換・退会・預託金返還の進め方：quality-eligible（legal:golf-resort-kaiinken-souzoku-meigi-kakikae-taikai-takuchokin）
-- 障害者雇用納付金・調整金・報奨金の申告はどうする？法定雇用率2.7%引上げ後の実務：quality-eligible（labor:shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu）
-- 脳・心臓疾患（過労死）の労災はどう認定される？認定基準と長時間労働の企業対策：quality-eligible（labor:nou-shinzou-shikkan-karoshi-rosai-nintei-kijun-choujikan-roumu）
+- 認可外保育施設（企業主導型・ベビーホテル）の物件はどこまで確認すればよい？用途地域・指導監督基準・59条の2の届出：held（realestate:ninkagai-hoiku-kigyoshudo-baby-hotel-bukken-todokede-kijun）
+  - 公開レビュー記録が未登録です
+  - 候補指紋と修正後原稿が一致しません
+  - 独立レビューの証跡不足、重複、またはレビュー後の原稿変更
+  - 未確認一次資料：https://www.city.sapporo.jp/kodomo/kosodate/ninkagai/documents/shidoukantoku20260402.pdf — 認可外保育施設指導監督の指針・基準の現行通知はこ成保第206号(令和6年3月29日、第2次改正こ成保第317号)で令和6年4月1日施行。これに伴い本文が根拠として引用する『平成13年3月29日雇児発第177号』は廃止済み=本文の施行日・最終改正の記載と不一致(官公庁PDF直読はWebFetch404のため拡張検索が引用した通知本文で確認)。
+  - 未確認一次資料：https://www.mhlw.go.jp/file/05-Shingikai-11901000-Koyoukintoujidoukateikyoku-Soumuka/2r9852000002ugn7.pdf — 指導監督基準の実体要件(保育室は乳幼児1人当たり概ね1.65㎡以上、保育従事者の概ね3分の1以上が保育士・看護師)。本文の数値と一致し現行通知にも承継。検索経由の公的資料で確認(直接WebFetch未了)。
+- 中文・海外オーナーが日本で賃貸を貸すとき、原状回復と敷金精算はどう扱う？退去時のガイドライン局面を貸主目線で整理：held（realestate:chugokugo-pro-genjo-kaifuku-shikikin-seisan-guideline-chintai）
+  - 公開レビュー記録が未登録です
+  - 独立レビューに未解決の重大な指摘があります
+- 浄化槽の保守点検業登録と清掃業許可はどう取る？条例登録と市町村許可の違い：held（legal:joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare）
+  - 公開レビュー記録が未登録です
+  - 独立レビューに未解決の重大な指摘があります
+  - 未確認一次資料：https://www.env.go.jp/recycle/jokaso/law/ — 出典節が記す『令和八年法律第九十八号による改正を含む現行』について、環境省浄化槽法令ページの現行改正表示は令和元年までで、令和8年法律第98号が浄化槽法を改正した事実を公的一次資料で確認できなかった(令和8年は環境省告示第1号等の告示改正は存在)。
 
 ## レビューの指摘
 
-- [minor] scripts/labor-columns/zh-tw/268-shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu.md：日本語原稿の『障害者雇用促進法第86条第3号』を、zh-tw訳で『第86條第3項』と訳出している（号→項の取り違え）。指す罰則規定（文書提出拒否・虚偽記載文書の30万円以下の罰金）は同一で実害は小さいが、条項番号の種別が不一致。 ／ 修正案：zh-tw の該当箇所を『第86條第3款』または『第86條第3號』に修正し、日本語の『号』と整合させる。
-- [minor] scripts/realestate-columns/263-wedding-hiroen-kaijo-bukken-youto-chiiki-inshoku-shobo.md：本文で飲食店営業許可の『有効期間（5年を下らない期間）』を食品衛生法第55条第1項の文脈に含めて記述しているが、有効期間の根拠は厳密には第55条第3項。出典一覧も第55条第1項のみを引用。 ／ 修正案：有効期間の根拠として第55条第3項を補記するか、本文の条項帰属を明確化する（内容自体は正確なため軽微）。
+- [major] scripts/realestate-columns/265-ninkagai-hoiku-kigyoshudo-baby-hotel-bukken-todokede-kijun.md：認可外保育施設指導監督基準の根拠通知が廃止済みの旧通知。本文・出典節（9行目・88行目）および en/zh-tw/zh 全訳が『厚生労働省通知 平成13年3月29日雇児発第177号、最終改正 令和2年5月8日子発0508第1号』を現行の根拠として引用しているが、同通知は令和6年4月1日施行の『こ成保第206号（令和6年3月29日。第1次改正こ成保第230号、第2次改正こ成保第317号）』により廃止されている。施行日・最終改正の記載が誤りで一次資料の裏取り不備にあたる。 ／ 修正案：根拠通知をこども家庭庁『認可外保育施設指導監督の指針・指導監督基準（こ成保第206号 令和6年3月29日、最終改正 こ成保第317号）』に差し替える。1.65㎡・保育従事者3分の1・2階以上の条件は現行通知に承継されており実体は維持可。日英中4言語すべてを同時修正する。
+- [minor] scripts/legal-columns/235-joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare.md：出典節（74行目ほか4言語）が浄化槽法を『令和八年法律第九十八号による改正を含む現行』と記すが、環境省の浄化槽法令ページでは現行の改正表示が令和元年までで、令和8年法律第98号が浄化槽法を改正した事実を公的一次資料で確認できなかった。 ／ 修正案：e-Gov法令検索または官報で浄化槽法を改正した最新の法律番号・公布日を確認し、確認できた番号に置換するか、特定の改正番号の記載を削除して『現行(参照日2026-12-23)』に留める。
+- [minor] scripts/realestate-columns/en/266-chugokugo-pro-genjo-kaifuku-shikikin-seisan-guideline-chintai.md：英語版（9行目）が日本語本文（3行目）にある内部リンク2本—『賃貸借契約書のどこを読むか』と『海外居住オーナーの不動産管理(/column/kaigai-kyoju-fudosan-kanri-chinese)』—を欠落させている。zh-tw/zh は後者を保持するが前者のリンクは3言語とも欠落。虚偽の主張追加ではなく内部リンクの不一致。 ／ 修正案：英語版の導入段落に定期借家リンクと並べて海外居住オーナー管理の絶対URLリンクを補う。可能なら賃貸借契約書リンクも各言語に追加し、4言語の内部リンクを揃える。
 
-実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/50897252855
+実行証跡：https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/51411606541
