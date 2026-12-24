@@ -1,4 +1,4 @@
-# コラムの自動公開とSearch Consoleの確認（2026/12/23 18:29:57）
+# コラムの自動公開とSearch Consoleの確認（2026/12/24 18:46:10）
 
 ## 正午の自動公開
 
@@ -214,30 +214,30 @@
 ## Search Console
 
 - サイトマップを送り直しました（https://luck428.com/sitemap.xml）
-- 確認の対象：直近45日の日本語コラム 147本（今回確かめたのは33本）
-- 登録済み（PASS）125本・除外（NEUTRAL）22本・エラー（FAIL）0本・未確認 0本
+- 確認の対象：直近45日の日本語コラム 140本（今回確かめたのは26本）
+- 登録済み（PASS）118本・除外（NEUTRAL）22本・エラー（FAIL）0本・未確認 0本
 
 ## 手でリクエストする候補（公開から3日以上たって未登録）
 
-- https://luck428.com/labor/column/koshu-yokujo-sauna-roudoujikan-shinya-anzeneisei-roumu（2026-11-20・33日・検出 - インデックス未登録）
-- https://luck428.com/legal/column/shichiya-eigyo-kyoka-koan-iinkai-youken（2026-11-20・33日・検出 - インデックス未登録）
-- https://luck428.com/labor/column/zoen-gaikou-koji-tenko-kisetsu-hitorioyakata-roumu（2026-11-27・26日・検出 - インデックス未登録）
-- https://luck428.com/legal/column/kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo（2026-11-28・25日・検出 - インデックス未登録）
-- https://luck428.com/column/akiya-junkai-chintai-kanri-kirikae（2026-11-30・23日・URL が Google に認識されていません）
-- https://luck428.com/column/akiya-jutakuloan-chintai-ginko-sodan（2026-11-30・23日・検出 - インデックス未登録）
-- https://luck428.com/column/akiya-mansion-kagu-hanshutsu-kanri（2026-11-30・23日・検出 - インデックス未登録）
-- https://luck428.com/column/akiya-reform-yachin-kaishu-hikaku（2026-11-30・23日・URL が Google に認識されていません）
-- https://luck428.com/column/akiya-shashin-sodan-kokoku-tsukaiwake（2026-11-30・23日・検出 - インデックス未登録）
-- https://luck428.com/column/akiya-shisetsu-nyukyo-oya-no-kibo-memo（2026-11-30・23日・検出 - インデックス未登録）
-- https://luck428.com/legal/column/kaigai-honkon-singapore-souzokunin-isanbunkatsu-shomei（2026-12-01・22日・検出 - インデックス未登録）
-- https://luck428.com/column/keiei-kanri-koshin-kaisha-fudosan-tatamu（2026-12-07・16日・検出 - インデックス未登録）
-- https://luck428.com/labor/column/kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku（2026-12-13・10日・検出 - インデックス未登録）
-- https://luck428.com/labor/column/age-friendly-konenrei-roudosha-anzen-eisei-tento-saigai-boshi（2026-12-16・7日・URL が Google に認識されていません）
-- https://luck428.com/labor/column/izoku-kosei-nenkin-2025-kaisei-danjosa-5nen-yuki-2028（2026-12-16・7日・検出 - インデックス未登録）
-- https://luck428.com/legal/column/manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha（2026-12-16・7日・URL が Google に認識されていません）
-- https://luck428.com/legal/column/souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki（2026-12-16・7日・検出 - インデックス未登録）
-- https://luck428.com/legal/column/keieikanri-jigyosho-jitsuzaisei-rissho-chintai-keiyaku-chuka-taiwan（2026-12-17・6日・URL が Google に認識されていません）
-- https://luck428.com/labor/column/judoukitsuen-boshi-shokuba-kenko-zoshinho-kitsuenshitsu-kijun-roumu（2026-12-18・5日・検出 - インデックス未登録）
-- https://luck428.com/labor/column/kaji-daiko-jugyoin-kaji-shiyonin-116jo-2ko-tekiyo-jogai（2026-12-18・5日・URL が Google に認識されていません）
-- https://luck428.com/legal/column/digital-nomad-tokutei-katsudo-zairyu-6kagetsu-chuka-taiwan（2026-12-18・5日・検出 - インデックス未登録）
-- https://luck428.com/legal/column/houtei-koken-seinenkoken-isanbunkatsu-kyogi-tokubetsu-dairinin-rieki-sohan（2026-12-18・5日・検出 - インデックス未登録）
+- https://luck428.com/labor/column/koshu-yokujo-sauna-roudoujikan-shinya-anzeneisei-roumu（2026-11-20・34日・検出 - インデックス未登録）
+- https://luck428.com/legal/column/shichiya-eigyo-kyoka-koan-iinkai-youken（2026-11-20・34日・検出 - インデックス未登録）
+- https://luck428.com/labor/column/zoen-gaikou-koji-tenko-kisetsu-hitorioyakata-roumu（2026-11-27・27日・検出 - インデックス未登録）
+- https://luck428.com/legal/column/kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo（2026-11-28・26日・検出 - インデックス未登録）
+- https://luck428.com/column/akiya-junkai-chintai-kanri-kirikae（2026-11-30・24日・検出 - インデックス未登録）
+- https://luck428.com/column/akiya-jutakuloan-chintai-ginko-sodan（2026-11-30・24日・URL が Google に認識されていません）
+- https://luck428.com/column/akiya-mansion-kagu-hanshutsu-kanri（2026-11-30・24日・URL が Google に認識されていません）
+- https://luck428.com/column/akiya-reform-yachin-kaishu-hikaku（2026-11-30・24日・検出 - インデックス未登録）
+- https://luck428.com/column/akiya-shashin-sodan-kokoku-tsukaiwake（2026-11-30・24日・検出 - インデックス未登録）
+- https://luck428.com/column/akiya-shisetsu-nyukyo-oya-no-kibo-memo（2026-11-30・24日・検出 - インデックス未登録）
+- https://luck428.com/legal/column/kaigai-honkon-singapore-souzokunin-isanbunkatsu-shomei（2026-12-01・23日・検出 - インデックス未登録）
+- https://luck428.com/column/keiei-kanri-koshin-kaisha-fudosan-tatamu（2026-12-07・17日・検出 - インデックス未登録）
+- https://luck428.com/labor/column/kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku（2026-12-13・11日・検出 - インデックス未登録）
+- https://luck428.com/labor/column/age-friendly-konenrei-roudosha-anzen-eisei-tento-saigai-boshi（2026-12-16・8日・URL が Google に認識されていません）
+- https://luck428.com/labor/column/izoku-kosei-nenkin-2025-kaisei-danjosa-5nen-yuki-2028（2026-12-16・8日・検出 - インデックス未登録）
+- https://luck428.com/legal/column/manshon-kanrigyosha-touroku-tekiseikaho-kanrigyomu-shuninsha（2026-12-16・8日・検出 - インデックス未登録）
+- https://luck428.com/legal/column/souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki（2026-12-16・8日・検出 - インデックス未登録）
+- https://luck428.com/legal/column/keieikanri-jigyosho-jitsuzaisei-rissho-chintai-keiyaku-chuka-taiwan（2026-12-17・7日・検出 - インデックス未登録）
+- https://luck428.com/labor/column/judoukitsuen-boshi-shokuba-kenko-zoshinho-kitsuenshitsu-kijun-roumu（2026-12-18・6日・検出 - インデックス未登録）
+- https://luck428.com/labor/column/kaji-daiko-jugyoin-kaji-shiyonin-116jo-2ko-tekiyo-jogai（2026-12-18・6日・検出 - インデックス未登録）
+- https://luck428.com/legal/column/digital-nomad-tokutei-katsudo-zairyu-6kagetsu-chuka-taiwan（2026-12-18・6日・URL が Google に認識されていません）
+- https://luck428.com/legal/column/houtei-koken-seinenkoken-isanbunkatsu-kyogi-tokubetsu-dairinin-rieki-sohan（2026-12-18・6日・URL が Google に認識されていません）
