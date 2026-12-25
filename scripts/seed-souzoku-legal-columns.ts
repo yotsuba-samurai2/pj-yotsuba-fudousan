@@ -82,6 +82,21 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen": [
+    "/legal/services/inheritance",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/souzoku",
+    "/legal/column/souzoku-yochokin-karibarai",
+    "/legal/column/souzoku-yochokin-tetsuzuki-zandaka-shomei-torihiki-rireki",
+  ],
+  "ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/ippan-haikibutsu-shushu-unpan-kyoka-jukyu-chosei",
+    "/legal/column/kobutsusho-kyoka-eigyosho-yoken",
+  ],
   "joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare": [
     "/legal/services",
     "/legal/nagare",
@@ -1989,6 +2004,30 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen": [
+    "民法第909条の2",
+    "家事事件手続法第200条第3項",
+    "平成30年法務省令第29号",
+    "150万円",
+    "3分の1",
+    "法定相続分",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho": [
+    "廃棄物の処理及び清掃に関する法律第7条",
+    "一般廃棄物",
+    "市町村長",
+    "古物営業法第3条",
+    "古物商",
+    "都道府県公安委員会",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare": [
     "浄化槽法第48条",
     "浄化槽法第35条",
@@ -5647,6 +5686,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen": [],
+  "ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho": [],
   "joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare": [],
   "jutaku-shukuhaku-kanrigyo-chukaigyo-touroku-minpaku-youken": [],
   "golf-resort-kaiinken-souzoku-meigi-kakikae-taikai-takuchokin": [],
@@ -11974,6 +12015,60 @@ const ARTICLES: Array<{
       "浄化槽管理士",
       "登録",
       "許可",
+      "行政書士",
+    ],
+  },
+  {
+    file: "236-isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen.md",
+    slug: "isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen",
+    date: "2026-12-25",
+    title:
+      "遺産分割前でも引き出せる？預貯金の払戻し制度と上限を整理する",
+    category: "相続の手続き（行政書士の実務から）",
+    excerpt:
+      "遺産分割がまとまる前でも、相続人は被相続人の預貯金を単独で引き出せます。根拠は民法第909条の2で、金額は「相続開始の時の債権額の3分の1×その相続人の法定相続分」で計算し、1つの金融機関あたり150万円が上限です（平成30年法務省令第29号）。家庭裁判所の判断は不要で、金融機関の窓口で手続します（2019年〈令和元年〉7月1日施行・平成30年法律第72号）。この枠で足りないときは、遺産分割の調停・審判を申し立てたうえで家事事件手続法第200条第3項の保全処分（仮分割の仮処分）を使う道があり、こちらは定額の上限がありません。引き出した額は後の遺産分割で取得分として清算され、相続放棄を考えている場合は使い方に注意が必要です。上限の計算と二つの制度の使い分け、戸籍収集・遺産分割協議書等の作成は当事務所（行政書士）、家庭裁判所への申立書類の作成や相続人間の紛争は司法書士・弁護士、相続登記は司法書士、相続税は税理士、相続した不動産の売却・活用は別事業体である四葉不動産株式会社へと、それぞれ独立した事業体として別々にご契約いただく分担までを整理しました。",
+    keywords: [
+      "遺産分割前 預貯金 払戻し 民法909条の2 上限 150万円",
+      "預貯金 単独 払戻し 3分の1 法定相続分 平成30年法務省令第29号",
+      "仮分割の仮処分 家事事件手続法200条3項 保全処分 家庭裁判所",
+      "払戻し 後の遺産分割 取得分 清算 相続放棄 法定単純承認",
+      "預貯金 払戻し 施行日 2019年 令和元年 平成30年法律第72号",
+      "遺産分割前 預貯金 行政書士 司法書士 弁護士 税理士 分離受任 紹介料 独立した事業体",
+    ],
+    tags: [
+      "相続",
+      "預貯金",
+      "払戻し",
+      "民法909条の2",
+      "家事事件手続法",
+      "遺産分割",
+      "行政書士",
+    ],
+  },
+  {
+    file: "237-ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho.md",
+    slug: "ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho",
+    date: "2026-12-25",
+    title:
+      "遺品整理業を始めたい——つまずくのは一般廃棄物の収集運搬許可",
+    category: "許認可・開業の手続き（行政書士の実務から）",
+    excerpt:
+      "遺品整理業の開業で最初につまずきやすいのが廃棄物の扱いです。家庭から出る遺品の不用品の多くは、事業活動に伴って生じたものではないため産業廃棄物ではなく一般廃棄物にあたり、自社で収集・運搬するには廃棄物の処理及び清掃に関する法律第7条第1項により区域を管轄する市町村長の許可が必要です。ところが同条第5項第1号が「当該市町村による一般廃棄物の収集又は運搬が困難であること」を許可の基準に掲げるため、既存の処理体制で足りる地域では新規許可がほとんど出ません。許可がないなら運搬は許可を受けた一般廃棄物収集運搬業者へ委ね（同条第14項は再委託を禁止）、遺品を買い取って転売するなら古物営業法第3条の都道府県公安委員会の古物商許可が要ります。一般廃棄物収集運搬業許可・古物商許可の申請と遺産分割協議書等の作成は当事務所（行政書士）、不動産の相続登記は司法書士、相続税は税理士、相続人間の争いは弁護士、相続した不動産の売却・活用は別事業体である四葉不動産株式会社へと、それぞれ独立した事業体として別々にご契約いただく分担までを整理しました。",
+    keywords: [
+      "遺品整理業 開業 一般廃棄物収集運搬 許可 市町村長 廃棄物処理法第7条",
+      "遺品整理 不用品 一般廃棄物 産業廃棄物 違い 家庭系",
+      "一般廃棄物収集運搬業 新規許可 困難であること 需給調整 一般廃棄物処理計画",
+      "古物商許可 買取 転売 古物営業法第3条 都道府県公安委員会",
+      "無許可 回収 不法投棄 国民生活センター 見守り新鮮情報 許可業者 委託 再委託 第14項",
+      "遺品整理業 業際 行政書士 司法書士 税理士 弁護士 不動産 分離受任 紹介料 独立した事業体",
+    ],
+    tags: [
+      "遺品整理業",
+      "一般廃棄物",
+      "収集運搬",
+      "許可",
+      "古物商",
+      "古物営業法",
       "行政書士",
     ],
   },

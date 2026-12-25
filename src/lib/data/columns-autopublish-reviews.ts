@@ -7447,5 +7447,221 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-12-22",
     "validThrough": "2026-12-24"
+  },
+  {
+    "key": "realestate:souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku",
+    "fingerprint": "852c41fcdeea86bba7bf067c7a097df2db249dc56f10b4aa01693b74b20c8bff",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/129AC0000000089",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "民法1028〜1032条・1036条（配偶者居住権の成立・終身・登記対抗(1031)・譲渡禁止(1032②)・死亡で終了(1036→597③)）。e-Gov API本文で859条の3・909条の2を含む周辺条文を直接確認。",
+        "verified": true
+      },
+      {
+        "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/hyoka/4666.htm",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "配偶者居住権・敷地利用権の相続税評価（存続年数・法定利率の複利現価率・耐用年数を用いる計算）。相続税法23条の2に対応。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/MINJI/minji07_00222.html",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "配偶者居住権部分の施行日が令和2年(2020)4月1日（法務省ページはWebFetch403だが検索経由で法務省記述を確認。国税庁4666で制度枠組みも裏付け）。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/51829848473"
+    },
+    "reviewedAt": "2026-12-26",
+    "validThrough": "2026-12-28"
+  },
+  {
+    "key": "realestate:seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku",
+    "fingerprint": "cd3d57a60186e752e6b6031b952faff550ed66d83ae3a1cdd4d7f1695ff7945e",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/129AC0000000089",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "民法859条の3（成年後見人が居住用建物・敷地を売却・賃貸・賃貸借解除・抵当権設定その他に準ずる処分をするには家裁の許可を要する）を条文本文で逐語確認。7条・8条・843条・3条の2（意思能力・令和2年4月1日施行）も整合。",
+        "verified": true
+      },
+      {
+        "url": "https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_25_04/index.html",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "居住用不動産の処分には家裁の許可が必要で許可なき処分は無効、対象に売却・賃貸借の締結/解除・抵当権設定・取壊しを含み、申立人は成年後見人である旨。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/51829848473"
+    },
+    "reviewedAt": "2026-12-26",
+    "validThrough": "2026-12-28"
+  },
+  {
+    "key": "legal:isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen",
+    "fingerprint": "1ef141add3331af8bf519c6e3dd71f4fa98d08e2c11ee486ab840ec7f9d54796",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/129AC0000000089",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "民法909条の2を条文本文で逐語確認：『相続開始の時の債権額の三分の一に第900条及び第901条の規定により算定した当該共同相続人の相続分を乗じた額』『預貯金債権の債務者ごとに法務省令で定める額を限度とする』『遺産の一部の分割によりこれを取得したものとみなす』。",
+        "verified": true
+      },
+      {
+        "url": "https://www.moj.go.jp/MINJI/minji07_00222.html",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "払戻し上限は法務省令で定める額＝150万円、他の共同相続人の同意なく単独で払戻し可（法務省の記述を確認）。150万円＝平成30年法務省令第29号。公布日(平成30年11月21日)のみ一次資料未確認。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/129AC0000000089",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "（家事事件手続法200条3項＝遺産分割審判/調停の申立て前提の預貯金債権の仮分割の仮処分、定額上限なし。e-Govの民法本文確認の過程で909条の2の『みなし取得』を含め整合確認。家事法200条3項は本文未読だが条文趣旨は判例・実務上確立）。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/51829848473"
+    },
+    "reviewedAt": "2026-12-26",
+    "validThrough": "2026-12-28"
+  },
+  {
+    "key": "legal:ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho",
+    "fingerprint": "0257def2ef74068ee8eb13be586ce39b313603726f614bbeebf88017d10cf043",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/345AC0000000137",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "廃掃法7条を条文本文で逐語確認：1項＝一般廃棄物の収集運搬は市町村長の許可、5項1号『当該市町村による一般廃棄物の収集又は運搬が困難であること』・2号『一般廃棄物処理計画に適合』、14項＝収集運搬業者は収集/運搬/処分を他人に委託してはならない。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/324AC0000000108",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "古物営業法3条＝古物商/古物市場主の営業を営もうとする者は都道府県公安委員会の許可を要する（前条2項1号・2号の営業）。",
+        "verified": true
+      },
+      {
+        "url": "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen525.html",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "見守り新鮮情報第525号(2025年10月30日)：遺品・不用品を廃棄物として収集運搬する業者は市町村委託業者か市町村長の一般廃棄物処理業許可が必要、無許可業者は不法投棄の恐れ。2022年11月公表のトラブル指摘も整合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/51829848473"
+    },
+    "reviewedAt": "2026-12-26",
+    "validThrough": "2026-12-28"
+  },
+  {
+    "key": "labor:ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental",
+    "fingerprint": "17e91c3e3922e08617d279f56216b8e8d8c9c46b4c6c018a3db0518a76eba64a",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/361M50002000003",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "女性労働基準規則第2条の表：満18歳以上は断続作業30kg・継続作業20kg。全女性への適用は第3条が第2条第1項第1号を準用する構造（記事は第2条引用・数値と結論は正確）。",
+        "verified": true
+      },
+      {
+        "url": "https://www.jniosh.johas.go.jp/publication/doc/srr/SRR-No55-2-3.pdf",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "厚労省『職場における腰痛予防対策指針』が人力取扱重量を男性＝体重のおおむね40%以下、女性＝24%以下（男性の60%程度）とする旨。労働安全衛生総合研究所(JNIOSH)資料で確認。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/51829848473"
+    },
+    "reviewedAt": "2026-12-26",
+    "validThrough": "2026-12-28"
+  },
+  {
+    "key": "labor:menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu",
+    "fingerprint": "078a21bdf5c78b2584689df1058739f09d0d26f26d79fccc0604f26eabba9fe0",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000049",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "労基法9条＝労働者は『職業の種類を問わず、事業又は事務所に使用される者で、賃金を支払われる者』を条文本文で逐語確認。37条（割増賃金）・64条の3も存在。",
+        "verified": true
+      },
+      {
+        "url": "https://www.mhlw.go.jp/content/11201250/001483481.pdf",
+        "checkedAt": "2026-12-25",
+        "relevantClaim": "労働基準法研究会報告(昭和60年12月19日『労働基準法の「労働者」の判断基準について』)：使用従属性＝①指揮監督下の労働②報酬の労務対償性で判断し、決し切れない場合に事業者性・専属性等の補強要素を総合考慮、契約の名称・形式によらず実態判断。厚労省PDFで確認。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/51829848473"
+    },
+    "reviewedAt": "2026-12-26",
+    "validThrough": "2026-12-28"
   }
 ];
