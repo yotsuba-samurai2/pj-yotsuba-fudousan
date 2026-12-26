@@ -26,6 +26,9 @@ h1,h2,h3,p,dl,dd,ol,figure{margin:0}h1,h2{font-family:var(--serif);font-weight:6
 .hero figure,.hero figure:after,.hero figure img{position:absolute;inset:0;width:100%;height:100%}
 .hero figure img{z-index:-2;object-position:50% 52%}
 .hero figure:after{content:"";z-index:-1;background:linear-gradient(90deg,rgba(7,26,20,.8),rgba(8,24,21,.44) 42%,rgba(10,24,19,.04) 85%),linear-gradient(transparent 65%,rgba(6,16,13,.63))}
+.hero figure:first-child img{object-position:55% 64%}
+.hero figure:first-child:after{background:linear-gradient(90deg,#0b201cd9,#0b201c9c 45%,#0b201c05 80%),linear-gradient(transparent 66%,#061713bb)}
+@media(max-width:760px){.hero figure:first-child:after{background:linear-gradient(130deg,#061b17cf 0%,#061b178f 55%,#061b1726 74%),linear-gradient(transparent 78%,#061713a6)}}
 .hero .wrap{min-height:clamp(415px,35vw,558px);display:flex;align-items:center;padding-block:56px 80px;pointer-events:none}
 .hero :is(a,button){pointer-events:auto}
 .hero time{gap:12px;font-weight:500;letter-spacing:.04em}
