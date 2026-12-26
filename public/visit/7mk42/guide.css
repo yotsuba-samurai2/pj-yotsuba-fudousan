@@ -63,7 +63,6 @@ i{display:inline-block;height:.9em;vertical-align:-.06em;border-left:1px solid #
 .meta .value{margin-top:auto}
 .brief{font-size:14px;line-height:1.6;margin:3px 0 14px}
 .time{font-size:13px;color:var(--muted);line-height:1.5}
-[data-key=shiro] .time{color:#924802}
 .actions{padding:0 20px;gap:10px;border-top:1px solid var(--line)}
 .actions button{min-height:55px;line-height:1.35;font-size:14px}
 .actions button:last-child,.actions [aria-pressed=true]{font-weight:650;color:var(--green)}
