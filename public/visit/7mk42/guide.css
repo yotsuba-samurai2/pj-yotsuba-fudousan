@@ -336,3 +336,18 @@ body:has(dialog[open]) .page-top{display:none}
  .area-location span{display:block}
  .area-location span:before{content:none}
 }
+.copy h3.group-title{background:#eef5ef;color:var(--pine);font-size:16px;line-height:1.45;margin:22px 0 0;padding:11px 13px;border-radius:6px 6px 0 0}
+.copy dl>div{grid-template-columns:minmax(0,27%) minmax(0,1fr);line-height:1.65;gap:12px}
+.copy .field-agency dd,.copy .field-total dd{color:var(--pine);font-weight:600}
+.copy dd{font-variant-numeric:tabular-nums}
+.offer-note{border-top:1px solid #97b7a0;margin-top:32px;padding-top:24px}
+.offer-note h3{font-size:19px;color:var(--pine);margin-bottom:12px}
+.offer-note p{margin-top:8px;line-height:1.8}
+.offer-note .small{margin-top:14px}
+@media(max-width:540px){
+ .copy dl>div{font-size:14px;gap:10px}
+ :lang(es) .copy dl>div{grid-template-columns:minmax(95px,33%) minmax(0,1fr);font-size:13px}
+ .offer-note{margin-top:22px;padding-top:20px}
+ .offer-note p{font-size:15px}
+ .offer-note .small{font-size:13px}
+}
