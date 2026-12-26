@@ -13,6 +13,7 @@
   const tray = one('.tray');
   const comparison = one('#compare');
   const choices = new Set();
+  const selectionLimit = 6;
   const selected = btn => btn.getAttribute('aria-pressed') === 'true';
   const gallery = () => one('dialog.detail[open]');
   const slides = () => all('.thumbs button', gallery());
@@ -71,7 +72,7 @@
   function refresh() {
     const n = choices.size;
     tray.hidden = !n;
-    one('span', tray).textContent = n + ' / 3';
+    one('span', tray).textContent = n + ' / ' + selectionLimit;
     const compare = one('[data-action="compare"]');
     compare.disabled = n < 2;
     compare.textContent = n < 2 ? compare.dataset.single : compare.dataset.multiple;
@@ -185,7 +186,7 @@
       case 'zoom': zoom.showModal(); slide(current()); break;
       case 'select':
         if (choices.has(key)) choices.delete(key);
-        else if (choices.size === 3) {
+        else if (choices.size >= selectionLimit) {
           one('span', tray).textContent = one('#limit').content.textContent;
           return;
         } else choices.add(key);
