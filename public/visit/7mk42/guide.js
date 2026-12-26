@@ -84,6 +84,18 @@
     }
   }
 
+  const pageTop = one('.page-top');
+  new IntersectionObserver(([entry]) => {
+    pageTop.hidden = entry.isIntersecting || entry.boundingClientRect.top > 0;
+  }).observe(one('.hero'));
+
+  function goToTop() {
+    for (const dialog of all('dialog[open]').reverse()) dialog.close();
+    if (location.hash) history.replaceState(history.state, '', '#top');
+    one('#top').focus({preventScroll:true});
+    window.scrollTo({left:0, top:0, behavior:'instant'});
+  }
+
   function compare() {
     const specs = Array.from(choices, id => {
       const copy = one('.copy', document.getElementById(id));
@@ -146,8 +158,21 @@
         heading.scrollIntoView({block:'start'});
         break;
       }
+      case 'page-top': goToTop(); break;
+      case 'to-detail': {
+        const detail = document.getElementById(key);
+        if (detail.open) btn.closest('dialog').close();
+        else show(key);
+        break;
+      }
       case 'area': {
         const box = document.getElementById('area-' + key);
+        if (box.open) {
+          btn.closest('dialog').close();
+          break;
+        }
+        const link = one('.to-detail', box);
+        link.textContent = btn.closest('.detail') ? link.dataset.back : link.dataset.view;
         const img = one('[data-map]', box);
         if (!img.hasAttribute('src')) img.src = img.dataset.map;
         box.showModal();
@@ -197,7 +222,7 @@
     }
   });
   document.addEventListener('keydown', event => {
-    if (one('.neighborhood[open]') || !gallery() || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+    if (event.target.closest('.neighborhood') || zoom.classList.contains('mapview') || !gallery() || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
     event.preventDefault();
     slide(current() + (event.key === 'ArrowRight' ? 1 : -1));
   });
