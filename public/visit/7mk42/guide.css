@@ -40,7 +40,7 @@ h1{font-size:clamp(2.8rem,4.55vw,4.65rem);margin:21px 0 16px;text-shadow:0 2px 1
 .criteria .delivery{border-left:3px solid #88ad8d;padding-left:13px;margin-top:12px;color:var(--pine);font-size:14px}
 .handover{font-size:13px;color:var(--pine);margin-top:6px;line-height:1.5}
 @media(max-width:850px){.criteria{grid-template-columns:1fr;gap:10px;padding-block:22px;font-size:14px}.criteria h2{font-size:19px}.criteria .delivery{font-size:13px}}
-.hero .cta{background:#fff;color:var(--pine);margin-top:32px;padding:15px 26px;gap:31px}
+.hero .cta{position:relative;z-index:1;background:#fff;color:var(--pine);margin-top:32px;padding:15px 26px;gap:31px}
 .hero figcaption,.controls{position:absolute;bottom:28px;right:max(5.5%,(100% - 1200px)/2);height:44px;display:flex;align-items:center}
 .hero figcaption{right:max(calc(5.5% + 210px), (100% - 1200px)/2 + 210px);font-size:14px}
 .hero figcaption button{min-height:44px;text-shadow:0 1px 4px #000}
