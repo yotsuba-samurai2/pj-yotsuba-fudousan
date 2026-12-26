@@ -4,7 +4,6 @@
 // フッターは共通部品なので、条件が外れると legal 配下の全ページや他事業体のフッターに
 // 外部サイトへの出口が出てしまう（業法分離・浦松指示 2026-08-07／2026-10-29）。
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
-import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import type { LangCode } from "@/config/languages";
 
@@ -36,10 +35,9 @@ describe("footer partner banners (いい相続・カスタマープラス)", () 
     state.pathname = pathname;
     const initialData = await prepare(locale, async () => ({}), true);
     const html = renderToStaticMarkup(
-      createElement(Provider, {
-        initialData,
-        children: createElement(Layout, { businessKey, columnLocales: {}, children: null }),
-      }),
+      <Provider initialData={initialData}>
+        <Layout businessKey={businessKey} columnLocales={{}}>{null}</Layout>
+      </Provider>,
     );
     return html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0] ?? "";
   }
