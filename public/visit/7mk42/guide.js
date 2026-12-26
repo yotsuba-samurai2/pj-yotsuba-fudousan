@@ -1,0 +1,185 @@
+(() => {
+  'use strict';
+  const one = (sel, root = document) => root.querySelector(sel);
+  const all = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+  const cards = all('.card');
+  const figures = all('.hero figure');
+  const zoom = one('#zoom');
+  const tray = one('.tray');
+  const comparison = one('#compare');
+  const choices = new Set();
+  const selected = btn => btn.getAttribute('aria-pressed') === 'true';
+  const gallery = () => one('dialog.detail[open]');
+  const slides = () => all('.thumbs button', gallery());
+  const current = () => slides().findIndex(selected);
+
+  function filter(tab) {
+    for (const button of all('.tabs button')) button.setAttribute('aria-pressed', button === tab);
+    const group = tab.dataset.filter;
+    for (const card of cards) card.hidden = group !== 'all' && card.dataset.group !== group;
+  }
+  filter(one('.tabs button'));
+
+  function hero(step) {
+    const index = (figures.findIndex(f => !f.hidden) + step + figures.length) % figures.length;
+    const img = one('img', figures[index]);
+    if (!img.hasAttribute('src')) img.src = img.dataset.hero;
+    figures.forEach((f, i) => { f.hidden = i !== index; });
+    one('.steps').textContent = '0' + (index + 1) + ' / 0' + figures.length;
+  }
+
+  function slide(index) {
+    const root = gallery();
+    const list = slides();
+    const i = (index + list.length) % list.length;
+    const item = list[i];
+    const title = one('h2', root).textContent;
+    const caption = item.getAttribute('aria-label').replace(/ [0-9]+$/, '') + '　' + (i + 1) + ' / ' + list.length;
+    list.forEach((b, j) => b.setAttribute('aria-pressed', j === i));
+    const img = one('.large', root);
+    img.src = item.dataset.src;
+    img.alt = title + ' · ' + caption;
+    one('.caption', root).textContent = caption;
+    const rail = item.parentElement;
+    rail.scrollLeft = item.offsetLeft - list[0].offsetLeft - (rail.clientWidth - item.offsetWidth) / 2;
+    if (zoom.open) {
+      zoom.classList.remove('big');
+      one('img', zoom).src = img.src;
+      one('img', zoom).alt = img.alt;
+      one('span', zoom).textContent = caption;
+      one('div', zoom).scrollTo(0, 0);
+    }
+  }
+
+  function show(id, src) {
+    const modal = document.getElementById(id);
+    modal.showModal();
+    modal.scrollTop = 0;
+    for (const img of all('img[data-thumb]', modal)) {
+      if (img.closest('button').parentElement.children.length < 8 || Array.from(img.closest('button').parentElement.children).indexOf(img.closest('button')) < 5) img.loading = 'eager';
+      img.src = img.dataset.thumb;
+      delete img.dataset.thumb;
+    }
+    slide(Math.max(0, slides().findIndex(b => b.dataset.src === src)));
+  }
+
+  function refresh() {
+    const n = choices.size;
+    tray.hidden = !n;
+    one('span', tray).textContent = n + ' / 3';
+    const compare = one('[data-action="compare"]');
+    compare.disabled = n < 2;
+    compare.textContent = n < 2 ? compare.dataset.single : compare.dataset.multiple;
+    for (const card of cards) {
+      const yes = choices.has(card.dataset.key);
+      const button = one('[data-action="select"]', card);
+      button.setAttribute('aria-pressed', yes);
+      button.replaceChildren(one(yes ? '#added' : '#add').content.cloneNode(true));
+    }
+  }
+
+  function compare() {
+    const specs = Array.from(choices, id => {
+      const copy = one('.copy', document.getElementById(id));
+      const data = new Map(all('dl>div', copy).map(div => [div.dataset.label, one('dd', div).textContent]));
+      return { id, name: one('h2', copy).textContent, price: one('.value', copy).textContent, data };
+    });
+    const table = document.createElement('table');
+    const head = table.createTHead().insertRow();
+    head.append(document.createElement('th'));
+    for (const item of specs) {
+      const th = document.createElement('th');
+      const link = document.createElement('button');
+      link.textContent = item.name;
+      link.dataset.action = 'open';
+      link.dataset.key = item.id;
+      th.append(link, document.createElement('br'), item.price);
+      head.append(th);
+    }
+    const body = table.createTBody();
+    const labels = new Set(specs.flatMap(s => Array.from(s.data.keys())));
+    for (const label of labels) {
+      const row = body.insertRow();
+      const th = document.createElement('th');
+      th.scope = 'row';
+      th.textContent = label;
+      row.append(th);
+      for (const spec of specs) row.insertCell().textContent = spec.data.get(label) || '—';
+    }
+    one('.table').replaceChildren(table);
+    comparison.showModal();
+    one('.table').scrollLeft = 0;
+    comparison.scrollTop = 0;
+  }
+
+  document.addEventListener('click', event => {
+    const target = event.target;
+    if (target === one('img', zoom)) {
+      const x = event.offsetX / target.offsetWidth;
+      const y = event.offsetY / target.offsetHeight;
+      zoom.classList.toggle('big');
+      const scroller = target.parentElement;
+      scroller.scrollTo(x * target.offsetWidth - scroller.clientWidth / 2, y * target.offsetHeight - scroller.clientHeight / 2);
+      return;
+    }
+    if (target.tagName === 'DIALOG') {
+      const rect = target.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) target.close();
+      return;
+    }
+    const btn = target.closest('button[data-action]');
+    if (!btn) return;
+    const key = btn.closest('[data-key]')?.dataset.key;
+    const action = btn.dataset.action;
+    switch (action) {
+      case 'tab': filter(btn); break;
+      case 'open': show(key, btn.closest('figure')?.querySelector('img').getAttribute('src')); break;
+      case 'close': btn.closest('dialog').close(); break;
+      case 'slide': slide(slides().indexOf(btn)); break;
+      case 'prev':
+      case 'next': {
+        const step = action === 'next' ? 1 : -1;
+        if (btn.closest('.hero')) hero(step);
+        else slide(current() + step);
+        break;
+      }
+      case 'plan':
+        slide(slides().findIndex(el => el.dataset.kind === 'plan'));
+        zoom.showModal();
+        slide(current());
+        break;
+      case 'zoom': zoom.showModal(); slide(current()); break;
+      case 'select':
+        if (choices.has(key)) choices.delete(key);
+        else if (choices.size === 3) {
+          one('span', tray).textContent = one('#limit').content.textContent;
+          return;
+        } else choices.add(key);
+        refresh();
+        break;
+      case 'clear': choices.clear(); refresh(); break;
+      case 'compare': compare(); break;
+    }
+  });
+  document.addEventListener('keydown', event => {
+    if (!gallery() || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+    event.preventDefault();
+    slide(current() + (event.key === 'ArrowRight' ? 1 : -1));
+  });
+  for (const el of all('.large, #zoom img, .hero')) {
+    let touch = null;
+    el.addEventListener('touchstart', e => {
+      touch = e.touches.length === 1 ? e.touches[0] : null;
+    }, {passive:true});
+    el.addEventListener('touchend', e => {
+      if (!touch || (zoom.open && zoom.classList.contains('big'))) return;
+      const dx = e.changedTouches[0].clientX - touch.clientX;
+      const dy = e.changedTouches[0].clientY - touch.clientY;
+      touch = null;
+      if (Math.abs(dx) < 48 || Math.abs(dx) < 1.5 * Math.abs(dy)) return;
+      const step = dx < 0 ? 1 : -1;
+      if (el.matches('.hero')) hero(step);
+      else slide(current() + step);
+    }, {passive:true});
+  }
+})();
