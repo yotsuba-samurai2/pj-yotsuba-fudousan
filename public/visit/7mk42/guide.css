@@ -30,7 +30,13 @@ h1,h2,h3,p,dl,dd,ol,figure{margin:0}h1,h2{font-family:var(--serif);font-weight:6
 .hero :is(a,button){pointer-events:auto}
 .hero time{gap:12px;font-weight:500;letter-spacing:.04em}
 h1{font-size:clamp(2.8rem,4.55vw,4.65rem);margin:21px 0 16px;text-shadow:0 2px 18px #0a24132b}
-.hero p{font-size:clamp(16px,1.28vw,20px);max-width:39em;text-shadow:0 1px 6px #1a211c99}
+.hero p{font-size:clamp(16px,1.28vw,20px);max-width:34em;text-wrap:pretty;text-shadow:0 1px 6px #061610}
+.criteria{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 40px;align-items:start;padding-block:28px;font-size:15px;line-height:1.8}
+.criteria h2{font-size:21px;line-height:1.4}
+.criteria p+p{margin-top:5px}
+.criteria .delivery{border-left:3px solid #88ad8d;padding-left:13px;margin-top:12px;color:var(--pine);font-size:14px}
+.handover{font-size:13px;color:var(--pine);margin-top:6px;line-height:1.5}
+@media(max-width:850px){.criteria{grid-template-columns:1fr;gap:10px;padding-block:22px;font-size:14px}.criteria h2{font-size:19px}.criteria .delivery{font-size:13px}}
 .hero .cta{background:#fff;color:var(--pine);margin-top:32px;padding:15px 26px;gap:31px}
 .hero figcaption,.controls{position:absolute;bottom:28px;right:max(5.5%,(100% - 1200px)/2);height:44px;display:flex;align-items:center}
 .hero figcaption{right:max(calc(5.5% + 210px), (100% - 1200px)/2 + 210px);font-size:14px}
