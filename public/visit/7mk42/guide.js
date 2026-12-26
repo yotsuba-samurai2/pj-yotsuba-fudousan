@@ -19,10 +19,60 @@
   const slides = () => all('.thumbs button', gallery());
   const current = () => slides().findIndex(selected);
 
-  // Count successful opens via same-origin static requests. Returning to an
-  // already open dialog, zooming and changing photos do not call this.
   const language = document.documentElement.lang.split('-')[0];
   const propertyCodes = new Map(cards.map(card => [card.dataset.key, card.dataset.code]));
+
+  // Budget estimates use the displayed asking price, not the tax or commission base.
+  const costs = one('#cost-dialog');
+  function formatYen(yen) {
+    if (language === 'es') return yen.toLocaleString('es-ES') + ' JPY';
+    const hundredMillions = Math.floor(yen / 100000000);
+    const tenThousands = (yen % 100000000) / 10000;
+    const high = hundredMillions ? hundredMillions + (language === 'ja' ? '億' : '亿') : '';
+    const low = tenThousands ? tenThousands.toLocaleString('ja-JP', { maximumFractionDigits: 4 }) + '万' : '';
+    return high + low + (language === 'ja' ? '円' : '日元');
+  }
+
+  // Reuse the localized rows in the example, property details and comparison table.
+  for (const price of all('.detail .value[data-yen]')) {
+    const yen = Number(price.dataset.yen);
+    if (!Number.isSafeInteger(yen) || yen <= 0) continue;
+    const estimate = Math.round(yen * 8 / 100);
+    const panel = document.createElement('div');
+    panel.className = 'property-budget';
+    const lines = one('#costs .budget-lines').cloneNode(true);
+    const [expenses, total] = all('dd', lines);
+    expenses.textContent = formatYen(estimate);
+    total.textContent = formatYen(yen + estimate);
+    panel.append(lines);
+    if (price.dataset.priceNote) {
+      const note = document.createElement('p');
+      note.className = 'price-note';
+      note.textContent = price.dataset.priceNote;
+      panel.append(note);
+    }
+    panel.append(one('#cost-link').content.cloneNode(true));
+    price.after(panel);
+  }
+
+  function showCosts(copy) {
+    // Keep the original dialog open so returning preserves the scroll position and photo.
+    one('#cost-name', costs).textContent = one('h2', copy).textContent;
+    const base = one('#costs .base-price').cloneNode(true);
+    one('strong', base).textContent = one('.value', copy).textContent;
+    const summary = one('.budget-example', costs);
+    summary.replaceChildren(base, one('.budget-lines', copy).cloneNode(true));
+    const note = one('.price-note', copy);
+    if (note) summary.append(note.cloneNode(true));
+    if (!one('.cost-notes', costs)) {
+      one('.cost-content', costs).append(one('#costs .cost-notes').cloneNode(true));
+    }
+    costs.showModal();
+    costs.scrollTop = 0;
+  }
+
+  // Count successful opens via same-origin static requests. Returning to an
+  // already open dialog, zooming and changing photos do not call this.
   function countOpen(key, kind) {
     const code = propertyCodes.get(key);
     if (location.protocol === 'file:' || !/^(ja|zh|es)$/.test(language) || !/^[A-L]$/.test(code)) return;
@@ -175,6 +225,7 @@
         break;
       }
       case 'page-top': goToTop(); break;
+      case 'costs': showCosts(btn.closest('.copy')); break;
       case 'to-detail': {
         const detail = document.getElementById(key);
         if (detail.open) btn.closest('dialog').close();
@@ -239,7 +290,7 @@
     }
   });
   document.addEventListener('keydown', event => {
-    if (event.target.closest('.neighborhood') || zoom.classList.contains('mapview') || !gallery() || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+    if (costs?.open || event.target.closest('.neighborhood') || zoom.classList.contains('mapview') || !gallery() || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
     event.preventDefault();
     slide(current() + (event.key === 'ArrowRight' ? 1 : -1));
   });
