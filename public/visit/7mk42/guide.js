@@ -19,6 +19,20 @@
   const slides = () => all('.thumbs button', gallery());
   const current = () => slides().findIndex(selected);
 
+  // Count successful opens via same-origin static requests. Returning to an
+  // already open dialog, zooming and changing photos do not call this.
+  const language = document.documentElement.lang.split('-')[0];
+  const propertyCodes = new Map(cards.map(card => [card.dataset.key, card.dataset.code]));
+  function countOpen(key, kind) {
+    const code = propertyCodes.get(key);
+    if (location.protocol === 'file:' || !/^(ja|zh|es)$/.test(language) || !/^[A-L]$/.test(code)) return;
+    if (!window.fetch) return;
+    void fetch(`./views/${language}/${kind}/${code}.txt`, {
+      mode: 'same-origin', credentials: 'omit', referrerPolicy: 'no-referrer',
+      cache: 'no-store', keepalive: true,
+    }).catch(() => {}); // Never block a viewing or retry a failed count.
+  }
+
   function filter(tab) {
     for (const button of all('.tabs button')) button.setAttribute('aria-pressed', button === tab);
     const group = tab.dataset.filter;
@@ -59,7 +73,9 @@
 
   function show(id, src) {
     const modal = document.getElementById(id);
+    if (modal.open) return;
     modal.showModal();
+    countOpen(id, 'detail');
     modal.scrollTop = 0;
     for (const img of all('img[data-thumb]', modal)) {
       if (img.closest('button').parentElement.children.length < 8 || Array.from(img.closest('button').parentElement.children).indexOf(img.closest('button')) < 5) img.loading = 'eager';
@@ -176,6 +192,7 @@
         const img = one('[data-map]', box);
         if (!img.hasAttribute('src')) img.src = img.dataset.map;
         box.showModal();
+        countOpen(key, 'area');
         box.scrollTop = 0;
         break;
       }
