@@ -1,9 +1,94 @@
 {
   "dryRun": false,
-  "runAt": "2026-12-25T09:47:04.485Z",
-  "todayJst": "2026-12-25",
-  "targets": [],
+  "runAt": "2026-12-26T09:19:34.190Z",
+  "todayJst": "2026-12-26",
+  "targets": [
+    {
+      "key": "labor:ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental",
+      "business": "labor",
+      "slug": "ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental",
+      "title": "遺品整理業の労務——重量物・腰痛・単独作業・心の負担にどう備えるか",
+      "date": "2026-12-25",
+      "category": "労災・安全衛生",
+      "path": "/labor/column/ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental"
+    },
+    {
+      "key": "labor:menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu",
+      "business": "labor",
+      "slug": "menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu",
+      "title": "面貸し（ブース貸し）美容師は業務委託でよいのか——労働者性と社会保険",
+      "date": "2026-12-25",
+      "category": "労働法の基本",
+      "path": "/labor/column/menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu"
+    },
+    {
+      "key": "legal:ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho",
+      "business": "legal",
+      "slug": "ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho",
+      "title": "遺品整理業を始めたい——つまずくのは一般廃棄物の収集運搬許可",
+      "date": "2026-12-25",
+      "category": "許認可・開業の手続き（行政書士の実務から）",
+      "path": "/legal/column/ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho"
+    },
+    {
+      "key": "legal:isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen",
+      "business": "legal",
+      "slug": "isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen",
+      "title": "遺産分割前でも引き出せる？預貯金の払戻し制度と上限を整理する",
+      "date": "2026-12-25",
+      "category": "相続の手続き（行政書士の実務から）",
+      "path": "/legal/column/isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen"
+    },
+    {
+      "key": "realestate:seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku",
+      "business": "realestate",
+      "slug": "seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku",
+      "title": "認知症の親の自宅を売る前に。居住用不動産の処分には家裁の許可がいる",
+      "date": "2026-12-25",
+      "category": "相続",
+      "path": "/column/seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku"
+    },
+    {
+      "key": "realestate:souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku",
+      "business": "realestate",
+      "slug": "souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku",
+      "title": "配偶者居住権が付いた実家、売れない？登記と売却の制約を整理する",
+      "date": "2026-12-25",
+      "category": "相続",
+      "path": "/column/souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku"
+    }
+  ],
   "held": [
+    {
+      "key": "labor:shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu",
+      "business": "labor",
+      "slug": "shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu",
+      "title": "障害者雇用納付金・調整金・報奨金の申告はどうする？法定雇用率2.7%引上げ後の実務",
+      "date": "2026-12-21",
+      "category": "障害者雇用",
+      "path": "/labor/column/shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu",
+      "id": "ef4f8478-987f-483f-9d86-71c09013858b"
+    },
+    {
+      "key": "realestate:souzoku-nochi-bank-chukan-kanri-kiko-riyoken-shoukei-kaiyaku-baikyaku",
+      "business": "realestate",
+      "slug": "souzoku-nochi-bank-chukan-kanri-kiko-riyoken-shoukei-kaiyaku-baikyaku",
+      "title": "農地バンク（農地中間管理機構）に貸している農地を相続したら？契約の承継・中途解約・売却の進め方",
+      "date": "2026-12-21",
+      "category": "相続",
+      "path": "/column/souzoku-nochi-bank-chukan-kanri-kiko-riyoken-shoukei-kaiyaku-baikyaku",
+      "id": "67700057-629f-4a23-984d-0a83c4ac97f5"
+    },
+    {
+      "key": "realestate:wedding-hiroen-kaijo-bukken-youto-chiiki-inshoku-shobo",
+      "business": "realestate",
+      "slug": "wedding-hiroen-kaijo-bukken-youto-chiiki-inshoku-shobo",
+      "title": "結婚式場・ゲストハウスウェディング会場を開くとき、物件は何を確認する？用途地域・用途変更・飲食と消防",
+      "date": "2026-12-21",
+      "category": "投資・事業用不動産",
+      "path": "/column/wedding-hiroen-kaijo-bukken-youto-chiiki-inshoku-shobo",
+      "id": "50c47246-fdfe-44de-b633-4fae81de0c79"
+    },
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
       "business": "labor",
@@ -1217,11 +1302,199 @@
       "qualityHoldReasons": [
         "公開レビュー記録が未登録です"
       ]
+    },
+    {
+      "key": "labor:homon-kaigo-touroku-helper-idou-taiki-roudoujikan",
+      "business": "labor",
+      "slug": "homon-kaigo-touroku-helper-idou-taiki-roudoujikan",
+      "title": "訪問介護の登録ヘルパー──移動・待機・キャンセルの時間は、労働時間になるのか",
+      "date": "2026-12-19",
+      "category": "労働時間",
+      "path": "/labor/column/homon-kaigo-touroku-helper-idou-taiki-roudoujikan",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "labor:saiyo-naitei-torikeshi-nyusha-mae-kenshu-chingin",
+      "business": "labor",
+      "slug": "saiyo-naitei-torikeshi-nyusha-mae-kenshu-chingin",
+      "title": "採用内定は取り消せるのか──内定の法的性質と、入社前研修の賃金",
+      "date": "2026-12-19",
+      "category": "採用と雇用",
+      "path": "/labor/column/saiyo-naitei-torikeshi-nyusha-mae-kenshu-chingin",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "legal:kinosei-hyoji-shokuhin-todokede-tokuho-chigai",
+      "business": "legal",
+      "slug": "kinosei-hyoji-shokuhin-todokede-tokuho-chigai",
+      "title": "機能性表示食品の届出は何をそろえるのか｜トクホ・栄養機能食品との違いと、広告で言えること",
+      "date": "2026-12-19",
+      "category": "許認可の手続き（行政書士の実務から）",
+      "path": "/legal/column/kinosei-hyoji-shokuhin-todokede-tokuho-chigai",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "legal:souzokubun-houki-souzoku-houki-chigai-tetsuzuki",
+      "business": "legal",
+      "slug": "souzokubun-houki-souzoku-houki-chigai-tetsuzuki",
+      "title": "「相続分の放棄」と「相続放棄」はどう違うのか｜借金は消えるのか、書面はどう整えるのか",
+      "date": "2026-12-19",
+      "category": "相続の手続き（行政書士の実務から）",
+      "path": "/legal/column/souzokubun-houki-souzoku-houki-chigai-tetsuzuki",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "realestate:dobutsu-byoin-juuiryo-bukken-youto-haisui-boon",
+      "business": "realestate",
+      "slug": "dobutsu-byoin-juuiryo-bukken-youto-haisui-boon",
+      "title": "動物病院の物件は、契約前に何を確認するのか──用途地域・用途変更・排水と、開設届の主体",
+      "date": "2026-12-19",
+      "category": "投資・事業用不動産",
+      "path": "/column/dobutsu-byoin-juuiryo-bukken-youto-haisui-boon",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "realestate:souzoku-seisan-ryokuchi-tokutei-nozei-yuyo-kaitori-baikyaku",
+      "business": "realestate",
+      "slug": "souzoku-seisan-ryokuchi-tokutei-nozei-yuyo-kaitori-baikyaku",
+      "title": "相続した農地が「生産緑地」だった──特定生産緑地・納税猶予・買取申出と、売る順番",
+      "date": "2026-12-19",
+      "category": "相続",
+      "path": "/column/souzoku-seisan-ryokuchi-tokutei-nozei-yuyo-kaitori-baikyaku",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "labor:kogaku-ryoyohi-gendogaku-nintei-tasukai-gassan-roumu",
+      "business": "labor",
+      "slug": "kogaku-ryoyohi-gendogaku-nintei-tasukai-gassan-roumu",
+      "title": "高額療養費制度の実務──限度額適用認定証・多数回該当・世帯合算のしくみ",
+      "date": "2026-12-20",
+      "category": "健康保険",
+      "path": "/labor/column/kogaku-ryoyohi-gendogaku-nintei-tasukai-gassan-roumu",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "labor:rosai-merit-sei-hokenryoritsu-fufuku-2023-roumu",
+      "business": "labor",
+      "slug": "rosai-merit-sei-hokenryoritsu-fufuku-2023-roumu",
+      "title": "労災保険のメリット制──保険料率が増減するしくみと、事業主が争える範囲（2023年通達・2024年最高裁）",
+      "date": "2026-12-20",
+      "category": "労災保険",
+      "path": "/labor/column/rosai-merit-sei-hokenryoritsu-fufuku-2023-roumu",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "legal:joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare",
+      "business": "legal",
+      "slug": "joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare",
+      "title": "浄化槽の保守点検業登録と清掃業許可はどう取る？条例登録と市町村許可の違い",
+      "date": "2026-12-23",
+      "category": "許認可・開業の手続き（行政書士の実務から）",
+      "path": "/legal/column/joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "realestate:chugokugo-pro-genjo-kaifuku-shikikin-seisan-guideline-chintai",
+      "business": "realestate",
+      "slug": "chugokugo-pro-genjo-kaifuku-shikikin-seisan-guideline-chintai",
+      "title": "中文・海外オーナーが日本で賃貸を貸すとき、原状回復と敷金精算はどう扱う？退去時のガイドライン局面を貸主目線で整理",
+      "date": "2026-12-23",
+      "category": "投資・事業用不動産",
+      "path": "/column/chugokugo-pro-genjo-kaifuku-shikikin-seisan-guideline-chintai",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
+    },
+    {
+      "key": "realestate:ninkagai-hoiku-kigyoshudo-baby-hotel-bukken-todokede-kijun",
+      "business": "realestate",
+      "slug": "ninkagai-hoiku-kigyoshudo-baby-hotel-bukken-todokede-kijun",
+      "title": "認可外保育施設（企業主導型・ベビーホテル）の物件はどこまで確認すればよい？用途地域・指導監督基準・59条の2の届出",
+      "date": "2026-12-23",
+      "category": "投資・事業用不動産",
+      "path": "/column/ninkagai-hoiku-kigyoshudo-baby-hotel-bukken-todokede-kijun",
+      "qualityHoldReasons": [
+        "公開レビュー記録が未登録です"
+      ]
     }
   ],
   "scheduled": [],
   "ok": false,
-  "published": [],
+  "published": [
+    {
+      "key": "labor:ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental",
+      "business": "labor",
+      "slug": "ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental",
+      "title": "遺品整理業の労務——重量物・腰痛・単独作業・心の負担にどう備えるか",
+      "date": "2026-12-25",
+      "category": "労災・安全衛生",
+      "path": "/labor/column/ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental"
+    },
+    {
+      "key": "labor:menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu",
+      "business": "labor",
+      "slug": "menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu",
+      "title": "面貸し（ブース貸し）美容師は業務委託でよいのか——労働者性と社会保険",
+      "date": "2026-12-25",
+      "category": "労働法の基本",
+      "path": "/labor/column/menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu"
+    },
+    {
+      "key": "legal:ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho",
+      "business": "legal",
+      "slug": "ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho",
+      "title": "遺品整理業を始めたい——つまずくのは一般廃棄物の収集運搬許可",
+      "date": "2026-12-25",
+      "category": "許認可・開業の手続き（行政書士の実務から）",
+      "path": "/legal/column/ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho"
+    },
+    {
+      "key": "legal:isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen",
+      "business": "legal",
+      "slug": "isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen",
+      "title": "遺産分割前でも引き出せる？預貯金の払戻し制度と上限を整理する",
+      "date": "2026-12-25",
+      "category": "相続の手続き（行政書士の実務から）",
+      "path": "/legal/column/isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen"
+    },
+    {
+      "key": "realestate:seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku",
+      "business": "realestate",
+      "slug": "seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku",
+      "title": "認知症の親の自宅を売る前に。居住用不動産の処分には家裁の許可がいる",
+      "date": "2026-12-25",
+      "category": "相続",
+      "path": "/column/seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku"
+    },
+    {
+      "key": "realestate:souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku",
+      "business": "realestate",
+      "slug": "souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku",
+      "title": "配偶者居住権が付いた実家、売れない？登記と売却の制約を整理する",
+      "date": "2026-12-25",
+      "category": "相続",
+      "path": "/column/souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku"
+    }
+  ],
+  "skipped": [],
   "errors": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1626,9 +1899,53 @@
     {
       "key": "realestate:souzoku-unyogata-hotel-kubun-shoyu-unei-itaku-baikyaku",
       "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:homon-kaigo-touroku-helper-idou-taiki-roudoujikan",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:saiyo-naitei-torikeshi-nyusha-mae-kenshu-chingin",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "legal:kinosei-hyoji-shokuhin-todokede-tokuho-chigai",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "legal:souzokubun-houki-souzoku-houki-chigai-tetsuzuki",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "realestate:dobutsu-byoin-juuiryo-bukken-youto-haisui-boon",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "realestate:souzoku-seisan-ryokuchi-tokutei-nozei-yuyo-kaitori-baikyaku",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:kogaku-ryoyohi-gendogaku-nintei-tasukai-gassan-roumu",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "labor:rosai-merit-sei-hokenryoritsu-fufuku-2023-roumu",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "legal:joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "realestate:chugokugo-pro-genjo-kaifuku-shikikin-seisan-guideline-chintai",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
+    },
+    {
+      "key": "realestate:ninkagai-hoiku-kigyoshudo-baby-hotel-bukken-todokede-kijun",
+      "message": "品質確認待ち：公開レビュー記録が未登録です"
     }
   ],
-  "blocked": "101本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "held",
+  "blocked": "112本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
+  "outcome": "partial",
   "httpStatus": "409"
 }
