@@ -193,3 +193,10 @@ td button{color:var(--green);font-size:17px;text-align:left;font-weight:650}
 :lang(es) th:first-child{min-width:112px;overflow-wrap:normal}
 :lang(es) .copy dl>div{grid-template-columns:minmax(100px,26%) 1fr}
 @media(max-width:374px){:lang(es) .tabs button{font-size:12px;padding:7px}.tabs{gap:3px}:lang(es) .tray span{max-width:94px}}
+
+/* Construction and renovation scope */
+.condition{position:absolute;top:13px;left:14px;max-width:calc(100% - 28px);display:inline-flex;flex-wrap:wrap;gap:3px 8px;align-items:center;background:#f1fff3;color:#0b572f;border:1px solid #ffffffb8;border-radius:5px;box-shadow:0 1px 7px #14251e22;padding:5px 10px;font-size:13px;line-height:1.45;font-weight:650}
+.condition small{font-size:12px;font-weight:500;line-height:1.3;border-left:1px solid #0003;padding-left:8px}
+.condition.rooms,.condition.both{background:#edf5ff;color:#173e63}
+.condition.partial{background:#fff5df;color:#734609}
+@media(max-width:480px){.condition{top:11px;left:11px;max-width:calc(100% - 22px);padding:5px 8px;font-size:12px}.condition small{font-size:11px}}
