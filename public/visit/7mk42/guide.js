@@ -5,6 +5,11 @@
   const cards = all('.card');
   const figures = all('.hero figure');
   const zoom = one('#zoom');
+  const initialZoomLabel = zoom.getAttribute('aria-label');
+  zoom.addEventListener('close', () => {
+    zoom.classList.remove('big', 'mapview');
+    zoom.setAttribute('aria-label', initialZoomLabel);
+  });
   const tray = one('.tray');
   const comparison = one('#compare');
   const choices = new Set();
@@ -132,6 +137,35 @@
     const key = btn.closest('[data-key]')?.dataset.key;
     const action = btn.dataset.action;
     switch (action) {
+      case 'to-class':
+      case 'to-health': {
+        const box = btn.closest('dialog');
+        const heading = one(action === 'to-class' ? '.to-class' : '.life h3', box);
+        heading.focus({preventScroll:true});
+        heading.scrollIntoView({block:'start'});
+        break;
+      }
+      case 'area': {
+        const box = document.getElementById('area-' + key);
+        const img = one('[data-map]', box);
+        if (!img.hasAttribute('src')) img.src = img.dataset.map;
+        box.showModal();
+        box.scrollTop = 0;
+        break;
+      }
+      case 'map': {
+        const original = one('img', btn);
+        const img = one('img', zoom);
+        img.src = original.src;
+        img.alt = original.alt;
+        one('span', zoom).textContent = original.alt;
+        zoom.classList.remove('big');
+        zoom.classList.add('mapview');
+        zoom.setAttribute('aria-label', original.alt);
+        zoom.showModal();
+        one('div', zoom).scrollTo(0, 0);
+        break;
+      }
       case 'tab': filter(btn); break;
       case 'open': show(key, btn.closest('figure')?.querySelector('img').getAttribute('src')); break;
       case 'close': btn.closest('dialog').close(); break;
@@ -162,7 +196,7 @@
     }
   });
   document.addEventListener('keydown', event => {
-    if (!gallery() || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+    if (one('.neighborhood[open]') || !gallery() || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
     event.preventDefault();
     slide(current() + (event.key === 'ArrowRight' ? 1 : -1));
   });
@@ -172,7 +206,7 @@
       touch = e.touches.length === 1 ? e.touches[0] : null;
     }, {passive:true});
     el.addEventListener('touchend', e => {
-      if (!touch || (zoom.open && zoom.classList.contains('big'))) return;
+      if (zoom.classList.contains('mapview') || !touch || (zoom.open && zoom.classList.contains('big'))) return;
       const dx = e.changedTouches[0].clientX - touch.clientX;
       const dy = e.changedTouches[0].clientY - touch.clientY;
       touch = null;
