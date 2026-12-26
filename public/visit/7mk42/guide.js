@@ -37,7 +37,7 @@
   for (const price of all('.detail .value[data-yen]')) {
     const yen = Number(price.dataset.yen);
     if (!Number.isSafeInteger(yen) || yen <= 0) continue;
-    const estimate = Math.round(yen * 8 / 100);
+    const estimate = Math.round(yen * 6 / 100);
     const panel = document.createElement('div');
     panel.className = 'property-budget';
     const lines = one('#costs .budget-lines').cloneNode(true);
