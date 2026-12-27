@@ -1,63 +1,8 @@
 {
   "dryRun": false,
-  "runAt": "2026-12-26T09:19:34.190Z",
-  "todayJst": "2026-12-26",
-  "targets": [
-    {
-      "key": "labor:ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental",
-      "business": "labor",
-      "slug": "ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental",
-      "title": "遺品整理業の労務——重量物・腰痛・単独作業・心の負担にどう備えるか",
-      "date": "2026-12-25",
-      "category": "労災・安全衛生",
-      "path": "/labor/column/ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental"
-    },
-    {
-      "key": "labor:menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu",
-      "business": "labor",
-      "slug": "menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu",
-      "title": "面貸し（ブース貸し）美容師は業務委託でよいのか——労働者性と社会保険",
-      "date": "2026-12-25",
-      "category": "労働法の基本",
-      "path": "/labor/column/menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu"
-    },
-    {
-      "key": "legal:ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho",
-      "business": "legal",
-      "slug": "ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho",
-      "title": "遺品整理業を始めたい——つまずくのは一般廃棄物の収集運搬許可",
-      "date": "2026-12-25",
-      "category": "許認可・開業の手続き（行政書士の実務から）",
-      "path": "/legal/column/ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho"
-    },
-    {
-      "key": "legal:isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen",
-      "business": "legal",
-      "slug": "isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen",
-      "title": "遺産分割前でも引き出せる？預貯金の払戻し制度と上限を整理する",
-      "date": "2026-12-25",
-      "category": "相続の手続き（行政書士の実務から）",
-      "path": "/legal/column/isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen"
-    },
-    {
-      "key": "realestate:seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku",
-      "business": "realestate",
-      "slug": "seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku",
-      "title": "認知症の親の自宅を売る前に。居住用不動産の処分には家裁の許可がいる",
-      "date": "2026-12-25",
-      "category": "相続",
-      "path": "/column/seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku"
-    },
-    {
-      "key": "realestate:souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku",
-      "business": "realestate",
-      "slug": "souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku",
-      "title": "配偶者居住権が付いた実家、売れない？登記と売却の制約を整理する",
-      "date": "2026-12-25",
-      "category": "相続",
-      "path": "/column/souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku"
-    }
-  ],
+  "runAt": "2026-12-27T09:44:20.778Z",
+  "todayJst": "2026-12-27",
+  "targets": [],
   "held": [
     {
       "key": "labor:shogaisha-koyo-nofukin-chouseikin-houshokin-shinkoku-roumu",
@@ -1438,63 +1383,7 @@
   ],
   "scheduled": [],
   "ok": false,
-  "published": [
-    {
-      "key": "labor:ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental",
-      "business": "labor",
-      "slug": "ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental",
-      "title": "遺品整理業の労務——重量物・腰痛・単独作業・心の負担にどう備えるか",
-      "date": "2026-12-25",
-      "category": "労災・安全衛生",
-      "path": "/labor/column/ihin-seiri-gyo-roumu-juuryobutsu-yotsu-yobou-tandoku-sagyo-mental"
-    },
-    {
-      "key": "labor:menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu",
-      "business": "labor",
-      "slug": "menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu",
-      "title": "面貸し（ブース貸し）美容師は業務委託でよいのか——労働者性と社会保険",
-      "date": "2026-12-25",
-      "category": "労働法の基本",
-      "path": "/labor/column/menkashi-booth-kashi-biyoshi-gyomuitaku-roudoushasei-shakaihoken-roumu"
-    },
-    {
-      "key": "legal:ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho",
-      "business": "legal",
-      "slug": "ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho",
-      "title": "遺品整理業を始めたい——つまずくのは一般廃棄物の収集運搬許可",
-      "date": "2026-12-25",
-      "category": "許認可・開業の手続き（行政書士の実務から）",
-      "path": "/legal/column/ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho"
-    },
-    {
-      "key": "legal:isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen",
-      "business": "legal",
-      "slug": "isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen",
-      "title": "遺産分割前でも引き出せる？預貯金の払戻し制度と上限を整理する",
-      "date": "2026-12-25",
-      "category": "相続の手続き（行政書士の実務から）",
-      "path": "/legal/column/isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen"
-    },
-    {
-      "key": "realestate:seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku",
-      "business": "realestate",
-      "slug": "seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku",
-      "title": "認知症の親の自宅を売る前に。居住用不動産の処分には家裁の許可がいる",
-      "date": "2026-12-25",
-      "category": "相続",
-      "path": "/column/seinen-kouken-kyojuyo-fudosan-shobun-kyoka-859jo3-ninchisho-oya-jitaku"
-    },
-    {
-      "key": "realestate:souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku",
-      "business": "realestate",
-      "slug": "souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku",
-      "title": "配偶者居住権が付いた実家、売れない？登記と売却の制約を整理する",
-      "date": "2026-12-25",
-      "category": "相続",
-      "path": "/column/souzoku-haigusha-kyojuken-1028jo-touki-baikyaku-seiyaku"
-    }
-  ],
-  "skipped": [],
+  "published": [],
   "errors": [
     {
       "key": "labor:insatsu-gyo-kaigyo-roumu-yuuki-youzai-shinya-anzen-eisei",
@@ -1946,6 +1835,6 @@
     }
   ],
   "blocked": "112本は品質確認待ちのため自動公開しません。記事別の理由を確認してください。forceでも解除しません。",
-  "outcome": "partial",
+  "outcome": "held",
   "httpStatus": "409"
 }
