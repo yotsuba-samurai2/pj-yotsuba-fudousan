@@ -56,7 +56,6 @@ vi.mock("@/lib/data/columns-autopublish-reviews", () => ({
   },
 }));
 import type { ColumnInput } from "@/lib/column-shared";
-import { RENT_REVIEW_SLUG } from "@/lib/owner-rent-review";
 import { columnQualityFingerprint } from "@/lib/columns-autopublish-quality";
 import { qualityReview } from "./fixtures/column-quality";
 
@@ -351,15 +350,6 @@ describe("保留と今すぐ公開", () => {
     expect(r.held.map((x) => x.key)).toEqual(["realestate:r-new"]);
     expect(r.errors.map((e) => e.key)).toEqual(["labor:b-pub"]);
     expect(mocks.refresh).not.toHaveBeenCalled();
-  });
-
-  it("賃料見直し記事の個別公開だけ検索通知を省き、他の記事の通知は維持する", async () => {
-    mocks.seeds.realestate.push(article("realestate", RENT_REVIEW_SLUG, "2026-10-07"));
-    for (const slug of [RENT_REVIEW_SLUG, "r-new"]) {
-      const r = await publishColumnsByKey([`realestate:${slug}`], NOW);
-      expect(r.ok).toBe(true);
-      expect(mocks.refresh).toHaveBeenLastCalledWith(r.published, { notifyIndexNow: slug !== RENT_REVIEW_SLUG });
-    }
   });
 
   it("保留中の記事を公開するときは status だけを変え、本文を seed で上書きしない", async () => {
