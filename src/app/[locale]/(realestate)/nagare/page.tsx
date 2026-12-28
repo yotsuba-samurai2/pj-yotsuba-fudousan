@@ -1,3 +1,4 @@
+import { OwnerComparisonLink } from "@/components/shared/OwnerComparisonLink";
 import { PropertySearchSampleSection } from "@/components/shared/PropertySearchSample";
 // /nagare（不動産・ご依頼から引渡しまでの流れ）＝2026-08-11 新設（浦松指示）
 //
@@ -231,6 +232,7 @@ export default function Page() {
             買主を探して売る方法です。ご相談から引渡しまで、おおむね3〜6か月をみていただきます。買主が現れるまでの期間が読めないのが、この方法の性質です。
           </p>
           <StepList steps={STEPS_BAIKYAKU} />
+          <OwnerComparisonLink locale="ja" />
         </div>
 
         <div>

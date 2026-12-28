@@ -1,3 +1,4 @@
+import { OwnerComparisonLink } from "@/components/shared/OwnerComparisonLink";
 import Link from "next/link";
 import { addLocalePrefix } from "@/lib/locale";
 import { NonresidentPropertyReview } from "@/components/legal/NonresidentCompanyReview";
@@ -10,6 +11,7 @@ import { BlogPostingJsonLd } from "@/components/seo/BlogPostingJsonLd";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { FAQJsonLd } from "@/components/seo/FAQJsonLd";
 import { SpeakableJsonLd } from "@/components/seo/SpeakableJsonLd";
+import { RENT_REVIEW_SLUG } from "@/lib/owner-rent-review";
 import { consultationCopy } from "@/lib/shared/consultation-copy";
 import { CtaBand } from "@/components/shared/CtaBand";
 import { resolveRealestateColumnCta } from "@/lib/column-shared";
@@ -77,7 +79,10 @@ export default async function ColumnDetailPage({ params }: Props) {
   };
 
   // Find prev/next
-  const allColumns = await getColumns(locale);
+  // この原稿の案内先は本文中の相談ページに限定し、更新で変わる前後・関連記事は表示しない。
+  const isRentReview = slug === RENT_REVIEW_SLUG;
+  const labelLocale = isRentReview ? locale : "ja";
+  const allColumns = isRentReview ? [] : await getColumns(locale);
   const sorted = [...allColumns].sort((a, b) => b.date.localeCompare(a.date));
   const idx = sorted.findIndex((c) => c.slug === slug);
   const prev = idx < sorted.length - 1 ? sorted[idx + 1] : null;
@@ -111,13 +116,13 @@ export default async function ColumnDetailPage({ params }: Props) {
         image={illustration.src}
         locale={locale}
       />
-      <BreadcrumbJsonLd businessKey="realestate" items={[
-        { name: "ホーム", href: "/" },
-        { name: "コラム", href: "/column" },
+      <BreadcrumbJsonLd businessKey="realestate" locale={labelLocale} items={[
+        { name: { ja: "ホーム", en: "Home", "zh-tw": "首頁", zh: "首页" }[labelLocale], href: "/" },
+        { name: { ja: "コラム", en: "Articles", "zh-tw": "專欄", zh: "专栏" }[labelLocale], href: "/column" },
         { name: col.title, href: `/column/${col.slug}` },
       ]} />
       {col.faq && col.faq.length > 0 && <FAQJsonLd items={col.faq} />}
-      <SpeakableJsonLd businessKey="realestate" path={`/column/${col.slug}`} headline={col.title} summary={col.excerpt} />
+      <SpeakableJsonLd businessKey="realestate" locale={labelLocale} path={`/column/${col.slug}`} headline={col.title} summary={col.excerpt} />
       <ColumnDetailContent
         col={col}
         prev={prev}
@@ -127,7 +132,10 @@ export default async function ColumnDetailPage({ params }: Props) {
         // 2026-09-23：既存コラム → 受け皿（/wakeari 配下）の1本。対応表（WAKEARI_HUB_BY_COLUMN_SLUG）に無い slug は何も出ない。
         // 受け皿は ja 先行公開のため ja のときだけ渡す（他ロケールに存在しないページへのリンクを作らない）。
         wakeariHubSlug={locale === "ja" ? slug : undefined}
-        afterBody={<>
+        afterBody={isRentReview ? null : <>
+          {["kaigai-kyoju-fudosan-kanri-chinese", "satei-gaku-to-fuda-chigai", "overseas-owners-guide-japan-real-estate-sale"].includes(slug) && (
+            <OwnerComparisonLink locale={locale} />
+          )}
           {slug === "souzoku-jikka-zanchibutsu-ihin-genkyo-uri" && (
             <aside className="my-8 rounded-xl border border-border bg-surface p-4">
               <Link href={addLocalePrefix("/souzoku/akiya", locale)} className="font-semibold text-primary underline">

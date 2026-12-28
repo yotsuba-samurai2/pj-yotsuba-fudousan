@@ -4,6 +4,8 @@ import { LocaleLink as Link } from "@/components/ui/LocaleLink";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { useTranslation } from "@/hooks/useTranslation";
+import { OWNER_COMPARISON_PATH, RENT_REVIEW_SLUG } from "@/lib/owner-rent-review";
+import { addLocalePrefix } from "@/lib/locale";
 import { consultationPath } from "@/lib/shared/consultation-path";
 import ColumnBody from "@/components/column/ColumnBody";
 import {
@@ -36,6 +38,11 @@ const RELATED_HEADING: Record<string, string> = {
 
 export default function ColumnDetailContent({ col, prev, next, related, illustration, wakeariHubSlug, afterBody }: Props) {
   const { t, locale } = useTranslation();
+  // 翻訳原稿の絶対URLもローカル確認時は同一オリジンで開く。
+  const comparisonPath = addLocalePrefix(OWNER_COMPARISON_PATH, locale);
+  const content = col.slug === RENT_REVIEW_SLUG
+    ? col.content.replace(`(https://luck428.com${comparisonPath})`, `(${comparisonPath})`)
+    : col.content;
   const articleContact = consultationPath("/column/" + col.slug, locale);
 
   return (
@@ -83,12 +90,12 @@ export default function ColumnDetailContent({ col, prev, next, related, illustra
           <p className="article-summary sr-only">{col.excerpt}</p>
 
           {/* Content */}
-          <ColumnBody content={col.content} />
+          <ColumnBody content={content} />
 
           {afterBody}
 
           {/* Prev / Next */}
-          <div className="mt-16 grid gap-4 border-t border-border pt-8 sm:grid-cols-2">
+          {(prev || next) && <div className="mt-16 grid gap-4 border-t border-border pt-8 sm:grid-cols-2">
             {prev ? (
               <Link
                 href={`/column/${prev.slug}`}
@@ -115,7 +122,7 @@ export default function ColumnDetailContent({ col, prev, next, related, illustra
             ) : (
               <div />
             )}
-          </div>
+          </div>}
         </div>
       </section>
 

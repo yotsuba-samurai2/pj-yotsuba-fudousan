@@ -50,7 +50,7 @@ export function localeSwitchBasePath(pathname: string): string {
 export function consultationLocaleSuffix(base: string, search: string, hash: string): string {
   if (hash !== "#contact-form") return "";
   const allowed = base === "/legal/contact" ? ["souzoku-legal", "shogai-fukushi"]
-    : base === "/contact" ? ["souzoku", "gh-owner", "bukken-gh", "gakku", "sale"] : [];
+    : base === "/contact" ? ["souzoku", "gh-owner", "bukken-gh", "gakku", "sale", "management"] : [];
   const intents = new URLSearchParams(search).getAll("intent");
   return intents.length === 1 && allowed.includes(intents[0]) ? "?intent=" + intents[0] + hash : "";
 }

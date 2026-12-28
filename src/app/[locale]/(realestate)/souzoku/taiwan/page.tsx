@@ -13,6 +13,7 @@
 // FAQPage JSON-LD＝ja は faqJa（souzoku/foreign新設2問＋既存2問）を参照（文字列コピー禁止）。
 //   zh-tw はロケール済み items を直接渡す（Faq部品の規約＝HTMLとJSON-LDが同一itemsから生成・inLanguage=zh-Hant）。
 // hero＝bunkyo-sakura-16x9.webp（ブランド汎用）を暫定使用（専用画像TODO）。
+import { OwnerComparisonLink } from "@/components/shared/OwnerComparisonLink";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
@@ -418,6 +419,7 @@ export default async function Page() {
             ? "由四葉不動産株式会社（宅地建物取引業〔不動產交易業〕）負責從估價到出售・出租活用・管理。以文京區・茗荷谷為中心，也對應鄰近各區。"
             : "四葉不動産株式会社（宅地建物取引業）が、査定から売却・賃貸活用・管理までを担当します。文京区・茗荷谷を中心に、近隣区にも対応します。"}
         </p>
+        <OwnerComparisonLink locale={l} inherited />
          {isTw && (
           <p id="andplus-reference" className="mt-3 text-sm leading-relaxed text-text">
             延伸閱讀：<a href="https://chouchouinjapan.com/japan-real-estate-agent-for-taiwanese-ja.html" className="text-primary underline">在日本購屋時，如何選擇諮詢管道（日文）</a>。

@@ -1,3 +1,4 @@
+import { OwnerComparisonLink } from "@/components/shared/OwnerComparisonLink";
 import { RentalCampaignCta } from "@/components/bukken/RentalCampaignCta";
 import { RENTAL_CAMPAIGN_COPY } from "@/lib/rental-campaign";
 // /ryokin（不動産・料金）＝タスクB-1（2026-07-19）／多言語化＝タスクC-6-3（2026-07-19）
@@ -177,6 +178,7 @@ const JA: RyokinCopy = {
             料金がかかる場合は見積もりを提示します。
           </p>
           <FeeTable head={["内容", "料金"]} rows={OWN_ROWS.ja} />
+          <OwnerComparisonLink locale="ja" />
           <p className="mt-3 text-sm leading-relaxed text-text-muted">
             ※買取のご提案額は、物件の状態・立地・時期により幅があるため、査定のうえ個別にご提示します。賃貸管理の料率は、管理の範囲（集金・入居者対応・原状回復の手配など）により決まります。
           </p>
@@ -302,6 +304,7 @@ const EN: RyokinCopy = {
             <strong>Consultations are free — the first and every one thereafter.</strong> If a fee should apply, we will present a quotation.
           </p>
           <FeeTable head={["Service", "Fee"]} rows={OWN_ROWS.en} />
+          <OwnerComparisonLink locale="en" />
           <p className="mt-3 text-sm leading-relaxed text-text-muted">
             * A buyout figure varies with the condition, location and timing of the property, so we present it individually after an appraisal. The management rate depends on the scope of management (rent collection, tenant response, arranging restoration work and so on).
           </p>
@@ -419,6 +422,7 @@ const ZH_TW: RyokinCopy = {
             如需收費，將提出報價。
           </p>
           <FeeTable head={["項目", "費用"]} rows={OWN_ROWS["zh-tw"]} />
+          <OwnerComparisonLink locale="zh-tw" />
           <p className="mt-3 text-sm leading-relaxed text-text-muted">
             ※收購的提案金額，因物件狀況、地點與時期而有幅度，將於估價後個別提出。租賃管理的費率，依管理範圍（收租、房客對應、修繕復原的安排等）而定。
           </p>
@@ -537,6 +541,7 @@ const ZH: RyokinCopy = {
             如需收费，将提出报价。
           </p>
           <FeeTable head={["项目", "费用"]} rows={OWN_ROWS.zh} />
+          <OwnerComparisonLink locale="zh" />
           <p className="mt-3 text-sm leading-relaxed text-text-muted">
             ※收购的提案金额，因房屋状况、地点与时期而有幅度，将于估价后个别提出。租赁管理的费率，依管理范围（收租、租客对应、修缮复原的安排等）而定。
           </p>
