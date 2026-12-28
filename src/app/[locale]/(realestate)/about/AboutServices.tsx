@@ -3,6 +3,9 @@
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { LocaleLink as Link } from "@/components/ui/LocaleLink";
+import { EMAIL_COPY } from "@/components/shared/EmailContact";
+import type { LangCode } from "@/config/languages";
+import { OFFICE } from "@/lib/shared/office-public";
 import { getAboutBrandContent } from "@/lib/about-brand-content";
 
 const services = [
@@ -12,7 +15,7 @@ const services = [
 ] as const;
 const action = "inline-flex min-h-11 items-center gap-2 text-sm font-semibold underline decoration-current underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4";
 
-export function AboutServices({ locale }: { locale: string }) {
+export function AboutServices({ locale }: { locale: LangCode }) {
   const copy = getAboutBrandContent(locale);
   const laborEnabled = process.env.NEXT_PUBLIC_SR_LAUNCHED === "true";
   return (
@@ -30,8 +33,9 @@ export function AboutServices({ locale }: { locale: string }) {
               <Link href="/toushi" className="inline-flex min-h-11 items-center gap-2 rounded-sm bg-[#fff8eb] px-3 py-2 text-sm font-semibold text-[#193e31] hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
                 {copy.investmentAction}<ArrowRight size={16} aria-hidden="true" />
               </Link>
-              <a href="mailto:uramatsujoji@luck428.com" className={action}>{copy.emailAction}</a>
+              <a href={`mailto:${OFFICE.email}`} className={action}>{copy.emailAction}</a>
             </div>
+            <p data-nosnippet="" className="mt-2 text-xs leading-relaxed text-[#d0e2d3]">{EMAIL_COPY[locale].notice}</p>
           </div>
           <div className="relative aspect-video lg:aspect-auto">
             <Image src="/about-services/real-estate.png" alt="" fill sizes="(min-width: 1024px) 60vw, 100vw" className="object-cover object-[64%_center]" />

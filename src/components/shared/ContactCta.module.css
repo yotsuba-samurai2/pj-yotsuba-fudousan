@@ -7,7 +7,7 @@
   inset: auto 0 0;
   z-index: 30;
   display: grid;
-  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.45fr) repeat(2, minmax(0, 1fr));
   gap: 8px;
   padding: 4px 12px calc(4px + env(safe-area-inset-bottom, 0px));
   border-top: 1px solid var(--color-border);
@@ -30,6 +30,7 @@
   text-align: center;
   text-decoration: none;
   overflow-wrap: anywhere;
+  cursor: pointer;
 }
 .primary {
   color: white;
@@ -172,14 +173,14 @@
     flex-basis: 48px;
   }
   :global(body:has([data-guide-in-view])) .linkaOffset .linkaChip { display: none; }
-  :global(body:has([data-guide-in-view])) .sticky > a {
+  :global(body:has([data-guide-in-view])) .sticky > :is(a, button) {
     padding-inline: 6px;
     gap: 4px;
   }
 }
 @media (max-width: 359px) {
   :global(body:has([data-guide-in-view])) .sticky {
-    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.25fr) repeat(2, minmax(0, 1fr));
   }
 }
 @media (min-width: 768px) and (max-width: 1023px) {
@@ -191,7 +192,7 @@
     padding-block: 8px calc(8px + env(safe-area-inset-bottom, 0px));
     border-radius: 16px 0 0;
   }
-  :global(body:has([data-guide-in-view])) .sticky > a { min-height: 48px; }
+  :global(body:has([data-guide-in-view])) .sticky > :is(a, button) { min-height: 48px; }
   :global(body:has([data-guide-in-view])) .sticky .topic { display: none; }
 }
 .linkaTrigger:focus-visible {
@@ -222,15 +223,20 @@
   :global(footer):has(~ .sticky):has(~ .linkaOffset) .footerEnd { padding-right: 392px; }
 }
 
-/* Targeted pages keep LINE and phone alongside the form on small screens. */
+/* Keep all contact methods within reach on narrow screens. */
 @media (max-width: 767px) {
-  .sticky[data-topic] { grid-template-columns: 1.2fr 1.1fr 1fr; gap: 5px; }
-  .sticky[data-topic] > a { padding-inline: 4px; font-size: 13px; gap: 4px; }
-  .sticky[data-topic="operator"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .sticky[data-topic="operator"] > a { min-height: 44px; padding-block: 4px; }
-  .sticky[data-topic] > a svg { display: none; }
+  .sticky > :is(a, button) { padding-inline: 4px; gap: 4px; }
+  .sticky[data-topic] { grid-template-columns: 1.2fr 1.1fr 1fr 1fr; gap: 5px; }
+  .sticky[data-topic] > :is(a, button) { font-size: 13px; }
+  .sticky[data-topic] svg { display: none; }
+  .sticky[data-topic="operator"] { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .sticky[data-topic="operator"] > :is(a, button) { grid-column: span 2; min-height: 44px; padding-block: 4px; }
+  .sticky[data-topic="operator"] > a:nth-of-type(-n+2) { grid-column: span 3; }
   .sticky > a:only-of-type { grid-column: 1 / -1; }
   .inline[data-contextual] .inlineActions > a { width: 100%; }
+}
+@media (max-width: 389px) {
+  .sticky svg { display: none; }
 }
 @media print {
   :global(footer) .footerEnd { padding: 24px !important; }

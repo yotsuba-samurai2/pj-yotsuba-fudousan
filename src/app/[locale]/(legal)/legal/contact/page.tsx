@@ -1,4 +1,5 @@
 import { Phone, Printer, MapPin } from "lucide-react";
+import { EmailContact } from "@/components/shared/EmailContact";
 import { TelLink } from "@/components/shared/TelLink";
 import type { Metadata } from "next";
 import { ContactForm } from "@/components/ui/ContactForm";
@@ -63,6 +64,8 @@ export default async function LegalContactPage() {
                     </TelLink>
                   </div>
                 </div>
+
+                <EmailContact locale={locale} location="contact_page" />
 
                 <div className="flex items-start gap-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10">

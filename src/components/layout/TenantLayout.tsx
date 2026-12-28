@@ -15,6 +15,7 @@ import { useTranslation } from "@/hooks/useTranslation";
 import { tenantThemeVars } from "@/lib/tenant-theme";
 import { gaEvent } from "@/lib/gtag";
 import { normalizePath } from "@/lib/normalize-path"; // cross-links直importはC7文言のクライアント同梱を招くため禁止
+import { EmailContact } from "@/components/shared/EmailContact";
 import { MobileStickyBar } from "@/components/shared/MobileStickyBar";
 import { LinkaFab } from "@/components/shared/LinkaFab";
 import { footerSrRegistration } from "@/lib/shared/footer-sr-registration";
@@ -850,6 +851,8 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
                 TEL: {t("address.phone")}
               </a>
             </div>
+
+            <EmailContact locale={locale} location="footer" />
 
             {/* SNS + Booking */}
             <div className="mt-5 flex items-center gap-3">

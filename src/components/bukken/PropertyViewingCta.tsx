@@ -1,5 +1,6 @@
 "use client";
 
+import { FormSalesNotice } from "@/components/shared/FormSalesNotice";
 import { createContactSubmission, isContactReceipt, CONTACT_RECEIPT_COPY } from "@/lib/shared/contact-submission";
 import { useState } from "react";
 import { gaEvent } from "@/lib/gtag";
@@ -75,6 +76,7 @@ export function PropertyViewingCta({ propertyId, propertyTitle, propertyUrl, loc
         {pet === "yes" && <label className="text-sm font-medium">{text.petDetails}<span className="text-red-600"> *</span><input required value={form.petDetails} onChange={(e) => update("petDetails", e.target.value)} placeholder={text.petExample} className={inputClass} /></label>}
         <fieldset className="sm:col-span-2"><legend className="text-sm font-medium">{text.dates}</legend><div className="mt-1 grid gap-2 sm:grid-cols-3"><input required type="datetime-local" value={form.date1} onChange={(e) => update("date1", e.target.value)} className={inputClass} aria-label={text.date1} /><input type="datetime-local" value={form.date2} onChange={(e) => update("date2", e.target.value)} className={inputClass} aria-label={text.date2} /><input type="datetime-local" value={form.date3} onChange={(e) => update("date3", e.target.value)} className={inputClass} aria-label={text.date3} /></div></fieldset>
         <label className="text-sm font-medium sm:col-span-2">{text.message}<textarea rows={3} value={form.message} onChange={(e) => update("message", e.target.value)} className={inputClass} /></label>
+        <FormSalesNotice locale={locale} />
         <button type="submit" disabled={state === "sending"} className="sm:col-span-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-white transition hover:bg-primary-dark disabled:opacity-50">{state === "sending" ? text.sending : text.send}</button>
         <p className="text-xs text-text-muted sm:col-span-2">{CONTACT_RECEIPT_COPY[locale].notice}</p>
       </form>

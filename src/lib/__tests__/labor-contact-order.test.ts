@@ -7,6 +7,22 @@ const state = vi.hoisted(() => ({ locale: "ja" }));
 vi.mock("next/navigation", () => ({ useRouter: () => ({ push: vi.fn() }) }));
 vi.mock("@/hooks/useTranslation", () => ({ useTranslation: () => ({ locale: state.locale, t: (key: string) => `${state.locale}:${key}` }) }));
 
+describe("sales notice before submitting an enquiry", () => {
+  it.each(["ja", "en", "zh-tw", "zh"] as const)("covers all three sites in %s", (locale) => {
+    state.locale = locale;
+    for (const business of ["realestate", "legal", "labor"] as const) {
+      const form = renderToStaticMarkup(createElement(ContactForm, { business }));
+      expect(form.split('type="submit"')[0]).toContain({
+        ja: "営業・勧誘目的での送信はお断り",
+        en: "please do not use this form for sales pitches or promotions",
+        "zh-tw": "請勿使用此表單推銷商品或服務",
+        zh: "请勿使用此表单推销商品或服务",
+      }[locale]);
+      expect(form).toContain('type="submit"');
+    }
+  });
+});
+
 describe("contact category order", () => {
   it.each(["ja", "en", "zh-tw", "zh"])("puts labor first without selecting it: %s", (locale) => {
     state.locale = locale;

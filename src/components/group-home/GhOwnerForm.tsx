@@ -7,6 +7,7 @@
 // GA4：既存の contact_submit / contact_submit_error に form_id・property_type を足す。
 //      氏名・メール・電話・所在地・自由記述はパラメータに入れない（gtag.ts の規約）。
 // クライアント安全：office-public / contact-intake / gh-owner-intake のみ参照（SR名なし）。
+import { FormSalesNotice } from "@/components/shared/FormSalesNotice";
 import { useRef, useState } from "react";
 import type { FormEvent } from "react";
 import { createContactSubmission, isContactReceipt, rememberContactReceipt, CONTACT_RECEIPT_COPY } from "@/lib/shared/contact-submission";
@@ -332,6 +333,7 @@ export function GhOwnerForm() {
           </select>
         </div>
 
+        <FormSalesNotice locale={locale} />
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
           <button
             type="submit"

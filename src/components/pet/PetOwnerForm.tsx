@@ -2,6 +2,7 @@
 // PetOwnerForm — /pet-housing の大家さんフォーム（ペット横断 指示書 版2.0 第12章）。
 // 必須：受付名・連絡先（メールか電話）・物件のエリア・種別・相談内容。写真・図面は受付後に LINE かメールで受け取る（添付は受けない）。
 // クライアント安全：pet-intake / inquiry-intake / contact-intake のみ参照。
+import { FormSalesNotice } from "@/components/shared/FormSalesNotice";
 import { useState } from "react";
 import type { FormEvent } from "react";
 import { SOURCE_OPTIONS } from "@/lib/shared/contact-intake";
@@ -64,6 +65,7 @@ export function PetOwnerForm() {
             <Field id="pet-owner-source" label="どちらで四葉グループをお知りになりましたか（任意）" error={errors.source}>
               <Select id="pet-owner-source" value={f.source} onChange={set("source")} options={SOURCE_OPTIONS.map(o => ({ value: o.value, label: o.label.ja }))} placeholder="選択してください（任意）" />
             </Field>
+            <FormSalesNotice locale="ja" />
             <button type="submit" disabled={submitting} className={submitClass}>{submitting ? "送信中…" : "この内容で相談する（無料）"}</button>
             <PrivacyNote fee="ご相談は無料です。報酬は、賃貸借契約が成立したときにだけ発生します。" />
           </form>

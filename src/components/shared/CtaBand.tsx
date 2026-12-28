@@ -34,6 +34,7 @@ import {
   SCHOOL_TEMPLATE,
 } from "@/lib/shared/property-intake";
 import { COMPANY_CTA, COMPANY_TEMPLATE, COMPANY_CONTACT_INTENT } from "@/lib/shared/company-intake";
+import { EmailContact } from "@/components/shared/EmailContact";
 import { CtaBandActions } from "@/components/shared/CtaBandActions";
 import { guideHref } from "@/lib/shared/consultation-guide";
 import { getRequestLocale } from "@/lib/getRequestLocale";
@@ -201,6 +202,7 @@ export async function CtaBand({
         copiedLabel={copyLabels.copied}
         trustNote={TRUST_I18N[locale] ?? TRUST_I18N.ja}
       />
+      <EmailContact locale={locale} location="cta_band" />
       <p className="mt-3 text-xs text-text-muted">
         {ACCESS_I18N[locale] ?? ACCESS_I18N.ja}
         {c.hours ? `｜${c.hours}` : ""}

@@ -2,8 +2,10 @@
 
 import type { ListingInquiry } from "@/lib/listing-inquiry";
 import { Phone, Printer, MapPin } from "lucide-react";
+import { EmailContact } from "@/components/shared/EmailContact";
 import { TelLink } from "@/components/shared/TelLink";
 import { ContactForm } from "@/components/ui/ContactForm";
+import { CONTACT_METHODS_WITH_BOOKING } from "@/lib/shared/contact-cta-copy";
 import { OFFICE } from "@/lib/shared/office-public";
 import { useTranslation } from "@/hooks/useTranslation";
 
@@ -29,7 +31,7 @@ export function ContactPageClient({ inquiry }: { inquiry?: ListingInquiry }) {
             <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-text-muted">
               {t("contact.heroDescription1")}
               <br />
-              {t("contact.heroDescription2")}
+              {CONTACT_METHODS_WITH_BOOKING[locale]}
             </p>
         </div>
       </section>
@@ -56,6 +58,8 @@ export function ContactPageClient({ inquiry }: { inquiry?: ListingInquiry }) {
                     </TelLink>
                   </div>
                 </div>
+
+                <EmailContact locale={locale} location="contact_page" />
 
                 <div className="flex items-start gap-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10">

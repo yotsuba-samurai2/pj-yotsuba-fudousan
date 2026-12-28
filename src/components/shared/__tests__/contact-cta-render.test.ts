@@ -44,6 +44,11 @@ describe("CTA server render (router hooks are mocked; not a Next E2E test)", () 
         expect(html).toContain(`href="${OFFICE.telHref}"`);
         const inline = renderToStaticMarkup(createElement(InlineContactCta, { businessKey }));
         expect(inline).toContain('data-contact-cta="mid_article"');
+        expect(html).toContain('aria-haspopup="dialog"');
+        for (const block of [html, inline]) {
+          expect(block).toContain('href="mailto:uramatsujoji@luck428.com"');
+          expect(block).toContain({ ja: "営業・勧誘", en: "sales or promotional", zh: "推销或广告", "zh-tw": "推銷或廣告" }[locale]);
+        }
         expect(inline).toContain(CONTACT_CTA_COPY[locale].inlineBody[businessKey]);
         // 本番のColumnBody経由でも挿入と既存の言語別リンク補正が共存する。
         const paragraph = "Original article explanation. ".repeat(35);
