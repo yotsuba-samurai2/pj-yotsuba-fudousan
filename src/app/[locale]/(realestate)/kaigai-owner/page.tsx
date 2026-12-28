@@ -27,6 +27,7 @@
 //   ・2027年1月〜 ＝ 防衛特別所得税1%創設・復興特別所得税2.1%→1.1%（令和8年度税制改正大綱）。
 //     付加税の合計は2.1%のまま＝**20.42%は変わらない**（内訳の呼称のみ変わる）。§2-2原稿は
 //     「合計税率が変わる可能性」としていたが、裏取りの結果と異なるため確定事実として記述した。
+import { OwnerComparisonLink } from "@/components/shared/OwnerComparisonLink";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
@@ -390,6 +391,7 @@ export default async function Page() {
         <p className="mt-3 leading-relaxed text-text">
           つまり、<strong className="text-ink">月20万円で貸したつもりでも、条件によっては口座に入るのは月15万9,160円</strong>です。差し引かれた分は翌年の確定申告で経費（管理費、ローン利息、固定資産税など）を差し引いて精算し、払いすぎがあれば還付されます。損をするわけではありませんが、<strong className="text-ink">毎月の手残りの計算を間違えると、ローン返済とのバランスが崩れます。</strong>
         </p>
+        <OwnerComparisonLink locale="ja" />
       </div>
 
       {/* §2 源泉徴収の要否 */}

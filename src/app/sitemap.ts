@@ -1,3 +1,4 @@
+import { OWNER_COMPARISON_PATH } from "@/lib/owner-rent-review";
 import { schoolSalePath, SCHOOL_SALE_INDEX_PATH } from "@/lib/sale-school-district";
 import { listSchools } from "@/lib/school-district";
 import { schoolRentalPath, SCHOOL_RENTAL_INDEX_PATH } from "@/lib/rental-school-district";
@@ -178,6 +179,7 @@ const STATIC_REALESTATE: StaticPage[] = [
   // 2026-07-27：非居住者オーナー（定点#32の対応ページ）。ja先行公開。
   // 主語は「非居住者であること」＝/kikoku（戻る）・/funin（来る）・売却コラム（売る）と読者が別。
   { path: "/kaigai-owner", changeFrequency: "monthly", priority: 0.8, locales: ["ja"] },
+  { path: OWNER_COMPARISON_PATH, changeFrequency: "monthly", priority: 0.8, lastModified: "2026-12-29" },
   // 2026-08-09：緊急帰国・不動産スピード換金（特集・離日売却クラスタの主力）。同日中に ja→zh→en→zh-tw の全4ロケール公開。
   // 主語は「これから出国する所有者・時間がない」＝売却コラム（海外在住・急がない）・/kaigai-owner（持つ）と読者が別。
   { path: "/leaving-japan", changeFrequency: "weekly", priority: 0.8 },

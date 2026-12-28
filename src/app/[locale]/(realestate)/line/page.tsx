@@ -1,4 +1,8 @@
-export const dynamic = "force-dynamic";
+// Explicit auto clears the parent layout's static-only guard in next dev.
+// Render per request and keep listing-specific data out of the cache.
+export const dynamic = "auto";
+export const revalidate = 0;
+export const fetchCache = "force-no-store";
 import { RentalLineMessage } from "@/components/bukken/RentalLineMessage";
 import { getPublicPropertyBySlug, isPropertyLocaleAllowed } from "@/lib/properties";
 import { findSchoolBySlug } from "@/lib/school-district";

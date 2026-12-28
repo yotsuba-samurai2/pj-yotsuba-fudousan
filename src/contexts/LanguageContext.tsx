@@ -86,11 +86,18 @@ export function LanguageProvider({
     const currentPath =
       typeof window !== "undefined" ? window.location.pathname : pathname;
     const basePath = localeSwitchBasePath(currentPath);
-    const newPath = addLocalePrefix(basePath, newLocale)
-      + consultationLocaleSuffix(basePath, window.location.search, window.location.hash);
+    const formSuffix = consultationLocaleSuffix(basePath, window.location.search, window.location.hash);
+    const newPath = addLocalePrefix(basePath, newLocale) + formSuffix;
 
     // Cookie を設定
     document.cookie = `${LOCALE_COOKIE}=${newLocale}; path=/; max-age=${60 * 60 * 24 * 365}; samesite=lax`;
+
+    // 言語を一巡すると App Router が既訪問の URL に #contact-form を重ね、
+    // 次の切替で選択が消える。種別を指定した不動産フォームだけ通常遷移にする。
+    if (basePath === "/contact" && formSuffix) {
+      window.location.assign(newPath);
+      return;
+    }
 
     pendingRefreshRef.current = true;
     router.push(newPath);

@@ -15,6 +15,7 @@ const state = vi.hoisted(() => ({ locale: "ja" as LangCode }));
 vi.mock("@/lib/getRequestLocale", () => ({ getRequestLocale: async () => state.locale }));
 
 const cases = [
+  ["/column/kaigai-owner-nyukyochu-yachin-minaoshi", "realestate", "management"],
   ["/legal/column/taiwan-inkan-shomei-isan-bunkatsu", "legal", "souzoku-legal"],
   ["/legal/column/taiwan-koseki-jokoseki-shutoku", "legal", "souzoku-legal"],
   ["/legal/column/souzoku-kaigai-gaikokuseki", "legal", "souzoku-legal"],

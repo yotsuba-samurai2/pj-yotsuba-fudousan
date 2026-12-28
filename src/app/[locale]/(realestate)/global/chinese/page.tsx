@@ -18,6 +18,7 @@
 // FAQPage JSON-LD＝ja は faqJa（B-3既存2問＋C-3新規2問）を参照（文字列コピー禁止＝表記ゆれ防止）。
 //   zh-tw/zh の FAQ 文言は faqJa の対象外（faqJa.ts 冒頭の方針どおり）＝本ファイルの COPY 側に持つ。
 //   inLanguage は BCP47_BY_LOCALE（hreflang と同一マッピング）を渡す。
+import { OwnerComparisonLink } from "@/components/shared/OwnerComparisonLink";
 import { CurrentPropertyListings } from "@/components/bukken/CurrentPropertyListings";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
@@ -638,6 +639,7 @@ export default async function Page() {
           </Link>
           {c.s3.p3post}
         </P>
+        <OwnerComparisonLink locale={locale} />
       </Section>
 
       {/* §4 書類の翻訳・準備＝四葉行政書士事務所の別契約受任（独立事業体・紹介料授受なし＝B-3 FAQと同一表現） */}

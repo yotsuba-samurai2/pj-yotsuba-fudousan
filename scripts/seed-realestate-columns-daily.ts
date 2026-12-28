@@ -5134,6 +5134,20 @@ const ARTICLES: ArticleSpec[] = [
     localesWithTranslations: ["en", "zh-tw", "zh"],
     hubLinks: ["/toushi", "/office"],
   },
+  {
+    file: "271-kaigai-owner-nyukyochu-yachin-minaoshi.md",
+    slug: "kaigai-owner-nyukyochu-yachin-minaoshi",
+    title: "日本のマンション、家賃を何年も据え置いたまま。入居中でも見直せる？",
+    publishedAt: "2026-12-29",
+    category: "海外オーナー向け",
+    excerpt:
+      "同じマンションで月25万円の募集を見つけたら、今の月20万円を見直せるでしょうか。最後に家賃を決めた日と成約事例を確かめ、弁護士費用が何か月分の増収に当たるかを、保有予定と比べます。金額は日本円です。",
+    keywords: ["海外オーナー 家賃 見直し", "入居中 継続賃料", "賃貸中 売却 保有", "賃料改定 弁護士費用"],
+    tags: ["賃貸経営", "海外オーナー", "継続賃料", "家賃の見直し"],
+    locales: ["ja", "en", "zh-tw", "zh"],
+    localesWithTranslations: ["en", "zh-tw", "zh"],
+    hubLinks: ["/kaigai-owner/uru-kasu"],
+  },
 ];
 
 function toPlainText(md: string): string {

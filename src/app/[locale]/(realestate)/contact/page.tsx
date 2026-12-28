@@ -6,9 +6,11 @@ import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { ContactPageClient } from "./ContactPageClient";
 import { CONTACT_LABELS, CONTACT_METADATA } from "@/lib/shared/contact-page-copy";
 
-// A draft depends on this request's selected listing and its current public status.
-// Override the static layout guard only here, never cache one visitor's draft for another.
-export const dynamic = "force-dynamic";
+// Explicit auto clears the parent layout's static-only guard in next dev.
+// Render per request and keep listing-specific data out of the cache.
+export const dynamic = "auto";
+export const revalidate = 0;
+export const fetchCache = "force-no-store";
 
 // パンくず（表示＋JSON-LD）のロケール別ラベル（翻訳チェック§H・2026-07-20）。
 // お問い合わせ＝サイト内定訳（聯絡我們／联系我们）に統一。
@@ -24,7 +26,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 type ContactProps = { searchParams?: Promise<Record<string, string | string[] | undefined>> };
-export default async function ContactPage({ searchParams }: ContactProps = {}) {
+export default async function ContactPage({ searchParams }: ContactProps) {
   const locale = await getRequestLocale();
   const bc = CONTACT_LABELS[locale];
   const inquiry = await resolveListingInquiry(await searchParams ?? {}, locale, async slug => {

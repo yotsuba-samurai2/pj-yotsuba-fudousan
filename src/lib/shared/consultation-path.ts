@@ -1,3 +1,4 @@
+import { RENT_REVIEW_SLUG } from "../owner-rent-review";
 import type { LangCode } from "@/config/languages";
 import { CONTACT_HREF, type BusinessKey } from "./office-public";
 
@@ -5,6 +6,7 @@ import { MAINLAND_INHERITANCE_COLUMN_PATH } from "../legal/mainland-inheritance-
 
 // Exact matches only. Use the existing form categories and analytics allowlist.
 const paths = {
+  ["/column/" + RENT_REVIEW_SLUG]: ["rentReview", "management"],
   [MAINLAND_INHERITANCE_COLUMN_PATH]: ["overseas", "souzoku-legal"],
   "/legal/column/taiwan-inkan-shomei-isan-bunkatsu": ["seal", "souzoku-legal"],
   "/legal/column/taiwan-koseki-jokoseki-shutoku": ["registry", "souzoku-legal"],
@@ -21,6 +23,7 @@ const paths = {
 export type ConsultationTopic = (typeof paths)[keyof typeof paths][0];
 
 const topics = {
+  management: { ja: "家賃の見直しと売却", en: "Rent review and sale", "zh-tw": "調租與出售", zh: "调租与出售" },
   "souzoku-legal": { ja: "海外が関わる相続書類", en: "Cross-border inheritance documents", "zh-tw": "跨國繼承文件", zh: "跨境继承文件" },
   souzoku: { ja: "日本の相続不動産", en: "Inherited property in Japan", "zh-tw": "在日本繼承的不動產", zh: "在日本继承的房产" },
   "gh-owner": { ja: "グループホームに貸す", en: "Letting to a group home", "zh-tw": "出租給團體家屋", zh: "出租给团体家屋" },

@@ -27196,5 +27196,129 @@ export const REALESTATE_COLUMNS_DAILY_SEED: RealestateSeedColumnDaily[] = [
         ]
       }
     }
+  },
+  {
+    "business": "realestate",
+    "slug": "kaigai-owner-nyukyochu-yachin-minaoshi",
+    "title": "日本のマンション、家賃を何年も据え置いたまま。入居中でも見直せる？",
+    "date": "2026-12-29",
+    "category": "海外オーナー向け",
+    "excerpt": "同じマンションで月25万円の募集を見つけたら、今の月20万円を見直せるでしょうか。最後に家賃を決めた日と成約事例を確かめ、弁護士費用が何か月分の増収に当たるかを、保有予定と比べます。金額は日本円です。",
+    "content": "**結論（先に要点）**：台北に住むオーナーが、東京のマンションを月20万円で貸しています。同じ建物で、広さの似た別の部屋が月25万円で募集されていました。今の入居者にも、次の更新から月25万円をお願いできるのでしょうか。（架空の例です。金額はすべて日本円です。）\n\n**契約中でも賃料の見直しを相談できる場合があります。ただし、別の部屋の募集額だけでは、今の契約で妥当な金額は決まりません。** 月25万円は新しい入居者を探すための希望額です。後で試算に使う月23万円も、交渉の見通しを示す金額ではありません。\n\n## 空室と入居中では、何を比べますか？\n\n空室なら、今から借主を探すときの新規賃料を査定します。入居中なら、今の借主との契約を続ける場合の「継続賃料」を検討します。相続で貸主が変わっただけで、家賃を新規募集の水準に戻せるわけではありません。一棟をお持ちなら、まず部屋ごとに空室と入居中を分けましょう。\n\n## 最後に家賃を決めたのはいつですか？\n\n当初の賃貸借契約書、更新書類、覚書、改定履歴を日付順に並べます。直近の更新で期間だけ延ばし、家賃について話し合わなかった場合など、形式上の更新日と、最後に双方が家賃の額を合意した日は異なることがあります。\n\n一定期間は増額しない特約があれば、その定めに従います。定期借家で借賃の改定に関する特約がある場合には、借地借家法第32条は適用されません。契約の種類や条項の効力は弁護士にご確認ください。\n\n## 月25万円の募集をどう読みますか？\n\n募集画面に残るのは貸主の希望額です。実際にいくらで成約したか、管理費を含むか、フリーレントなどの条件が付いていたかでも比較は変わります。周辺の類似物件について、広さ、築年、階、設備、契約期間をそろえ、募集事例と成約事例、新規賃料と継続賃料を分けます。\n\n登記情報で土地・建物を確認し、固定資産税・都市計画税の課税明細を年ごとに並べます。最後の合意から土地・建物の価格や経済事情、近隣の同種物件の家賃がどう変わったかも確認します。こうした事情で家賃が不相当になった場合には、将来に向けて増減を請求できることがあります。物価上昇だけで増額が決まるわけではありません。\n\n## 借主とどのように話し合いますか？\n\n何が変わったのかを資料で示し、希望額と開始時期を伝え、借主の事情も聞きます。段階的に変える、今の額を維持する、借主が退去した後に次の募集賃料を見直す方法もあります。合意できたら新しい家賃と適用開始日、段階的な場合は各時期の金額を書面に残します。\n\n## 折り合わなければ、どうしますか？\n\n法律上の請求の可否や通知の内容・時期・方法は依頼を受けた弁護士が判断し、代理交渉も弁護士が担います。請求しても希望額がそのまま確定するわけではありません。必要に応じ、不動産鑑定士の意見書や鑑定も検討します。賃料増減額を争う訴訟の前には原則としてまず調停を申し立てます。不成立なら、訴訟での見通しと追加費用を改めて比べます。\n\n## 弁護士費用は何か月分の増収に当たりますか？\n\n見積額を、実際に増える月額賃料で割って考えます。ここからは、仮に月20万円から23万円に改定でき、改定後24か月間、全額入金された場合の試算です。**月23万円 − 月20万円 ＝ 月3万円**の増収です。募集額25万円や改定後の家賃全額は計算に掛けません。\n\n弁護士への着手金と報酬金の合計（税込）を、月3万円の12か月分または18か月分と仮定します。金額は日本円です。\n\n| 試算の前提 | 12か月 | 18か月 |\n|:--|--:|--:|\n| 月額（万円） | 20 → 23 | 20 → 23 |\n| 月の増収 | 3万円 | 3万円 |\n| 年の増収 | 36万円 | 36万円 |\n| 弁護士費用（税込） | 36万円 | 54万円 |\n| 24か月の増収 | 72万円 | 72万円 |\n| 弁護士費用だけを引いた差額 | 36万円 | 18万円 |\n\n12〜18か月は採算を比べるための仮定です。交渉期間や成功報酬だけの相場を示すものではありません。特定の事務所や四葉の料金、標準額、上限、回収の保証でもありません。依頼先や手続きで費用は変わります。\n\n差額は純利益ではありません。最低報酬、消費税の扱い、鑑定・意見書、実費、調停や訴訟に移る際の追加費用、増額できなかったときの負担を先に確認します。これらの追加負担や管理料の増加、空室、修繕、税負担は表に含めていません。増額がゼロなら、増収による費用回収はできません。\n\n## いつまで持つ予定ですか？\n\n例えば改定後6か月で売るなら、増収は満額でも3万円 × 6か月で18万円です。改定までの時間も考えると、今の契約のまま売るほうが合理的なことがあります。数年持つ場合も、修繕予定や空室のリスク、長く住んでくれる借主との関係を含めて考えます。\n\n[入居中・空室・相続直後に分けて、売る場合と貸す場合を比べる](/kaigai-owner/uru-kasu)\n\n## よくある質問\n\n**Q. 更新前でも、管理会社を変えずに相談できますか？**\nA. 更新を待たず、今の管理会社に契約や入金の履歴を確認するところから始められます。比較のために管理会社を替える必要はありません。依頼できる範囲は管理契約で確認します。\n\n**Q. 近所と同額まで上げられますか？**\nA. 近所の募集額は参考の一つです。成約条件や最後に家賃を決めた後の変化も調べます。\n\n**Q. 合意できなければどうしますか？**\nA. 現状維持も含めて考えます。請求や調停を検討するときは、先に弁護士に見通しを聞きます。\n\n**Q. 費用をどう比べますか？**\nA. 弁護士費用の見積額を月の増収で割り、改定後に家賃を受け取れる月数と比べます。増収がなければ回収できません。\n\n## この記事の出典（一次情報）\n\n- [借地借家法第32条第1項・第38条第9項](https://laws.e-gov.go.jp/law/403AC0000000090)（現行版の最終改正は令和4年法律第48号、2026年5月21日施行）\n- [民事調停法第24条の2第1項・第2項](https://laws.e-gov.go.jp/law/326AC1000000222)（現行版の最終改正は令和5年法律第53号、2026年5月21日施行）\n- [裁判所「調停申立書・賃料増減額請求」説明・記載例](https://www.courts.go.jp/vc-files/courts/2025/syoshiki/minzi/choutei/202510mousitatesyochinryouzougengakukisairei.pdf)\n- [国土交通省の継続賃料に関する資料（直近合意時点と契約条件）](https://www.mlit.go.jp/common/001204002.pdf)\n\n2026年12月29日確認。費用の仮定はこれらの資料とは独立したものです。\n\n四葉不動産株式会社は周辺の賃貸・売買事例の調査、資料整理、中国語での収支比較、賃貸募集・管理、売却仲介を担当します。法律判断、紛争の代理交渉、調停・訴訟の代理は弁護士、正式な鑑定評価は不動産鑑定士が担当します。各専門家とはそれぞれ直接ご契約いただき、請求・お支払いも個別です。紹介料の授受、報酬の分配、一括料金の設定はありません。\n\nこの記事は一般的な情報提供を目的としています。個別の法律判断や交渉については弁護士にご相談ください。",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "代表取締役・宅地建物取引士（四葉不動産株式会社）"
+    },
+    "keywords": [
+      "海外オーナー 家賃 見直し",
+      "入居中 継続賃料",
+      "賃貸中 売却 保有",
+      "賃料改定 弁護士費用"
+    ],
+    "tags": [
+      "賃貸経営",
+      "海外オーナー",
+      "継続賃料",
+      "家賃の見直し"
+    ],
+    "locales": [
+      "ja",
+      "en",
+      "zh-tw",
+      "zh"
+    ],
+    "faq": [
+      {
+        "question": "更新前でも、管理会社を変えずに相談できますか？",
+        "answer": "更新を待たず、今の管理会社に契約や入金の履歴を確認するところから始められます。比較のために管理会社を替える必要はありません。依頼できる範囲は管理契約で確認します。"
+      },
+      {
+        "question": "近所と同額まで上げられますか？",
+        "answer": "近所の募集額は参考の一つです。成約条件や最後に家賃を決めた後の変化も調べます。"
+      },
+      {
+        "question": "合意できなければどうしますか？",
+        "answer": "現状維持も含めて考えます。請求や調停を検討するときは、先に弁護士に見通しを聞きます。"
+      },
+      {
+        "question": "費用をどう比べますか？",
+        "answer": "弁護士費用の見積額を月の増収で割り、改定後に家賃を受け取れる月数と比べます。増収がなければ回収できません。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Can I raise the rent on a property in Japan while the tenant is still living there?",
+        "excerpt": "A similar apartment is advertised for JPY 250,000 a month. Yours brings in JPY 200,000. Check the lease, compare rents that tenants actually pay and weigh legal fees against the time you plan to keep the property.",
+        "category": "Overseas property owners",
+        "content": "**Consider this fictional example.** An owner in Taipei rents out a Tokyo apartment for JPY 200,000 a month. A similar unit in the same building is advertised for JPY 250,000. Can the owner ask the current tenant to pay JPY 250,000 at the next renewal?\n\n**You may be able to discuss a rent change during the lease. Another unit’s asking rent alone cannot establish a reasonable rent for your existing tenancy.** The JPY 250,000 figure is what another owner hopes to get. The JPY 230,000 used below is a separate assumption for a cost comparison. Neither predicts the outcome of a negotiation.\n\n## Is the property vacant or occupied?\n\nFor a vacant apartment, estimate what you could ask a new tenant today. For an occupied apartment, assess the rent for the continuing tenancy under the existing lease. Inheriting a property does not reset its rent to the going rate for a new lease. If you own a whole building, sort the units by occupancy first.\n\n## When did you last agree on the rent?\n\nPut the original lease, renewals, side agreements and records of rent changes in date order. If a renewal simply extended the term, the date you last agreed on the amount may be earlier than the latest renewal date.\n\nCheck for an agreement barring increases for a specified period. That restriction applies for the agreed period. If a qualifying Japanese fixed-term building lease has a special rent adjustment clause, Article 32 of the Act on Land and Building Leases does not apply. Ask a lawyer in Japan to check the lease type and the effect of its terms.\n\n## What did the other tenant actually agree to pay?\n\nFind out what rent the parties signed for, whether it includes management charges and whether the tenant had a rent-free period. Compare nearby units of similar size, age, floor level, amenities and lease terms. Separate asking rents from signed rents, and new lettings from continuing tenancies.\n\nCheck the land and building registry records and compare annual fixed asset and city planning tax statements. Look at changes in property values, economic conditions and rents for comparable buildings since the last agreement. If these factors have made the rent unreasonable, either party may have grounds to request a change for the future. Inflation alone does not trigger an automatic increase.\n\n## How do you approach the tenant?\n\nExplain what has changed, show the supporting information and suggest an amount and start date. Ask how the proposal would affect the tenant. You could agree on a gradual change, keep the current rent or revisit the asking rent when the tenant eventually moves out. Record any agreement in writing, including the effective date and the amount payable at each stage.\n\n## What if you cannot agree?\n\nA lawyer you engage can assess the legal grounds for a claim, advise on what notice to give, when and how to deliver it, and negotiate on your behalf. Making a claim does not establish the amount requested. A real estate appraiser’s opinion or formal valuation may help. In principle, a statutory rent dispute must go to court mediation before a lawsuit. If mediation fails, reassess the prospects and additional costs with your lawyer.\n\n## How many months of extra rent would cover the legal fees?\n\nDivide the lawyer’s quote by the actual monthly increase. Assume the rent goes from JPY 200,000 to JPY 230,000. **The increase is JPY 30,000 a month.** Use this difference in the calculation. Leave out the full revised rent and the JPY 250,000 asking rent.\n\nAssume the tenant pays in full for 24 months after the change. For illustration, the initial legal fee and success fee combined, including consumption tax, equal 12 or 18 months of the increase. All amounts are in Japanese yen (JPY).\n\n| Assumption | 12 months | 18 months |\n|:--|--:|--:|\n| Monthly rent | 200,000 → 230,000 | 200,000 → 230,000 |\n| Extra per month | 30,000 | 30,000 |\n| Extra per year | 360,000 | 360,000 |\n| Legal fees incl. tax | 360,000 | 540,000 |\n| Extra over 24 months | 720,000 | 720,000 |\n| After legal fees alone | 360,000 | 180,000 |\n\nThe 12 and 18 months are assumptions for comparing costs. They tell you nothing about the duration of negotiations or typical success fees. They represent no firm’s quote, Yotsuba charge, standard rate, cap or guarantee of recovery. Fees vary by lawyer and procedure.\n\nThe balance is before other expenses. Ask about minimum fees, consumption tax, valuations, written opinions, out-of-pocket expenses, extra charges for mediation or litigation and what you owe if the rent stays the same. The table excludes these additional costs, higher management fees, vacancy, repairs and property-related taxes. Without an increase there is no extra rent to offset the fees.\n\n## How long do you expect to keep the property?\n\nSell six months after the change and you collect only JPY 180,000 extra, even with full payment. Allow for the time it takes to reach an agreement and selling under the current lease may make more sense. If you plan to hold for several years, factor in repairs, possible vacancies and the value of a good relationship with a long-term tenant.\n\n[Compare selling and renting out an occupied, vacant or newly inherited property](https://luck428.com/en/kaigai-owner/uru-kasu)\n\n## Frequently asked questions\n\n**Q. Can I start before renewal and keep my property manager?**\nA. Yes. Ask your existing manager for the lease history and payment records. Comparing options does not require a change of manager. Check the management agreement for the scope of any work.\n\n**Q. Can I match a nearby asking rent?**\nA. A listing is only one reference point. Check signed rents and what has changed since you last agreed on rent.\n\n**Q. What if the tenant disagrees?**\nA. Keeping the rent unchanged is an option. Ask a lawyer about likely outcomes before making a formal claim or applying for mediation.\n\n**Q. How should I compare costs?**\nA. Divide the legal quote by the extra rent per month. Compare the result with the months you expect to collect it. Without an increase, extra rent cannot cover the cost.\n\n## Primary sources\n\n- [Act on Land and Building Leases, Articles 32(1) and 38(9)](https://laws.e-gov.go.jp/law/403AC0000000090) (latest amendment in force by Act No. 48 of 2022, effective May 21, 2026)\n- [Civil Conciliation Act, Article 24-2(1) and (2)](https://laws.e-gov.go.jp/law/326AC1000000222) (latest amendment in force by Act No. 53 of 2023, effective May 21, 2026)\n- [Courts of Japan sample application for rent mediation](https://www.courts.go.jp/vc-files/courts/2025/syoshiki/minzi/choutei/202510mousitatesyochinryouzougengakukisairei.pdf)\n- [Ministry of Land, Infrastructure, Transport and Tourism guidance on assessing rent for continuing tenancies](https://www.mlit.go.jp/common/001204002.pdf)\n\nChecked December 29, 2026. The legal fee assumptions are independent of these sources.\n\nYotsuba Real Estate Co., Ltd. researches local leases and sales, organizes records, compares income and expenses in Chinese, finds tenants, manages rentals and brokers sales. Lawyers handle legal assessments, negotiations in disputes, mediation and litigation. Real estate appraisers provide formal valuations. You contract directly with each professional and receive and pay separate invoices. There are no referral fees, fee sharing or bundled charges.\n\nThis article provides general information. Consult a lawyer for legal advice or negotiations in your case.",
+        "faq": [
+          {
+            "question": "Can I start before renewal and keep my property manager?",
+            "answer": "Yes. Ask your existing manager for the lease history and payment records. Comparing options does not require a change of manager. Check the management agreement for the scope of any work."
+          },
+          {
+            "question": "Can I match a nearby asking rent?",
+            "answer": "A listing is only one reference point. Check signed rents and what has changed since you last agreed on rent."
+          },
+          {
+            "question": "What if the tenant disagrees?",
+            "answer": "Keeping the rent unchanged is an option. Ask a lawyer about likely outcomes before making a formal claim or applying for mediation."
+          },
+          {
+            "question": "How should I compare costs?",
+            "answer": "Divide the legal quote by the extra rent per month. Compare the result with the months you expect to collect it. Without an increase, extra rent cannot cover the cost."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "日本的房子租金多年沒調整，房客還在住，可以調漲嗎？",
+        "excerpt": "同棟房子開價每月25萬日圓，自己的房子卻只收到20萬日圓。從上次談定租金的時間、附近實際成交的租金，到律師費相當於幾個月的租金增額，一步步評估是否值得調整。",
+        "category": "海外屋主",
+        "content": "**先看一個假設的例子。** 一位住在台北的屋主，把東京的公寓租給房客，每月收20萬日圓。同一棟樓有一戶坪數差不多，現在開價每月25萬日圓招租。下次續約時，可以請房客也付25萬日圓嗎？\n\n**租約還沒到期，有些情況下就可以和房客談調整租金。光看另一戶的招租開價，還無法判斷這份租約的合理租金。** 25萬日圓是另一戶想租出的價格。下文試算用的23萬日圓也只是假設，並不表示能談到這個金額。\n\n## 房子是空的，還是已經租出去了？\n\n空屋要估的是現在重新招租，可能以多少租金租得出去。房客還在住，要評估的是雙方延續原租約時的租金，日本稱為「継続賃料」。繼承房子後，原租金不會因為換了屋主就自動改按新租約行情計算。如果持有整棟公寓，可以先逐戶確認出租狀況。\n\n## 上一次和房客談定租金是什麼時候？\n\n把最初的租約、歷次續約文件、補充協議和調租紀錄按時間排好。如果上次續約只延長租期，最近一次續約日和雙方最後談定租金的日期，就可能不一樣。\n\n租約若約定一段期間內不調漲租金，須依約辦理。若是日本的定期建物租賃契約（定期借家），並另有調整租金的特約，則不適用《借地借家法》第32條。契約類型及條款的效力，請向日本律師確認。\n\n## 同棟開價25萬日圓，實際租出去是多少？\n\n先看最後簽約的租金、有沒有含管理費、是否提供免租期。比較附近類似物件時，要看坪數、屋齡、樓層、設備和租約條件。招租開價和成交租金分開看，新租約和原房客續租的租金也要分開看。\n\n再核對土地和建物的登記資料，逐年比較日本固定資產稅及都市計畫稅的課稅明細。從上次談定租金至今，地價、房價、經濟情勢和附近同類房屋的租金有何變化？如果這些因素讓原租金變得不相當，雙方可能有權請求調整往後的租金。物價上漲不代表房租就能跟著漲。\n\n## 怎麼跟房客談？\n\n讓房客了解有哪些變化，說明希望調整到多少、從哪個月開始，也聽聽房客的考量。雙方可以討論分階段調整、維持現狀，或等房客日後搬走，再重估下一次的招租價格。談妥後，把新租金、生效日期及各階段的金額寫下來，由雙方確認。\n\n## 談不攏怎麼辦？\n\n是否能依法請求調整，通知要寫什麼、何時發出、如何送達，以及代理協商，都交由受委任的律師判斷、處理。提出請求不表示金額就已確定。必要時也可請日本的不動產鑑定士出具意見書或進行鑑價。就租金增減提起訴訟前，原則上要先向法院聲請調解。若調解不成立，再和律師評估訴訟的可能結果及額外費用。\n\n## 請律師的費用，相當於幾個月多收的租金？\n\n把律師報價除以每月實際多收的租金，就能算出相當的月數。假設每月租金從20萬日圓調整為23萬日圓，**每月增加3萬日圓**。計算時只用這3萬日圓，不用整筆月租，也不用另一戶開價的25萬日圓。\n\n假設調整後連續24個月都足額收到租金，以每月多收金額的12或18個月來試算，律師的委任費與成功報酬合計為36萬或54萬日圓（含稅）。下表金額均為日圓。\n\n| 試算條件 | 12個月 | 18個月 |\n|:--|--:|--:|\n| 每月租金 | 20萬→23萬 | 20萬→23萬 |\n| 每月多收 | 3萬 | 3萬 |\n| 每年多收 | 36萬 | 36萬 |\n| 律師費合計（含稅） | 36萬 | 54萬 |\n| 24個月多收 | 72萬 | 72萬 |\n| 只扣律師費後的差額 | 36萬 | 18萬 |\n\n12至18個月只是用來比較成本的假設，和協商需要多久、單獨計算的成功報酬行情無關。這也不是四葉或任何事務所的報價、標準收費、收費上限或回本保證。實際費用依律師及程序而異。\n\n表中的差額還不是淨利。請先問清楚最低收費、消費稅怎麼算、鑑價費、意見書費用、代墊支出、進入調解或訴訟的追加費用，以及沒有調漲時仍須支付多少。這些額外費用、增加的管理費、空租、修繕及稅負都沒有算進去。租金若沒增加，就無法靠增加的租金收回費用。\n\n## 還打算持有多久？\n\n如果調整後6個月就賣掉，即使每月都收到全額，也只多收18萬日圓。再算上協商時間，按現有租約出售可能更合適。若想再持有幾年，也別忘了修繕計畫、空租風險，以及和長期房客維持良好關係的價值。\n\n[依出租、空屋或剛繼承的情況，比較出售與繼續持有](https://luck428.com/zh-tw/kaigai-owner/uru-kasu)\n\n## 常見問題\n\n**Q. 還沒到續約日，也能先詢問嗎？需要換管理公司嗎？**\nA. 可以先向現有的管理公司確認租約和收租紀錄。單純比較方案不必換公司。能委託哪些事項，請核對原管理契約。\n\n**Q. 可以直接調到跟附近一樣嗎？**\nA. 附近的開價只能參考，還要看實際成交條件和上次談妥租金後的變化。\n\n**Q. 房客不同意怎麼辦？**\nA. 可以考慮維持原租金。若打算提出正式請求或聲請調解，先請律師評估。\n\n**Q. 怎麼比較費用？**\nA. 律師報價除以每月多收的租金，再和預計還能收租的月數比較。若沒有多收，就無法靠租金增額回本。\n\n## 參考資料\n\n- [日本《借地借家法》第32條第1項、第38條第9項](https://laws.e-gov.go.jp/law/403AC0000000090)（現行版本最後修正為令和4年法律第48號，2026年5月21日施行）\n- [日本《民事調停法》第24條之2第1、2項](https://laws.e-gov.go.jp/law/326AC1000000222)（現行版本最後修正為令和5年法律第53號，2026年5月21日施行）\n- [日本法院的租金增減調解聲請書填寫範例](https://www.courts.go.jp/vc-files/courts/2025/syoshiki/minzi/choutei/202510mousitatesyochinryouzougengakukisairei.pdf)\n- [日本國土交通省關於原租約租金評估的資料](https://www.mlit.go.jp/common/001204002.pdf)\n\n查核日期為2026年12月29日。律師費另行假設，以上資料並未提供這些費用數字。\n\n四葉不動產株式會社負責調查周邊租賃與買賣案例、整理資料、用中文比較收支，以及招租、租賃管理與出售仲介。法律判斷、代理協商爭議、調解及訴訟由律師處理，正式鑑價由不動產鑑定士負責。您和各專業人士直接簽約，分別請款、付款。各方不收付介紹費、不分配報酬，也沒有合併收費。\n\n本文提供一般資訊。個案的法律判斷與協商，請洽律師。",
+        "faq": [
+          {
+            "question": "還沒到續約日，也能先詢問嗎？需要換管理公司嗎？",
+            "answer": "可以先向現有的管理公司確認租約和收租紀錄。單純比較方案不必換公司。能委託哪些事項，請核對原管理契約。"
+          },
+          {
+            "question": "可以直接調到跟附近一樣嗎？",
+            "answer": "附近的開價只能參考，還要看實際成交條件和上次談妥租金後的變化。"
+          },
+          {
+            "question": "房客不同意怎麼辦？",
+            "answer": "可以考慮維持原租金。若打算提出正式請求或聲請調解，先請律師評估。"
+          },
+          {
+            "question": "怎麼比較費用？",
+            "answer": "律師報價除以每月多收的租金，再和預計還能收租的月數比較。若沒有多收，就無法靠租金增額回本。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "日本的房子多年没涨租，租客还在住，房东能调租吗？",
+        "excerpt": "同一栋公寓有房源挂牌招租，每月25万日元，自己这套却只收20万日元。如何核对租约、比较实际成交租金，再用每月多收的租金衡量律师费？",
+        "category": "海外业主",
+        "content": "**先看一个虚构的例子。** 一位住在台北的业主把东京的公寓租了出去，月租20万日元。同一栋楼里，另一套面积相近的房子挂牌招租，月租25万日元。下次续约时，能请现在的租客也按25万日元交租吗？\n\n**租期内，有些情况下也可以和租客商量调租。仅凭另一套房的挂牌租金，无法确定现有租约下合理的租金。** 25万日元是另一套房的招租报价。后面用来测算的23万日元也只是一个假设，不代表能谈成的金额。\n\n## 房子在出租，还是空着？\n\n空置房需要评估现在重新招租的租金。已经出租的房子，要评估按现有租约继续出租时的租金，日本称为“継続賃料”。继承房产不会让原租金自动变成新租约的市场价。持有整栋楼的业主可以先按户区分出租和空置情况。\n\n## 双方上次谈定租金是哪一天？\n\n按时间顺序整理最初的租赁合同、续约文件、补充协议和历次调租记录。上次续约如果只延长了租期，续约日就可能和双方最后一次确定租金的日期不同。\n\n合同如果约定一定期限内不涨租，就按此约定执行。日本的定期房屋租赁合同（定期借家）中如果有调整租金的特别约定，则不适用《借地借家法》第32条。合同类型和条款效力请向日本律师确认。\n\n## 挂牌25万日元，签约时是多少？\n\n先了解最终签约的租金、是否含管理费、有没有免租期。比较附近同类房源时，尽量选面积、楼龄、楼层、设施及租约条件相近的房子。挂牌租金与实际成交租金分开看，新租约与延续原租约的租金也要分开看。\n\n核对土地和建筑物的登记信息，逐年比较日本固定资产税和城市规划税的计税明细。还要看上次商定租金后地价、房价、经济状况和附近同类房屋的租金有何变化。如果这些因素导致原租金不再合理，双方可能有权要求调整今后的租金。通胀本身并不意味着房租可以自动上涨。\n\n## 和租客怎么谈？\n\n出示资料，解释变化，说明希望调整到多少、从什么时候开始，也听取租客的意见。可以分阶段调租，可以维持原价，也可以等租客日后搬走再评估下一次的招租价格。达成一致后，用书面形式确认新租金、生效日期以及分阶段调整时各期的金额。\n\n## 谈不拢怎么办？\n\n能否依法提出请求，通知的内容、时间和送达方式，以及代理协商，交由受委托的律师判断和处理。提出涨租请求并不意味着金额已经确定。必要时可请日本的不动产鉴定士出具意见书或进行评估。就租金增减提起诉讼前，原则上应先向法院申请调解。调解不成，再评估诉讼前景和额外费用。\n\n## 律师费相当于几个月多收的租金？\n\n把律师报价除以每月实际多收的租金。假设月租从20万日元调到23万日元，**每月多收3万日元**。计算时只用这3万日元，不用调租后的整笔租金，也不用另一套房的挂牌价25万日元。\n\n假设调租后连续24个月足额收到房租，律师收取的前期委托费和成功报酬合计（含税）按月增收的12个月或18个月来算。下表金额均为日元。\n\n| 测算条件 | 12个月 | 18个月 |\n|:--|--:|--:|\n| 每月租金 | 20万→23万 | 20万→23万 |\n| 每月增收 | 3万 | 3万 |\n| 每年增收 | 36万 | 36万 |\n| 律师费合计（含税） | 36万 | 54万 |\n| 24个月增收 | 72万 | 72万 |\n| 仅扣律师费后的差额 | 36万 | 18万 |\n\n12至18个月仅用于比较成本，与协商时长或单项成功报酬的行情无关。这不是四叶或任何事务所的报价、收费标准、上限或回本承诺。实际费用因律师和程序而异。\n\n差额并非净利润。请先问清最低收费、消费税如何计算、评估和意见书费用、实际支出、转入调解或诉讼的追加费用，以及未能涨租仍须支付的费用。表中未计这些额外费用，也未计管理费增加、空置、维修和税负。租金没有增加，就无法靠新增租金收回费用。\n\n## 还打算持有多久？\n\n如果调租后6个月出售，即使租金全额到账，也只多收18万日元。算上协商时间，按现有租约出售可能更合适。如果还想持有几年，也要考虑维修计划、空置风险和与长期租客的关系。\n\n[按出租、空置或刚继承的情况，比较出售和继续持有](https://luck428.com/zh/kaigai-owner/uru-kasu)\n\n## 常见问题\n\n**Q. 续约前能先咨询吗？需要更换管理公司吗？**\nA. 可以提前请现有管理公司核对合同和收租记录。比较方案无需更换公司，具体委托范围以管理合同为准。\n\n**Q. 能涨到和附近一样吗？**\nA. 挂牌价只是参考，还要看实际成交条件，以及上次商定租金以来的变化。\n\n**Q. 达不成一致怎么办？**\nA. 可以维持原租金。如考虑正式提出请求或申请调解，先请律师评估。\n\n**Q. 怎么比较费用？**\nA. 用律师报价除以月增收，再与预计调租后还能收租的月数比较。没有增收就无法靠增收回本。\n\n## 参考资料\n\n- [日本《借地借家法》第32条第1款、第38条第9款](https://laws.e-gov.go.jp/law/403AC0000000090)（现行版本最后修订为令和4年法律第48号，2026年5月21日施行）\n- [日本《民事调停法》第24条之2第1、2款](https://laws.e-gov.go.jp/law/326AC1000000222)（现行版本最后修订为令和5年法律第53号，2026年5月21日施行）\n- [日本法院的租金增减调解申请书填写示例](https://www.courts.go.jp/vc-files/courts/2025/syoshiki/minzi/choutei/202510mousitatesyochinryouzougengakukisairei.pdf)\n- [日本国土交通省关于现有租约租金评估的资料](https://www.mlit.go.jp/common/001204002.pdf)\n\n核对日期为2026年12月29日。律师费是假设的数字，与上述资料无关。\n\n四叶不动产株式会社负责调查周边租赁及买卖案例、整理资料、用中文比较收支，以及招租、租赁管理和出售中介服务。法律判断、争议中的代理协商、调解和诉讼由律师处理，正式估价由不动产鉴定士负责。您与各专业人士直接签约，分别结算和付款。各方不收付介绍费、不分配报酬，也不打包收费。\n\n本文提供一般信息。个案的法律判断和协商事宜，请咨询律师。",
+        "faq": [
+          {
+            "question": "续约前能先咨询吗？需要更换管理公司吗？",
+            "answer": "可以提前请现有管理公司核对合同和收租记录。比较方案无需更换公司，具体委托范围以管理合同为准。"
+          },
+          {
+            "question": "能涨到和附近一样吗？",
+            "answer": "挂牌价只是参考，还要看实际成交条件，以及上次商定租金以来的变化。"
+          },
+          {
+            "question": "达不成一致怎么办？",
+            "answer": "可以维持原租金。如考虑正式提出请求或申请调解，先请律师评估。"
+          },
+          {
+            "question": "怎么比较费用？",
+            "answer": "用律师报价除以月增收，再与预计调租后还能收租的月数比较。没有增收就无法靠增收回本。"
+          }
+        ]
+      }
+    }
   }
 ];

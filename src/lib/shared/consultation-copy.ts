@@ -3,6 +3,12 @@ import { ghPropertyHref, consultationPath, type ConsultationTopic } from "./cons
 
 type Copy = [heading: string, details: string, label: string, beforeHeading?: string];
 const copy: Record<ConsultationTopic, Record<LangCode, Copy>> = {
+  rentReview: {
+    ja: ["入居中の家賃と売却価格の比較", "市区町村や入居状況など分かる範囲でお知らせください。借主名、部屋番号、契約書、納税資料、本人確認書類は送らないでください。", "今の家賃と売却価格を相談する", "弁護士費用は何か月分の増収に当たりますか？"],
+    "zh-tw": ["比較目前租金與出售價格", "先告訴我們房子在哪個市區町村、是否出租，知道多少就說多少。請勿傳送房客姓名、房號、租約、納稅資料或身分證明文件。", "用中文詢問租金和售價", "請律師的費用，相當於幾個月多收的租金？"],
+    zh: ["比较现有租金与售价", "先说说房产所在市区町村和出租情况，提供您了解的部分即可。请勿发送租客姓名、房号、租约、纳税资料或身份证明文件。", "用中文咨询租金和售价", "律师费相当于几个月多收的租金？"],
+    en: ["Compare the current rent with a sale", "Share what you know about the municipality and occupancy. Please leave out tenant names, unit numbers, leases, tax records and identity documents.", "Discuss my rent and sale price", "How many months of extra rent would cover the legal fees?"],
+  },
   seal: {
     ja: ["台湾の印鑑証明を日本に提出する方へ", "銀行や法務局などの提出先と、求められた書類名を分かる範囲でお知らせください。証明書の写しや口座番号は不要です。", "印鑑証明の準備を相談する", "段取りは、どの順番で進めればよいでしょうか？"],
     en: ["Using a Taiwanese seal certificate in Japan", "Tell us who requested it and what the document is called. Please leave out account numbers and document copies.", "Ask about the seal certificate", "In what order should the steps be carried out?"],
