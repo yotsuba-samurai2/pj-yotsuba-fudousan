@@ -3,6 +3,7 @@ import "server-only";
 import type { Business } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 import { createColumn, updateColumn, upsertColumnBySlug } from "@/lib/db/columns";
+import { RENT_REVIEW_SLUG } from "@/lib/owner-rent-review";
 import { refreshColumnPublication } from "@/lib/column-publication-cache";
 import type { ColumnInput } from "@/lib/column-shared";
 import { REALESTATE_COLUMNS_DAILY_SEED } from "@/lib/data/realestate-columns-daily-seed";
@@ -144,8 +145,10 @@ async function publishTargets(targets: readonly PublishTarget[], createOnly = fa
   }
   if (published.length === 0) return { published, racedHeld, skipped, errors };
   try {
-    // 詳細ページ（全言語）・一覧・サイトマップの再生成と、IndexNow への通知
-    await refreshColumnPublication(published);
+    // 賃料見直しコラムの個別公開時はサイト内の更新のみ。通常の編集や他の記事は従来どおり通知する。
+    const skipNotification = !createOnly && targets.length === 1 &&
+      published[0].key === articleKey("realestate", RENT_REVIEW_SLUG);
+    await refreshColumnPublication(published, { notifyIndexNow: !skipNotification });
     return { published, racedHeld, skipped, errors };
   } catch (err) {
     return { published, racedHeld, skipped, errors, refreshError: messageOf(err) };

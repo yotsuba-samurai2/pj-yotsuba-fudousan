@@ -15,7 +15,10 @@ export class ColumnPublicationRefreshError extends Error {
 }
 
 /** DB更新に成功した管理APIから呼ぶ。ブラウザの追加リクエストに依存しない。 */
-export async function refreshColumnPublication(locations: readonly ColumnLocation[]) {
+export async function refreshColumnPublication(
+  locations: readonly ColumnLocation[],
+  { notifyIndexNow = true }: { notifyIndexNow?: boolean } = {},
+) {
   const paths = [...new Set(locations.map(({ business, slug }) =>
     `${business === "realestate" ? "" : `/${business}`}/column/${slug}`,
   ))];
@@ -36,6 +39,7 @@ export async function refreshColumnPublication(locations: readonly ColumnLocatio
     console.error("Column publication refresh failed after database mutation:", error);
     throw new ColumnPublicationRefreshError();
   }
+  if (!notifyIndexNow) return;
   // 既存の検索エンジン通知を維持。外部サービスの応答を保存完了の条件にしない。
   try {
     after(async () => {

@@ -18,6 +18,7 @@ vi.mock("@/lib/indexnow", () => ({ submitToIndexNow: mocks.indexnow }));
 import { POST } from "@/app/api/admin/columns/route";
 import { PATCH, DELETE } from "@/app/api/admin/columns/[id]/route";
 import { AuthError } from "@/lib/api-auth";
+import { refreshColumnPublication } from "@/lib/column-publication-cache";
 import { COLUMN_LOCALE_CACHE_TAG } from "@/lib/column-language-links";
 
 const column = { id: "column-id", business: "labor", slug: "before", title: "Title", status: "published", locales: ["ja"] };
@@ -142,4 +143,13 @@ it("does not send a successful mutation response before invalidation completes",
   expect(mocks.after).not.toHaveBeenCalled();
   release();
   expect((await result).status).toBe(200);
+});
+
+it("refreshes all languages and the sitemap even when IndexNow is disabled for a publication", async () => {
+  await refreshColumnPublication([{ business: "realestate", slug: "sample" }], { notifyIndexNow: false });
+  expectLocation("/column/sample");
+  expect(mocks.path).toHaveBeenCalledWith("/sitemap.xml");
+  expect(mocks.tag).toHaveBeenCalledWith(COLUMN_LOCALE_CACHE_TAG, { expire: 0 });
+  expect(mocks.flush).toHaveBeenCalledTimes(1);
+  expect(mocks.after).not.toHaveBeenCalled();
 });
