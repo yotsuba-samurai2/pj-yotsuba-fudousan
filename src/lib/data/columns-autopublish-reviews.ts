@@ -7663,5 +7663,155 @@ export const COLUMNS_AUTOPUBLISH_REVIEWS: readonly ColumnQualityReview[] = [
     },
     "reviewedAt": "2026-12-26",
     "validThrough": "2026-12-28"
+  },
+  {
+    "key": "realestate:souzoku-houki-kotei-shisanzei-genni-shoyusha-343jo",
+    "fingerprint": "f5f703e50fb0ec29685733766281e4d3a394df50171de36a29c029d11f9bb962",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.moj.go.jp/MINJI/minji05_00454.html",
+        "checkedAt": "2026-12-28",
+        "relevantClaim": "相続土地国庫帰属制度は令和5年(2023年)4月27日開始。申請できるのは相続又は遺贈により土地の所有権を取得した相続人で、売買等で任意取得した者・法人は対象外。WebFetchは403のためmoj.go.jpドメインの公式案内を直接確認して照合。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/129AC0000000089",
+        "checkedAt": "2026-12-28",
+        "relevantClaim": "民法939条(放棄の遡及効)・940条1項(令和3年法律第24号改正・令和5年4月1日施行の放棄者保存義務=放棄時に現に占有する場合に限定)・921条1号(法定単純承認)。確立した現行条文と施行日に合致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/325AC0000000226",
+        "checkedAt": "2026-12-28",
+        "relevantClaim": "地方税法359条(賦課期日1月1日)・343条2項後段(現に所有している者=納税義務者)・384条の3(令和2年度税制改正の現所有者申告)・17条(過誤納金還付)。本文の条項号と整合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/52148334398"
+    },
+    "reviewedAt": "2026-12-28",
+    "validThrough": "2026-12-30"
+  },
+  {
+    "key": "legal:shurui-oroshiuri-menkyo-yushutsunyu-kokuzeicho-tetsuzuki",
+    "fingerprint": "43f4f2a732571e5c2f3368bdda909d0f8fad068263b72e638ede9df444bb3ba3",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.nta.go.jp/taxes/sake/menkyo/tebiki/oroshiuri/pdf/01.pdf",
+        "checkedAt": "2026-12-28",
+        "relevantClaim": "国税庁『酒類卸売業免許申請の手引』=全酒類卸売業免許及びビール卸売業免許以外の卸売業免許には需給調整要件の適用がなく年平均販売見込数量の基準もない旨、及び全酒類・ビール以外は公開抽選なし申請順審査。手引本文はnta.go.jpの検索結果で直接引用を確認(PDF/HTMLは文字化け・バイナリのため該当snippetで照合)。",
+        "verified": true
+      },
+      {
+        "url": "https://www.nta.go.jp/taxes/sake/menkyo/yoken_kanwa/index.htm",
+        "checkedAt": "2026-12-28",
+        "relevantClaim": "登録免許税は酒類卸売業免許1件につき9万円(酒類小売業免許の条件緩和は6万円)。本文の『9万円』と整合。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000006",
+        "checkedAt": "2026-12-28",
+        "relevantClaim": "酒税法9条1項(販売場ごと所轄税務署長の販売業免許)・10条(各号の免許拒否要件)・11条(需給均衡のための条件付与)。本文の条項号と整合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/52148334398"
+    },
+    "reviewedAt": "2026-12-28",
+    "validThrough": "2026-12-30"
+  },
+  {
+    "key": "legal:sanpai-shori-gyo-yuryo-nintei-seido-haikibutsu-14jo3",
+    "fingerprint": "c1e4f55bdd10f91e399a1af326c2dd85b76298dac80ab5bb27c93a30e038f667",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://www.env.go.jp/recycle/waste/gsc/index.html",
+        "checkedAt": "2026-12-28",
+        "relevantClaim": "環境省ページをWebFetchで直接確認:優良産廃処理業者認定制度は平成22年度廃掃法改正で創設・2011年4月1日運用開始、都道府県・政令市が審査認定、基準は遵法性/事業の透明性/環境配慮/電子マニフェスト/財務体質の5項目、優遇は許可有効期間延長・許可証PR・添付書類の一部省略(自治体判断)・財政投融資優遇・環境配慮契約法上の有利な取扱い。本文と完全一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/345AC0000000137",
+        "checkedAt": "2026-12-28",
+        "relevantClaim": "廃掃法14条2項・7項(収集運搬業・処分業の許可は5年を下らない政令で定める期間ごとに更新)・14条の3(改善命令・事業停止命令等)。本文の条項号と整合。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/346CO0000000300",
+        "checkedAt": "2026-12-28",
+        "relevantClaim": "施行令6条の9(収集運搬業)・6条の11(処分業)=新規・通常更新5年、優良基準適合更新7年。本文の『5年→7年』と整合。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/52148334398"
+    },
+    "reviewedAt": "2026-12-28",
+    "validThrough": "2026-12-30"
+  },
+  {
+    "key": "labor:kitchen-car-idouhanbai-roumu-unten-chori-kenmu-buai",
+    "fingerprint": "5308a16f3333c1cdffcd954184dd863c39e17213aa38aa872f4b115635cf2a68",
+    "requiresQualifiedReview": false,
+    "sources": [
+      {
+        "url": "https://jsite.mhlw.go.jp/kagoshima-roudoukyoku/hourei_seido_tetsuzuki/anzen_eisei/nettyusyou/2025-0418-7.html",
+        "checkedAt": "2026-12-28",
+        "relevantClaim": "労働安全衛生規則の一部改正省令(令和7年厚生労働省令第57号)は令和7年4月15日公布・同年6月1日施行。熱中症を疑う者が報告できる体制整備と悪化防止の措置手順の作成・周知義務(根拠=安衛法22条)。本文の施行日・省令番号・義務内容と一致。",
+        "verified": true
+      },
+      {
+        "url": "https://laws.e-gov.go.jp/law/322AC0000000049",
+        "checkedAt": "2026-12-28",
+        "relevantClaim": "労基法32条(労働時間)・38条の2(事業場外みなし=労働時間を算定し難いとき)・27条(出来高払制の保障給)・37条(割増賃金)。本文の条項号と整合。判例(三菱重工長崎造船所事件 最高裁H12.3.9、阪急トラベルサポート事件 最高裁H26.1.24)・労働時間把握ガイドライン(H29.1.20)も既知の事実と一致。",
+        "verified": true
+      }
+    ],
+    "blockingFindings": [],
+    "checks": {
+      "primarySources": "pass",
+      "duplicateIntent": "pass",
+      "legalClaims": "pass",
+      "translationAlignment": "pass"
+    },
+    "reviewer": {
+      "kind": "independent-model",
+      "name": "Daily Columns independent review",
+      "evidenceUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/52148334398"
+    },
+    "reviewedAt": "2026-12-28",
+    "validThrough": "2026-12-30"
   }
 ];

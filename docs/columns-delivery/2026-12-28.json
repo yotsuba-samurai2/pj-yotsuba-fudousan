@@ -1,0 +1,103 @@
+{
+  "todayJst": "2026-12-28",
+  "runUrl": "https://github.com/yotsuba-samurai2/pj-yotsuba-fudousan/actions/runs/52148334398",
+  "generationStatus": "validated",
+  "generatedCount": 6,
+  "reviewResult": "success",
+  "reviewReportAvailable": true,
+  "reviewPass": true,
+  "findings": {
+    "blocker": 0,
+    "major": 0,
+    "minor": 1
+  },
+  "reviewFindings": [
+    {
+      "file": "scripts/realestate-columns/270-koshitsu-sauna-private-sauna-bukken-koshu-yokujoho-tekiyo-youto.md",
+      "severity": "minor",
+      "issue": "本文で「東京消防庁は、対流型サウナ室の設置について…2方向避難が確保された階に設けることを原則とする要領を示しています」と具体的な規制を断定的に引用しているが、「この記事の出典（一次情報）」節に東京消防庁の該当資料（予防事務審査・検査基準Ⅱ 第3章第2節第9項「サウナ設備」等）のURLと参照日が記載されていない。審査では東京消防庁サイトにサウナ設備の審査基準項目が実在することは確認できたが、引用された具体文言までは確認できなかった。",
+      "fix": "出典節に東京消防庁の審査基準（サウナ設備）の該当資料と参照日を追加するか、本文を『所轄消防署・東京消防庁の審査基準で確認』とより一般化した表現に留める。EN/zh/zh-tw の同一箇所も同様。"
+    }
+  ],
+  "registeredCount": 4,
+  "qualityEligibleCount": 4,
+  "heldCount": 2,
+  "scheduledCount": 0,
+  "unverifiedSourceCount": 1,
+  "publishedCount": null,
+  "articles": [
+    {
+      "key": "realestate:souzoku-houki-kotei-shisanzei-genni-shoyusha-343jo",
+      "fingerprint": "f5f703e50fb0ec29685733766281e4d3a394df50171de36a29c029d11f9bb962",
+      "title": "相続放棄したのに固定資産税の納付書が届いた。誰が払う？実家を手放す道筋を整理する",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "realestate:koshitsu-sauna-private-sauna-bukken-koshu-yokujoho-tekiyo-youto",
+      "fingerprint": "a2184475aa097e985175e8798fadcdeb2da49dcff705c06e3dace4f7cf1a4193",
+      "title": "個室サウナ・プライベートサウナの物件、公衆浴場法はかかる？用途地域と消防も確認する",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [
+        {
+          "url": "https://www.tfd.metro.tokyo.lg.jp/kouhyou/kijun/yobo/yobo_inspection.html",
+          "checkedAt": "2026-12-28",
+          "relevantClaim": "東京消防庁 予防事務審査・検査基準Ⅱに『サウナ設備』(第3章第2節第9項)の項目が実在することは確認。ただし本文が引用する『対流型サウナ室を2方向避難が確保された階に設ける』旨の具体文言までは未確認(minor findingとして記録)。",
+          "verified": false
+        }
+      ],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:shurui-oroshiuri-menkyo-yushutsunyu-kokuzeicho-tetsuzuki",
+      "fingerprint": "43f4f2a732571e5c2f3368bdda909d0f8fad068263b72e638ede9df444bb3ba3",
+      "title": "酒類の卸売をしたい——輸出入酒類卸売業免許の要件と申請の流れ",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "legal:sanpai-shori-gyo-yuryo-nintei-seido-haikibutsu-14jo3",
+      "fingerprint": "c1e4f55bdd10f91e399a1af326c2dd85b76298dac80ab5bb27c93a30e038f667",
+      "title": "優良産廃処理業者認定制度とは——通常の許可との違いと更新のメリット",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:kitchen-car-idouhanbai-roumu-unten-chori-kenmu-buai",
+      "fingerprint": "5308a16f3333c1cdffcd954184dd863c39e17213aa38aa872f4b115635cf2a68",
+      "title": "キッチンカーで人を雇うときの労務——運転・調理の兼務、直行直帰、歩合はどう扱う",
+      "registered": true,
+      "state": "quality-eligible",
+      "reasons": [],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    },
+    {
+      "key": "labor:taishoku-shakaihoken-nini-keizoku-kokuho-sentaku-2022",
+      "fingerprint": "4ab3acd1100c7fdc06f07a164629e2965774a44bcf81fbd44165ca72763f6ab5",
+      "title": "退職後の健康保険、任意継続と国民健康保険どちらを選ぶ——2022年の脱退要件緩和も整理",
+      "registered": false,
+      "state": "held",
+      "reasons": [
+        "公開レビュー記録が未登録です",
+        "確認済みの公的な一次根拠が不足しています"
+      ],
+      "sourceFailures": [],
+      "sourceEvidenceAvailable": true
+    }
+  ]
+}

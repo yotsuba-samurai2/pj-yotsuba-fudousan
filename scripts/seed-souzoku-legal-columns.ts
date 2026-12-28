@@ -82,6 +82,20 @@ const AUTHOR = {
 
 /** 各記事が評価を集約すべきハブ（本文に必須の内部リンク）。verify() で機械検査する */
 const REQUIRED_HUB_LINKS: Record<string, string[]> = {
+  "shurui-oroshiuri-menkyo-yushutsunyu-kokuzeicho-tetsuzuki": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/shurui-kouri-menkyo-tenpo-bukken-yoken",
+    "/legal/column/shurui-seizo-menkyo-craft-beer-happosyu-youken",
+  ],
+  "sanpai-shori-gyo-yuryo-nintei-seido-haikibutsu-14jo3": [
+    "/legal/services",
+    "/legal/nagare",
+    "/legal/ryokin",
+    "/legal/column/sanpai-shushu-unpan-kyoka-torikata",
+    "/legal/column/sanpai-shobun-gyo-chukan-shori-kyoka-shisetsu",
+  ],
   "isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen": [
     "/legal/services/inheritance",
     "/legal/nagare",
@@ -2004,6 +2018,34 @@ function matchesRequiredPhrase(content: string, phrase: string): boolean {
 
 /** 記事ごとに必ず含めるべき表現（機械ゲート。最低限の合否判定） */
 const REQUIRED_PHRASES: Record<string, string[]> = {
+  "shurui-oroshiuri-menkyo-yushutsunyu-kokuzeicho-tetsuzuki": [
+    "輸出入酒類卸売業免許",
+    "酒税法第9条",
+    "酒税法第10条",
+    "酒税法第11条",
+    "所轄税務署長",
+    "需給調整要件",
+    "2か月",
+    "9万円",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
+  "sanpai-shori-gyo-yuryo-nintei-seido-haikibutsu-14jo3": [
+    "優良産廃処理業者認定制度",
+    "廃棄物の処理及び清掃に関する法律第14条第2項",
+    "施行令第6条の9",
+    "施行令第6条の11",
+    "施行規則第10条の4の2",
+    "特定不利益処分",
+    "電子マニフェスト",
+    "7年",
+    "別々にご契約",
+    "独立した事業体",
+    "別事業体",
+    "紹介料を受け取りません",
+  ],
   "isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen": [
     "民法第909条の2",
     "家事事件手続法第200条第3項",
@@ -5686,6 +5728,8 @@ const REQUIRED_PHRASES: Record<string, string[]> = {
 
 /** 記事ごとに含めてはならない表現 */
 const FORBIDDEN_PHRASES: Record<string, string[]> = {
+  "shurui-oroshiuri-menkyo-yushutsunyu-kokuzeicho-tetsuzuki": [],
+  "sanpai-shori-gyo-yuryo-nintei-seido-haikibutsu-14jo3": [],
   "isan-bunkatsu-mae-yochokin-haraimodoshi-909jo2-jougen": [],
   "ihin-seiri-gyo-kaigyo-ippan-haikibutsu-shushu-unpan-kyoka-kobutsusho": [],
   "joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare": [],
@@ -12069,6 +12113,60 @@ const ARTICLES: Array<{
       "許可",
       "古物商",
       "古物営業法",
+      "行政書士",
+    ],
+  },
+  {
+    file: "238-shurui-oroshiuri-menkyo-yushutsunyu-kokuzeicho-tetsuzuki.md",
+    slug: "shurui-oroshiuri-menkyo-yushutsunyu-kokuzeicho-tetsuzuki",
+    date: "2026-12-27",
+    title:
+      "酒類の卸売をしたい——輸出入酒類卸売業免許の要件と申請の流れ",
+    category: "許認可・開業の手続き（行政書士の実務から）",
+    excerpt:
+      "日本酒やワインを海外へ輸出入して卸売するには、小売や製造とは別建ての酒類卸売業免許が要り、自分が輸出入する酒類を卸すなら輸出入酒類卸売業免許が該当します。酒類の販売業は酒税法第9条第1項により販売場ごとに所轄税務署長の免許が必要で、卸売業免許は販売する酒類の範囲や方法で8区分に分かれます。審査は酒税法第10条各号（人的・場所的・経営基礎・需給調整）で見ますが、全酒類卸売業免許・ビール卸売業免許と違い、輸出入酒類卸売業免許には需給調整要件（免許可能件数の枠）と年平均販売見込数量の基準の適用がありません。公開抽選もなく申請等の順に審査され、標準処理期間は審査開始から2か月以内、登録免許税は1件につき9万円です。免許申請は当事務所（行政書士・所轄税務署へ）、酒税・法人税の申告は税理士、倉庫・店舗の賃貸借は別事業体である四葉不動産株式会社、契約紛争は弁護士、会社設立の登記は司法書士が、それぞれ独立した事業体として別々にご契約のうえ担います。",
+    keywords: [
+      "輸出入酒類卸売業免許 要件 申請 酒税法第9条 所轄税務署長 卸売業免許 区分",
+      "酒類卸売業免許 小売 製造 違い 8区分 全酒類卸売業免許 ビール卸売業免許 洋酒卸売業免許",
+      "輸出入酒類卸売業免許 需給調整要件 適用なし 免許可能件数 年平均販売見込数量 公開抽選なし",
+      "酒類販売業免許 人的要件 場所的要件 経営基礎要件 酒税法第10条 酒税法第11条 条件",
+      "酒類卸売業免許 標準処理期間 2か月 登録免許税 9万円 申請書類 取引承諾書 日本酒 ワイン 中国 台湾 輸出",
+      "酒類卸売業免許 業際 行政書士 税理士 宅地建物取引士 弁護士 司法書士 分離受任 紹介料 独立した事業体",
+    ],
+    tags: [
+      "輸出入酒類卸売業免許",
+      "酒類卸売業免許",
+      "酒税法",
+      "許認可",
+      "輸出入",
+      "国税庁",
+      "行政書士",
+    ],
+  },
+  {
+    file: "239-sanpai-shori-gyo-yuryo-nintei-seido-haikibutsu-14jo3.md",
+    slug: "sanpai-shori-gyo-yuryo-nintei-seido-haikibutsu-14jo3",
+    date: "2026-12-27",
+    title:
+      "優良産廃処理業者認定制度とは——通常の許可との違いと更新のメリット",
+    category: "許認可・開業の手続き（行政書士の実務から）",
+    excerpt:
+      "優良産廃処理業者認定制度は、通常の産業廃棄物処理業の許可基準より厳しい基準を満たす事業者を都道府県・政令市が審査して認定する制度で、平成22年度の廃棄物処理法改正で創設され平成23年4月1日から運用されています。産業廃棄物処理業の許可の有効期間は、廃棄物の処理及び清掃に関する法律第14条第2項・第7項を受けた政令で定められ、新規・通常更新は5年ですが、優良認定の基準に適合すると認められた更新では7年になります（施行令第6条の9・第6条の11）。認定の基準は、遵法性（特定不利益処分を受けていないこと）・事業の透明性（情報公表）・環境配慮（ISO14001・エコアクション21）・電子マニフェスト・財務体質の健全性の5項目で、処分業は施行規則第10条の4の2が定めています。許可・優良認定の申請は当事務所（行政書士）、環境認証は審査登録機関・認証機関、財務の裏取りは税理士・公認会計士、行政処分の争いは弁護士、処理施設の物件は別事業体である四葉不動産株式会社が、それぞれ独立した事業体として別々にご契約のうえ担います。",
+    keywords: [
+      "優良産廃処理業者認定制度 通常の許可 違い 都道府県 政令市 許可の有効期間 7年",
+      "産業廃棄物処理業 許可 有効期間 5年 7年 更新 廃棄物処理法第14条第2項 施行令第6条の9 第6条の11",
+      "優良認定 5つの基準 遵法性 特定不利益処分 事業の透明性 情報公表 環境配慮 電子マニフェスト 財務体質",
+      "優良認定 基準 施行規則第10条の4の2 ISO14001 エコアクション21 自己資本比率 情報処理センター",
+      "優良産廃 メリット 許可証 PR 添付書類 省略 財政投融資 環境配慮契約法 有利な取扱い 更新",
+      "産廃 優良認定 業際 行政書士 審査登録機関 税理士 公認会計士 弁護士 不動産 分離受任 紹介料 独立した事業体",
+    ],
+    tags: [
+      "優良産廃処理業者認定制度",
+      "産業廃棄物処理業",
+      "廃棄物処理法",
+      "許認可",
+      "電子マニフェスト",
+      "環境省",
       "行政書士",
     ],
   },

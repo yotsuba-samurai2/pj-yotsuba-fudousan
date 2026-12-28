@@ -49495,5 +49495,371 @@ export const LABOR_COLUMNS_SEED: LaborSeedColumn[] = [
         ]
       }
     }
+  },
+  {
+    "business": "labor",
+    "slug": "kitchen-car-idouhanbai-roumu-unten-chori-kenmu-buai",
+    "title": "キッチンカーで人を雇うときの労務——運転・調理の兼務、直行直帰、歩合はどう扱う",
+    "date": "2026-12-27",
+    "category": "業種別の労務管理",
+    "excerpt": "キッチンカー（移動販売）で人を雇うと、運転・仕込み・出店先での待機が労働時間に含まれるかがまず問題になります。使用者の指揮命令下にある時間は労働時間で、手が空いていても自由に離れられない待機（手待ち時間）は労働時間です（三菱重工業長崎造船所事件・最高裁平成12年3月9日判決の考え方）。直行直帰だから事業場外みなし労働時間制が使える、とは限りません。使えるのは「労働時間を算定し難いとき」に限られ、スマートフォンで随時指示・報告させている実態があると使えないと判断されやすくなっています（阪急トラベルサポート事件・最高裁平成26年1月24日判決の考え方）。歩合給だけにすることはできず、出来高払制で使う労働者には労働時間に応じた保障給が必要です（労働基準法第27条）。夏場の車内や一人作業の安全衛生も欠かせません。就業規則・36協定・賃金設計は社会保険労務士、食品営業許可や車両の施設基準は行政書士と保健所、残業代などの紛争は弁護士が担い、事業体をまたぐときはそれぞれ独立した事業体として別々にご契約いただきます。紹介料はありません。",
+    "content": "**結論（先に要点）**：キッチンカー（移動販売）で人を雇うと、運転・仕込み・出店先での待機が労働時間に含まれるかがまず問題になります。使用者の指揮命令下にある時間は労働時間で、手が空いていても自由に離れられない待機（手待ち時間）は労働時間です。直行直帰だから事業場外みなし労働時間制が使える、とは限りません。使えるのは「労働時間を算定し難いとき」に限られます。歩合給だけにすることはできず、出来高払制で使う労働者には労働時間に応じた保障給が必要です（労働基準法第27条）。夏場の車内や一人作業の安全衛生も欠かせません。就業規則・36協定・賃金設計は社会保険労務士、食品営業許可や車両の施設基準は行政書士と保健所、残業代などの紛争は弁護士が担います。\n\n## キッチンカーの労働時間はどこから始まる？運転・仕込み・出店先の待機は含むのか？\n\n使用者の指揮命令下にある時間は労働時間です。労働時間に当たるかは、就業規則などの定めではなく、客観的にみて使用者の指揮命令下に置かれているかで判断されます（三菱重工業長崎造船所事件・最高裁平成12年3月9日判決の考え方）。キッチンカーでは、次のような時間の扱いが問題になりやすいところです。\n\n| 場面 | 労働時間になりやすいか |\n|---|---|\n| 仕込み（食材の仕入れ・調理の下準備・車両への積込み） | 業務として指示されていれば労働時間 |\n| 営業場所までの運転・移動 | 業務命令で車両を運び営業する移動なら労働時間になりやすい |\n| 出店先での待機（客を待つ間） | 持ち場を離れられず対応が求められる手待ち時間は労働時間 |\n| 自由に休め、その間は離れてよい休憩 | 労働時間ではない（休憩） |\n\nポイントは「手待ち時間」と「休憩」の区別です。客が少ない時間帯でも、注文があれば応じるために持ち場を離れられないなら、それは手待ち時間＝労働時間です。逆に、交代で完全に業務から解放され自由に過ごせる時間は休憩に当たります。飲食の現場での深夜割増やシフトの考え方は[飲食店を開くときの労務設計](/labor/column/inshokuten-kaigyo-roumu-shinya-shift-minashi)、移動時間と労働時間の線引きは[訪問介護ヘルパーの移動時間・待機時間は労働時間か](/labor/column/homon-kaigo-idou-jikan-roudou-jikan)にも整理しています。\n\n## 直行直帰なら事業場外みなし労働時間制は使えるのか？\n\nいつでも使えるわけではありません。事業場外みなし労働時間制（労働基準法第38条の2第1項）は、労働者が業務の全部または一部を事業場の外で行い、「労働時間を算定し難いとき」に、所定労働時間（または業務に通常必要な時間）労働したものとみなす制度です。自宅から出店先へ直行し、終了後に直帰する働き方で検討されます。\n\nただし、スマートフォンなどで随時指示や報告をさせ、始業・終業や売上を逐一把握している実態があると、「算定し難い」とはいえず使えないと判断されやすくなっています（阪急トラベルサポート事件・最高裁平成26年1月24日判決の考え方）。出店スケジュールや営業時間が会社の指示で決まっていて勤務時間を把握できる場合も同様です。みなしが使えないときは、始業・終業の時刻を記録し、実労働時間で管理するのが原則です。この記録は、厚生労働省「労働時間の適正な把握のために使用者が講ずべき措置に関するガイドライン」（平成29年1月20日策定）が求める把握義務の対象でもあります。旅行添乗員での同種の争いは[旅行業の添乗員に事業場外みなしは使えるか](/labor/column/ryokogyo-tenjoin-jigyojogai-minashi-roudoujikan-roumu)にまとめています。\n\n## 歩合給だけにできる？労働基準法第27条の出来高払の保障給とは？\n\n完全歩合制（賃金の全部を売上の出来高だけで決める形）はできません。出来高払制その他の請負制で使用する労働者については、使用者は労働時間に応じた一定額の賃金を保障しなければならないと定められているからです（労働基準法第27条・出来高払制の保障給）。客足や天候など、労働者の責めによらない事情で収入が大きく下がることを防ぐ趣旨です。\n\n保障給の具体的な金額は法律に定めがなく、行政解釈は「通常の実収賃金とあまり隔たらない程度の収入が保障されるよう定める」ことを求めていますが、確定した数値基準はありません（本記事では一律の金額を断定しません）。実務では、固定給部分を設けて月ごとの最低額を保障する設計が一般的です。あわせて、法定労働時間を超えた分には割増賃金（残業代）が必要で、深夜（原則22時〜翌5時）や休日労働にも割増が発生します（第37条）。歩合給と残業代・保障給の組み方は[不動産仲介の歩合給・保障給・事業場外みなし](/labor/column/fudosan-chukai-eigyo-buai-hoshokyu-jigyojogai-minashi-roumu)に、出来高払制での基本的な整理を示しています。\n\n## 一人作業と夏場の車内で安全衛生は何をする？許可や車両は誰に相談する？\n\nキッチンカーは狭い車内に調理機器があり、夏場は車内温度が上がりやすく、現場に一人という場面も多い働き方です。2025年6月1日施行の労働安全衛生規則第612条の2（令和7年厚生労働省令第57号、2025年4月15日公布）により、一定の暑熱作業では熱中症を疑う人が報告できる体制と悪化防止の手順を整え、関係作業者に周知する義務があります（根拠は労働安全衛生法第22条）。調理の熱源に加えて真夏の車内は条件が重なりやすいため、対象になり得るかを現場ごとに確認します。\n\n一人作業では、具合が悪くなったときに気づける連絡体制や、無理のない休憩の確保など、安全配慮義務（労働契約法第5条）の観点からの備えが要ります。これらの就業規則・36協定・賃金設計・安全衛生の整備は社会保険労務士の領域です。\n\n一方、キッチンカーで食品を扱うための食品衛生法に基づく営業許可や、調理設備・給水タンクなどの車両の施設基準は、所轄の保健所が窓口で、申請書類の作成は行政書士の領域です。雇用の労務は四葉社会保険労務士事務所が、食品営業許可や車両に関する書類は四葉行政書士事務所が、それぞれ独立した事業体として別々にご契約いただく形で担います。専門家間の紹介料はありません。残業代の未払いなど個別の紛争は弁護士の領域です。\n\n## よくある質問\n\n**Q. 出店先での待機時間も給料を払うのですか？**\nA. 払う必要がある場合が多いです。客が少ない時間帯でも、注文に応じるため持ち場を離れられない待機（手待ち時間）は、使用者の指揮命令下にあるため労働時間に当たります。完全に業務から解放され自由に過ごせる時間だけが休憩です。実態がどちらかで扱いが変わります。\n\n**Q. 直行直帰なので、労働時間は所定どおりのみなしでよいですか？**\nA. 常にみなしでよいわけではありません。事業場外みなし労働時間制が使えるのは「労働時間を算定し難いとき」に限られます。スマートフォンで随時指示・報告させている、出店時間が会社の指示で決まっているなど、勤務時間を把握できる実態があると使えないと判断されやすく、その場合は実労働時間で管理します。\n\n**Q. 売上に応じた歩合給だけにできますか？**\nA. できません。出来高払制で使う労働者には、労働時間に応じた一定額の保障給が必要です（労働基準法第27条）。実務では固定給を設けて月ごとの最低額を保障する形が一般的です。あわせて、法定労働時間を超えた分や深夜・休日の割増賃金は別途発生します。\n\n**Q. 一人で営業させる夏場、熱中症対策は義務ですか？**\nA. 一定の暑熱作業では義務です。2025年6月1日施行の労働安全衛生規則第612条の2により、熱中症を疑う人が報告できる体制と悪化防止の手順を整え、周知する義務があります。真夏の車内は調理の熱源と重なりやすいため、対象になり得るかを現場ごとに確認し、連絡体制や休憩の確保を備えます。\n\n## この記事の根拠\n\n- [労働基準法](https://laws.e-gov.go.jp/law/322AC0000000049)（昭和22年法律第49号）第32条（労働時間）、第38条の2（事業場外みなし労働時間制）、第27条（出来高払制の保障給）、第37条（時間外・休日・深夜労働の割増賃金） ── 条文はe-Gov法令検索で確認（2026年12月27日参照）\n- 労働時間の判断＝使用者の指揮命令下に置かれているかで客観的に判断する（三菱重工業長崎造船所事件・最高裁平成12年3月9日判決）。手待ち時間は労働時間に含まれる\n- 事業場外みなしの「労働時間を算定し難いとき」の判断＝随時具体的に指示・報告させている実態があると使えないと解される（阪急トラベルサポート事件・最高裁平成26年1月24日判決の考え方）\n- 出来高払制の保障給の金額に確定した数値基準はなく、行政解釈は「通常の実収賃金とあまり隔たらない程度の収入が保障されるよう定める」ことを求めるにとどまる（本記事では一律の金額を断定しない）\n- 厚生労働省「労働時間の適正な把握のために使用者が講ずべき措置に関するガイドライン」（平成29年1月20日策定） ── 始業・終業時刻の確認・記録など使用者の労働時間把握義務（公表資料により確認。2026年12月27日参照）\n- [労働安全衛生法](https://laws.e-gov.go.jp/law/347AC0000000057)（昭和47年法律第57号）第22条、労働安全衛生規則第612条の2第1項・第2項（熱中症を疑う人が報告できる体制・悪化防止の手順の整備と周知。令和7年厚生労働省令第57号、2025年4月15日公布・同年6月1日施行） ── 条文はe-Gov法令検索で確認（2026年12月27日参照）\n- 食品衛生法に基づく営業許可・車両の施設基準は所轄の保健所が窓口で、申請書類の作成は行政書士の領域（届出先・運用は管轄の保健所で確認。2026年12月27日参照）\n- 本記事は、キッチンカー（移動販売）で人を雇うときの労働時間・賃金・安全衛生についての一般的な整理です。待機が労働時間に当たるか、事業場外みなしが使えるかなどは個別の実態により判断され、本記事は特定の事案について結論を示すものではありません。食品営業許可・車両は行政書士と保健所、残業代などの紛争は弁護士が扱う領域です\n\nこの記事は、個別の事案について具体的な判断をするものではありません。四葉社会保険労務士事務所では、労働時間の管理、就業規則・36協定の整備、歩合給を含む賃金設計、安全衛生の整備についてご相談いただけます。食品衛生法に基づく営業許可や車両の施設基準に関する書類は四葉行政書士事務所に、残業代の未払いや契約解消をめぐる紛争は弁護士にご相談ください。事業体をまたぐときはそれぞれ独立した事業体として別々にご契約いただきます。専門家間の紹介料はありません。ご相談いただく場合の費用は[報酬額表](/labor/ryokin)に、よくいただくご質問は[よくあるご質問](/labor/faq)にまとめています。\n\n本記事は一般的な情報提供です。個別のご事情に応じた判断は、面談のうえ資格者が行います。執筆は[浦松丈二](/about/uramatsu)（社会保険労務士・行政書士・宅地建物取引士）です。",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "社会保険労務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+    },
+    "keywords": [
+      "キッチンカー 従業員 労務",
+      "移動販売 待機 手待ち時間 労働時間",
+      "直行直帰 事業場外みなし 使える",
+      "歩合給だけ 保障給 労働基準法27条",
+      "キッチンカー 熱中症 2025 安全衛生",
+      "食品営業許可 車両 行政書士 保健所"
+    ],
+    "tags": [
+      "キッチンカー",
+      "移動販売",
+      "労働時間",
+      "事業場外みなし",
+      "歩合給",
+      "社会保険労務士"
+    ],
+    "locales": [],
+    "faq": [
+      {
+        "question": "出店先での待機時間も給料を払うのですか？",
+        "answer": "払う必要がある場合が多いです。客が少ない時間帯でも、注文に応じるため持ち場を離れられない待機（手待ち時間）は、使用者の指揮命令下にあるため労働時間に当たります。完全に業務から解放され自由に過ごせる時間だけが休憩です。実態がどちらかで扱いが変わります。"
+      },
+      {
+        "question": "直行直帰なので、労働時間は所定どおりのみなしでよいですか？",
+        "answer": "常にみなしでよいわけではありません。事業場外みなし労働時間制が使えるのは「労働時間を算定し難いとき」に限られます。スマートフォンで随時指示・報告させている、出店時間が会社の指示で決まっているなど、勤務時間を把握できる実態があると使えないと判断されやすく、その場合は実労働時間で管理します。"
+      },
+      {
+        "question": "売上に応じた歩合給だけにできますか？",
+        "answer": "できません。出来高払制で使う労働者には、労働時間に応じた一定額の保障給が必要です（労働基準法第27条）。実務では固定給を設けて月ごとの最低額を保障する形が一般的です。あわせて、法定労働時間を超えた分や深夜・休日の割増賃金は別途発生します。"
+      },
+      {
+        "question": "一人で営業させる夏場、熱中症対策は義務ですか？",
+        "answer": "一定の暑熱作業では義務です。2025年6月1日施行の労働安全衛生規則第612条の2により、熱中症を疑う人が報告できる体制と悪化防止の手順を整え、周知する義務があります。真夏の車内は調理の熱源と重なりやすいため、対象になり得るかを現場ごとに確認し、連絡体制や休憩の確保を備えます。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Labor when you hire for a kitchen car — how to treat driving, prep, direct commuting and commission",
+        "excerpt": "When you hire staff for a kitchen car (mobile sales), the first question is whether driving, prep and standby at the sales site count as working hours. Time under the employer's direction is working hours, and standby you cannot freely leave (on-call waiting) is working hours. Direct commuting does not always let you use the out-of-office deemed-working-hours system — only when working hours are \"hard to calculate.\" You cannot pay commission alone; a worker used on a piece-rate must be guaranteed a certain amount in proportion to working hours (Labor Standards Act Article 27).",
+        "content": "**Bottom line first**: When you hire staff for a kitchen car (mobile sales), the first question is whether driving, prep and standby at the sales site count as working hours. Time under the employer's direction is working hours, and standby you cannot freely leave (on-call waiting) is working hours. Direct commuting does not always let you use the out-of-office deemed-working-hours system — it can be used only when working hours are \"hard to calculate.\" You cannot pay commission alone; a worker used on a piece-rate must be guaranteed a certain amount in proportion to working hours (Labor Standards Act Article 27). Safety in a hot cab in summer and in solo work also matters. Work rules, the Article 36 agreement and pay design are a Certified Social Insurance and Labor Consultant's work; the food-business permit and the vehicle's facility standards are a Gyoseishoshi's and the public health center's; and disputes such as unpaid overtime are a lawyer's.\n\n## Where do a kitchen car's working hours begin? Do driving, prep and standby at the site count?\n\nTime under the employer's direction is working hours. Whether something is working time is judged objectively by whether one is placed under the employer's direction and command, not by what the work rules say (the thinking of the Mitsubishi Heavy Industries Nagasaki Shipyard case, Supreme Court judgment of 9 March 2000). On a kitchen car, the treatment of the following tends to be at issue.\n\n| Situation | Likely to be working hours |\n|---|---|\n| Prep (buying ingredients, cooking preparation, loading the vehicle) | Working hours if directed as work |\n| Driving/moving to the sales site | Likely working hours if moving the vehicle and selling on orders |\n| Standby at the site (waiting for customers) | On-call waiting one cannot leave is working hours |\n| A break during which one may freely rest and leave | Not working hours (a break) |\n\nThe key is the distinction between \"on-call waiting\" and a \"break.\" Even in a quiet period, if one cannot leave one's post because an order must be taken, that is on-call waiting = working hours. Conversely, time when one is completely freed from work and may spend it freely is a break. The thinking on late-night premiums and shifts in food service is also organized in [labor design when opening a restaurant](/en/labor/column/inshokuten-kaigyo-roumu-shinya-shift-minashi), and the line between travel time and working hours in [are a home-care helper's travel and standby time working hours](/en/labor/column/homon-kaigo-idou-jikan-roudou-jikan).\n\n## With direct commuting, can you use the out-of-office deemed-working-hours system?\n\nNot always. The out-of-office deemed-working-hours system (Labor Standards Act Article 38-2, paragraph 1) deems a worker who performs all or part of the work outside the office, when working hours are \"hard to calculate,\" to have worked the prescribed hours (or the hours normally needed for the work). It is considered for a style of going straight to the site and straight home.\n\nBut where there is a reality of giving instructions and taking reports at any time by smartphone and grasping start, end and sales one by one, it is hard to say hours are \"hard to calculate,\" and the system tends to be judged unusable (the thinking of the Hankyu Travel Support case, Supreme Court judgment of 24 January 2014). The same applies where the sales schedule and hours are set by the company's instructions so that working time can be grasped. When the deemed system cannot be used, the rule is to record start and end times and manage by actual working hours. This recording is also within the grasping duty required by the Ministry of Health, Labour and Welfare \"Guidelines on measures employers should take to appropriately grasp working hours\" (formulated 20 January 2017). A similar dispute over travel conductors is organized in [can travel-agency conductors use out-of-office deemed working hours](/en/labor/column/ryokogyo-tenjoin-jigyojogai-minashi-roudoujikan-roumu).\n\n## Can you pay commission alone? What is the guaranteed wage under Labor Standards Act Article 27?\n\nYou cannot have pure commission (deciding all wages solely by the piece-rate on sales). For a worker used on a piece-rate or other contract-for-work basis, the employer must guarantee a certain amount of wage in proportion to working hours (Labor Standards Act Article 27, the guaranteed wage for piece-rate). The purpose is to prevent income from falling sharply due to circumstances not attributable to the worker, such as customer flow or weather.\n\nThe law sets no specific amount for the guaranteed wage, and the administrative interpretation requires it be set \"so that income not much different from the usual actual wage is guaranteed,\" but there is no fixed numerical standard (this article does not assert a uniform amount). In practice, a design that sets a fixed-pay portion to guarantee a monthly minimum is common. In addition, premium wages (overtime) are required for hours beyond statutory working hours, and premiums also arise for late-night (in principle 22:00 to 05:00) and holiday work (Article 37). How to combine commission with overtime and the guaranteed wage is shown in [commission, guaranteed wage and out-of-office deemed working hours for real-estate brokerage sales](/en/labor/column/fudosan-chukai-eigyo-buai-hoshokyu-jigyojogai-minashi-roumu).\n\n## In solo work and a hot cab in summer, what do you do for safety and health? Who do you consult about the permit and the vehicle?\n\nA kitchen car has cooking equipment in a cramped cab, the cab temperature rises easily in summer, and one often works alone on site. Under Article 612-2 of the Ordinance on Industrial Safety and Health, which took effect on 1 June 2025 (MHLW Ordinance No. 57 of 2025, promulgated 15 April 2025), for certain hot-work tasks there is a duty to arrange a system by which someone suspecting heat stroke can report it and procedures to prevent worsening, and to make these known to relevant workers (the basis is Article 22 of the Industrial Safety and Health Act). Because a cooking heat source plus a hot cab in midsummer easily overlap, check case by case whether it can be covered.\n\nIn solo work, from the standpoint of the duty of care for safety (Labor Contract Act Article 5), you need a contact system that notices when someone feels unwell and the securing of reasonable breaks. Arranging these work rules, the Article 36 agreement, pay design and safety and health is a Certified Social Insurance and Labor Consultant's domain.\n\nOn the other hand, the business permit under the Food Sanitation Act for handling food on a kitchen car, and the vehicle's facility standards for cooking equipment and water tanks, have the public health center with jurisdiction as the window, and preparing the application documents is a Gyoseishoshi's domain. The employment-labor side is handled by 四葉社会保険労務士事務所, and the food-business permit and vehicle documents by 四葉行政書士事務所, each as an independent practice with which clients contract separately. No referral fees are paid between practices. Individual disputes such as unpaid overtime are a lawyer's domain.\n\n## Frequently asked questions\n\n**Q. Do we have to pay for standby time at the sales site too?**\nA. Often yes. Even in a quiet period, standby during which one cannot leave one's post in order to respond to orders (on-call waiting) is under the employer's direction and so counts as working hours. Only time when one is completely freed from work and may spend it freely is a break. Which it is depends on the reality.\n\n**Q. Since it is direct commuting, may we use the deemed prescribed hours?**\nA. Not always. The out-of-office deemed-working-hours system can be used only when working hours are \"hard to calculate.\" Where there is a reality of giving instructions and taking reports at any time by smartphone, or where sales hours are set by the company's instructions so that working time can be grasped, it tends to be judged unusable, and then you manage by actual working hours.\n\n**Q. Can we pay only a commission based on sales?**\nA. You cannot. A worker used on a piece-rate must be guaranteed a certain amount in proportion to working hours (Labor Standards Act Article 27). In practice, setting a fixed pay to guarantee a monthly minimum is common. In addition, premium wages for hours beyond statutory working hours and for late-night and holiday work arise separately.\n\n**Q. When we have someone work alone in summer, is heat-stroke prevention mandatory?**\nA. For certain hot-work tasks, yes. Under Article 612-2 of the Ordinance on Industrial Safety and Health, effective 1 June 2025, there is a duty to arrange a system for someone suspecting heat stroke to report it and procedures to prevent worsening, and to make them known. Because a midsummer cab easily overlaps with a cooking heat source, check case by case whether it is covered and prepare a contact system and the securing of breaks.\n\n## Basis for this article\n\n- [Labor Standards Act](https://laws.e-gov.go.jp/law/322AC0000000049) (Act No. 49 of 1947), Article 32 (working hours), Article 38-2 (out-of-office deemed working hours), Article 27 (guaranteed wage for piece-rate), Article 37 (premium wages for overtime, holiday and late-night work) — confirmed on e-Gov law search (referenced 27 December 2026)\n- Judgment of working hours = judged objectively by whether one is placed under the employer's direction and command (Mitsubishi Heavy Industries Nagasaki Shipyard case, Supreme Court judgment of 9 March 2000). On-call waiting is included in working hours\n- On \"hard to calculate\" for out-of-office deemed working hours = where there is a reality of giving concrete instructions and taking reports at any time, it is understood to be unusable (the thinking of the Hankyu Travel Support case, Supreme Court judgment of 24 January 2014)\n- There is no fixed numerical standard for the amount of the piece-rate guaranteed wage; the administrative interpretation only requires it be set \"so that income not much different from the usual actual wage is guaranteed\" (this article does not assert a uniform amount)\n- Ministry of Health, Labour and Welfare, \"Guidelines on measures employers should take to appropriately grasp working hours\" (formulated 20 January 2017) — the employer's duty to grasp working hours, such as confirming and recording start and end times (confirmed from published materials; referenced 27 December 2026)\n- [Industrial Safety and Health Act](https://laws.e-gov.go.jp/law/347AC0000000057) (Act No. 57 of 1972), Article 22, and Article 612-2, paragraphs 1 and 2, of the Ordinance on Industrial Safety and Health (arranging and making known a reporting system for suspected heat stroke and procedures to prevent worsening; MHLW Ordinance No. 57 of 2025, promulgated 15 April 2025, effective 1 June 2025) — confirmed on e-Gov law search (referenced 27 December 2026)\n- The business permit under the Food Sanitation Act and the vehicle's facility standards have the public health center with jurisdiction as the window, and preparing the application documents is a Gyoseishoshi's domain (confirm the filing destination and operation with the public health center with jurisdiction; referenced 27 December 2026)\n- This article is a general organizing of the working hours, wages and safety and health when hiring for a kitchen car (mobile sales). Whether standby counts as working hours and whether the deemed system can be used are judged by the individual reality, and this article does not state a conclusion for a particular matter. The food-business permit and the vehicle are a Gyoseishoshi's and the public health center's domain, and disputes such as unpaid overtime are a lawyer's\n\nThis article does not make a concrete judgment on a particular matter. 四葉社会保険労務士事務所 can advise on managing working hours, arranging work rules and the Article 36 agreement, pay design including commission, and arranging safety and health. Consult 四葉行政書士事務所 on documents for the business permit under the Food Sanitation Act and the vehicle's facility standards, and a lawyer on disputes such as unpaid overtime or termination of the contract. Where entities cross, clients contract separately with each independent practice. No referral fees are paid between practices. Fees are set out in the [fee schedule](/en/labor/ryokin), and frequently asked questions in the [FAQ](/en/labor/faq).\n\nThis article is general information. Individual determinations are made by a qualified professional after a consultation, in light of individual circumstances. Written by [Joji Uramatsu](/en/about/uramatsu) (Shakai Hoken Roumushi, Gyoseishoshi, Registered Real Estate Transaction Specialist).",
+        "category": "Basics of labor law",
+        "keywords": [
+          "kitchen car mobile sales labor",
+          "standby on-call waiting working hours",
+          "out-of-office deemed working hours direct commute",
+          "commission guaranteed wage Article 27",
+          "heat stroke 2025 safety",
+          "food business permit gyoseishoshi"
+        ],
+        "tags": [
+          "Working hours",
+          "Kitchen car",
+          "Mobile sales",
+          "Deemed working hours",
+          "Commission",
+          "Certified Social Insurance and Labor Consultant"
+        ],
+        "author": {
+          "name": "Joji Uramatsu",
+          "title": "Shakai Hoken Roumushi (Certified Social Insurance and Labor Consultant), Gyoseishoshi (Certified Administrative Procedures Legal Specialist), Registered Real Estate Transaction Specialist — 四葉社会保険労務士事務所／四葉行政書士事務所"
+        },
+        "faq": [
+          {
+            "question": "Do we have to pay for standby time at the sales site too?",
+            "answer": "Often yes. Even in a quiet period, standby during which one cannot leave one's post in order to respond to orders (on-call waiting) is under the employer's direction and so counts as working hours. Only time when one is completely freed from work and may spend it freely is a break. Which it is depends on the reality."
+          },
+          {
+            "question": "Since it is direct commuting, may we use the deemed prescribed hours?",
+            "answer": "Not always. The out-of-office deemed-working-hours system can be used only when working hours are \"hard to calculate.\" Where there is a reality of giving instructions and taking reports at any time by smartphone, or where sales hours are set by the company's instructions so that working time can be grasped, it tends to be judged unusable, and then you manage by actual working hours."
+          },
+          {
+            "question": "Can we pay only a commission based on sales?",
+            "answer": "You cannot. A worker used on a piece-rate must be guaranteed a certain amount in proportion to working hours (Labor Standards Act Article 27). In practice, setting a fixed pay to guarantee a monthly minimum is common. In addition, premium wages for hours beyond statutory working hours and for late-night and holiday work arise separately."
+          },
+          {
+            "question": "When we have someone work alone in summer, is heat-stroke prevention mandatory?",
+            "answer": "For certain hot-work tasks, yes. Under Article 612-2 of the Ordinance on Industrial Safety and Health, effective 1 June 2025, there is a duty to arrange a system for someone suspecting heat stroke to report it and procedures to prevent worsening, and to make them known. Because a midsummer cab easily overlaps with a cooking heat source, check case by case whether it is covered and prepare a contact system and the securing of breaks."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "餐車僱人時的勞務——駕駛與調理的兼務・直接往返・抽成如何處理",
+        "excerpt": "以餐車（移動販賣）僱用員工時，首先成問題者為駕駛、備料與在出店地點的待機是否計入勞動時間。處於雇主指揮命令下的時間即勞動時間，無法自由離開的待機（手待時間）亦為勞動時間。並非因直接往返即可使用事業場外推定勞動時間制，可使用者僅限「難以計算勞動時間時」。不能僅以抽成計薪，以計件制使用的勞工須保障與勞動時間相應的一定額（勞動基準法第27條）。",
+        "content": "**結論（先講重點）**：以餐車（移動販賣）僱用員工時，首先成問題者為駕駛、備料與在出店地點的待機是否計入勞動時間。處於雇主指揮命令下的時間即勞動時間，無法自由離開的待機（手待時間）亦為勞動時間。並非因直接往返即可使用事業場外推定勞動時間制，可使用者僅限「難以計算勞動時間時」。不能僅以抽成計薪，以計件制使用的勞工須保障與勞動時間相應的一定額（勞動基準法第27條）。夏季車內與單獨作業的安全衛生亦不可或缺。就業規則・36協定・薪資設計為社會保險勞務士，食品營業許可與車輛的設施基準為行政書士與保健所，加班費等的紛爭為律師所擔任。\n\n## 餐車的勞動時間從何處起算？駕駛・備料・出店地點的待機是否計入？\n\n處於雇主指揮命令下的時間即勞動時間。是否為勞動時間，非由就業規則的定，而由客觀上是否置於雇主指揮命令下判斷（三菱重工業長崎造船所事件・最高裁平成12年3月9日判決的思路）。於餐車，下列時間的處理易生爭議。\n\n| 場面 | 是否易為勞動時間 |\n|---|---|\n| 備料（食材採購・調理的事前準備・裝載至車輛） | 若受指示為業務即勞動時間 |\n| 至營業地點的駕駛・移動 | 若依業務命令運送車輛並營業，易為勞動時間 |\n| 出店地點的待機（等候客人間） | 無法離開崗位、須應對的手待時間為勞動時間 |\n| 可自由休息、其間得離開的休憩 | 非勞動時間（休憩） |\n\n重點在「手待時間」與「休憩」的區別。縱於客少時段，若因須應接訂單而無法離開崗位，即為手待時間＝勞動時間。反之，完全自業務解放、得自由度過的時間為休憩。餐飲現場的深夜加給與排班思路，另整理於[開設餐飲店時的勞務設計](/zh-tw/labor/column/inshokuten-kaigyo-roumu-shinya-shift-minashi)；移動時間與勞動時間的分界，整理於[到宅照顧員的移動時間・待機時間是否為勞動時間](/zh-tw/labor/column/homon-kaigo-idou-jikan-roudou-jikan)。\n\n## 若為直接往返，可使用事業場外推定勞動時間制嗎？\n\n並非隨時可用。事業場外推定勞動時間制（勞動基準法第38條之2第1項）係指勞工於事業場外從事業務的全部或一部，於「難以計算勞動時間時」，推定其勞動所定勞動時間（或業務通常所需時間）的制度。於自宅直赴出店地點、結束後直接返家的工作方式常被檢討。\n\n惟若以智慧型手機隨時指示・報告，逐一掌握始業・終業與營業額的實態，即難謂「難以計算」，易被判斷為不可使用（阪急旅行支援事件・最高裁平成26年1月24日判決的思路）。出店排程或營業時間由公司指示而決定、得以掌握勤務時間時，亦同。推定不可使用時，原則須記錄始業・終業時刻，以實勞動時間管理。此記錄亦為厚生勞動省「為適正掌握勞動時間雇主應採措施的指引」（平成29年1月20日制定）所要求的掌握義務對象。旅行添乘員的同種爭議，整理於[旅行業的添乘員可否使用事業場外推定勞動時間](/zh-tw/labor/column/ryokogyo-tenjoin-jigyojogai-minashi-roudoujikan-roumu)。\n\n## 可僅以抽成計薪嗎？勞動基準法第27條的計件制保障給為何？\n\n完全抽成制（薪資全部僅以營業額的計件決定的形式）不可。因對以計件制等請負制使用的勞工，雇主須保障與勞動時間相應的一定額薪資（勞動基準法第27條・計件制的保障給）。其旨在防止因客流、景氣等非可歸責於勞工的事情，致實收薪資大幅下降。\n\n保障給的具體金額法律無定，行政解釋要求「定為得保障與通常實收薪資相差不大的收入」，但無確定的數值基準（本文不斷定一律的金額）。實務上，設置固定薪部分以保障每月最低額的設計為常見。此外，超過法定勞動時間部分須加給工資（加班費），深夜（原則22時至翌5時）與休日勞動亦發生加給（第37條）。抽成與加班費・保障給的組合方式，示於[不動產仲介的抽成・保障給・事業場外推定勞動時間](/zh-tw/labor/column/fudosan-chukai-eigyo-buai-hoshokyu-jigyojogai-minashi-roumu)。\n\n## 單獨作業與夏季車內，安全衛生應做什麼？許可與車輛應向誰諮詢？\n\n餐車於狹小車內設有調理機器，夏季車內溫度易升高，現場常為一人。2025年6月1日施行的勞動安全衛生規則第612條之2（令和7年厚生勞動省令第57號、2025年4月15日公布），就一定的暑熱作業，課以整備「懷疑熱中症者得以報告的體制」與惡化防止的手順、並向關係作業者周知的義務（根據為勞動安全衛生法第22條）。因調理熱源加之盛夏車內易生重疊，須就各現場確認是否可能成為對象。\n\n於單獨作業，自安全照顧義務（勞動契約法第5條）的觀點，須備有身體不適時得以察覺的連絡體制，與確保無勉強的休憩。此等就業規則・36協定・薪資設計・安全衛生的整備，為社會保險勞務士的領域。\n\n另一方面，於餐車處理食品所需依食品衛生法的營業許可，及調理設備・供水箱等車輛的設施基準，以所轄的保健所為窗口，申請書類的作成為行政書士的領域。僱用的勞務由四葉社会保険労務士事務所，食品營業許可與車輛相關書類由四葉行政書士事務所，各為獨立事業體，另行簽約，分別與客戶承接。事務所之間不收取介紹費。加班費未付等個別紛爭為律師的領域。\n\n## 常見問題\n\n**Q. 出店地點的待機時間也要支付薪資嗎？**\nA. 多屬須支付。縱於客少時段，為應對訂單而無法離開崗位的待機（手待時間），因處於雇主指揮命令下，該當勞動時間。僅完全自業務解放、得自由度過的時間為休憩。依實態為何而處理有異。\n\n**Q. 因為是直接往返，勞動時間以所定推定即可嗎？**\nA. 並非恆可推定。事業場外推定勞動時間制可使用者僅限「難以計算勞動時間時」。若以智慧型手機隨時指示・報告、出店時間由公司指示而定等得以掌握勤務時間的實態，易被判斷為不可使用，此時以實勞動時間管理。\n\n**Q. 可僅以依營業額的抽成計薪嗎？**\nA. 不可。對以計件制使用的勞工，須保障與勞動時間相應的一定額保障給（勞動基準法第27條）。實務上以設置固定薪保障每月最低額的形式為常見。此外，超過法定勞動時間部分與深夜・休日的加給工資另行發生。\n\n**Q. 夏季讓人單獨營業時，熱中症對策是義務嗎？**\nA. 就一定的暑熱作業為義務。依2025年6月1日施行的勞動安全衛生規則第612條之2，課以整備懷疑熱中症者得以報告的體制與惡化防止的手順、並周知的義務。盛夏車內易與調理熱源重疊，須就各現場確認是否可能成為對象，並備有連絡體制與休憩的確保。\n\n## 這篇文章的根據\n\n- [勞動基準法](https://laws.e-gov.go.jp/law/322AC0000000049)（昭和22年法律第49號）第32條（勞動時間）、第38條之2（事業場外推定勞動時間）、第27條（計件制的保障給）、第37條（時間外・休日・深夜勞動的加給工資） ── 條文以e-Gov法令檢索確認（2026年12月27日參照）\n- 勞動時間的判斷＝由客觀上是否置於雇主指揮命令下判斷（三菱重工業長崎造船所事件・最高裁平成12年3月9日判決）。手待時間計入勞動時間\n- 事業場外推定的「難以計算勞動時間時」的判斷＝若有隨時具體指示・報告的實態即解為不可使用（阪急旅行支援事件・最高裁平成26年1月24日判決的思路）\n- 計件制保障給的金額無確定的數值基準，行政解釋僅要求「定為得保障與通常實收薪資相差不大的收入」（本文不斷定一律的金額）\n- 厚生勞動省「為適正掌握勞動時間雇主應採措施的指引」（平成29年1月20日制定） ── 確認・記錄始業・終業時刻等雇主的勞動時間掌握義務（依公表資料確認。2026年12月27日參照）\n- [勞動安全衛生法](https://laws.e-gov.go.jp/law/347AC0000000057)（昭和47年法律第57號）第22條、勞動安全衛生規則第612條之2第1項・第2項（懷疑熱中症者得以報告的體制・惡化防止手順的整備與周知。令和7年厚生勞動省令第57號、2025年4月15日公布・同年6月1日施行） ── 條文以e-Gov法令檢索確認（2026年12月27日參照）\n- 依食品衛生法的營業許可・車輛的設施基準以所轄的保健所為窗口，申請書類的作成為行政書士的領域（屆出對象・運用請向管轄的保健所確認。2026年12月27日參照）\n- 本文為以餐車（移動販賣）僱人時的勞動時間・薪資・安全衛生的一般性整理。待機是否該當勞動時間、事業場外推定可否使用等，由個別實態判斷，本文不就特定事案示明結論。食品營業許可・車輛為行政書士與保健所、加班費等紛爭為律師處理的領域\n\n本文不就個別事案作出具體判斷。四葉社会保険労務士事務所提供勞動時間的管理、就業規則・36協定的整備、含抽成的薪資設計、安全衛生整備的諮詢。依食品衛生法的營業許可或車輛設施基準相關書類請洽四葉行政書士事務所，加班費未付或契約解消的紛爭請洽律師。跨事業體時，各為獨立事業體，另行簽約，分別與客戶承接。事務所之間不收取介紹費。諮詢的費用整理於[報酬額表](/zh-tw/labor/ryokin)，常見問題整理於[常見問答](/zh-tw/labor/faq)。\n\n本文為一般性的資訊提供。因應個別情形的判斷，由具資格者於面談後為之。撰文者為[浦松丈二](/zh-tw/about/uramatsu)（社會保險勞務士・行政書士・宅地建物取引士）。",
+        "category": "勞動法的基本",
+        "keywords": [
+          "餐車 移動販賣 勞務",
+          "待機 手待時間 勞動時間",
+          "事業場外推定 直接往返",
+          "抽成 保障給 第27條",
+          "熱中症 2025 安全",
+          "食品營業許可 行政書士"
+        ],
+        "tags": [
+          "勞動時間",
+          "餐車",
+          "移動販賣",
+          "推定勞動時間",
+          "抽成",
+          "社會保險勞務士"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社會保險勞務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "出店地點的待機時間也要支付薪資嗎？",
+            "answer": "多屬須支付。縱於客少時段，為應對訂單而無法離開崗位的待機（手待時間），因處於雇主指揮命令下，該當勞動時間。僅完全自業務解放、得自由度過的時間為休憩。依實態為何而處理有異。"
+          },
+          {
+            "question": "因為是直接往返，勞動時間以所定推定即可嗎？",
+            "answer": "並非恆可推定。事業場外推定勞動時間制可使用者僅限「難以計算勞動時間時」。若以智慧型手機隨時指示・報告、出店時間由公司指示而定等得以掌握勤務時間的實態，易被判斷為不可使用，此時以實勞動時間管理。"
+          },
+          {
+            "question": "可僅以依營業額的抽成計薪嗎？",
+            "answer": "不可。對以計件制使用的勞工，須保障與勞動時間相應的一定額保障給（勞動基準法第27條）。實務上以設置固定薪保障每月最低額的形式為常見。此外，超過法定勞動時間部分與深夜・休日的加給工資另行發生。"
+          },
+          {
+            "question": "夏季讓人單獨營業時，熱中症對策是義務嗎？",
+            "answer": "就一定的暑熱作業為義務。依2025年6月1日施行的勞動安全衛生規則第612條之2，課以整備懷疑熱中症者得以報告的體制與惡化防止的手順、並周知的義務。盛夏車內易與調理熱源重疊，須就各現場確認是否可能成為對象，並備有連絡體制與休憩的確保。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "餐车雇人时的劳务——驾驶与调理的兼务・直接往返・抽成如何处理",
+        "excerpt": "以餐车（移动贩卖）雇用员工时，首先成问题者为驾驶、备料与在出店地点的待机是否计入劳动时间。处于雇主指挥命令下的时间即劳动时间，无法自由离开的待机（手待时间）亦为劳动时间。并非因直接往返即可使用事业场外推定劳动时间制，可使用者仅限「难以计算劳动时间时」。不能仅以抽成计薪，以计件制使用的劳工须保障与劳动时间相应的一定额（劳动基准法第27条）。",
+        "content": "**结论（先讲重点）**：以餐车（移动贩卖）雇用员工时，首先成问题者为驾驶、备料与在出店地点的待机是否计入劳动时间。处于雇主指挥命令下的时间即劳动时间，无法自由离开的待机（手待时间）亦为劳动时间。并非因直接往返即可使用事业场外推定劳动时间制，可使用者仅限「难以计算劳动时间时」。不能仅以抽成计薪，以计件制使用的劳工须保障与劳动时间相应的一定额（劳动基准法第27条）。夏季车内与单独作业的安全卫生亦不可或缺。就业规则・36协定・薪资设计为社会保险劳务士，食品营业许可与车辆的设施基准为行政书士与保健所，加班费等的纷争为律师所担任。\n\n## 餐车的劳动时间从何处起算？驾驶・备料・出店地点的待机是否计入？\n\n处于雇主指挥命令下的时间即劳动时间。是否为劳动时间，非由就业规则的定，而由客观上是否置于雇主指挥命令下判断（三菱重工业长崎造船所事件・最高裁平成12年3月9日判决的思路）。于餐车，下列时间的处理易生争议。\n\n| 场面 | 是否易为劳动时间 |\n|---|---|\n| 备料（食材采购・调理的事前准备・装载至车辆） | 若受指示为业务即劳动时间 |\n| 至营业地点的驾驶・移动 | 若依业务命令运送车辆并营业，易为劳动时间 |\n| 出店地点的待机（等候客人间） | 无法离开岗位、须应对的手待时间为劳动时间 |\n| 可自由休息、其间得离开的休憩 | 非劳动时间（休憩） |\n\n重点在「手待时间」与「休憩」的区别。纵于客少时段，若因须应接订单而无法离开岗位，即为手待时间＝劳动时间。反之，完全自业务解放、得自由度过的时间为休憩。餐饮现场的深夜加给与排班思路，另整理于[开设餐饮店时的劳务设计](/zh/labor/column/inshokuten-kaigyo-roumu-shinya-shift-minashi)；移动时间与劳动时间的分界，整理于[到宅照顾员的移动时间・待机时间是否为劳动时间](/zh/labor/column/homon-kaigo-idou-jikan-roudou-jikan)。\n\n## 若为直接往返，可使用事业场外推定劳动时间制吗？\n\n并非随时可用。事业场外推定劳动时间制（劳动基准法第38条之2第1项）系指劳工于事业场外从事业务的全部或一部，于「难以计算劳动时间时」，推定其劳动所定劳动时间（或业务通常所需时间）的制度。于自宅直赴出店地点、结束后直接返家的工作方式常被检讨。\n\n惟若以智能手机随时指示・报告，逐一掌握始业・终业与营业额的实态，即难谓「难以计算」，易被判断为不可使用（阪急旅行支援事件・最高裁平成26年1月24日判决的思路）。出店排程或营业时间由公司指示而决定、得以掌握勤务时间时，亦同。推定不可使用时，原则须记录始业・终业时刻，以实劳动时间管理。此记录亦为厚生劳动省「为适正掌握劳动时间雇主应采措施的指引」（平成29年1月20日制定）所要求的掌握义务对象。旅行添乘员的同种争议，整理于[旅行业的添乘员可否使用事业场外推定劳动时间](/zh/labor/column/ryokogyo-tenjoin-jigyojogai-minashi-roudoujikan-roumu)。\n\n## 可仅以抽成计薪吗？劳动基准法第27条的计件制保障给为何？\n\n完全抽成制（薪资全部仅以营业额的计件决定的形式）不可。因对以计件制等请负制使用的劳工，雇主须保障与劳动时间相应的一定额薪资（劳动基准法第27条・计件制的保障给）。其旨在防止因客流、景气等非可归责于劳工的事情，致实收薪资大幅下降。\n\n保障给的具体金额法律无定，行政解释要求「定为得保障与通常实收薪资相差不大的收入」，但无确定的数值基准（本文不断定一律的金额）。实务上，设置固定薪部分以保障每月最低额的设计为常见。此外，超过法定劳动时间部分须加给工资（加班费），深夜（原则22时至翌5时）与休日劳动亦发生加给（第37条）。抽成与加班费・保障给的组合方式，示于[不动产中介的抽成・保障给・事业场外推定劳动时间](/zh/labor/column/fudosan-chukai-eigyo-buai-hoshokyu-jigyojogai-minashi-roumu)。\n\n## 单独作业与夏季车内，安全卫生应做什么？许可与车辆应向谁咨询？\n\n餐车于狭小车内设有调理机器，夏季车内温度易升高，现场常为一人。2025年6月1日施行的劳动安全卫生规则第612条之2（令和7年厚生劳动省令第57号、2025年4月15日公布），就一定的暑热作业，课以整备「怀疑热中症者得以报告的体制」与恶化防止的手顺、并向关系作业者周知的义务（根据为劳动安全卫生法第22条）。因调理热源加之盛夏车内易生重叠，须就各现场确认是否可能成为对象。\n\n于单独作业，自安全照顾义务（劳动契约法第5条）的观点，须备有身体不适时得以察觉的连络体制，与确保无勉强的休憩。此等就业规则・36协定・薪资设计・安全卫生的整备，为社会保险劳务士的领域。\n\n另一方面，于餐车处理食品所需依食品卫生法的营业许可，及调理设备・供水箱等车辆的设施基准，以所辖的保健所为窗口，申请书类的作成为行政书士的领域。雇用的劳务由四葉社会保険労務士事務所，食品营业许可与车辆相关书类由四葉行政書士事務所，各为独立事业体，另行签约，分别与客户承接。事务所之间不收取介绍费。加班费未付等个别纷争为律师的领域。\n\n## 常见问题\n\n**Q. 出店地点的待机时间也要支付薪资吗？**\nA. 多属须支付。纵于客少时段，为应对订单而无法离开岗位的待机（手待时间），因处于雇主指挥命令下，该当劳动时间。仅完全自业务解放、得自由度过的时间为休憩。依实态为何而处理有异。\n\n**Q. 因为是直接往返，劳动时间以所定推定即可吗？**\nA. 并非恒可推定。事业场外推定劳动时间制可使用者仅限「难以计算劳动时间时」。若以智能手机随时指示・报告、出店时间由公司指示而定等得以掌握勤务时间的实态，易被判断为不可使用，此时以实劳动时间管理。\n\n**Q. 可仅以依营业额的抽成计薪吗？**\nA. 不可。对以计件制使用的劳工，须保障与劳动时间相应的一定额保障给（劳动基准法第27条）。实务上以设置固定薪保障每月最低额的形式为常见。此外，超过法定劳动时间部分与深夜・休日的加给工资另行发生。\n\n**Q. 夏季让人单独营业时，热中症对策是义务吗？**\nA. 就一定的暑热作业为义务。依2025年6月1日施行的劳动安全卫生规则第612条之2，课以整备怀疑热中症者得以报告的体制与恶化防止的手顺、并周知的义务。盛夏车内易与调理热源重叠，须就各现场确认是否可能成为对象，并备有连络体制与休憩的确保。\n\n## 这篇文章的根据\n\n- [劳动基准法](https://laws.e-gov.go.jp/law/322AC0000000049)（昭和22年法律第49号）第32条（劳动时间）、第38条之2（事业场外推定劳动时间）、第27条（计件制的保障给）、第37条（时间外・休日・深夜劳动的加给工资） ── 条文以e-Gov法令检索确认（2026年12月27日参照）\n- 劳动时间的判断＝由客观上是否置于雇主指挥命令下判断（三菱重工业长崎造船所事件・最高裁平成12年3月9日判决）。手待时间计入劳动时间\n- 事业场外推定的「难以计算劳动时间时」的判断＝若有随时具体指示・报告的实态即解为不可使用（阪急旅行支援事件・最高裁平成26年1月24日判决的思路）\n- 计件制保障给的金额无确定的数值基准，行政解释仅要求「定为得保障与通常实收薪资相差不大的收入」（本文不断定一律的金额）\n- 厚生劳动省「为适正掌握劳动时间雇主应采措施的指引」（平成29年1月20日制定） ── 确认・记录始业・终业时刻等雇主的劳动时间掌握义务（依公表资料确认。2026年12月27日参照）\n- [劳动安全卫生法](https://laws.e-gov.go.jp/law/347AC0000000057)（昭和47年法律第57号）第22条、劳动安全卫生规则第612条之2第1项・第2项（怀疑热中症者得以报告的体制・恶化防止手顺的整备与周知。令和7年厚生劳动省令第57号、2025年4月15日公布・同年6月1日施行） ── 条文以e-Gov法令检索确认（2026年12月27日参照）\n- 依食品卫生法的营业许可・车辆的设施基准以所辖的保健所为窗口，申请书类的作成为行政书士的领域（届出对象・运用请向管辖的保健所确认。2026年12月27日参照）\n- 本文为以餐车（移动贩卖）雇人时的劳动时间・薪资・安全卫生的一般性整理。待机是否该当劳动时间、事业场外推定可否使用等，由个别实态判断，本文不就特定事案示明结论。食品营业许可・车辆为行政书士与保健所、加班费等纷争为律师处理的领域\n\n本文不就个别事案作出具体判断。四葉社会保険労務士事務所提供劳动时间的管理、就业规则・36协定的整备、含抽成的薪资设计、安全卫生整备的咨询。依食品卫生法的营业许可或车辆设施基准相关书类请洽四葉行政書士事務所，加班费未付或契约解消的纷争请洽律师。跨事业体时，各为独立事业体，另行签约，分别与客户承接。事务所之间不收取介绍费。咨询的费用整理于[报酬额表](/zh/labor/ryokin)，常见问题整理于[常见问答](/zh/labor/faq)。\n\n本文为一般性的资讯提供。因应个别情形的判断，由具资格者于面谈后为之。撰文者为[浦松丈二](/zh/about/uramatsu)（社会保险劳务士・行政书士・宅地建物取引士）。",
+        "category": "劳动法的基本",
+        "keywords": [
+          "餐车 移动贩卖 劳务",
+          "待机 手待时间 劳动时间",
+          "事业场外推定 直接往返",
+          "抽成 保障给 第27条",
+          "热中症 2025 安全",
+          "食品营业许可 行政书士"
+        ],
+        "tags": [
+          "劳动时间",
+          "餐车",
+          "移动贩卖",
+          "推定劳动时间",
+          "抽成",
+          "社会保险劳务士"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社会保险劳务士・行政书士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "出店地点的待机时间也要支付薪资吗？",
+            "answer": "多属须支付。纵于客少时段，为应对订单而无法离开岗位的待机（手待时间），因处于雇主指挥命令下，该当劳动时间。仅完全自业务解放、得自由度过的时间为休憩。依实态为何而处理有异。"
+          },
+          {
+            "question": "因为是直接往返，劳动时间以所定推定即可吗？",
+            "answer": "并非恒可推定。事业场外推定劳动时间制可使用者仅限「难以计算劳动时间时」。若以智能手机随时指示・报告、出店时间由公司指示而定等得以掌握勤务时间的实态，易被判断为不可使用，此时以实劳动时间管理。"
+          },
+          {
+            "question": "可仅以依营业额的抽成计薪吗？",
+            "answer": "不可。对以计件制使用的劳工，须保障与劳动时间相应的一定额保障给（劳动基准法第27条）。实务上以设置固定薪保障每月最低额的形式为常见。此外，超过法定劳动时间部分与深夜・休日的加给工资另行发生。"
+          },
+          {
+            "question": "夏季让人单独营业时，热中症对策是义务吗？",
+            "answer": "就一定的暑热作业为义务。依2025年6月1日施行的劳动安全卫生规则第612条之2，课以整备怀疑热中症者得以报告的体制与恶化防止的手顺、并周知的义务。盛夏车内易与调理热源重叠，须就各现场确认是否可能成为对象，并备有连络体制与休憩的确保。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "business": "labor",
+    "slug": "taishoku-shakaihoken-nini-keizoku-kokuho-sentaku-2022",
+    "title": "退職後の健康保険、任意継続と国民健康保険どちらを選ぶ——2022年の脱退要件緩和も整理",
+    "date": "2026-12-27",
+    "category": "手続と期限",
+    "excerpt": "会社を辞めると健康保険の資格を失うため、退職後は任意継続・国民健康保険・家族の被扶養者のいずれかを選びます。任意継続は会社の健康保険に最長2年続けて加入する制度で、保険料は会社負担分もあわせた全額が自己負担です（健康保険法第3条第4項）。国民健康保険は市区町村が運営し、前年の所得などで保険料が決まります（国民健康保険法第5条）。被扶養者になれれば本人の保険料負担はありません。どれが有利かは保険料の試算しだいで、2022年（令和4年）1月からは任意継続を本人の申出でやめられるようになりました（資格喪失は健康保険法第38条）。任意継続の加入は資格喪失日から20日以内の申出が必要です（同法第37条）。保険料の試算と社会保険の助言は社会保険労務士、税法上の扶養の判定は税理士、任意継続の手続は協会けんぽ・健保組合、国保の手続は市区町村が担います。具体的な金額は協会けんぽ・市区町村で試算して比べるのが確実で、本記事は一律の金額を断定しません。",
+    "content": "**結論（先に要点）**：会社を辞めると健康保険の資格を失うため、退職後は任意継続・国民健康保険・家族の被扶養者のいずれかを選びます。任意継続は会社の健康保険に最長2年続けて加入する制度で、保険料は会社負担分もあわせた全額が自己負担です。国民健康保険は市区町村が運営し、前年の所得などで保険料が決まります。被扶養者になれれば本人の保険料負担はありません。どれが有利かは保険料の試算しだいで、2022年（令和4年）1月からは任意継続を本人の申出でやめられるようになりました。保険料の試算と社会保険の助言は社会保険労務士、税法上の扶養の判定は税理士、任意継続の手続は協会けんぽ・健保組合、国保の手続は市区町村が担います。\n\n## 退職後の健康保険にはどんな選択肢がある？任意継続・国保・被扶養者はどう違う？\n\n主に3つです。日本は国民皆保険で、退職して会社の健康保険の資格を失っても、いずれかの公的医療保険に入る必要があります。選択肢は次のとおりです。\n\n| 選択肢 | 運営・窓口 | 保険料 | 主な要件 |\n|---|---|---|---|\n| 任意継続被保険者 | 退職時の協会けんぽ・健保組合 | 会社負担分も含め全額自己負担（上限あり） | 資格喪失日の前日まで継続して2か月以上被保険者だったこと |\n| 国民健康保険 | 住所地の市区町村 | 前年の所得・世帯の人数などで算定 | ほかの公的医療保険に入っていないこと |\n| 家族の被扶養者 | 家族が加入する健康保険 | 本人の負担なし | 主に生計維持関係と収入の基準を満たすこと |\n\n任意継続被保険者は、健康保険法第3条第4項に定義される制度で、退職までに継続して2か月以上被保険者だった人が、申出により会社の健康保険を続ける仕組みです。被扶養者になれるかどうかは家族の加入する健康保険の収入基準などで決まり、年収の壁の考え方は[130万円の壁、一時的な収入増は事業主証明で乗り切れるか](/labor/column/130man-kabe-ichijiteki-shomei)や[2026年10月「106万円の壁」撤廃で事業主がやること](/labor/column/106man-no-kabe-teppai-jigyousha-yaru-koto)にも整理しています。\n\n## 任意継続と国民健康保険、保険料はどう試算して比べるのか？\n\n計算の仕組みが違うため、両方を試算して比べます。任意継続の保険料は、退職時の標準報酬月額に保険料率をかけて計算し、在職中は会社と折半だった分も含めて全額が自己負担になります（おおむね退職時の控除額の2倍）。ただし上限があり、保険者が定める標準報酬月額の上限を超える場合はそこで頭打ちになります。扶養する家族がいても、任意継続では被扶養者の保険料負担は生じません。\n\n国民健康保険は、前年の所得や世帯の加入人数などをもとに市区町村ごとの料率で算定するため、自治体によって金額が変わります。倒産・解雇などによる非自発的な離職者については、国保の保険料が軽減される仕組みがある場合があります（対象や計算は市区町村で確認）。\n\n| 比べる観点 | 任意継続 | 国民健康保険 |\n|---|---|---|\n| 保険料の決まり方 | 退職時の標準報酬月額×料率（上限あり）・全額自己負担 | 前年所得・世帯人数など（市区町村ごと） |\n| 扶養家族 | 被扶養者の保険料負担なし | 加入者ごとに算定（扶養の概念なし） |\n| 期間 | 最長2年 | 要件を満たす限り |\n\nどちらが安いかは、退職時の給与水準・扶養家族の有無・前年所得・住む自治体で変わります。具体的な金額は、協会けんぽ（または健保組合）と市区町村でそれぞれ試算して比べるのが確実です。短時間で働く家族の社会保険の扱いは[短い時間で雇うと社会保険はどうなるか](/labor/column/tanjikan-koyo-shakaihoken-4bunno3)もご覧ください。\n\n## 2022年の改正で任意継続はいつでも脱退できる？手続と期限は？\n\n本人の申出で脱退できるようになりました。従来、任意継続は原則2年間の縛りがあり、途中でやめられるのは就職して別の健康保険に入ったときや保険料を納付期限までに納めなかったときなどに限られていました。2022年（令和4年）1月からは、これに加えて「任意継続被保険者でなくなることを希望する旨を申し出たとき」も資格喪失の事由になり、本人の意思で脱退できます（資格喪失は健康保険法第38条）。\n\n資格喪失の時期などは制度上の定めによるため、国保へ切り替える時期とあわせて、協会けんぽ・健保組合に確認します。任意継続そのものに加入するには、資格喪失日（退職日の翌日）から20日以内に申し出る必要があり（健康保険法第37条）、この期限を過ぎると原則として任意継続は選べなくなります。\n\n| 任意継続の資格を失う主な事由 | 補足 |\n|---|---|\n| 加入から2年を経過したとき | 原則の期間満了 |\n| ほかの健康保険の被保険者になったとき | 再就職など |\n| 保険料を納付期限までに納めなかったとき | 原則その時点で喪失 |\n| 本人が脱退を希望する旨を申し出たとき | 2022年1月から追加 |\n| 後期高齢者医療制度の対象になったとき・死亡したとき | ── |\n\n## 手続はそれぞれどこへ？期限を過ぎるとどうなる？\n\n窓口が分かれます。任意継続は、退職時に加入していた協会けんぽ（または健保組合）へ、資格喪失日から20日以内に申出書を提出します。国民健康保険と、国民年金・厚生年金からの切替えは、住所地の市区町村の窓口で、原則として退職日の翌日から14日以内に手続します。家族の被扶養者になる場合は、その家族の勤務先を通じて健康保険に届け出ます。\n\n任意継続の20日以内の期限を過ぎると、原則として任意継続は選べず、国保か被扶養者になります。いずれの保険も、加入手続が遅れても資格は退職の翌日にさかのぼって生じるため、その間の保険料や、未加入中にかかった医療費の扱いが問題になり得ます。どれが有利かの保険料試算と社会保険の助言は社会保険労務士、税法上の扶養（配偶者控除・扶養控除など）の判定は税理士、任意継続の手続は協会けんぽ・健保組合、国保の手続は市区町村が担います。四葉社会保険労務士事務所では、保険料の試算の考え方や、退職時に会社が行う資格喪失の手続についてご相談いただけます。\n\n## よくある質問\n\n**Q. 任意継続と国民健康保険は、どちらが安いですか？**\nA. 一概には言えません。任意継続は退職時の標準報酬月額をもとに全額自己負担で計算し（上限あり）、国保は前年所得や世帯人数で市区町村ごとに算定します。扶養家族が多いと任意継続が有利になりやすい一方、前年所得が低いと国保が安くなることもあります。両方を試算して比べるのが確実です。\n\n**Q. 任意継続の手続はいつまでにすればよいですか？**\nA. 資格喪失日（退職日の翌日）から20日以内です（健康保険法第37条）。退職時に加入していた協会けんぽまたは健保組合へ申出書を提出します。20日目が土日・祝日の場合は翌営業日までです。この期限を過ぎると原則として任意継続は選べず、国保か被扶養者になります。\n\n**Q. 2022年の改正で、任意継続は途中でやめられるようになったのですか？**\nA. はい。2022年（令和4年）1月から、本人が任意継続被保険者でなくなることを希望する旨を申し出たときも資格喪失の事由になりました。それまでは原則2年間の縛りがあり、就職や保険料の未納など限られた場合にしか途中でやめられませんでした。脱退の時期などは協会けんぽ・健保組合に確認します。\n\n**Q. 家族の被扶養者になるのと、どちらがよいですか？**\nA. 被扶養者になれれば本人の保険料負担がないため、収入の基準などを満たすなら有力な選択肢です。被扶養者の収入基準は家族が加入する健康保険の定めによります。健康保険の被扶養者と、税法上の扶養（配偶者控除など）は別の制度で、税務の判定は税理士の領域です。両方を分けて確認します。\n\n## この記事の根拠\n\n- [健康保険法](https://laws.e-gov.go.jp/law/311AC0000000070)（大正11年法律第70号）第3条第4項（任意継続被保険者の定義＝資格喪失日の前日まで継続して2か月以上被保険者だった者）、第37条（任意継続の申出は資格喪失日から20日以内）、第38条（任意継続被保険者の資格喪失事由） ── 条文はe-Gov法令検索で確認（2026年12月27日参照）\n- 任意継続被保険者の資格喪失事由に「任意継続被保険者でなくなることを希望する旨を申し出たとき」が加わったのは2022年（令和4年）1月から ── 全国健康保険協会（協会けんぽ）「任意継続について」により確認。加入要件（継続2か月以上）・申出期限（20日以内）・期間（2年間）・保険料の全額自己負担（おおむね退職時控除額の2倍、上限あり）もあわせて確認（2026年12月27日参照）\n- [国民健康保険法](https://laws.e-gov.go.jp/law/333AC0000000192)（昭和33年法律第192号）第5条（被保険者＝市区町村の区域内に住所を有する者）、第6条（適用除外＝健康保険など他の公的医療保険の被保険者・被扶養者等） ── 条文はe-Gov法令検索で確認（2026年12月27日参照）\n- 非自発的失業者に対する国民健康保険料の軽減 ── 対象・計算は市区町村ごとの運用による（住所地の市区町村で確認。2026年12月27日参照）\n- 本記事は、退職後の健康保険の選択についての一般的な整理です。どの選択肢が有利かは、退職時の給与・扶養家族・前年所得・住む自治体により異なり、本記事は特定の事案について結論を示すものではありません。保険料の具体的な金額は協会けんぽ・健保組合と市区町村で試算し、税法上の扶養の判定は税理士が扱う領域です\n\nこの記事は、個別の事案について具体的な判断をするものではありません。四葉社会保険労務士事務所では、退職後の健康保険の選び方の考え方、保険料試算の進め方、退職時に会社が行う資格喪失の手続についてご相談いただけます。任意継続の加入手続は協会けんぽ・健保組合に、国民健康保険の手続は住所地の市区町村に、税法上の扶養の判定は税理士にご確認ください。ご相談いただく場合の費用は[報酬額表](/labor/ryokin)に、よくいただくご質問は[よくあるご質問](/labor/faq)にまとめています。\n\n本記事は一般的な情報提供です。個別のご事情に応じた判断は、面談のうえ資格者が行います。執筆は[浦松丈二](/about/uramatsu)（社会保険労務士・行政書士・宅地建物取引士）です。",
+    "status": "published",
+    "author": {
+      "name": "浦松 丈二",
+      "title": "社会保険労務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+    },
+    "keywords": [
+      "退職後 健康保険 任意継続 国保 どちら",
+      "任意継続被保険者 20日以内 2年 全額自己負担",
+      "任意継続 本人申出 脱退 2022 令和4年",
+      "退職後 健康保険 保険料 試算 比較",
+      "被扶養者 収入基準 健康保険 税法上の扶養",
+      "健康保険法 第37条 第38条 国民健康保険法"
+    ],
+    "tags": [
+      "健康保険",
+      "任意継続",
+      "国民健康保険",
+      "被扶養者",
+      "退職時の手続",
+      "社会保険労務士"
+    ],
+    "locales": [],
+    "faq": [
+      {
+        "question": "任意継続と国民健康保険は、どちらが安いですか？",
+        "answer": "一概には言えません。任意継続は退職時の標準報酬月額をもとに全額自己負担で計算し（上限あり）、国保は前年所得や世帯人数で市区町村ごとに算定します。扶養家族が多いと任意継続が有利になりやすい一方、前年所得が低いと国保が安くなることもあります。両方を試算して比べるのが確実です。"
+      },
+      {
+        "question": "任意継続の手続はいつまでにすればよいですか？",
+        "answer": "資格喪失日（退職日の翌日）から20日以内です（健康保険法第37条）。退職時に加入していた協会けんぽまたは健保組合へ申出書を提出します。20日目が土日・祝日の場合は翌営業日までです。この期限を過ぎると原則として任意継続は選べず、国保か被扶養者になります。"
+      },
+      {
+        "question": "2022年の改正で、任意継続は途中でやめられるようになったのですか？",
+        "answer": "はい。2022年（令和4年）1月から、本人が任意継続被保険者でなくなることを希望する旨を申し出たときも資格喪失の事由になりました。それまでは原則2年間の縛りがあり、就職や保険料の未納など限られた場合にしか途中でやめられませんでした。脱退の時期などは協会けんぽ・健保組合に確認します。"
+      },
+      {
+        "question": "家族の被扶養者になるのと、どちらがよいですか？",
+        "answer": "被扶養者になれれば本人の保険料負担がないため、収入の基準などを満たすなら有力な選択肢です。被扶養者の収入基準は家族が加入する健康保険の定めによります。健康保険の被扶養者と、税法上の扶養（配偶者控除など）は別の制度で、税務の判定は税理士の領域です。両方を分けて確認します。"
+      }
+    ],
+    "translations": {
+      "en": {
+        "title": "Health insurance after leaving a job — voluntary continuation or National Health Insurance, and the 2022 easing of withdrawal",
+        "excerpt": "When you leave a company you lose your health-insurance status, so after leaving you choose among voluntary continuation, National Health Insurance, or becoming a family member's dependent. Voluntary continuation keeps you in the company's health insurance for up to two years, with the premium — including the former employer's share — borne in full by you. National Health Insurance is run by the municipality, with the premium set by last year's income and so on. If you can become a dependent, you bear no premium. Which is better depends on the premium estimate, and from January 2022 you can end voluntary continuation by your own request.",
+        "content": "**Bottom line first**: When you leave a company you lose your health-insurance status, so after leaving you choose among voluntary continuation, National Health Insurance, or becoming a family member's dependent. Voluntary continuation keeps you in the company's health insurance for up to two years, with the premium — including the former employer's share — borne in full by you. National Health Insurance is run by the municipality, with the premium set by last year's income and so on. If you can become a dependent, you bear no premium yourself. Which is more favorable depends on the premium estimate, and from January 2022 (Reiwa 4) you can end voluntary continuation by your own request. Estimating premiums and advising on social insurance are a Certified Social Insurance and Labor Consultant's work; judging dependency under tax law is a tax accountant's; the voluntary-continuation procedure is the Japan Health Insurance Association's or a health-insurance society's; and the National Health Insurance procedure is the municipality's.\n\n## What are the options for health insurance after leaving? How do voluntary continuation, National Health Insurance and dependent status differ?\n\nMainly three. Japan has universal health coverage, so even when you lose the company's health-insurance status on leaving, you must join one of the public medical-insurance schemes. The options are as follows.\n\n| Option | Operator/window | Premium | Main requirement |\n|---|---|---|---|\n| Voluntary continuation insured | The Japan Health Insurance Association or health-insurance society at the time of leaving | Borne in full by you, including the employer's share (with an upper limit) | Having been an insured person continuously for two months or more up to the day before the date of losing status |\n| National Health Insurance | The municipality of your address | Set by last year's income, the number of household members, and so on | Not being in another public medical insurance |\n| A family member's dependent | The health insurance the family joins | No premium borne by you | Mainly meeting the livelihood-maintenance relationship and the income standard |\n\nThe voluntary continuation insured is a scheme defined in Article 3, paragraph 4 of the Health Insurance Act, by which a person who was an insured person continuously for two months or more up to leaving continues the company's health insurance by application. Whether you can become a dependent is decided by the income standard of the health insurance the family joins; the thinking on the income thresholds is also organized in [the 1.3-million-yen wall — can an employer's certificate get you past a temporary income rise](/en/labor/column/130man-kabe-ichijiteki-shomei) and [what employers do about the October 2026 abolition of the \"1.06-million-yen wall\"](/en/labor/column/106man-no-kabe-teppai-jigyousha-yaru-koto).\n\n## How do you estimate and compare the premium for voluntary continuation and National Health Insurance?\n\nBecause the calculation mechanisms differ, estimate and compare both. The voluntary-continuation premium is calculated by applying the premium rate to the standard monthly remuneration at the time of leaving, and the share that was split with the company while employed is also borne in full by you (roughly twice the amount deducted at leaving). There is an upper limit, however, and it is capped where it exceeds the standard monthly remuneration ceiling set by the insurer. Even if you support family members, no premium arises for dependents under voluntary continuation.\n\nNational Health Insurance is calculated with each municipality's rate based on last year's income, the number of insured in the household, and so on, so the amount varies by municipality. For involuntary leavers due to bankruptcy, dismissal and the like, there may be a mechanism to reduce the National Health Insurance premium (confirm the scope and calculation with the municipality).\n\n| Point to compare | Voluntary continuation | National Health Insurance |\n|---|---|---|\n| How the premium is set | Standard monthly remuneration at leaving × rate (with a ceiling); borne in full by you | Last year's income, household members, etc. (varies by municipality) |\n| Dependent family | No premium for dependents | Calculated per insured person (no concept of a dependent) |\n| Period | Up to two years | As long as the requirements are met |\n\nWhich is cheaper varies with the salary level at leaving, whether you have dependents, last year's income, and the municipality you live in. The surest way is to have the Japan Health Insurance Association (or health-insurance society) and the municipality each estimate and compare. On social insurance for family members working short hours, see also [how social insurance works when you hire for short hours](/en/labor/column/tanjikan-koyo-shakaihoken-4bunno3).\n\n## With the 2022 change, can you end voluntary continuation at any time? What is the procedure and deadline?\n\nYou have become able to withdraw by your own request. Previously, voluntary continuation had a two-year lock in principle, and you could end it midway only when you got a job and joined another health insurance, or failed to pay the premium by the due date, and the like. From January 2022 (Reiwa 4), in addition, \"when one has applied to the effect of wishing to cease being a voluntary continuation insured\" also became a ground for losing status, so you can withdraw by your own will (loss of status is Health Insurance Act Article 38).\n\nBecause the timing of losing status follows the scheme's provisions, confirm it with the Japan Health Insurance Association or health-insurance society together with the timing of switching to National Health Insurance. To enroll in voluntary continuation in the first place, you must apply within 20 days of the date of losing status (the day after the leaving date) (Health Insurance Act Article 37), and once this deadline passes you can no longer, in principle, choose voluntary continuation.\n\n| Main grounds for losing voluntary-continuation status | Note |\n|---|---|\n| Two years have passed since enrolling | Expiry of the principal period |\n| Becoming an insured person of another health insurance | Re-employment, etc. |\n| Failing to pay the premium by the due date | Loss at that point in principle |\n| Applying to the effect of wishing to withdraw | Added from January 2022 |\n| Becoming subject to the Later-Stage Elderly Medical system; death | — |\n\n## Where do you do each procedure? What happens if you miss the deadline?\n\nThe windows differ. For voluntary continuation, submit the application to the Japan Health Insurance Association (or health-insurance society) you were in at leaving, within 20 days of the date of losing status. National Health Insurance, and the switch from Employees' Pension to National Pension, are done at the municipality of your address, in principle within 14 days of the day after the leaving date. To become a family member's dependent, file with the health insurance through that family member's workplace.\n\nIf you miss the 20-day deadline for voluntary continuation, you cannot, in principle, choose voluntary continuation and instead take National Health Insurance or become a dependent. For any of these insurances, status arises retroactively from the day after leaving even if enrollment is late, so the premium for that gap and the treatment of medical costs incurred while uninsured can be at issue. Estimating premiums to see which is favorable and advising on social insurance are a Certified Social Insurance and Labor Consultant's work; judging dependency under tax law (spouse deduction, dependent deduction, etc.) is a tax accountant's; the voluntary-continuation procedure is the Japan Health Insurance Association's or a health-insurance society's; and the National Health Insurance procedure is the municipality's. 四葉社会保険労務士事務所 can advise on how to think about the premium estimate and on the status-loss procedure the company does at leaving.\n\n## Frequently asked questions\n\n**Q. Which is cheaper, voluntary continuation or National Health Insurance?**\nA. It cannot be said in general. Voluntary continuation is calculated in full on the standard monthly remuneration at leaving (with a ceiling), while National Health Insurance is set per municipality by last year's income and household size. With many dependents, voluntary continuation tends to be favorable; with low income last year, National Health Insurance can be cheaper. The surest way is to estimate and compare both.\n\n**Q. By when must I do the voluntary-continuation procedure?**\nA. Within 20 days of the date of losing status (the day after the leaving date) (Health Insurance Act Article 37). Submit the application to the Japan Health Insurance Association or health-insurance society you were in at leaving. If the 20th day is a weekend or holiday, the deadline is the next business day. Once it passes, you cannot, in principle, choose voluntary continuation and take National Health Insurance or a dependent instead.\n\n**Q. With the 2022 change, can voluntary continuation be ended midway?**\nA. Yes. From January 2022 (Reiwa 4), applying to the effect of wishing to cease being a voluntary continuation insured also became a ground for losing status. Before that there was a two-year lock in principle, and you could end it midway only in limited cases such as getting a job or non-payment. Confirm the timing of withdrawal with the Japan Health Insurance Association or health-insurance society.\n\n**Q. Which is better, this or becoming a family member's dependent?**\nA. If you can become a dependent, you bear no premium, so where you meet the income standard it is a strong option. The dependent's income standard follows the rules of the health insurance the family joins. A health-insurance dependent and a tax-law dependent (spouse deduction, etc.) are different systems, and the tax judgment is a tax accountant's domain. Check them separately.\n\n## Basis for this article\n\n- [Health Insurance Act](https://laws.e-gov.go.jp/law/311AC0000000070) (Act No. 70 of 1922), Article 3, paragraph 4 (definition of a voluntary continuation insured = one who was an insured person continuously for two months or more up to the day before the date of losing status), Article 37 (the voluntary-continuation application is within 20 days of the date of losing status), Article 38 (grounds for losing voluntary-continuation status) — confirmed on e-Gov law search (referenced 27 December 2026)\n- That \"applying to the effect of wishing to cease being a voluntary continuation insured\" was added to the grounds for losing voluntary-continuation status is from January 2022 (Reiwa 4) — confirmed from the Japan Health Insurance Association \"About voluntary continuation.\" The enrollment requirement (two months or more continuously), the application deadline (within 20 days), the period (two years), and the premium borne in full by you (roughly twice the amount deducted at leaving, with a ceiling) were also confirmed (referenced 27 December 2026)\n- [National Health Insurance Act](https://laws.e-gov.go.jp/law/333AC0000000192) (Act No. 192 of 1958), Article 5 (an insured person = a person with an address within the municipality's area), Article 6 (exclusions = insured persons and dependents of other public medical insurance such as health insurance) — confirmed on e-Gov law search (referenced 27 December 2026)\n- Reduction of the National Health Insurance premium for involuntary leavers — the scope and calculation depend on each municipality's operation (confirm with the municipality of your address; referenced 27 December 2026)\n- This article is a general organizing of the choice of health insurance after leaving a job. Which option is favorable differs by the salary at leaving, dependents, last year's income and the municipality, and this article does not state a conclusion for a particular matter. Estimate the concrete premium amounts with the Japan Health Insurance Association, health-insurance society and the municipality, and the judgment of tax-law dependency is a tax accountant's domain\n\nThis article does not make a concrete judgment on a particular matter. 四葉社会保険労務士事務所 can advise on how to choose health insurance after leaving, how to proceed with a premium estimate, and the status-loss procedure the company does at leaving. Confirm the voluntary-continuation enrollment procedure with the Japan Health Insurance Association or health-insurance society, the National Health Insurance procedure with the municipality of your address, and the judgment of tax-law dependency with a tax accountant. Fees are set out in the [fee schedule](/en/labor/ryokin), and frequently asked questions in the [FAQ](/en/labor/faq).\n\nThis article is general information. Individual determinations are made by a qualified professional after a consultation, in light of individual circumstances. Written by [Joji Uramatsu](/en/about/uramatsu) (Shakai Hoken Roumushi, Gyoseishoshi, Registered Real Estate Transaction Specialist).",
+        "category": "Procedures on leaving a job",
+        "keywords": [
+          "health insurance after leaving job",
+          "voluntary continuation National Health Insurance",
+          "2022 voluntary withdrawal",
+          "premium estimate comparison",
+          "dependent income standard",
+          "consultant tax accountant municipality"
+        ],
+        "tags": [
+          "Health insurance",
+          "Voluntary continuation",
+          "National Health Insurance",
+          "Dependent",
+          "Procedures on leaving",
+          "Certified Social Insurance and Labor Consultant"
+        ],
+        "author": {
+          "name": "Joji Uramatsu",
+          "title": "Shakai Hoken Roumushi (Certified Social Insurance and Labor Consultant), Gyoseishoshi (Certified Administrative Procedures Legal Specialist), Registered Real Estate Transaction Specialist — 四葉社会保険労務士事務所／四葉行政書士事務所"
+        },
+        "faq": [
+          {
+            "question": "Which is cheaper, voluntary continuation or National Health Insurance?",
+            "answer": "It cannot be said in general. Voluntary continuation is calculated in full on the standard monthly remuneration at leaving (with a ceiling), while National Health Insurance is set per municipality by last year's income and household size. With many dependents, voluntary continuation tends to be favorable; with low income last year, National Health Insurance can be cheaper. The surest way is to estimate and compare both."
+          },
+          {
+            "question": "By when must I do the voluntary-continuation procedure?",
+            "answer": "Within 20 days of the date of losing status (the day after the leaving date) (Health Insurance Act Article 37). Submit the application to the Japan Health Insurance Association or health-insurance society you were in at leaving. If the 20th day is a weekend or holiday, the deadline is the next business day. Once it passes, you cannot, in principle, choose voluntary continuation and take National Health Insurance or a dependent instead."
+          },
+          {
+            "question": "With the 2022 change, can voluntary continuation be ended midway?",
+            "answer": "Yes. From January 2022 (Reiwa 4), applying to the effect of wishing to cease being a voluntary continuation insured also became a ground for losing status. Before that there was a two-year lock in principle, and you could end it midway only in limited cases such as getting a job or non-payment. Confirm the timing of withdrawal with the Japan Health Insurance Association or health-insurance society."
+          },
+          {
+            "question": "Which is better, this or becoming a family member's dependent?",
+            "answer": "If you can become a dependent, you bear no premium, so where you meet the income standard it is a strong option. The dependent's income standard follows the rules of the health insurance the family joins. A health-insurance dependent and a tax-law dependent (spouse deduction, etc.) are different systems, and the tax judgment is a tax accountant's domain. Check them separately."
+          }
+        ]
+      },
+      "zh-tw": {
+        "title": "離職後的健康保險，選任意繼續或國民健康保險？——併整理2022年脫退要件的放寬",
+        "excerpt": "離開公司即喪失健康保險資格，故離職後須於任意繼續・國民健康保險・家屬的被扶養者之中擇一。任意繼續為最長2年繼續加入公司健康保險的制度，保險費連同公司負擔分全額由本人負擔。國民健康保險由市區町村運營，保險費以前年所得等決定。若能成為被扶養者，本人無保險費負擔。何者有利視保險費試算而定，且自2022年（令和4年）1月起，任意繼續可依本人申出脫退。",
+        "content": "**結論（先講重點）**：離開公司即喪失健康保險資格，故離職後須於任意繼續・國民健康保險・家屬的被扶養者之中擇一。任意繼續為最長2年繼續加入公司健康保險的制度，保險費連同公司負擔分全額由本人負擔。國民健康保險由市區町村運營，保險費以前年所得等決定。若能成為被扶養者，本人無保險費負擔。何者有利視保險費試算而定，且自2022年（令和4年）1月起，任意繼續可依本人申出脫退。保險費的試算與社會保險的建言為社會保險勞務士，稅法上扶養的判定為稅理士，任意繼續的手續為協會健保・健保組合，國保的手續為市區町村所擔任。\n\n## 離職後的健康保險有哪些選項？任意繼續・國保・被扶養者如何不同？\n\n主要為3種。日本為全民皆保險，縱離職喪失公司健康保險資格，仍須加入任一公的醫療保險。選項如下。\n\n| 選項 | 運營・窗口 | 保險費 | 主要要件 |\n|---|---|---|---|\n| 任意繼續被保險者 | 離職時的協會健保・健保組合 | 連同公司負擔分全額由本人負擔（有上限） | 資格喪失日的前日為止繼續2個月以上為被保險者 |\n| 國民健康保險 | 住所地的市區町村 | 以前年所得・家戶人數等核算 | 未加入其他公的醫療保險 |\n| 家屬的被扶養者 | 家屬加入的健康保險 | 本人無負擔 | 主要須滿足生計維持關係與收入基準 |\n\n任意繼續被保險者為健康保險法第3條第4項所定義的制度，係離職前繼續2個月以上為被保險者之人，依申出繼續加入公司健康保險的機制。能否成為被扶養者，由家屬加入的健康保險的收入基準等決定，年收之壁的思路，另整理於[130萬日圓之壁，臨時性收入增加可否以事業主證明度過](/zh-tw/labor/column/130man-kabe-ichijiteki-shomei)及[2026年10月「106萬日圓之壁」撤廢後事業主應做之事](/zh-tw/labor/column/106man-no-kabe-teppai-jigyousha-yaru-koto)。\n\n## 任意繼續與國民健康保險，保險費如何試算比較？\n\n因計算機制不同，須兩者皆試算比較。任意繼續的保險費，以離職時的標準報酬月額乘保險費率計算，在職中與公司折半之分亦全額由本人負擔（約離職時扣除額的2倍）。惟有上限，超過保險者所定標準報酬月額上限者即封頂。縱有扶養家屬，任意繼續中被扶養者不生保險費負擔。\n\n國民健康保險以前年所得、家戶加入人數等為基礎，依各市區町村的費率核算，故金額因自治體而異。因倒產・解僱等非自願離職者，國保保險費或有減輕的機制（對象與計算請向市區町村確認）。\n\n| 比較的觀點 | 任意繼續 | 國民健康保險 |\n|---|---|---|\n| 保險費的決定方式 | 離職時標準報酬月額×費率（有上限）・全額自負 | 前年所得・家戶人數等（依各市區町村） |\n| 扶養家屬 | 被扶養者無保險費負擔 | 按各加入者核算（無扶養的概念） |\n| 期間 | 最長2年 | 於滿足要件期間 |\n\n何者較便宜，視離職時的薪資水準・有無扶養家屬・前年所得・居住的自治體而異。具體金額以向協會健保（或健保組合）與市區町村各自試算比較最為確實。短時間工作的家屬的社會保險處理，另請見[以短時間僱用時社會保險如何](/zh-tw/labor/column/tanjikan-koyo-shakaihoken-4bunno3)。\n\n## 2022年的改正，任意繼續可隨時脫退嗎？手續與期限為何？\n\n已可依本人申出脫退。從前任意繼續原則有2年的綁定，中途得脫退者僅限就職加入其他健康保險、或未於納付期限內繳納保險費等情形。自2022年（令和4年）1月起，另增「申出希望不再為任意繼續被保險者之旨時」亦為資格喪失事由，得依本人意思脫退（資格喪失為健康保險法第38條）。\n\n資格喪失的時期等依制度上的定，故與切換至國保的時期一併，向協會健保・健保組合確認。加入任意繼續本身，須於資格喪失日（離職日的翌日）起20日內申出（健康保險法第37條），逾此期限原則即不得選任意繼續。\n\n| 任意繼續資格喪失的主要事由 | 補充 |\n|---|---|\n| 加入起經過2年時 | 原則期間屆滿 |\n| 成為其他健康保險的被保險者時 | 再就職等 |\n| 未於納付期限內繳納保險費時 | 原則於該時點喪失 |\n| 本人申出希望脫退之旨時 | 自2022年1月起增設 |\n| 成為後期高齡者醫療制度對象時・死亡時 | ── |\n\n## 手續各向何處辦理？逾期限將如何？\n\n窗口各異。任意繼續向離職時所加入的協會健保（或健保組合），於資格喪失日起20日內提出申出書。國民健康保險，以及自厚生年金至國民年金的切換，於住所地的市區町村窗口辦理，原則於離職日的翌日起14日內。欲成為家屬的被扶養者者，透過該家屬的任職處向健康保險申報。\n\n逾任意繼續20日內的期限，原則即不得選任意繼續，而成為國保或被扶養者。任一保險，縱加入手續延遲，資格仍溯及離職翌日發生，故其間的保險費、及未加入期間所生醫療費的處理可能成問題。何者有利的保險費試算與社會保險建言為社會保險勞務士，稅法上扶養（配偶控除・扶養控除等）的判定為稅理士，任意繼續的手續為協會健保・健保組合，國保的手續為市區町村所擔任。四葉社会保険労務士事務所提供保險費試算的思路、及離職時公司所行資格喪失手續的諮詢。\n\n## 常見問題\n\n**Q. 任意繼續與國民健康保險，何者較便宜？**\nA. 無法一概而論。任意繼續以離職時標準報酬月額全額自負計算（有上限），國保則按各市區町村以前年所得與家戶人數核算。扶養家屬多者，任意繼續易較有利；前年所得低者，國保亦可能較便宜。以兩者皆試算比較最為確實。\n\n**Q. 任意繼續的手續應於何時前辦理？**\nA. 資格喪失日（離職日的翌日）起20日內（健康保險法第37條）。向離職時所加入的協會健保或健保組合提出申出書。第20日為週末・假日時，至翌營業日。逾此期限原則即不得選任意繼續，而成為國保或被扶養者。\n\n**Q. 2022年的改正，任意繼續可中途脫退嗎？**\nA. 是。自2022年（令和4年）1月起，本人申出希望不再為任意繼續被保險者之旨時，亦成為資格喪失事由。此前原則有2年的綁定，僅於就職或未納等有限情形得中途脫退。脫退的時期等請向協會健保・健保組合確認。\n\n**Q. 與成為家屬的被扶養者相比，何者較佳？**\nA. 若能成為被扶養者，本人無保險費負擔，故於滿足收入基準等時為有力選項。被扶養者的收入基準依家屬加入的健康保險的定。健康保險的被扶養者，與稅法上的扶養（配偶控除等）為不同制度，稅務的判定為稅理士的領域。須分別確認。\n\n## 這篇文章的根據\n\n- [健康保險法](https://laws.e-gov.go.jp/law/311AC0000000070)（大正11年法律第70號）第3條第4項（任意繼續被保險者的定義＝資格喪失日的前日為止繼續2個月以上為被保險者者）、第37條（任意繼續的申出為資格喪失日起20日內）、第38條（任意繼續被保險者的資格喪失事由） ── 條文以e-Gov法令檢索確認（2026年12月27日參照）\n- 任意繼續被保險者的資格喪失事由增加「申出希望不再為任意繼續被保險者之旨時」，係自2022年（令和4年）1月起 ── 依全國健康保險協會（協會健保）「關於任意繼續」確認。加入要件（繼續2個月以上）・申出期限（20日內）・期間（2年間）・保險費全額自負（約離職時扣除額的2倍，有上限）亦一併確認（2026年12月27日參照）\n- [國民健康保險法](https://laws.e-gov.go.jp/law/333AC0000000192)（昭和33年法律第192號）第5條（被保險者＝於市區町村區域內有住所者）、第6條（適用除外＝健康保險等其他公的醫療保險的被保險者・被扶養者等） ── 條文以e-Gov法令檢索確認（2026年12月27日參照）\n- 對非自願離職者的國民健康保險費減輕 ── 對象・計算依各市區町村的運用（請向住所地的市區町村確認。2026年12月27日參照）\n- 本文為離職後健康保險選擇的一般性整理。何選項有利，因離職時的薪資・扶養家屬・前年所得・居住的自治體而異，本文不就特定事案示明結論。保險費的具體金額請於協會健保・健保組合與市區町村試算，稅法上扶養的判定為稅理士處理的領域\n\n本文不就個別事案作出具體判斷。四葉社会保険労務士事務所提供離職後健康保險的選擇思路、保險費試算的進行方式、離職時公司所行資格喪失手續的諮詢。任意繼續的加入手續請向協會健保・健保組合，國民健康保險的手續請向住所地的市區町村，稅法上扶養的判定請洽稅理士確認。諮詢的費用整理於[報酬額表](/zh-tw/labor/ryokin)，常見問題整理於[常見問答](/zh-tw/labor/faq)。\n\n本文為一般性的資訊提供。因應個別情形的判斷，由具資格者於面談後為之。撰文者為[浦松丈二](/zh-tw/about/uramatsu)（社會保險勞務士・行政書士・宅地建物取引士）。",
+        "category": "離職時的手續",
+        "keywords": [
+          "離職後 健康保險",
+          "任意繼續 國民健康保險",
+          "2022 本人申出 脫退",
+          "保險費 試算 比較",
+          "被扶養者 收入基準",
+          "社勞士 稅理士 市區町村"
+        ],
+        "tags": [
+          "健康保險",
+          "任意繼續",
+          "國民健康保險",
+          "被扶養者",
+          "離職時手續",
+          "社會保險勞務士"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社會保險勞務士・行政書士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "任意繼續與國民健康保險，何者較便宜？",
+            "answer": "無法一概而論。任意繼續以離職時標準報酬月額全額自負計算（有上限），國保則按各市區町村以前年所得與家戶人數核算。扶養家屬多者，任意繼續易較有利；前年所得低者，國保亦可能較便宜。以兩者皆試算比較最為確實。"
+          },
+          {
+            "question": "任意繼續的手續應於何時前辦理？",
+            "answer": "資格喪失日（離職日的翌日）起20日內（健康保險法第37條）。向離職時所加入的協會健保或健保組合提出申出書。第20日為週末・假日時，至翌營業日。逾此期限原則即不得選任意繼續，而成為國保或被扶養者。"
+          },
+          {
+            "question": "2022年的改正，任意繼續可中途脫退嗎？",
+            "answer": "是。自2022年（令和4年）1月起，本人申出希望不再為任意繼續被保險者之旨時，亦成為資格喪失事由。此前原則有2年的綁定，僅於就職或未納等有限情形得中途脫退。脫退的時期等請向協會健保・健保組合確認。"
+          },
+          {
+            "question": "與成為家屬的被扶養者相比，何者較佳？",
+            "answer": "若能成為被扶養者，本人無保險費負擔，故於滿足收入基準等時為有力選項。被扶養者的收入基準依家屬加入的健康保險的定。健康保險的被扶養者，與稅法上的扶養（配偶控除等）為不同制度，稅務的判定為稅理士的領域。須分別確認。"
+          }
+        ]
+      },
+      "zh": {
+        "title": "离职后的健康保险，选任意继续或国民健康保险？——并整理2022年脱退要件的放宽",
+        "excerpt": "离开公司即丧失健康保险资格，故离职后须于任意继续・国民健康保险・家属的被扶养者之中择一。任意继续为最长2年继续加入公司健康保险的制度，保险费连同公司负担分全额由本人负担。国民健康保险由市区町村运营，保险费以前年所得等决定。若能成为被扶养者，本人无保险费负担。何者有利视保险费试算而定，且自2022年（令和4年）1月起，任意继续可依本人申出脱退。",
+        "content": "**结论（先讲重点）**：离开公司即丧失健康保险资格，故离职后须于任意继续・国民健康保险・家属的被扶养者之中择一。任意继续为最长2年继续加入公司健康保险的制度，保险费连同公司负担分全额由本人负担。国民健康保险由市区町村运营，保险费以前年所得等决定。若能成为被扶养者，本人无保险费负担。何者有利视保险费试算而定，且自2022年（令和4年）1月起，任意继续可依本人申出脱退。保险费的试算与社会保险的建言为社会保险劳务士，税法上扶养的判定为税理士，任意继续的手续为协会健保・健保组合，国保的手续为市区町村所担任。\n\n## 离职后的健康保险有哪些选项？任意继续・国保・被扶养者如何不同？\n\n主要为3种。日本为全民皆保险，纵离职丧失公司健康保险资格，仍须加入任一公的医疗保险。选项如下。\n\n| 选项 | 运营・窗口 | 保险费 | 主要要件 |\n|---|---|---|---|\n| 任意继续被保险者 | 离职时的协会健保・健保组合 | 连同公司负担分全额由本人负担（有上限） | 资格丧失日的前日为止继续2个月以上为被保险者 |\n| 国民健康保险 | 住所地的市区町村 | 以前年所得・家户人数等核算 | 未加入其他公的医疗保险 |\n| 家属的被扶养者 | 家属加入的健康保险 | 本人无负担 | 主要须满足生计维持关系与收入基准 |\n\n任意继续被保险者为健康保险法第3条第4项所定义的制度，系离职前继续2个月以上为被保险者之人，依申出继续加入公司健康保险的机制。能否成为被扶养者，由家属加入的健康保险的收入基准等决定，年收之壁的思路，另整理于[130万日元之壁，临时性收入增加可否以事业主证明度过](/zh/labor/column/130man-kabe-ichijiteki-shomei)及[2026年10月「106万日元之壁」撤废后事业主应做之事](/zh/labor/column/106man-no-kabe-teppai-jigyousha-yaru-koto)。\n\n## 任意继续与国民健康保险，保险费如何试算比较？\n\n因计算机制不同，须两者皆试算比较。任意继续的保险费，以离职时的标准报酬月额乘保险费率计算，在职中与公司折半之分亦全额由本人负担（约离职时扣除额的2倍）。惟有上限，超过保险者所定标准报酬月额上限者即封顶。纵有扶养家属，任意继续中被扶养者不生保险费负担。\n\n国民健康保险以前年所得、家户加入人数等为基础，依各市区町村的费率核算，故金额因自治体而异。因倒产・解雇等非自愿离职者，国保保险费或有减轻的机制（对象与计算请向市区町村确认）。\n\n| 比较的观点 | 任意继续 | 国民健康保险 |\n|---|---|---|\n| 保险费的决定方式 | 离职时标准报酬月额×费率（有上限）・全额自负 | 前年所得・家户人数等（依各市区町村） |\n| 扶养家属 | 被扶养者无保险费负担 | 按各加入者核算（无扶养的概念） |\n| 期间 | 最长2年 | 于满足要件期间 |\n\n何者较便宜，视离职时的薪资水准・有无扶养家属・前年所得・居住的自治体而异。具体金额以向协会健保（或健保组合）与市区町村各自试算比较最为确实。短时间工作的家属的社会保险处理，另请见[以短时间雇用时社会保险如何](/zh/labor/column/tanjikan-koyo-shakaihoken-4bunno3)。\n\n## 2022年的改正，任意继续可随时脱退吗？手续与期限为何？\n\n已可依本人申出脱退。从前任意继续原则有2年的绑定，中途得脱退者仅限就职加入其他健康保险、或未于纳付期限内缴纳保险费等情形。自2022年（令和4年）1月起，另增「申出希望不再为任意继续被保险者之旨时」亦为资格丧失事由，得依本人意思脱退（资格丧失为健康保险法第38条）。\n\n资格丧失的时期等依制度上的定，故与切换至国保的时期一并，向协会健保・健保组合确认。加入任意继续本身，须于资格丧失日（离职日的翌日）起20日内申出（健康保险法第37条），逾此期限原则即不得选任意继续。\n\n| 任意继续资格丧失的主要事由 | 补充 |\n|---|---|\n| 加入起经过2年时 | 原则期间届满 |\n| 成为其他健康保险的被保险者时 | 再就职等 |\n| 未于纳付期限内缴纳保险费时 | 原则于该时点丧失 |\n| 本人申出希望脱退之旨时 | 自2022年1月起增设 |\n| 成为后期高龄者医疗制度对象时・死亡时 | ── |\n\n## 手续各向何处办理？逾期限将如何？\n\n窗口各异。任意继续向离职时所加入的协会健保（或健保组合），于资格丧失日起20日内提出申出书。国民健康保险，以及自厚生年金至国民年金的切换，于住所地的市区町村窗口办理，原则于离职日的翌日起14日内。欲成为家属的被扶养者者，透过该家属的任职处向健康保险申报。\n\n逾任意继续20日内的期限，原则即不得选任意继续，而成为国保或被扶养者。任一保险，纵加入手续延迟，资格仍溯及离职翌日发生，故其间的保险费、及未加入期间所生医疗费的处理可能成问题。何者有利的保险费试算与社会保险建言为社会保险劳务士，税法上扶养（配偶控除・扶养控除等）的判定为税理士，任意继续的手续为协会健保・健保组合，国保的手续为市区町村所担任。四葉社会保険労務士事務所提供保险费试算的思路、及离职时公司所行资格丧失手续的咨询。\n\n## 常见问题\n\n**Q. 任意继续与国民健康保险，何者较便宜？**\nA. 无法一概而论。任意继续以离职时标准报酬月额全额自负计算（有上限），国保则按各市区町村以前年所得与家户人数核算。扶养家属多者，任意继续易较有利；前年所得低者，国保亦可能较便宜。以两者皆试算比较最为确实。\n\n**Q. 任意继续的手续应于何时前办理？**\nA. 资格丧失日（离职日的翌日）起20日内（健康保险法第37条）。向离职时所加入的协会健保或健保组合提出申出书。第20日为周末・假日时，至翌营业日。逾此期限原则即不得选任意继续，而成为国保或被扶养者。\n\n**Q. 2022年的改正，任意继续可中途脱退吗？**\nA. 是。自2022年（令和4年）1月起，本人申出希望不再为任意继续被保险者之旨时，亦成为资格丧失事由。此前原则有2年的绑定，仅于就职或未纳等有限情形得中途脱退。脱退的时期等请向协会健保・健保组合确认。\n\n**Q. 与成为家属的被扶养者相比，何者较佳？**\nA. 若能成为被扶养者，本人无保险费负担，故于满足收入基准等时为有力选项。被扶养者的收入基准依家属加入的健康保险的定。健康保险的被扶养者，与税法上的扶养（配偶控除等）为不同制度，税务的判定为税理士的领域。须分别确认。\n\n## 这篇文章的根据\n\n- [健康保险法](https://laws.e-gov.go.jp/law/311AC0000000070)（大正11年法律第70号）第3条第4项（任意继续被保险者的定义＝资格丧失日的前日为止继续2个月以上为被保险者者）、第37条（任意继续的申出为资格丧失日起20日内）、第38条（任意继续被保险者的资格丧失事由） ── 条文以e-Gov法令检索确认（2026年12月27日参照）\n- 任意继续被保险者的资格丧失事由增加「申出希望不再为任意继续被保险者之旨时」，系自2022年（令和4年）1月起 ── 依全国健康保险协会（协会健保）「关于任意继续」确认。加入要件（继续2个月以上）・申出期限（20日内）・期间（2年间）・保险费全额自负（约离职时扣除额的2倍，有上限）亦一并确认（2026年12月27日参照）\n- [国民健康保险法](https://laws.e-gov.go.jp/law/333AC0000000192)（昭和33年法律第192号）第5条（被保险者＝于市区町村区域内有住所者）、第6条（适用除外＝健康保险等其他公的医疗保险的被保险者・被扶养者等） ── 条文以e-Gov法令检索确认（2026年12月27日参照）\n- 对非自愿离职者的国民健康保险费减轻 ── 对象・计算依各市区町村的运用（请向住所地的市区町村确认。2026年12月27日参照）\n- 本文为离职后健康保险选择的一般性整理。何选项有利，因离职时的薪资・扶养家属・前年所得・居住的自治体而异，本文不就特定事案示明结论。保险费的具体金额请于协会健保・健保组合与市区町村试算，税法上扶养的判定为税理士处理的领域\n\n本文不就个别事案作出具体判断。四葉社会保険労務士事務所提供离职后健康保险的选择思路、保险费试算的进行方式、离职时公司所行资格丧失手续的咨询。任意继续的加入手续请向协会健保・健保组合，国民健康保险的手续请向住所地的市区町村，税法上扶养的判定请洽税理士确认。咨询的费用整理于[报酬额表](/zh/labor/ryokin)，常见问题整理于[常见问答](/zh/labor/faq)。\n\n本文为一般性的资讯提供。因应个别情形的判断，由具资格者于面谈后为之。撰文者为[浦松丈二](/zh/about/uramatsu)（社会保险劳务士・行政书士・宅地建物取引士）。",
+        "category": "离职时的手续",
+        "keywords": [
+          "离职后 健康保险",
+          "任意继续 国民健康保险",
+          "2022 本人申出 脱退",
+          "保险费 试算 比较",
+          "被扶养者 收入基准",
+          "社劳士 税理士 市区町村"
+        ],
+        "tags": [
+          "健康保险",
+          "任意继续",
+          "国民健康保险",
+          "被扶养者",
+          "离职时手续",
+          "社会保险劳务士"
+        ],
+        "author": {
+          "name": "浦松 丈二",
+          "title": "社会保险劳务士・行政书士・宅地建物取引士（四葉社会保険労務士事務所／四葉行政書士事務所）"
+        },
+        "faq": [
+          {
+            "question": "任意继续与国民健康保险，何者较便宜？",
+            "answer": "无法一概而论。任意继续以离职时标准报酬月额全额自负计算（有上限），国保则按各市区町村以前年所得与家户人数核算。扶养家属多者，任意继续易较有利；前年所得低者，国保亦可能较便宜。以两者皆试算比较最为确实。"
+          },
+          {
+            "question": "任意继续的手续应于何时前办理？",
+            "answer": "资格丧失日（离职日的翌日）起20日内（健康保险法第37条）。向离职时所加入的协会健保或健保组合提出申出书。第20日为周末・假日时，至翌营业日。逾此期限原则即不得选任意继续，而成为国保或被扶养者。"
+          },
+          {
+            "question": "2022年的改正，任意继续可中途脱退吗？",
+            "answer": "是。自2022年（令和4年）1月起，本人申出希望不再为任意继续被保险者之旨时，亦成为资格丧失事由。此前原则有2年的绑定，仅于就职或未纳等有限情形得中途脱退。脱退的时期等请向协会健保・健保组合确认。"
+          },
+          {
+            "question": "与成为家属的被扶养者相比，何者较佳？",
+            "answer": "若能成为被扶养者，本人无保险费负担，故于满足收入基准等时为有力选项。被扶养者的收入基准依家属加入的健康保险的定。健康保险的被扶养者，与税法上的扶养（配偶控除等）为不同制度，税务的判定为税理士的领域。须分别确认。"
+          }
+        ]
+      }
+    }
   }
 ];
