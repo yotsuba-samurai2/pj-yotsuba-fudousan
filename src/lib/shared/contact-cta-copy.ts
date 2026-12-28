@@ -82,3 +82,11 @@ export const CONTACT_CTA_COPY: Record<LangCode, ContactCtaCopy> = {
     },
   },
 };
+
+/** 不動産・社労士の問い合わせページで案内する連絡方法。 */
+export const CONTACT_METHODS_WITH_BOOKING: Record<LangCode, string> = {
+  ja: "お電話・メール・オンライン予約・フォームからお問い合わせいただけます。",
+  en: "Contact us by phone, email or the form below, or book an appointment online.",
+  "zh-tw": "您可以透過電話、電子郵件或表單聯絡我們，也可以線上預約。",
+  zh: "您可以通过电话、电子邮件或表单联系我们，也可以在线预约。",
+};

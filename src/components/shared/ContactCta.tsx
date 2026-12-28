@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
-import { MessageCircle, Phone, Mail } from "lucide-react";
+import { MessageCircle, Phone, FileText, Mail } from "lucide-react";
 import { LocaleLink as Link } from "@/components/ui/LocaleLink";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { gaEvent } from "@/lib/gtag";
@@ -23,6 +23,7 @@ import NextLink from "next/link";
 import { addLocalePrefix } from "@/lib/locale";
 import { guideHref } from "@/lib/shared/consultation-guide";
 import { consultationPath, ghPropertyHref } from "@/lib/shared/consultation-path";
+import { EMAIL_COPY, EmailContact } from "./EmailContact";
 import styles from "./ContactCta.module.css";
 
 const taiwanDocumentPages = new Set([
@@ -73,6 +74,8 @@ function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacem
 export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) {
   const { locale, copy, hrefs, track, pathname, mainlandContact, route } = useContactActions(businessKey, "sticky");
   const visible = shouldShowContactCta(pathname, businessKey);
+  const emailDialog = useRef<HTMLDialogElement>(null);
+  const email = EMAIL_COPY[locale];
   const navRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -107,7 +110,7 @@ export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) 
           <>
             <p className={styles.topic}>{mainlandContact.heading}</p>
             <Link href={mainlandContact.href} onClick={() => track("contact")} className={styles.primary}>
-              <Mail size={20} aria-hidden="true" />
+              <FileText size={20} aria-hidden="true" />
               <span>{mainlandContact.label}</span>
             </Link>
           </>
@@ -116,7 +119,7 @@ export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) 
             <p className={styles.topic}>{route?.title ?? copy.topic[businessKey]}</p>
             {route && (
               <Link href={hrefs.contact} onClick={() => track("contact")} className={styles.primary}>
-                <Mail size={18} aria-hidden="true" />
+                <FileText size={18} aria-hidden="true" />
                 <span>{route.operator?.[0] ?? copy.contact}</span>
               </Link>
             )}
@@ -129,19 +132,46 @@ export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) 
               <MessageCircle size={20} aria-hidden="true" />
               <span>{copy.line}</span>
             </Link>
+            <button
+              type="button"
+              className={styles.secondary}
+              aria-haspopup="dialog"
+              onClick={() => emailDialog.current?.showModal()}
+            >
+              <Mail size={18} aria-hidden="true" />
+              <span>{email.label}</span>
+            </button>
             <a href={OFFICE.telHref} onClick={() => track("phone")} className={`${styles.secondary} ${styles.phone}`}>
               <Phone size={18} aria-hidden="true" />
               <span>{copy.phone}</span>
             </a>
             {!route && (
               <Link href={hrefs.contact} onClick={() => track("contact")} className={`${styles.secondary} ${styles.desktopContact}`}>
-                <Mail size={18} aria-hidden="true" />
+                <FileText size={18} aria-hidden="true" />
                 <span>{copy.contact}</span>
               </Link>
             )}
           </>
         )}
       </div>
+      {!mainlandContact && (
+        <dialog
+          ref={emailDialog}
+          aria-label={email.label}
+          className="fixed inset-0 m-auto w-[min(92vw,24rem)] rounded-2xl bg-surface p-5 text-center text-text shadow-xl backdrop:bg-black/40"
+          onClick={event => { if (event.target === event.currentTarget) event.currentTarget.close(); }}
+        >
+          <h2 className="text-lg font-bold">{email.label}</h2>
+          <EmailContact locale={locale} location="sticky" />
+          <button
+            type="button"
+            className="mt-5 min-h-11 cursor-pointer rounded-lg border border-border px-6 text-sm font-semibold hover:border-primary"
+            onClick={() => emailDialog.current?.close()}
+          >
+            {email.close}
+          </button>
+        </dialog>
+      )}
     </>
   );
 }
@@ -163,7 +193,7 @@ export function InlineContactCta({ businessKey, articleContact }: { businessKey:
         <p className={styles.inlineBody}>{contact.details}</p>
         <div className={styles.inlineActions}>
           <Link href={contact.href} onClick={() => track("contact")} className={styles.primary}>
-            <Mail size={20} aria-hidden="true" />
+            <FileText size={20} aria-hidden="true" />
             <span>{contact.label}</span>
           </Link>
           {contact.alternative && (
@@ -178,6 +208,7 @@ export function InlineContactCta({ businessKey, articleContact }: { businessKey:
             </Link>
           )}
         </div>
+        {contact.showLine && <EmailContact locale={locale} location="mid_article" />}
       </section>
     );
   }
@@ -194,6 +225,7 @@ export function InlineContactCta({ businessKey, articleContact }: { businessKey:
           <span>{copy.contact}</span>
         </Link>
       </div>
+      <EmailContact locale={locale} location="mid_article" />
     </section>
   );
 }

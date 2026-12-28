@@ -1,4 +1,5 @@
 import { Phone, Printer, MapPin, Clock, CalendarDays } from "lucide-react";
+import { EmailContact } from "@/components/shared/EmailContact";
 import { TelLink } from "@/components/shared/TelLink";
 import { ContactForm } from "@/components/ui/ContactForm";
 import { OFFICE } from "@/lib/shared/office-public";
@@ -65,6 +66,8 @@ export default async function LaborContactPage() {
                     </TelLink>
                   </div>
                 </div>
+
+                <EmailContact locale={locale} location="contact_page" />
 
                 <div className="flex items-start gap-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10">

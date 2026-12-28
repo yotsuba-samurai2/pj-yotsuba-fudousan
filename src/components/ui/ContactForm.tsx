@@ -1,5 +1,6 @@
 "use client";
 
+import { FormSalesNotice } from "@/components/shared/FormSalesNotice";
 import { clearGuideService, guideAttribution, GUIDE_TOPICS, takeGuideService, type GuideVisit } from "@/lib/shared/consultation-guide";
 import type { ListingInquiry } from "@/lib/listing-inquiry";
 import { useEffect, useRef, useState } from "react";
@@ -374,6 +375,7 @@ export function ContactForm({ inquiry, thanksPath = "/thanks", business = "reale
           {errors.message && <p id="message-error" className={errorClass}>{errors.message}</p>}
         </div>
 
+        <FormSalesNotice locale={lang} />
         <button
           type="submit"
           disabled={submitting}

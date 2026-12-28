@@ -11,6 +11,7 @@ export const LINE_URL = "https://line.me/ti/p/EF5782JXqJ";
 
 /** 事務所の共有連絡先（公開情報・サイト表示済みの範囲） */
 export const OFFICE = {
+  email: "uramatsujoji@luck428.com",
   tel: "03-6161-9428",
   telHref: "tel:0361619428",
   // FAX は3事業体で共通（浦松確定・2026-08-05 に /contact・/legal/contact・/labor/contact・/access へ新規掲載）。

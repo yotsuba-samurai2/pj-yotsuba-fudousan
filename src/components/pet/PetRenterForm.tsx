@@ -3,6 +3,7 @@
 // 必須：受付名・連絡先（メールか電話）・賃貸／購入・希望エリア・動物の種類・頭数（未定も選べる）。
 // 四葉行政書士事務所（別事業者）への共有は、来日予定が「ある」ときだけ尋ね、既定は同意しない（第11章）。
 // クライアント安全：pet-intake / inquiry-intake / contact-intake のみ参照。
+import { FormSalesNotice } from "@/components/shared/FormSalesNotice";
 import { useState } from "react";
 import type { FormEvent } from "react";
 import { SOURCE_OPTIONS } from "@/lib/shared/contact-intake";
@@ -85,6 +86,7 @@ export function PetRenterForm() {
             <Field id="pet-renter-source" label="どちらで四葉グループをお知りになりましたか（任意）" error={errors.source}>
               <Select id="pet-renter-source" value={f.source} onChange={set("source")} options={SOURCE_OPTIONS.map(o => ({ value: o.value, label: o.label.ja }))} placeholder="選択してください（任意）" />
             </Field>
+            <FormSalesNotice locale="ja" />
             <button type="submit" disabled={submitting} className={submitClass}>{submitting ? "送信中…" : "この内容で相談する（無料）"}</button>
             <PrivacyNote fee="ご相談は無料です。仲介手数料は、契約が成立したときにだけ発生します。" />
           </form>

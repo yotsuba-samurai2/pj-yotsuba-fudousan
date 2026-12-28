@@ -24,7 +24,9 @@ vi.mock("@/components/ui/ContactForm", () => ({
   ContactForm: ({ business, thanksPath }: { business: string; thanksPath: string }) =>
     createElement("form", { "data-business": business, "data-thanks": thanksPath }),
 }));
-vi.mock("@/app/[locale]/(realestate)/contact/ContactPageClient", () => ({ ContactPageClient: () => null }));
+vi.mock("@/hooks/useTranslation", () => ({
+  useTranslation: () => ({ t: (key: string) => key, locale: state.locale }),
+}));
 
 import RealestateContact, { generateMetadata as realestateMetadata } from "@/app/[locale]/(realestate)/contact/page";
 import LegalContact, { generateMetadata as legalMetadata } from "@/app/[locale]/(legal)/legal/contact/page";
@@ -64,6 +66,15 @@ describe.each(sites)("$business contact localization", (site) => {
     });
     const html = renderToStaticMarkup(await site.page());
     expect(html).toContain('aria-label="' + navLabel + '"');
+    expect(html).toContain('data-email-contact="contact_page"');
+    expect(html).toContain('href="mailto:uramatsujoji@luck428.com"');
+    expect(html).toContain(">uramatsujoji@luck428.com</span>");
+    expect(html).toContain({
+      ja: "営業・勧誘目的のメールはお断り",
+      en: "please do not send sales or promotional emails",
+      "zh-tw": "請勿寄送推銷或廣告郵件",
+      zh: "请勿发送推销或广告邮件",
+    }[locale]);
     expect(html).toContain(home);
     expect(html).toContain(title);
     expect(html).toContain('href="' + (prefix + site.base || "/") + '"');
