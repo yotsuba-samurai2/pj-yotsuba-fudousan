@@ -1,25 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T10:45:38.141Z",
+  "generatedAt": "2026-12-29T10:22:09.225Z",
   "siteUrl": "sc-domain:luck428.com",
   "windowDays": 45,
   "urls": {
+    "https://luck428.com/column/kaigai-owner-nyukyochu-yachin-minaoshi": {
+      "verdict": "PASS",
+      "lastmod": "2026-12-29",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:22:10.528Z",
+      "coverageState": "送信して登録されました",
+      "indexingState": "INDEXING_ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "robotsTxtState": "ALLOWED",
+      "lastCrawlTime": "2026-12-28T23:16:49Z",
+      "googleCanonical": "https://luck428.com/column/kaigai-owner-nyukyochu-yachin-minaoshi"
+    },
+    "https://luck428.com/column/koshitsu-sauna-private-sauna-bukken-koshu-yokujoho-tekiyo-youto": {
+      "verdict": "PASS",
+      "lastmod": "2026-12-27",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:22:17.173Z",
+      "coverageState": "送信して登録されました",
+      "indexingState": "INDEXING_ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "robotsTxtState": "ALLOWED",
+      "lastCrawlTime": "2026-12-28T23:16:49Z",
+      "googleCanonical": "https://luck428.com/column/koshitsu-sauna-private-sauna-bukken-koshu-yokujoho-tekiyo-youto"
+    },
     "https://luck428.com/column/souzoku-houki-kotei-shisanzei-genni-shoyusha-343jo": {
-      "verdict": "NEUTRAL",
+      "verdict": "PASS",
       "lastmod": "2026-12-27",
       "firstSeenAt": "2026-12-28T10:45:38.141Z",
-      "checkedAt": "2026-12-28T10:45:39.203Z",
-      "coverageState": "URL が Google に認識されていません",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+      "checkedAt": "2026-12-29T10:33:11.719Z",
+      "coverageState": "送信して登録されました",
+      "indexingState": "INDEXING_ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "robotsTxtState": "ALLOWED",
+      "lastCrawlTime": "2026-12-28T15:16:58Z",
+      "googleCanonical": "https://luck428.com/column/souzoku-houki-kotei-shisanzei-genni-shoyusha-343jo"
     },
     "https://luck428.com/labor/column/kitchen-car-idouhanbai-roumu-unten-chori-kenmu-buai": {
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-27",
       "firstSeenAt": "2026-12-28T10:45:38.141Z",
-      "checkedAt": "2026-12-28T10:45:45.536Z",
+      "checkedAt": "2026-12-29T10:33:18.227Z",
       "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/taishoku-shakaihoken-nini-keizoku-kokuho-sentaku-2022": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-27",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:22:23.788Z",
+      "coverageState": "URL が Google に認識されていません",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -28,8 +64,8 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-27",
       "firstSeenAt": "2026-12-28T10:45:38.141Z",
-      "checkedAt": "2026-12-28T10:45:51.844Z",
-      "coverageState": "検出 - インデックス未登録",
+      "checkedAt": "2026-12-29T10:33:24.767Z",
+      "coverageState": "URL が Google に認識されていません",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -38,7 +74,7 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-27",
       "firstSeenAt": "2026-12-28T10:45:38.141Z",
-      "checkedAt": "2026-12-28T10:45:58.193Z",
+      "checkedAt": "2026-12-29T10:33:31.321Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -72,7 +108,7 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-25",
       "firstSeenAt": "2026-12-26T09:20:49.020Z",
-      "checkedAt": "2026-12-28T10:46:04.526Z",
+      "checkedAt": "2026-12-29T10:33:37.910Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -82,8 +118,8 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-25",
       "firstSeenAt": "2026-12-26T09:20:49.020Z",
-      "checkedAt": "2026-12-28T10:46:10.858Z",
-      "coverageState": "検出 - インデックス未登録",
+      "checkedAt": "2026-12-29T10:33:44.450Z",
+      "coverageState": "URL が Google に認識されていません",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -92,8 +128,8 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-25",
       "firstSeenAt": "2026-12-26T09:20:49.020Z",
-      "checkedAt": "2026-12-28T10:46:17.176Z",
-      "coverageState": "URL が Google に認識されていません",
+      "checkedAt": "2026-12-29T10:33:51.013Z",
+      "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -102,7 +138,37 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-25",
       "firstSeenAt": "2026-12-26T09:20:49.020Z",
-      "checkedAt": "2026-12-28T10:46:23.490Z",
+      "checkedAt": "2026-12-29T10:33:57.567Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/chugokugo-pro-genjo-kaifuku-shikikin-seisan-guideline-chintai": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-23",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:22:30.422Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/ninkagai-hoiku-kigyoshudo-baby-hotel-bukken-todokede-kijun": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-23",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:22:37.051Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/joukaso-hoshu-tenken-touroku-seisou-kyoka-youken-nagare": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-23",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:22:43.789Z",
       "coverageState": "URL が Google に認識されていません",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -180,11 +246,31 @@
       "lastCrawlTime": "2026-12-21T06:23:53Z",
       "googleCanonical": "https://luck428.com/column/esports-gaming-cafe-bukken-youto-fuei-shobo-shinya"
     },
+    "https://luck428.com/labor/column/kogaku-ryoyohi-gendogaku-nintei-tasukai-gassan-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-20",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:22:50.366Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/rosai-merit-sei-hokenryoritsu-fufuku-2023-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-20",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:22:56.956Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/legal/column/shokucho-shori-jo-ninka-shokibo-shisetsu-kijun-nagare": {
       "verdict": "PASS",
       "lastmod": "2026-12-20",
       "firstSeenAt": "2026-12-21T09:59:53.204Z",
-      "checkedAt": "2026-12-22T09:47:04.912Z",
+      "checkedAt": "2026-12-29T10:36:34.968Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -196,13 +282,73 @@
       "verdict": "PASS",
       "lastmod": "2026-12-20",
       "firstSeenAt": "2026-12-21T09:59:53.204Z",
-      "checkedAt": "2026-12-22T09:47:11.270Z",
+      "checkedAt": "2026-12-29T10:36:41.437Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-21T13:52:52Z",
       "googleCanonical": "https://luck428.com/legal/column/souzoku-kogata-senpaku-pleasure-boat-iten-touroku-jci"
+    },
+    "https://luck428.com/column/dobutsu-byoin-juuiryo-bukken-youto-haisui-boon": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-19",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:23:03.532Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/souzoku-seisan-ryokuchi-tokutei-nozei-yuyo-kaitori-baikyaku": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-19",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:23:10.108Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/homon-kaigo-touroku-helper-idou-taiki-roudoujikan": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-19",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:23:16.683Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/saiyo-naitei-torikeshi-nyusha-mae-kenshu-chingin": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-19",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:23:23.236Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/kinosei-hyoji-shokuhin-todokede-tokuho-chigai": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-19",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:23:29.838Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/souzokubun-houki-souzoku-houki-chigai-tetsuzuki": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-19",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:23:36.443Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     },
     "https://luck428.com/column/souzoku-oya-shakuya-shataku-koei-jutaku-shiyotaishaku-shokei": {
       "verdict": "PASS",
@@ -232,7 +378,7 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-18",
       "firstSeenAt": "2026-12-19T04:00:31.546Z",
-      "checkedAt": "2026-12-28T10:46:30.026Z",
+      "checkedAt": "2026-12-29T10:34:04.167Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -242,7 +388,7 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-18",
       "firstSeenAt": "2026-12-19T04:00:31.546Z",
-      "checkedAt": "2026-12-28T10:46:36.364Z",
+      "checkedAt": "2026-12-29T10:34:10.731Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -252,8 +398,8 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-18",
       "firstSeenAt": "2026-12-19T04:00:31.546Z",
-      "checkedAt": "2026-12-28T10:46:42.800Z",
-      "coverageState": "検出 - インデックス未登録",
+      "checkedAt": "2026-12-29T10:34:17.311Z",
+      "coverageState": "URL が Google に認識されていません",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -262,7 +408,57 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-18",
       "firstSeenAt": "2026-12-19T04:00:31.546Z",
-      "checkedAt": "2026-12-28T10:46:49.125Z",
+      "checkedAt": "2026-12-29T10:34:23.824Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/kougyojo-live-house-theater-bukken-youto-tokushu-kenchiku-shobo": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-17",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:23:43.013Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/souzoku-unyogata-hotel-kubun-shoyu-unei-itaku-baikyaku": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-17",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:23:49.602Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/hakenmoto-roushi-kyotei-hoshiki-tongo-kinko-haken-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-17",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:23:56.124Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/sekkei-kenchikushi-jimusho-roudou-jikan-kanri-kantokusha-jigyojogai-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-17",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:24:02.714Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/denki-tsushin-jigyo-todokede-toroku-saas-app-platform": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-17",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:24:09.325Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -272,8 +468,8 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-17",
       "firstSeenAt": "2026-12-18T09:04:34.778Z",
-      "checkedAt": "2026-12-28T10:46:55.472Z",
-      "coverageState": "URL が Google に認識されていません",
+      "checkedAt": "2026-12-29T10:34:30.417Z",
+      "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -289,6 +485,16 @@
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-15T10:19:12Z",
       "googleCanonical": "https://luck428.com/legal/column/taiwan-koseki-jokoseki-shutoku"
+    },
+    "https://luck428.com/column/bouldering-climbing-gym-bukken-youto-henko-kenchiku-kakunin": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-16",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:24:15.935Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     },
     "https://luck428.com/column/chugokugo-pro-takkengyo-menkyo-hosho-kyokai-partner-kakunin": {
       "verdict": "PASS",
@@ -330,7 +536,7 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-16",
       "firstSeenAt": "2026-12-17T09:10:26.550Z",
-      "checkedAt": "2026-12-28T10:47:01.788Z",
+      "checkedAt": "2026-12-29T10:34:36.972Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -340,8 +546,8 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-16",
       "firstSeenAt": "2026-12-17T09:10:26.550Z",
-      "checkedAt": "2026-12-28T10:47:08.119Z",
-      "coverageState": "検出 - インデックス未登録",
+      "checkedAt": "2026-12-29T10:34:43.537Z",
+      "coverageState": "URL が Google に認識されていません",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -350,7 +556,7 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-16",
       "firstSeenAt": "2026-12-17T09:10:26.550Z",
-      "checkedAt": "2026-12-28T10:47:14.436Z",
+      "checkedAt": "2026-12-29T10:34:50.136Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -360,8 +566,78 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-16",
       "firstSeenAt": "2026-12-17T09:10:26.550Z",
-      "checkedAt": "2026-12-28T10:47:20.739Z",
+      "checkedAt": "2026-12-29T10:34:56.725Z",
       "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/chugokugo-buyer-teiki-shakuchiken-mansion-zonzoku-kaitai-dd": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:24:22.502Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/chugokugo-pro-gaikoku-hojin-meigi-touki-sensei-kyojutsu-apostille": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:24:29.061Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/souzoku-shikichiken-touki-nashi-kodai-mansion-bunri-shobun-baikyaku": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:24:35.632Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/hikkoshi-gyo-hanboki-shuchu-1nen-henkei-kaizen-kijun-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:24:42.202Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/tokutei-ginou-ringyo-tetsudo-mokuzai-shin4bunya-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:24:48.867Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/kodo-jinzai-oya-taido-tokutei-katsudo-chuka-taiwan": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:24:55.466Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/tokutei-ginou-shin4bunya-2024-kyogikai-ukeire-chuka-taiwan": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:25:02.035Z",
+      "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -370,7 +646,7 @@
       "verdict": "PASS",
       "lastmod": "2026-12-13",
       "firstSeenAt": "2026-12-13T16:57:59.871Z",
-      "checkedAt": "2026-12-22T09:51:12.662Z",
+      "checkedAt": "2026-12-29T10:38:13.293Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -382,7 +658,7 @@
       "verdict": "PASS",
       "lastmod": "2026-12-13",
       "firstSeenAt": "2026-12-13T16:57:59.871Z",
-      "checkedAt": "2026-12-22T09:51:19.002Z",
+      "checkedAt": "2026-12-29T10:38:19.827Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -394,7 +670,7 @@
       "verdict": "PASS",
       "lastmod": "2026-12-13",
       "firstSeenAt": "2026-12-13T16:57:59.871Z",
-      "checkedAt": "2026-12-22T09:48:14.738Z",
+      "checkedAt": "2026-12-29T10:36:47.989Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -402,11 +678,21 @@
       "lastCrawlTime": "2026-12-21T13:20:48Z",
       "googleCanonical": "https://luck428.com/labor/column/chuto-saiyo-hiritsu-kohyo-gimu-301nin-roushisaku-suishinho"
     },
+    "https://luck428.com/labor/column/hoikushi-haichi-kijun-2024-tanjikan-jokin-kanzan-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-13",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:25:08.585Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/labor/column/kurumin-eruboshi-nintei-shutoku-jisedai-josei-katsuyaku": {
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-13",
       "firstSeenAt": "2026-12-13T16:57:59.871Z",
-      "checkedAt": "2026-12-28T10:47:27.070Z",
+      "checkedAt": "2026-12-29T10:35:03.270Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -428,13 +714,23 @@
       "verdict": "PASS",
       "lastmod": "2026-12-13",
       "firstSeenAt": "2026-12-13T16:57:59.871Z",
-      "checkedAt": "2026-12-22T09:48:27.382Z",
+      "checkedAt": "2026-12-29T10:36:54.542Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-21T13:50:00Z",
       "googleCanonical": "https://luck428.com/legal/column/j-skip-j-find-tokubetsu-kodo-jinzai-mirai-sozo-jinzai-zairyu-chuka-taiwan"
+    },
+    "https://luck428.com/legal/column/jihitsu-shosho-yuigon-houmukyoku-hokan-kennin-fuyo": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-13",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:25:15.172Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     },
     "https://luck428.com/column/chugokugo-pro-sokochi-toshi-jidai-kaitei-koshin-kyozetsu-dd": {
       "verdict": "PASS",
@@ -476,7 +772,7 @@
       "verdict": "PASS",
       "lastmod": "2026-12-11",
       "firstSeenAt": "2026-12-11T23:55:57.504Z",
-      "checkedAt": "2026-12-22T09:48:33.709Z",
+      "checkedAt": "2026-12-29T10:37:01.114Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -488,7 +784,7 @@
       "verdict": "PASS",
       "lastmod": "2026-12-11",
       "firstSeenAt": "2026-12-11T23:55:57.504Z",
-      "checkedAt": "2026-12-22T09:48:40.089Z",
+      "checkedAt": "2026-12-29T10:37:07.656Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -532,6 +828,46 @@
       "lastCrawlTime": "2026-12-10T09:23:57Z",
       "googleCanonical": "https://luck428.com/column/jigyouyou-chinryou-zougaku-choutei"
     },
+    "https://luck428.com/labor/column/digital-nomad-tokutei-katsudo-ukeire-roumu-shakaihoken": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-09",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:25:21.662Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/shakaifukushi-hojin-setsuritsu-ninka-youken-nagare": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-09",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:25:28.236Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/startup-visa-keiei-kanri-hikaku-gaikokujin-kigyo": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-09",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:25:34.827Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/chugokugo-pro-kyutaishin-kubun-mansion-tatekae-ketsugi-dd": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-08",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:25:41.400Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/column/chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd": {
       "verdict": "PASS",
       "lastmod": "2026-12-08",
@@ -544,6 +880,26 @@
       "lastCrawlTime": "2026-12-09T23:23:51Z",
       "googleCanonical": "https://luck428.com/column/chugokugo-pro-ryokan-hotel-eigyo-chii-shokei-ittoumai-dd"
     },
+    "https://luck428.com/column/pachinko-7go-bukken-youken-hozen-taisho-kyori": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-08",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:25:47.995Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/souzoku-kikaishiki-rittai-chushajo-tochi-baikyaku": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-08",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:25:54.601Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/column/souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare": {
       "verdict": "PASS",
       "lastmod": "2026-12-08",
@@ -555,6 +911,16 @@
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-09T23:23:51Z",
       "googleCanonical": "https://luck428.com/column/souzoku-tsuko-chiekiken-fuka-tochi-baikyaku-nagare"
+    },
+    "https://luck428.com/labor/column/shogaisha-tokurei-kogaisha-nintei-youken-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-08",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:26:01.170Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     },
     "https://luck428.com/labor/column/shugyokisoku-furieki-henko-goriteki-henko-roukeiho-10jo-roumu": {
       "verdict": "PASS",
@@ -596,8 +962,8 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-07",
       "firstSeenAt": "2026-12-07T12:33:03.358Z",
-      "checkedAt": "2026-12-28T10:47:33.382Z",
-      "coverageState": "URL が Google に認識されていません",
+      "checkedAt": "2026-12-29T10:35:09.823Z",
+      "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -614,17 +980,37 @@
       "lastCrawlTime": "2026-12-07T15:12:13Z",
       "googleCanonical": "https://luck428.com/column/golf-renshujo-bukken-youto-chosei-kuiki-kenchiku-kyoka"
     },
+    "https://luck428.com/column/souzoku-shakuchi-tatemono-shakuchi-hishou-19jo-daidaku-baikyaku": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-06",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:26:07.748Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/labor/column/funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu": {
       "verdict": "PASS",
       "lastmod": "2026-12-06",
       "firstSeenAt": "2026-12-07T12:33:03.358Z",
-      "checkedAt": "2026-12-22T09:48:52.792Z",
+      "checkedAt": "2026-12-29T10:37:14.214Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-21T10:46:55Z",
       "googleCanonical": "https://luck428.com/labor/column/funjin-sagyo-jinpai-kenshin-tokubetsu-kyoiku-roumu"
+    },
+    "https://luck428.com/labor/column/senin-hou-senin-hoken-gyosen-naiko-roudoujikan-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-06",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:26:14.307Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     },
     "https://luck428.com/legal/column/onsen-kussaku-riyo-kyoka-onsenho-youken-nagare": {
       "verdict": "PASS",
@@ -650,17 +1036,57 @@
       "lastCrawlTime": "2026-12-20T10:12:39Z",
       "googleCanonical": "https://luck428.com/legal/column/saiseki-gyosha-touroku-ganseki-saishu-keikaku-ninka"
     },
+    "https://luck428.com/column/keito-yo-chikudenchi-storage-bukken-youto-shobo": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-05",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:26:20.873Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/column/souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku": {
       "verdict": "PASS",
       "lastmod": "2026-12-05",
       "firstSeenAt": "2026-12-06T11:17:44.700Z",
-      "checkedAt": "2026-12-22T09:51:31.716Z",
+      "checkedAt": "2026-12-29T10:38:26.399Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-06T15:14:01Z",
       "googleCanonical": "https://luck428.com/column/souzoku-miseinensha-tokubetsu-dairinin-fudosan-baikyaku"
+    },
+    "https://luck428.com/labor/column/chingin-kojo-roushi-kyotei-shataku-zaikei-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-05",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:26:27.470Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/warimashi-chingin-kiso-jogai-teate-hantei-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-05",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:26:34.072Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/shitei-kyusui-souchi-koji-jigyosha-shitei-shinsei-youken": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-05",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:26:40.659Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     },
     "https://luck428.com/legal/column/souzoku-tokubetsu-jueki-shomeisho-toki-kahi": {
       "verdict": "PASS",
@@ -673,6 +1099,66 @@
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-19T19:08:06Z",
       "googleCanonical": "https://luck428.com/legal/column/souzoku-tokubetsu-jueki-shomeisho-toki-kahi"
+    },
+    "https://luck428.com/column/kougyoujou-livehouse-gekijo-bukken-youto-boon-shoubou": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-04",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:26:47.355Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/souzoku-sendensenka-chi-kubunchijoken-sensen-hosho-baikyaku": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-04",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:26:53.995Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/fudosan-kanri-pm-bm-oncall-temachi-roudoujikan-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-04",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:27:00.561Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/kaigai-chuzai-niju-roudo-keiyaku-junkyoho-funin-kitei-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-04",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:27:07.140Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/seijutsujo-kaisetsu-todokede-ahaki-judoseifuku": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-04",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:27:13.716Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/youshi-engumi-souzoku-futsu-tokubetsu-daishu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-04",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:27:20.292Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     },
     "https://luck428.com/column/chugokugo-pro-nichiei-shasen-seigen-biru-volume-dd": {
       "verdict": "PASS",
@@ -714,7 +1200,7 @@
       "verdict": "PASS",
       "lastmod": "2026-12-03",
       "firstSeenAt": "2026-12-03T23:32:54.353Z",
-      "checkedAt": "2026-12-22T09:46:58.519Z",
+      "checkedAt": "2026-12-29T10:36:28.407Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -734,6 +1220,16 @@
       "lastCrawlTime": "2026-12-04T00:01:21Z",
       "googleCanonical": "https://luck428.com/legal/column/shitei-tokutei-sodan-shien-jigyo-shitei-shinsei-youken"
     },
+    "https://luck428.com/column/lpgas-hanbai-chozo-bukken-hoan-kyori-youken": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-02",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:27:26.937Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/column/souzoku-kanri-fuzen-mansion-kanri-keikaku-nintei-baikyaku": {
       "verdict": "PASS",
       "lastmod": "2026-12-02",
@@ -750,7 +1246,7 @@
       "verdict": "PASS",
       "lastmod": "2026-12-02",
       "firstSeenAt": "2026-12-04T00:39:34.137Z",
-      "checkedAt": "2026-12-22T09:48:59.109Z",
+      "checkedAt": "2026-12-29T10:37:20.750Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -786,7 +1282,7 @@
       "verdict": "PASS",
       "lastmod": "2026-12-02",
       "firstSeenAt": "2026-12-04T00:39:34.137Z",
-      "checkedAt": "2026-12-22T09:49:05.435Z",
+      "checkedAt": "2026-12-29T10:37:27.297Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -794,11 +1290,71 @@
       "lastCrawlTime": "2026-12-21T19:08:10Z",
       "googleCanonical": "https://luck428.com/legal/column/kyotaku-kaigo-shien-jigyosho-shitei-youken-kaigoshienmonin"
     },
+    "https://luck428.com/column/juku-yobiko-bukken-youto-chiiki-tokutei-boka-hinan": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-01",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:27:33.521Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/cleaning-ten-kaigyo-yukiyouzai-tokutei-kagaku-kenshin-part-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-01",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:27:40.124Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/teiki-junkai-zuiji-taio-kango-24ji-oncall-shift-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-01",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:27:46.719Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/legal/column/kaigai-honkon-singapore-souzokunin-isanbunkatsu-shomei": {
       "verdict": "NEUTRAL",
       "lastmod": "2026-12-01",
       "firstSeenAt": "2026-11-24T13:12:15.557Z",
-      "checkedAt": "2026-12-28T10:48:30.286Z",
+      "checkedAt": "2026-12-29T10:36:08.767Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/kashikingyo-touroku-junshisan-5000man-shunin-shinsei": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-01",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:27:53.312Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/keieikanri-zairyu-fudosan-chintaigyo-nomi-kahi-jigyo-kibo-chuka-taiwan": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-01",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:27:59.861Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/yobiteki-yuigon-hojuu-juisha-senshibou-994jo-995jo": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-12-01",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:28:06.437Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -844,7 +1400,7 @@
       "verdict": "PASS",
       "lastmod": "2026-11-30",
       "firstSeenAt": "2026-11-29T16:29:10.872Z",
-      "checkedAt": "2026-12-22T09:49:11.776Z",
+      "checkedAt": "2026-12-29T10:37:33.858Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -856,7 +1412,7 @@
       "verdict": "PASS",
       "lastmod": "2026-11-30",
       "firstSeenAt": "2026-11-29T16:29:10.872Z",
-      "checkedAt": "2026-12-22T09:49:18.106Z",
+      "checkedAt": "2026-12-29T10:37:40.413Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -880,7 +1436,7 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-11-30",
       "firstSeenAt": "2026-11-29T16:29:10.872Z",
-      "checkedAt": "2026-12-28T10:47:39.822Z",
+      "checkedAt": "2026-12-29T10:35:16.391Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -890,7 +1446,7 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-11-30",
       "firstSeenAt": "2026-11-29T16:29:10.872Z",
-      "checkedAt": "2026-12-28T10:47:46.115Z",
+      "checkedAt": "2026-12-29T10:35:22.930Z",
       "coverageState": "URL が Google に認識されていません",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -912,7 +1468,7 @@
       "verdict": "PASS",
       "lastmod": "2026-11-30",
       "firstSeenAt": "2026-11-29T16:29:10.872Z",
-      "checkedAt": "2026-12-22T09:49:37.077Z",
+      "checkedAt": "2026-12-29T10:37:47.005Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -948,8 +1504,8 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-11-30",
       "firstSeenAt": "2026-11-29T16:29:10.872Z",
-      "checkedAt": "2026-12-28T10:47:52.427Z",
-      "coverageState": "検出 - インデックス未登録",
+      "checkedAt": "2026-12-29T10:35:29.489Z",
+      "coverageState": "URL が Google に認識されていません",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -970,7 +1526,7 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-11-30",
       "firstSeenAt": "2026-11-29T16:29:10.872Z",
-      "checkedAt": "2026-12-28T10:47:58.743Z",
+      "checkedAt": "2026-12-29T10:35:36.032Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -980,7 +1536,7 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-11-30",
       "firstSeenAt": "2026-11-29T16:29:10.872Z",
-      "checkedAt": "2026-12-28T10:48:05.062Z",
+      "checkedAt": "2026-12-29T10:35:42.583Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -990,8 +1546,8 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-11-30",
       "firstSeenAt": "2026-11-29T16:29:10.872Z",
-      "checkedAt": "2026-12-28T10:48:11.375Z",
-      "coverageState": "URL が Google に認識されていません",
+      "checkedAt": "2026-12-29T10:35:49.133Z",
+      "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -1128,12 +1684,22 @@
       "lastCrawlTime": "2026-11-29T22:03:17Z",
       "googleCanonical": "https://luck428.com/column/souzoku-jikka-dosha-saigai-tokubetsu-keikai-kuiki-redzone-baikyaku-juusetsu"
     },
+    "https://luck428.com/labor/column/shogaisha-koyo-goriteki-hairyo-teikyo-gimu-sokushinho": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-28",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:28:13.012Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/legal/column/kensetsu-recycle-ho-bunbetsu-kaitai-todokede-nagare-taishou-kibo": {
       "verdict": "NEUTRAL",
       "lastmod": "2026-11-28",
       "firstSeenAt": "2026-11-29T11:23:46.850Z",
-      "checkedAt": "2026-12-28T10:48:17.680Z",
-      "coverageState": "検出 - インデックス未登録",
+      "checkedAt": "2026-12-29T10:35:55.676Z",
+      "coverageState": "URL が Google に認識されていません",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -1150,11 +1716,21 @@
       "lastCrawlTime": "2026-11-29T11:28:00Z",
       "googleCanonical": "https://luck428.com/legal/column/nintei-nihongo-kyoiku-kikan-nintei-shinsei-2024-katei-nintei-youken"
     },
+    "https://luck428.com/column/byoji-byogoji-hoiku-bukken-youken-anseishitsu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-27",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:28:19.583Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/column/souzoku-kubun-mansion-tainou-kanrihi-shokei-baikyaku": {
       "verdict": "PASS",
       "lastmod": "2026-11-27",
       "firstSeenAt": "2026-11-28T11:16:42.760Z",
-      "checkedAt": "2026-12-22T09:51:38.054Z",
+      "checkedAt": "2026-12-29T10:38:32.945Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -1162,11 +1738,31 @@
       "lastCrawlTime": "2026-12-12T02:39:32Z",
       "googleCanonical": "https://luck428.com/column/souzoku-kubun-mansion-tainou-kanrihi-shokei-baikyaku"
     },
+    "https://luck428.com/labor/column/josanjo-josanshi-oncall-shukuchoku-kyoka-hitori-kaigyo-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-27",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:28:26.170Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/labor/column/zoen-gaikou-koji-tenko-kisetsu-hitorioyakata-roumu": {
       "verdict": "NEUTRAL",
       "lastmod": "2026-11-27",
       "firstSeenAt": "2026-11-28T11:16:42.760Z",
-      "checkedAt": "2026-12-28T10:48:23.976Z",
+      "checkedAt": "2026-12-29T10:36:02.221Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/shuro-sentaku-shien-shitei-shinsei-2025-youken": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-27",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:28:32.751Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1183,6 +1779,66 @@
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-19T18:06:21Z",
       "googleCanonical": "https://luck428.com/legal/column/souzoku-shakuchiken-jinushi-taio-meigi-koukan-fuyou"
+    },
+    "https://luck428.com/column/iryo-mall-fukusu-clinic-bukken-youken-barrier-free": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-26",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:28:39.317Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/souzoku-nisetai-jutaku-kubun-toki-kyoyu-baikyaku": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-26",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:28:45.909Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/rodosha-haken-jigyo-kyoka-shisan-youken-hakenmoto-sekininsha-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-26",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:28:52.489Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/ses-jutaku-kaihatsu-gisou-ukeoi-roudoushasei-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-26",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:28:59.042Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/gijinkoku-zairyu-rissho-gakureki-shokumu-kanren-chuka-taiwan": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-26",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:29:05.622Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/matsuge-ext-nail-salon-biyoujo-todokede-youhi": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-26",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:29:12.213Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     },
     "https://luck428.com/column/chugokugo-buyer-saikenchiku-fuka-sesshado-43jo-dd": {
       "verdict": "PASS",
@@ -1208,6 +1864,26 @@
       "lastCrawlTime": "2026-11-26T18:19:17Z",
       "googleCanonical": "https://luck428.com/column/sanpai-chukan-shori-hasai-shisetsu-bukken-ricchi-youken"
     },
+    "https://luck428.com/labor/column/bakery-yougashi-seizo-soucho-henkei-roudoujikan-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-25",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:29:18.784Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/ginou-zairyu-chuka-cook-koyo-shakaihoken-saitei-chingin-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-25",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:29:25.350Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/labor/column/kyugyo-teate-26jo-heikin-chingin-roumu": {
       "verdict": "PASS",
       "lastmod": "2026-11-25",
@@ -1219,6 +1895,16 @@
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-22T09:31:21Z",
       "googleCanonical": "https://luck428.com/labor/column/kyugyo-teate-26jo-heikin-chingin-roumu"
+    },
+    "https://luck428.com/legal/column/harikyu-massage-sejutsujo-kaisetsu-todokede-kozo-setsubi": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-25",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:29:31.925Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     },
     "https://luck428.com/legal/column/kigyonai-tenkin-zairyu-chuka-taiwan-chuzaiin-yobiyose": {
       "verdict": "PASS",
@@ -1340,6 +2026,16 @@
       "lastCrawlTime": "2026-12-15T22:58:27Z",
       "googleCanonical": "https://luck428.com/legal/column/chugoku-tairiku-souzokunin-shinzoku-koshosho-ryoji-ninsho"
     },
+    "https://luck428.com/legal/column/himitsu-shosho-yuigon-970jo-houshiki-tsukaiwake": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-24",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:29:38.503Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/legal/column/koueki-nintei-shinsei-koueki-shadan-zaidan-youken": {
       "verdict": "PASS",
       "lastmod": "2026-11-24",
@@ -1363,6 +2059,16 @@
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-11-27T09:32:05Z",
       "googleCanonical": "https://luck428.com/legal/column/teiju-sha-kokuji-rikon-shibetsu-zairyu-henko-chuka-taiwan"
+    },
+    "https://luck428.com/column/glamping-camp-jo-jigyo-yochi-chosei-kuiki-nochi-shinrin": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-22",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:29:45.054Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     },
     "https://luck428.com/column/souzoku-zei-butsunou-fudosan-kanri-shobun-futekikaku-yoken": {
       "verdict": "PASS",
@@ -1388,11 +2094,31 @@
       "lastCrawlTime": "2026-11-23T12:58:54Z",
       "googleCanonical": "https://luck428.com/labor/column/data-center-24ji-kanshi-danzoku-roudo-shukunikkin-roumu"
     },
+    "https://luck428.com/labor/column/shurui-seizo-brewery-henkei-roudoujikan-ginoujisshu-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-22",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:29:51.635Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/denki-tsushin-jigyo-todokede-gyosha-touroku-chigai": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-22",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:30:01.195Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/legal/column/kihatsuyu-hanbaigyo-touroku-hinkakuho-kikenbutsu-ss": {
       "verdict": "PASS",
       "lastmod": "2026-11-22",
       "firstSeenAt": "2026-11-23T11:40:25.006Z",
-      "checkedAt": "2026-12-22T09:50:28.400Z",
+      "checkedAt": "2026-12-29T10:37:53.544Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -1435,6 +2161,26 @@
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-21T12:44:50Z",
       "googleCanonical": "https://luck428.com/column/souzoku-nochi-tsuki-akiya-kagen-menseki-haishi-2023-baikyaku"
+    },
+    "https://luck428.com/labor/column/dansei-ikukyu-shutoku-jokyo-kouhyo-gimu-300nin-2025-04": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-21",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:30:07.767Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/ikuji-kaigo-juunan-na-hatarakikata-sochi-gimu-2025-10": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-21",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:30:14.334Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     },
     "https://luck428.com/legal/column/taiwan-inkan-shomei-isan-bunkatsu": {
       "verdict": "PASS",
@@ -1500,8 +2246,8 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-11-20",
       "firstSeenAt": "2026-11-21T10:33:56.024Z",
-      "checkedAt": "2026-12-28T10:48:36.592Z",
-      "coverageState": "検出 - インデックス未登録",
+      "checkedAt": "2026-12-29T10:36:15.325Z",
+      "coverageState": "URL が Google に認識されていません",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
@@ -1522,7 +2268,17 @@
       "verdict": "NEUTRAL",
       "lastmod": "2026-11-20",
       "firstSeenAt": "2026-11-21T10:33:56.024Z",
-      "checkedAt": "2026-12-28T10:48:42.973Z",
+      "checkedAt": "2026-12-29T10:36:21.866Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/jiritsu-kunren-jigyosho-bukken-youto-chiiki-shobo": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-19",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:30:20.906Z",
       "coverageState": "検出 - インデックス未登録",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1540,6 +2296,36 @@
       "lastCrawlTime": "2026-12-21T13:52:17Z",
       "googleCanonical": "https://luck428.com/labor/column/jigyo-shokei-ma-roumu-shakaihoken"
     },
+    "https://luck428.com/labor/column/jiritsu-kunren-jinin-haichi-jokin-kansan-sabikan-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-19",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:30:27.479Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/kousei-nenkin-hyojun-hoshu-getsugaku-jogen-hikiage-2027": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-19",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:30:34.041Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/jiritsu-kunren-seikatsu-kinou-shitei-shinsei-youken": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-19",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:30:40.604Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/legal/column/kensetsugyo-kyoka-yoken-keikan-sengi-zaisan": {
       "verdict": "PASS",
       "lastmod": "2026-11-19",
@@ -1551,6 +2337,26 @@
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-10T20:06:59Z",
       "googleCanonical": "https://luck428.com/legal/column/kensetsugyo-kyoka-yoken-keikan-sengi-zaisan"
+    },
+    "https://luck428.com/legal/column/kikyuji-yuigon-tokubetsu-houshiki-youken-kakunin-shinpan": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-19",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:30:47.193Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/tokutei-katsudo-rooshin-fuyo-yobiyose-chuka-taiwan": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-19",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:30:53.777Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     },
     "https://luck428.com/column/chugokugo-buyer-chosei-kuiki-nochi-kounyu-kahi-dd": {
       "verdict": "PASS",
@@ -1580,7 +2386,7 @@
       "verdict": "PASS",
       "lastmod": "2026-11-18",
       "firstSeenAt": "2026-11-19T11:01:55.578Z",
-      "checkedAt": "2026-12-22T09:50:47.388Z",
+      "checkedAt": "2026-12-29T10:38:00.144Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -1600,11 +2406,21 @@
       "lastCrawlTime": "2026-11-19T12:07:20Z",
       "googleCanonical": "https://luck428.com/labor/column/sanzen-sango-kyugyo-boshi-kenko-kanri-roumu"
     },
+    "https://luck428.com/legal/column/ippan-haikibutsu-shushu-unpan-kyoka-jukyu-chosei": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-18",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:31:00.350Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/legal/column/yuryo-shokugyo-shokai-jigyo-kyoka-youken": {
       "verdict": "PASS",
       "lastmod": "2026-11-18",
       "firstSeenAt": "2026-11-19T11:01:55.578Z",
-      "checkedAt": "2026-12-22T09:50:53.682Z",
+      "checkedAt": "2026-12-29T10:38:06.723Z",
       "coverageState": "送信して登録されました",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
@@ -1660,6 +2476,46 @@
       "lastCrawlTime": "2026-11-20T16:14:07Z",
       "googleCanonical": "https://luck428.com/labor/column/rodosha-haken-ukeire-teishokuhi-kanri-daicho-37gokokuji-roumu"
     },
+    "https://luck428.com/legal/column/kashikin-gyo-touroku-yoken-shunin-junshisan": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-17",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:31:06.962Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/souzoku-fuzaisha-zaisan-kanrinin-shisso-senkoku-erabikata": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-17",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:31:13.510Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/souzoku-minpaku-jutaku-shukuhaku-todokede-shokei-haigyo-baikyaku": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-16",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:31:20.099Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/tokutei-yukyo-inshokuten-club-bukken-youto-hozen-taisho": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-16",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:31:26.670Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
     "https://luck428.com/labor/column/kazoku-taizai-haigusha-part-28jikan-shikaku-gai-shakaihoken-roumu": {
       "verdict": "PASS",
       "lastmod": "2026-11-16",
@@ -1671,6 +2527,156 @@
       "robotsTxtState": "ALLOWED",
       "lastCrawlTime": "2026-12-05T19:40:56Z",
       "googleCanonical": "https://luck428.com/labor/column/kazoku-taizai-haigusha-part-28jikan-shikaku-gai-shakaihoken-roumu"
+    },
+    "https://luck428.com/labor/column/shiyonin-kenmu-yakuin-roudoshasei-zangyo-koyohoken-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-16",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:31:33.231Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/eisei-kensajo-rinsho-kensa-touroku-kozo-setsubi-kijun": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-16",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:31:39.808Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/kikyuji-yuigon-shibo-kikyusha-minpo-976jo-kakunin": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-16",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:31:46.393Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/shokuhin-seizogyo-central-kitchen-bukken-youto-haisui-tokutei-shisetsu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-15",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:31:53.003Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/souzoku-nochi-nouyouchi-kuiki-noshin-jogai-tenyo-baikyaku": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-15",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:31:59.590Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/chiryo-shigoto-ryoritsu-shien-jikan-tanni-nenkyu-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-15",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:32:06.155Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/sanpai-shushu-unpan-driver-kaizen-kijun-kokuji-kosoku-jikan-roumu": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-15",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:32:12.730Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/dai-nishu-doubutsu-toriatsukai-todokede-hieiri-jotokai-youken": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-15",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:32:19.306Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/souzoku-kyoninka-shokei-gyoshu-betsu-kahi-hikaku": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-15",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:32:25.912Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/seikatsu-kaigo-jigyosho-bukken-youken-shitei": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:32:32.398Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/column/souzoku-kashiya-akewatashi-seitojiyu-tachinoki-ryo-baikyaku": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:32:38.948Z",
+      "coverageState": "URL が Google に認識されていません",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/keikaku-nenkyu-rousi-kyotei-5nichi-gimu-kankei": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:32:45.508Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/labor/column/tsuki-60jikan-chokin-warimashi-daitai-kyuka-chusho": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:32:52.025Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/jokaso-koji-gyo-touroku-seiso-gyo-kyoka-nagare-youken": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:32:58.584Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    "https://luck428.com/legal/column/yuigon-to-kotonaru-isanbunkatsu-kyogi-kahi-youken": {
+      "verdict": "NEUTRAL",
+      "lastmod": "2026-11-14",
+      "firstSeenAt": "2026-12-29T10:22:09.225Z",
+      "checkedAt": "2026-12-29T10:33:05.150Z",
+      "coverageState": "検出 - インデックス未登録",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
     }
   }
 }
