@@ -309,7 +309,7 @@ export default async function HomePageContent() {
             {tagline && <p className="mb-1 text-xs font-semibold tracking-wide text-primary-dark">{tagline}</p>}
             <h2 className="font-serif text-lg font-semibold text-ink">{c.repName}</h2>
             <p className="mt-1 text-sm leading-relaxed text-text-muted">{c.repBio}</p>
-            {SR_LAUNCHED && <p className="mt-1 text-xs text-text-muted">{srCredentialLabel(locale)}</p>}
+            <ul className="mt-2 space-y-1 text-xs leading-relaxed text-text-muted"><li>{{ ja: "宅地建物取引士（東京）第293544号", en: "Licensed Real Estate Transaction Specialist (Tokyo Registration No. 293544)", "zh-tw": "宅地建物取引士（東京）第293544號", zh: "宅地建物取引士（东京）第293544号" }[locale]}</li><li>{{ ja: "行政書士（登録番号 第25087022号）", en: "Administrative Scrivener (Registration No. 25087022)", "zh-tw": "行政書士（登錄號 第25087022號）", zh: "行政书士（登记编号 第25087022号）" }[locale]}</li>{SR_LAUNCHED && <li>{srCredentialLabel(locale)}</li>}</ul>
             <p className="mt-2 text-xs">
               {c.profileLabel} <Link href={addLocalePrefix("/about/uramatsu",locale)} className="text-primary-dark underline">{c.repName}</Link> ／
               <a
