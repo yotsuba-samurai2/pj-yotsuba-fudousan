@@ -16,3 +16,31 @@ describe("sale listing fixed value translations", () => {
     expect(localizeFixedValue("地上4階建（RC造）・増築あり", "en")).toBeNull();
   });
 });
+it("translates basement floors and cleaning-only staff without dropping qualifiers", () => {
+  expect(localizeFixedValue("地下1階付3階建", "en")).toBe("3 stories above ground, 1 basement level");
+  expect(localizeFixedValue("地下2階付11階建", "en")).toBe("11 stories above ground, 2 basement levels");
+  expect(localizeFixedValue("地下1階付3階建", "zh-tw")).toBe("地上3層、地下1層");
+  expect(localizeFixedValue("地下1階付3階建", "zh")).toBe("地上3层、地下1层");
+  expect(localizeFixedValue("清掃員のみ", "en")).toBe("Cleaning staff only");
+  expect(localizeFixedValue("清掃員のみ", "zh-tw")).toBe("僅清潔人員");
+  expect(localizeFixedValue("清掃員のみ", "zh")).toBe("仅清洁人员");
+  expect(localizeFixedValue("地下1階付3階建（増築あり）", "en")).toBeNull();
+});
+
+
+it("translates above and basement counts without dropping qualifiers", () => { expect(localizeFixedValue("地上11階・地下1階", "en")).toBe("11 stories above ground, 1 basement level"); expect(localizeFixedValue("地上11階・地下1階", "zh-tw")).toBe("地上11層、地下1層"); expect(localizeFixedValue("地上11階・地下1階", "zh")).toBe("地上11层、地下1层"); expect(localizeFixedValue("地上1階・地下2階", "en")).toBe("1 story above ground, 2 basement levels"); expect(localizeFixedValue("地上11階・地下1階（増築あり）", "en")).toBeNull(); });
+it("translates unqualified building stories without dropping qualifiers", () => {
+  expect(localizeFixedValue("8階建", "en")).toBe("8 stories");
+  expect(localizeFixedValue("1階建", "en")).toBe("1 story");
+  expect(localizeFixedValue("8階建", "zh-tw")).toBe("8層建築");
+  expect(localizeFixedValue("8階建", "zh")).toBe("8层建筑");
+  expect(localizeFixedValue("8階建（増築あり）", "en")).toBeNull();
+});
+
+it("translates exact self-management without losing qualifiers", () => {
+  expect(localizeFixedValue("自主管理", "ja")).toBe("自主管理");
+  expect(localizeFixedValue("自主管理", "en")).toBe("Self-managed");
+  expect(localizeFixedValue("自主管理", "zh-tw")).toBe("自行管理");
+  expect(localizeFixedValue("自主管理", "zh")).toBe("自行管理");
+  expect(localizeFixedValue("自主管理（詳細未定）", "en")).toBeNull();
+});

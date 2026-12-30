@@ -40,7 +40,7 @@ const documentTopic = {
   en: "Inheritance documents in Japan",
 };
 
-function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacement) {
+function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacement, propertyIsRental?: boolean) {
   const { locale } = useLanguage();
   const pathname = usePathname();
   const defaults = CONTACT_CTA_COPY[locale] ?? CONTACT_CTA_COPY.ja;
@@ -60,7 +60,7 @@ function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacem
   } : defaults;
   if (documents) hrefs.contact = "/legal/contact?intent=souzoku-legal";
   const mainlandContact = businessKey === "legal" ? getMainlandInheritanceContact(base, locale) : null;
-  const rentalKind: RentalCampaignKind | null = businessKey !== "realestate" ? null : base.startsWith("/gakku") ? "gakku" : base.startsWith("/bukken") ? "property" : null;
+  const rentalKind: RentalCampaignKind | null = businessKey !== "realestate" ? null : base.startsWith("/gakku") ? "gakku" : base.startsWith("/bukken") && propertyIsRental !== false ? "property" : null;
   if (rentalKind) hrefs.line = rentalLineHref({ sourcePage: base, kind: rentalKind, ...(base.startsWith("/bukken/") ? { propertyId: base.split("/")[2] } : {}), ...(base.startsWith("/gakku/") && !["rentals", "sales"].includes(base.split("/")[2]) ? { school: base.split("/")[2] } : {}) }, "ja");
   const track = (action: ContactCtaAction) => {
     // 1クリック1イベント。旧イベントを重ねて送信しない。
@@ -71,8 +71,8 @@ function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacem
 }
 
 /** TenantLayoutShellの既存マウントを再利用し、3事業×4言語を共通実装。 */
-export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) {
-  const { locale, copy, hrefs, track, pathname, mainlandContact, route } = useContactActions(businessKey, "sticky");
+export function StickyContactCta({ businessKey, propertyIsRental }: { businessKey: BusinessKey; propertyIsRental?: boolean }) {
+  const { locale, copy, hrefs, track, pathname, mainlandContact, route } = useContactActions(businessKey, "sticky", propertyIsRental);
   const visible = shouldShowContactCta(pathname, businessKey);
   const emailDialog = useRef<HTMLDialogElement>(null);
   const email = EMAIL_COPY[locale];
@@ -105,7 +105,7 @@ export function StickyContactCta({ businessKey }: { businessKey: BusinessKey }) 
   return (
     <>
       <div className={styles.spacer} aria-hidden="true" />
-      <div ref={navRef} role="navigation" aria-label={copy.nav} className={styles.sticky} data-topic={route?.topic} data-contact-cta="sticky" data-nosnippet="">
+      <div ref={navRef} role="navigation" aria-label={copy.nav} className={styles.sticky} data-topic={route?.topic} data-property-cta={propertyIsRental !== undefined ? "" : undefined} data-contact-cta="sticky" data-nosnippet="">
         {mainlandContact ? (
           <>
             <p className={styles.topic}>{mainlandContact.heading}</p>

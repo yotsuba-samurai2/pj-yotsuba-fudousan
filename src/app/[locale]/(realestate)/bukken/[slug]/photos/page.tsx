@@ -1,3 +1,4 @@
+import { StickyContactCta } from "@/components/shared/ContactCta";
 export const dynamic = "force-dynamic";
 
 import type { Metadata } from "next";
@@ -32,12 +33,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function PropertyPhotosPage({ params }: Props) {
   const { slug } = await params;
-  const { locale, property } = await getPhotoPage(slug);
+  const { base, locale, property } = await getPhotoPage(slug);
   const ui = propertyUi(locale);
   const detailPath = `/bukken/${property.slug}`;
   const back = { ja: "物件詳細に戻る", en: "Back to property details", "zh-tw": "返回物件詳情", zh: "返回房源详情" }[locale];
   return (
     <>
+      <StickyContactCta businessKey="realestate" propertyIsRental={base.dealType === "rental"} />
       <Breadcrumb items={[{ name: ui.home, href: "/" }, { name: ui.listing, href: "/bukken" }, { name: property.title, href: detailPath }, { name: ui.photosHeading, href: `${detailPath}/photos` }]} />
       <main className="mx-auto max-w-5xl px-4 pb-16">
         <Link href={addLocalePrefix(detailPath, locale)} className="mb-6 inline-flex min-h-11 items-center text-sm text-primary underline underline-offset-4">{back}</Link>

@@ -93,7 +93,7 @@
   :global(body:has(input:focus, textarea:focus, select:focus, [contenteditable="true"]:focus)) .sticky {
     display: none;
   }
-  .sticky ~ .linkaOffset[data-yotsuba-linka-open="false"] {
+  .sticky ~ .linkaOffset[data-yotsuba-linka-open="false"], :global(body):has(.sticky[data-property-cta]) .linkaOffset[data-yotsuba-linka-open="false"] {
     bottom: calc(var(--yotsuba-contact-height, 64px) + 16px);
   }
 }
@@ -119,8 +119,8 @@
   .secondary { min-height: 44px; }
   .phone { display: none; }
   .desktopContact { display: inline-flex; }
-  /* DOM上で後続の既存LINKAだけを退避。CTAがないページの配置は変えない。 */
-  .sticky ~ .linkaOffset[data-yotsuba-linka-open="false"] {
+  /* Detail CTA is nested in main; other pages retain the sibling rule. */
+  .sticky ~ .linkaOffset[data-yotsuba-linka-open="false"], :global(body):has(.sticky[data-property-cta]) .linkaOffset[data-yotsuba-linka-open="false"] {
     bottom: calc(var(--yotsuba-contact-height, 154px) + 40px);
   }
   .linkaOffset[data-yotsuba-linka-open="true"] { bottom: 24px; }
@@ -154,7 +154,7 @@
     bottom: 12px;
   }
   .topic { display: none; }
-  .sticky ~ .linkaOffset[data-yotsuba-linka-open="false"] {
+  .sticky ~ .linkaOffset[data-yotsuba-linka-open="false"], :global(body):has(.sticky[data-property-cta]) .linkaOffset[data-yotsuba-linka-open="false"] {
     bottom: calc(var(--yotsuba-contact-height, 70px) + 28px);
   }
 }

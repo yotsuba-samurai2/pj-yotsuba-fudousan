@@ -31,6 +31,7 @@ import { buildPageMetadata } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/getRequestLocale";
 import { addLocalePrefix } from "@/lib/locale";
 import { Breadcrumb } from "@/components/shared/Breadcrumb";
+import { StickyContactCta } from "@/components/shared/ContactCta";
 import { CtaBand } from "@/components/shared/CtaBand";
 import { RealEstateListingJsonLd } from "@/components/seo/RealEstateListingJsonLd";
 import { PropertyLegalBlock } from "@/components/bukken/PropertyLegalBlock";
@@ -104,7 +105,7 @@ export default async function BukkenDetailPage({ params }: Props) {
       const d = rentalSchoolDistrict(p);
       return closed.schoolSlug ? d?.status === "determined" && d.school.slug === closed.schoolSlug : p.dealType === "rental";
     }).slice(0, 6);
-    return <article className="mx-auto max-w-3xl px-4 py-12"><h1 className="font-serif text-2xl font-semibold">{closedCopy(locale)}</h1><Link href={addLocalePrefix(closed.schoolSlug ? schoolRentalPath(closed.schoolSlug) : "/gakku/rentals", locale)} className="mt-5 inline-block text-primary underline">{{ ja: "現在募集中の物件を学区から探す", en: "Find current rentals by school district", "zh-tw": "依學區尋找目前招租物件", zh: "按学区查找目前招租房源" }[locale]}</Link><div className="mt-6 space-y-3">{related.map(p => <PropertyCard key={p.slug} p={p} locale={locale} />)}</div><RentalCampaignCta locale={locale} sourcePage="/gakku/rentals" kind="property" school={closed.schoolSlug ?? undefined} /></article>;
+    return <><StickyContactCta businessKey="realestate" propertyIsRental={true} /><article className="mx-auto max-w-3xl px-4 py-12"><h1 className="font-serif text-2xl font-semibold">{closedCopy(locale)}</h1><Link href={addLocalePrefix(closed.schoolSlug ? schoolRentalPath(closed.schoolSlug) : "/gakku/rentals", locale)} className="mt-5 inline-block text-primary underline">{{ ja: "現在募集中の物件を学区から探す", en: "Find current rentals by school district", "zh-tw": "依學區尋找目前招租物件", zh: "按学区查找目前招租房源" }[locale]}</Link><div className="mt-6 space-y-3">{related.map(p => <PropertyCard key={p.slug} p={p} locale={locale} />)}</div><RentalCampaignCta locale={locale} sourcePage="/gakku/rentals" kind="property" school={closed.schoolSlug ?? undefined} /></article></>;
   }
   if (!isPropertyLocaleAllowed(base, locale)) notFound();
   const p = getLocalizedProperty(base, locale);
@@ -126,6 +127,7 @@ export default async function BukkenDetailPage({ params }: Props) {
 
   return (
     <>
+      <StickyContactCta businessKey="realestate" propertyIsRental={rental} />
       <RealEstateListingJsonLd property={p} locale={locale} />
       <Breadcrumb
         items={[
