@@ -113,6 +113,8 @@ model Property {
   // ★内部専用（媒介/広告許可の別・元付情報・経緯メモ等）。公開面・JSON-LD・OGPに一切出さない
   // （公開系は toPublicProperty() のホワイトリスト経由のみ＝yotsuba-customer-doc-gate 第5条）
   internal      Json?
+  newsPublishedAt DateTime? @map("news_published_at") @db.Timestamptz(6)
+  priceChangedAt DateTime? @map("price_changed_at") @db.Timestamptz(6)
   createdAt     DateTime          @default(now()) @map("created_at")
   updatedAt     DateTime          @updatedAt @map("updated_at")
 

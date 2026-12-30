@@ -5,6 +5,7 @@
 // serviceName（JSON-LD Service name）・href・画像パス・Placeholder reason＝ja固定。金額・率＝全ロケール不変。
 import type { Metadata } from "next";
 import { MinpakuInvestmentCard } from "@/components/minpaku/PurchaseSection";
+import { InvestorGuide } from "@/components/shared/InvestorGuide";
 import { PropertySearchSampleTeaser } from "@/components/shared/PropertySearchSample";
 import { buildPageMetadata, BCP47_BY_LOCALE } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/getRequestLocale";
@@ -802,6 +803,7 @@ export default async function Page() {
           {investment.cta}
         </Link>
       </section>
+      <InvestorGuide locale={locale} />
       <PropertySearchSampleTeaser kind="investment" locale={locale} page="/toushi" />
       {c.sections(locale)}
       {/* FAQPage JSON-LD＝B-4の例外（浦松承認）。ja設問はB-3の40問を参照＝サイト内で文言一致。

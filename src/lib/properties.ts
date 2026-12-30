@@ -122,3 +122,23 @@ export const getClosedRentalNavigation = cache(async (slug: string) => {
     return { slug: row.slug, locales: row.locales as LangCode[], schoolSlug: district?.status === "determined" ? district.school.slug : null };
   } catch (error) { if (isPropertiesTableMissing(error)) return null; throw error; }
 });
+
+/** Only currently public, locale-eligible records can enter the news strip. */
+export const getPublicPropertyNews = cache(async (locale: LangCode) => {
+  const { classifyPropertyNews } = await import("./property-news");
+  const result: { property: PublicProperty; kind: "new" | "price"; time: number }[] = [];
+  try {
+    const rows = await prisma.property.findMany({ where: { status: "published" } });
+    const now = Date.now();
+    for (const row of rows) {
+      const property = rowToPublic(row);
+      if (!isPubliclyVisible(property, locale)) continue;
+      const stamp = classifyPropertyNews(row.newsPublishedAt, row.priceChangedAt, property.publishedAt, now);
+      if (stamp) result.push({ property, ...stamp });
+    }
+    return result.sort((a, b) => b.time - a.time);
+  } catch (err) {
+    if (isPropertiesTableMissing(err)) return [];
+    throw err;
+  }
+});

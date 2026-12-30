@@ -1,3 +1,5 @@
+import { PropertyNewsTicker } from "@/components/shared/PropertyNewsTicker";
+import { propertyNewsItems } from "@/lib/property-news-server";
 import { ConsultationGuide } from "@/components/shared/ConsultationGuide";
 import { SR_LAUNCHED } from "@/lib/shared/office";
 import { srCredentialLabel } from "@/lib/shared/sr-registration";
@@ -261,6 +263,7 @@ const COPY: Record<LangCode, TopCopy> = {
 export default async function HomePageContent() {
   const locale = await getRequestLocale();
   const c = COPY[locale] ?? COPY.ja;
+  const news = await propertyNewsItems(locale).catch(() => []);
 
   // トップの内部リンク＝最新コラム3本（現在ロケール）。0件なら節ごと非表示。
   const latestColumns = (await getLatestColumns(3, locale)).map((col) =>
@@ -287,6 +290,7 @@ export default async function HomePageContent() {
     <div className={styles.page}>
       <HomeEditorialHero locale={locale} heroAlt={c.heroAlt} />
       <div className={styles.wrap}>
+        <PropertyNewsTicker key={locale} locale={locale} initialItems={news} />
         <div className={styles.grid}>
           <div id="home-school"><HomeSchoolFinder locale={locale}/></div>
           <div id="home-calendar"><SchoolEventsTeaser locale={locale}/></div>

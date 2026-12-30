@@ -1,3 +1,4 @@
+import { INVESTOR_INTENTS } from "./investor-intents";
 import type { LangCode } from "@/config/languages";
 import { CATEGORY_ORDER_BY_BUSINESS, CATEGORY_ORDER_DEFAULT } from "./contact-intake";
 import { COMPANY_CONTACT_INTENT, COMPANY_TEMPLATE } from "./company-intake";
@@ -12,6 +13,7 @@ const AKIYA_EXAMPLE: Record<LangCode, string> = {
 
 /** Resolve only categories shown by the destination form; preserve each property's template. */
 export function contactIntentPreset(intent: string, business: string, locale: LangCode) {
+  if (business === "realestate" && Object.prototype.hasOwnProperty.call(INVESTOR_INTENTS, intent)) return { category: "bukken", message: INVESTOR_INTENTS[intent][locale], placeholder: undefined };
   if (business === "realestate" && intent === "gakku") {
     return { category: "bukken", message: "", placeholder: SCHOOL_TEMPLATE[locale] };
   }
