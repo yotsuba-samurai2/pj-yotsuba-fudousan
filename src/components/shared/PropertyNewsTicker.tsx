@@ -9,9 +9,10 @@ const COPY: Record<LangCode, { heading: string; new: string; price: string; paus
   "zh-tw": { heading: "四葉最新物件・價格調整快訊", new: "新上架", price: "價格調整", pause: "暫停", play: "播放", reduced: "已啟用減少動態效果", empty: "近期沒有新上架或價格調整的物件" },
   zh: { heading: "四叶最新房源・价格调整快讯", new: "新上架", price: "价格调整", pause: "暂停", play: "播放", reduced: "已启用减少动态效果", empty: "近期没有新上架或价格调整的房源" },
 };
-export function PropertyNewsTicker({ locale, initialItems }: { locale: LangCode; initialItems: PropertyNewsItem[] }) {
+export function PropertyNewsTicker({ locale }: { locale: LangCode }) {
   const c = COPY[locale];
-  const [items, setItems] = useState(initialItems);
+  const [items, setItems] = useState<PropertyNewsItem[]>([]);
+  const [loaded, setLoaded] = useState(false);
   const [paused, setPaused] = useState(false);
   const [hovered, setHovered] = useState(false);
   const [focused, setFocused] = useState(false);
@@ -25,9 +26,6 @@ export function PropertyNewsTicker({ locale, initialItems }: { locale: LangCode;
     return () => media.removeEventListener("change", update);
   }, []);
   useEffect(() => {
-    setItems(initialItems);
-  }, [initialItems]);
-  useEffect(() => {
     let active = true;
     let controller: AbortController | undefined;
     const refresh = async () => {
@@ -38,11 +36,12 @@ export function PropertyNewsTicker({ locale, initialItems }: { locale: LangCode;
         const response = await fetch(`/api/property-news?locale=${locale}`, { cache: "no-store", signal: controller.signal });
         if (!response.ok) throw new Error("news unavailable");
         const next: PropertyNewsItem[] = await response.json();
-        if (active) setItems(Array.isArray(next) ? next : []);
+      if (active) { setItems(Array.isArray(next) ? next : []); setLoaded(true); }
       } catch (err) {
-        if (active && !(err instanceof DOMException && err.name === "AbortError")) setItems([]);
+      if (active && !(err instanceof DOMException && err.name === "AbortError")) { setItems([]); setLoaded(false); }
       }
     };
+    void refresh();
     const timer = window.setInterval(refresh, 60000);
     document.addEventListener("visibilitychange", refresh);
     return () => { active = false; controller?.abort(); window.clearInterval(timer); document.removeEventListener("visibilitychange", refresh); };
@@ -74,7 +73,7 @@ export function PropertyNewsTicker({ locale, initialItems }: { locale: LangCode;
         <h2 id="property-news-heading" className="font-serif text-base font-bold">{c.heading}</h2>
         {items.length > 0 && (reduced ? <span className="text-xs">{c.reduced}</span> : <button type="button" className="rounded border border-white px-3 py-1 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" onClick={() => setPaused(p => !p)}>{paused ? c.play : c.pause}</button>)}
       </div>
-      {items.length === 0 ? <p className="px-4 py-4 text-sm text-text-muted">{c.empty}</p> : (
+      {!loaded ? null : items.length === 0 ? <p className="px-4 py-4 text-sm text-text-muted">{c.empty}</p> : (
         <ul ref={strip} tabIndex={0} className="flex list-none gap-0 overflow-x-auto p-0 focus-visible:outline-2 focus-visible:outline-primary" onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)} onFocusCapture={() => setFocused(true)} onBlurCapture={e => { if (!e.currentTarget.contains(e.relatedTarget)) setFocused(false); }} onPointerDown={() => setPaused(true)} onWheel={() => setPaused(true)}>
           {items.map(item => <li key={item.href} className="shrink-0 border-r border-border"><Link href={item.href} prefetch={false} className="flex min-h-14 items-center gap-2 whitespace-nowrap px-4 text-sm text-ink underline-offset-2 hover:underline focus-visible:outline-2 focus-visible:outline-primary"><strong className="rounded bg-primary px-2 py-1 text-xs text-white">{c[item.kind]}</strong><span>{item.title} ・ {item.type} ・ {item.area} ・ {item.price}</span></Link></li>)}
         </ul>
