@@ -137,6 +137,27 @@ describe("only verified contextual links", () => {
     expect(render(<InheritanceLinks locale={locale} purposes={["seal", "will"]} />)).toBe("");
   });
 
+  it.each([
+    ["ja", "/", "/taiwan/ja/"],
+    ["zh-tw", "/zh-tw/", "/taiwan/"],
+    ["zh", "/zh/", null],
+    ["en", "/en/", null],
+  ] as const)("links to the published guide and only an available memo in %s", (locale, guide, memo) => {
+    const html = render(<InheritanceLinks locale={locale} purposes={["members", "guide", "memo", "guide"]} />);
+    expect(html.match(/<a /g)).toHaveLength(memo ? 3 : 2);
+    expect(html).toContain('href="https://japaninheritance.com' + guide + '"');
+    expect(html).toContain('/yotsuba/ji-' + locale + '.svg');
+    expect(html).toContain('四葉行政書士事務所');
+    if (memo) {
+      expect(html).toContain('href="https://japaninheritance.com' + memo + '"');
+      expect(html).toContain('/yotsuba/tw-' + locale + '.svg');
+      expect(html).toContain('浦松丈二');
+    } else {
+      expect(html).not.toContain('/taiwan/');
+    }
+    expect(render(<InheritanceLinks locale={locale} purposes={["guide", "memo"]} publications={{}} />)).toBe("");
+  });
+
   it("does not substitute Japanese when the requested directory is withdrawn", () => {
     const publications = { members: { ja: fixtures.members!.ja } };
     expect(render(<InheritanceLinks locale="zh-tw" purposes={purposes} publications={publications} />)).toBe("");
