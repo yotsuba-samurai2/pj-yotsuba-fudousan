@@ -18,6 +18,7 @@ import {
   type ContactCtaPlacement,
 } from "@/lib/shared/contact-cta";
 import { RENTAL_CAMPAIGN_COPY, rentalLineHref, type RentalCampaignKind } from "@/lib/rental-campaign";
+import { INHERITANCE_CONTACT } from "@/lib/legal/inheritance-intake";
 import { getMainlandInheritanceContact } from "@/lib/legal/mainland-inheritance-contact";
 import NextLink from "next/link";
 import { addLocalePrefix } from "@/lib/locale";
@@ -58,7 +59,8 @@ function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacem
     topic: { ...defaults.topic, legal: documentTopic[locale] },
     inlineBody: { ...defaults.inlineBody, legal: documentTopic[locale] },
   } : defaults;
-  if (documents) hrefs.contact = "/legal/contact?intent=souzoku-legal";
+  const legalHome = businessKey === "legal" && base === "/legal";
+  if (documents || legalHome) hrefs.contact = INHERITANCE_CONTACT;
   const mainlandContact = businessKey === "legal" ? getMainlandInheritanceContact(base, locale) : null;
   const rentalKind: RentalCampaignKind | null = businessKey !== "realestate" ? null : base.startsWith("/gakku") ? "gakku" : base.startsWith("/bukken") && propertyIsRental !== false ? "property" : null;
   if (rentalKind) hrefs.line = rentalLineHref({ sourcePage: base, kind: rentalKind, ...(base.startsWith("/bukken/") ? { propertyId: base.split("/")[2] } : {}), ...(base.startsWith("/gakku/") && !["rentals", "sales"].includes(base.split("/")[2]) ? { school: base.split("/")[2] } : {}) }, "ja");
@@ -67,12 +69,12 @@ function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacem
     if (action === "line" && rentalKind) { gaEvent(`click_line_${rentalKind}`, { source_page: base, location: placement }); return; }
     gaEvent(contactEventName(placement, action), contactEventParams(businessKey, locale, pathname, placement));
   };
-  return { locale, copy: rentalKind ? { ...copy, line: RENTAL_CAMPAIGN_COPY[locale].consult } : copy, hrefs, track, pathname, mainlandContact, route };
+  return { locale, copy: rentalKind ? { ...copy, line: RENTAL_CAMPAIGN_COPY[locale].consult } : copy, hrefs, track, pathname, mainlandContact, route, legalHome };
 }
 
 /** TenantLayoutShellの既存マウントを再利用し、3事業×4言語を共通実装。 */
 export function StickyContactCta({ businessKey, propertyIsRental }: { businessKey: BusinessKey; propertyIsRental?: boolean }) {
-  const { locale, copy, hrefs, track, pathname, mainlandContact, route } = useContactActions(businessKey, "sticky", propertyIsRental);
+  const { locale, copy, hrefs, track, pathname, mainlandContact, route, legalHome } = useContactActions(businessKey, "sticky", propertyIsRental);
   const visible = shouldShowContactCta(pathname, businessKey);
   const emailDialog = useRef<HTMLDialogElement>(null);
   const email = EMAIL_COPY[locale];
@@ -105,7 +107,7 @@ export function StickyContactCta({ businessKey, propertyIsRental }: { businessKe
   return (
     <>
       <div className={styles.spacer} aria-hidden="true" />
-      <div ref={navRef} role="navigation" aria-label={copy.nav} className={styles.sticky} data-topic={route?.topic} data-property-cta={propertyIsRental !== undefined ? "" : undefined} data-contact-cta="sticky" data-nosnippet="">
+      <div ref={navRef} role="navigation" aria-label={copy.nav} className={styles.sticky} data-topic={route?.topic} data-property-cta={propertyIsRental !== undefined ? "" : undefined} data-legal-home={legalHome ? "" : undefined} data-contact-cta="sticky" data-nosnippet="">
         {mainlandContact ? (
           <>
             <p className={styles.topic}>{mainlandContact.heading}</p>
@@ -116,7 +118,7 @@ export function StickyContactCta({ businessKey, propertyIsRental }: { businessKe
           </>
         ) : (
           <>
-            <p className={styles.topic}>{route?.title ?? copy.topic[businessKey]}</p>
+            {!legalHome && <p className={styles.topic}>{route?.title ?? copy.topic[businessKey]}</p>}
             {route && (
               <Link href={hrefs.contact} onClick={() => track("contact")} className={styles.primary}>
                 <FileText size={18} aria-hidden="true" />

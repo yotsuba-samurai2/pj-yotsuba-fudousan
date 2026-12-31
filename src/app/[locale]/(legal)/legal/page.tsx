@@ -2,10 +2,12 @@ import { guideHref } from "@/lib/shared/consultation-guide";
 import { ConsultationGuide } from "@/components/shared/ConsultationGuide";
 import { CustomerVoicesPreview } from "@/components/shared/CustomerVoices";
 import Image from "next/image";
-// /legal（型F・士業トップ）＝原稿_行政書士 #10（D-4改修）＋フェーズI多言語化（2026-07-10）
-// 方式＝COPY: Record<LangCode,…>＋getRequestLocale（手本=HomePageContent b68871d）。Firestoreは書き換えない。
-// V10: 在留資格を主軸に再構成。事務所名はHero内に維持し、社労士訴求は既存の公開フラグで制御。
-// 業際：全ロケールで社労士側の金銭支援用語を書かない（「補助金」のみ）。JSON-LDはlayout出力＝ここでは出さない。
+import { ArrowDown, ArrowRight, ArrowUpRight, Earth, House, Feather } from "lucide-react";
+import { ReadingArea } from "@/components/legal/InheritanceTools";
+import { FAMILY_TRUST_PATH } from "@/lib/legal/family-trust-copy";
+import { INHERITANCE_CONTACT } from "@/lib/legal/inheritance-intake";
+import { HOME_COPY } from "./home-copy";
+import styles from "./LegalHome.module.css";
 import type { Metadata } from "next";
 import { BCP47_BY_LOCALE, buildPageMetadata } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/getRequestLocale";
@@ -22,7 +24,6 @@ import { CrossLinkBanner } from "@/components/shared/CrossLinkBanner";
 import { Faq } from "@/components/shared/Faq";
 
 type LegalTopCopy = {
-  heroAlt: string;
   services: { href: string; label: string; sub: string }[];
   repName: string;
   repBio: string;
@@ -39,12 +40,10 @@ const MEMBERSHIPS = [
 
 const COPY: Record<LangCode, LegalTopCopy> = {
   ja: {
-    heroAlt: "四葉行政書士事務所のイメージ（文京区の事務所）",
     services: [
       { href: "/legal/services/shogai-fukushi", label: "障害福祉サービスの指定申請", sub: "グループホーム開設を法人設立から運営まで" },
       { href: "/legal/services/visa", label: "在留資格・ビザ申請", sub: "中国語・英語で相談できる申請取次" },
       { href: "/legal/services/gaikokujin-shain", label: "外国人社員の受け入れ", sub: "企業の人事・総務へ。認定証明書から入国後の届出まで" },
-      { href: "/legal/services/inheritance", label: "相続・遺言・信託", sub: "遺産分割協議書・遺言書の作成" },
       { href: "/legal/services/oyanakiato", label: "親なき後の備え", sub: "障害のあるお子さんの暮らしと実家に備えるご家族へ" },
       { href: "/legal/services/company", label: "会社設立・各種許認可", sub: "外国人の起業・経営管理ビザにも対応" },
       { href: "/legal/services/subsidy", label: "補助金申請サポート", sub: "元記者が書く「伝わる事業計画書」" },
@@ -63,12 +62,10 @@ const COPY: Record<LangCode, LegalTopCopy> = {
     ],
   },
   en: {
-    heroAlt: "Yotsuba Gyoseishoshi Office in Bunkyo, Tokyo",
     services: [
       { href: "/legal/services/shogai-fukushi", label: "Disability-Welfare Service Designation", sub: "From incorporation to opening and running a group home" },
       { href: "/legal/services/visa", label: "Visa & Residence Status", sub: "Certified application agent—consultations in Chinese and English" },
       { href: "/legal/services/gaikokujin-shain", label: "Bringing Employees from Overseas", sub: "For HR and admin teams—from the certificate of eligibility to post-arrival filings" },
-      { href: "/legal/services/inheritance", label: "Inheritance, Wills & Trusts", sub: "Estate-division agreements and will drafting" },
       { href: "/legal/services/company", label: "Company Formation & Licensing", sub: "Also for foreign founders and business-manager visas" },
       { href: "/legal/services/subsidy", label: "Subsidy Application Support", sub: "Business plans that persuade, written by a former journalist" },
     ],
@@ -87,12 +84,10 @@ const COPY: Record<LangCode, LegalTopCopy> = {
     ],
   },
   "zh-tw": {
-    heroAlt: "四葉行政書士事務所（東京文京區）",
     services: [
       { href: "/legal/services/shogai-fukushi", label: "障礙福祉服務指定申請", sub: "從法人設立到團體家屋的開設與營運" },
       { href: "/legal/services/visa", label: "在留資格（簽證）申請", sub: "可用中文・英文諮詢的申請取次" },
       { href: "/legal/services/gaikokujin-shain", label: "外籍員工的接受準備", sub: "為企業人事・總務。從在留資格認定證明書到入境後的申報" },
-      { href: "/legal/services/inheritance", label: "繼承・遺囑・信託", sub: "遺產分割協議書・遺囑的製作" },
       { href: "/legal/services/company", label: "公司設立・各類許可", sub: "外國人創業・經營管理簽證亦可對應" },
       { href: "/legal/services/subsidy", label: "補助金申請支援", sub: "前記者執筆「能打動人的事業計畫書」" },
     ],
@@ -110,12 +105,10 @@ const COPY: Record<LangCode, LegalTopCopy> = {
     ],
   },
   zh: {
-    heroAlt: "四葉行政書士事務所（东京文京区）",
     services: [
       { href: "/legal/services/shogai-fukushi", label: "残障福祉服务指定申请", sub: "从法人设立到团体家屋的开设与运营" },
       { href: "/legal/services/visa", label: "在留资格（签证）申请", sub: "可用中文・英文咨询的申请取次" },
       { href: "/legal/services/gaikokujin-shain", label: "外籍员工的接收准备", sub: "为企业人事・总务。从在留资格认定证明书到入境后的申报" },
-      { href: "/legal/services/inheritance", label: "继承・遗嘱・信托", sub: "遗产分割协议书・遗嘱的制作" },
       { href: "/legal/services/company", label: "公司设立・各类许可", sub: "外国人创业・经营管理签证亦可对应" },
       { href: "/legal/services/subsidy", label: "补助金申请支援", sub: "前记者执笔“能打动人的事业计划书”" },
     ],
@@ -134,17 +127,25 @@ const COPY: Record<LangCode, LegalTopCopy> = {
   },
 };
 
+const SAMURAI_URL = "https://www.samurai.co.jp/";
+
+const TOPICS = [
+  { id: "international", Icon: Earth, image: "koseki-ichiranzu", fees: "/legal/ryokin#international" },
+  { id: "family-trust", Icon: House, image: "ninni-kouken", fees: FAMILY_TRUST_PATH },
+  { id: "will", Icon: Feather, image: "yuigon", fees: "/legal/ryokin#planning" },
+] as const;
+
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getRequestLocale();
+  const home = HOME_COPY[locale];
   return buildPageMetadata({
     businessKey: "legal",
-    title: LEGAL_TOP_V10_COPY[locale].title,
-    description: LEGAL_TOP_V10_COPY[locale].description,
+    title: home.title,
+    description: [home.headline, home.partners, home.lead].join(" "),
     path: "/legal",
     locale,
     // absoluteTitle=true 維持：サイトトップ（/・/legal）は title に社名を含める方式で統一しているため、
     // レイアウトの「%s | 四葉行政書士事務所」テンプレートは付与しない（社名重複防止）。
-    // V10の訴求語を先頭、事務所名を末尾に置く。OG/Twitterにも同じtitleを使用する。
     absoluteTitle: true,
   });
 }
@@ -156,74 +157,91 @@ export default async function LegalPage() {
   const crossLinks = getCrossLinks("/legal", SR_LAUNCHED);
   const foreignCross = crossLinks.find(link => link.id === "C17");
   const ghCross = crossLinks.find(link => link.id === "C18");
-  const faqs = [...v.faqs, { q: v.laborQuestion, a: SR_LAUNCHED ? v.labor : v.unavailable }];
-  const featuredPaths = new Set(["/legal/services/visa", "/legal/services/gaikokujin-shain", "/legal/services/company", "/legal/services/shogai-fukushi"]);
-  const otherServices = c.services.filter(service => !featuredPaths.has(service.href));
+  const home = HOME_COPY[locale];
+  const [beforeName, afterName] = home.team.split("士業.com");
+  const local = (path: string) => addLocalePrefix(path, locale);
+  const faqs = [...home.questions, { q: v.laborQuestion, a: SR_LAUNCHED ? v.labor : v.unavailable }];
   return (
     <>
-      <section className="relative">
-        <div className="mx-auto grid max-w-6xl overflow-hidden rounded-b-3xl bg-surface md:grid-cols-2 sm:mt-4 sm:rounded-3xl">
-          <div className="p-5 sm:p-8 md:py-12">
-            <p className="text-sm font-semibold text-primary">四葉行政書士事務所</p>
-            <h1 className="mt-3 font-serif text-3xl font-bold leading-snug text-ink sm:text-4xl">{SR_LAUNCHED ? v.hero : v.beforeLaunchHero}</h1>
-            <p className="mt-4 leading-relaxed text-text">{v.sub}</p>
-            {SR_LAUNCHED && <p className="mt-3 text-sm leading-relaxed text-text">{v.dual}</p>}
-            <p className="mt-3 font-semibold text-primary">{v.chineseShort}</p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <Link href={addLocalePrefix("/legal/services/visa", locale)} className="rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-white">{v.visaCta}</Link>
-              <Link href={addLocalePrefix("/legal/contact", locale)} className="rounded-xl border border-primary px-4 py-3 text-sm font-semibold text-primary">{v.contactCta}</Link>
+      <ReadingArea>
+        <div className={styles.home} lang={BCP47_BY_LOCALE[locale]}>
+          <section className={styles.hero}>
+            <div className={styles.spread}>
+              <div className={styles.intro}>
+                <p className={styles.office} lang="ja">四葉行政書士事務所</p>
+                <h1 className="font-serif">{home.headline}</h1>
+                <p className={styles.partners}>{home.partners}</p>
+                <p className={styles.lead}>{home.lead}</p>
+                <div className={styles.actions}>
+                  <Link className={styles.primary} href={local(INHERITANCE_CONTACT)}>
+                    {home.ask}<ArrowRight size={18} aria-hidden />
+                  </Link>
+                  <a className={styles.more} href="#services">{home.guide}<ArrowDown size={16} aria-hidden /></a>
+                </div>
+              </div>
+              <Image className={styles.cover} src="/hero/legal-inheritance-16x9.webp" alt=""
+                width={1600} height={900} preload sizes="(min-width: 1280px) 750px, (min-width: 768px) 55vw, 100vw" />
             </div>
-            <p className="mt-4 text-sm"><Link href={addLocalePrefix("/legal/services/gaikokujin-shain", locale)} className="text-primary underline">{v.foreignCta}</Link></p>
+          </section>
+          <nav className={styles.index} aria-label={home.guide} id="services">
+            <div className={styles.list}>
+              {TOPICS.map(({ id, Icon }) => (
+                <a key={id} href={`#${id}`}>
+                  <Icon size={29} strokeWidth={1.4} aria-hidden />
+                  <span>
+                    <strong className="font-serif">{home.topics[id].name}</strong>
+                    <span>{home.topics[id].situation}</span>
+                  </span>
+                  <ArrowDown size={18} aria-hidden />
+                </a>
+              ))}
+            </div>
+          </nav>
+          <div className={styles.services}>
+            <section className={styles.team} aria-labelledby="team-heading">
+              <div>
+                <h2 className="font-serif" id="team-heading">{home.teamHeading}</h2>
+                <a href={SAMURAI_URL} target="_blank" rel="noopener noreferrer">
+                  <span lang="ja">士業.com</span><ArrowUpRight aria-hidden size={17} />
+                  <span>{SAMURAI_URL}</span>
+                </a>
+              </div>
+              <div>
+                <p>{home.timing}</p>
+                <p>{beforeName}<span className="whitespace-nowrap">士業.com</span>{afterName}</p>
+                <p className={styles.scope}>{home.separate}{locale === "en" ? " " : ""}{home.scope}</p>
+              </div>
+            </section>
+            {TOPICS.map(({ id, image, fees }) => {
+              const topic = home.topics[id];
+              return (
+                <section className={styles.topic} id={id} key={id} aria-labelledby={`title-${id}`}>
+                  <Image src={`/hero/legal-${image}-16x9.webp`} alt="" width={800} height={450}
+                    sizes="(min-width: 1024px) 415px, (min-width: 768px) 40vw, 90vw" />
+                  <div>
+                    <h2 id={`title-${id}`} className={styles.label}>{topic.name}</h2>
+                    <p className={`font-serif ${styles.example}`}>{topic.example}</p>
+                    <p className={styles.support}>{topic.support}</p>
+                    {id === "international" &&
+                      <Link className={styles.detail} href={local("/legal/services/inheritance#overseas")}>{home.details}</Link>}
+                    <div className={styles.actions}>
+                      <Link className={styles.ask} href={local(INHERITANCE_CONTACT)}>
+                        {topic.ask}<ArrowRight size={17} aria-hidden />
+                      </Link>
+                      <Link className={styles.more} href={local(fees)}>{topic.fees}<ArrowRight size={16} aria-hidden /></Link>
+                    </div>
+                  </div>
+                </section>
+              );
+            })}
+            <Link className={styles.domestic} href={local("/legal/services/inheritance")}>
+              {home.domestic}<ArrowRight size={19} aria-hidden />
+            </Link>
           </div>
-          <Image
-            src="/hero/legal-top-16x9.webp"
-            alt={c.heroAlt}
-            width={1600}
-            height={900}
-            className="h-full max-h-[420px] w-full object-cover md:max-h-none"
-            sizes="(min-width: 1152px) 576px, (min-width: 768px) 50vw, 100vw"
-            quality={60}
-            loading="eager"
-            fetchPriority="high"
-            preload
-          />
         </div>
-      </section>
+      </ReadingArea>
 
-      <main className="defer-page-sections mx-auto max-w-5xl px-4">
-        <section className="mt-10 max-w-3xl">
-          <h2 className="font-serif text-2xl font-semibold text-ink">{v.visaTitle}</h2>
-          <p className="mt-3 leading-relaxed text-text">{v.visa}</p>
-          <p className="mt-3 leading-relaxed text-text">{v.consistency}</p>
-          <p className="mt-4"><Link href={addLocalePrefix("/legal/services/visa", locale)} className="text-primary underline">{v.visaCta}</Link></p>
-        </section>
-        <section className="mt-10 max-w-3xl">
-          <h2 className="font-serif text-2xl font-semibold text-ink">{v.foreignTitle}</h2>
-          <p className="mt-3 leading-relaxed text-text">{v.foreign}</p>
-          <p className="mt-4"><Link href={addLocalePrefix("/legal/services/gaikokujin-shain", locale)} className="text-primary underline">{v.foreignCta}</Link></p>
-          {foreignCross && <CrossLinkBanner link={foreignCross} lead={v.labor} />}
-        </section>
-        <section className="mt-10 rounded-2xl border border-border bg-surface p-5">
-          <h2 className="font-serif text-2xl font-semibold text-ink">{v.chineseTitle}</h2>
-          <p className="mt-3 leading-relaxed text-text">{v.chinese}</p>
-        </section>
-        <section className="mt-10 max-w-3xl">
-          <h2 className="font-serif text-2xl font-semibold text-ink">{v.companyTitle}</h2>
-          <p className="mt-3 leading-relaxed text-text">{v.company}</p>
-          <p className="mt-4"><Link href={addLocalePrefix("/legal/services/company", locale)} className="text-primary underline">{v.companyLink}</Link></p>
-        </section>
-        <section className="mt-10 rounded-2xl border border-border bg-surface p-5">
-          <p className="text-sm font-semibold text-primary">{v.industry}</p>
-          <h2 className="mt-2 font-serif text-2xl font-semibold text-ink">{v.ghTitle}</h2>
-          <p className="mt-3 leading-relaxed text-text">{v.gh}</p>
-          <p className="mt-4"><Link href={addLocalePrefix("/legal/services/shogai-fukushi", locale)} className="text-primary underline">{v.ghLink}</Link></p>
-          {ghCross && <CrossLinkBanner link={ghCross} lead={v.ghLabor} />}
-        </section>
-        <section className="mt-10 max-w-3xl">
-          <h2 className="font-serif text-2xl font-semibold text-ink">{v.filingTitle}</h2>
-          <p className="mt-3 leading-relaxed text-text">{v.filing}</p>
-        </section>
-
+      <div className="mx-auto max-w-5xl px-4">
         {/* 代表紹介（E-E-A-T） */}
         <section className="mt-10 flex flex-col items-start gap-4 rounded-2xl border border-border bg-surface p-5 sm:flex-row">
           <Image
@@ -235,9 +253,10 @@ export default async function LegalPage() {
             className="w-32 flex-shrink-0 rounded-xl object-cover sm:w-40"
           />
           <div>
-            {SR_LAUNCHED && <p className="mb-2 text-sm font-semibold text-primary">{v.dualTitle}</p>}
+            <p className="mb-2 text-sm font-semibold text-primary">{v.chineseTitle}</p>
             <h2 className="font-serif text-lg font-semibold text-ink">{c.repName}</h2>
-            <p className="mt-1 text-sm leading-relaxed text-text-muted">{c.repBio}</p>
+            <p className="mt-2 leading-relaxed text-text">{v.chinese}</p>
+            <p className="mt-2 text-sm leading-relaxed text-text-muted">{c.repBio}</p>
             <p className="mt-2 text-xs">
               {c.profileLabel} <Link href={guideHref(addLocalePrefix("/about/uramatsu", locale))} className="text-primary underline">{c.repName}</Link> ／
               <a
@@ -246,7 +265,7 @@ export default async function LegalPage() {
                 rel="noreferrer"
                 className="text-primary underline"
               >
-                士業ドットコム
+                士業.com
               </a>
               ／
               <a
@@ -263,24 +282,29 @@ export default async function LegalPage() {
 
         <ConsultationGuide source="legal" locale={locale} />
 
-        <section className="mt-10 max-w-3xl">
-          <h2 className="font-serif text-2xl font-semibold text-ink">{v.laborTitle}</h2>
-          <p className="mt-3 leading-relaxed text-text">{SR_LAUNCHED ? v.labor : v.unavailable}</p>
-          {foreignCross && <CrossLinkBanner link={foreignCross} lead={v.dual} />}
-        </section>
-        <section className="mt-10">
-          <h2 className="font-serif text-2xl font-semibold text-ink">{v.otherTitle}</h2>
-          <div className="mt-4 grid gap-3 sm:grid-cols-2">
-            {otherServices.map(service => <Link key={service.href} href={addLocalePrefix(service.href, locale)} className="rounded-2xl border border-border bg-surface p-4">
-              <h3 className="font-serif text-lg font-semibold text-ink">{service.label}</h3>
-              <p className="mt-1 text-sm text-text-muted">{service.sub}</p>
-            </Link>)}
-          </div>
-        </section>
-        <CustomerVoicesPreview businessKey="legal" locale={locale} />
-
         <div className="mt-10"><Faq bare items={faqs} heading={v.faqTitle} ariaLabel={v.faqTitle} withJsonLd inLanguage={BCP47_BY_LOCALE[locale]} /></div>
         <p className="mt-4 text-sm leading-relaxed text-text-muted">{v.disclaimer}</p>
+
+        <section className="mt-12">
+          <h2 className="font-serif text-2xl font-semibold text-ink">{v.otherTitle}</h2>
+          <div className="mt-4 grid gap-x-8 sm:grid-cols-2">
+            {c.services.map(service => (
+              <Link key={service.href} href={local(service.href)}
+                className="flex items-center justify-between gap-4 border-b border-border py-4 hover:underline">
+                <div>
+                  <h3 className="font-semibold text-ink">{service.label}</h3>
+                  <p className="mt-1 text-sm text-text-muted">{service.sub}</p>
+                </div>
+                <ArrowRight className="shrink-0 text-primary" size={17} aria-hidden />
+              </Link>
+            ))}
+          </div>
+          <Link href={local("/legal/contact")} className="mt-5 inline-block text-primary underline">{v.contactCta}</Link>
+          {SR_LAUNCHED && <p className="mt-6 text-sm leading-relaxed text-text">{v.dual}</p>}
+          {foreignCross && <CrossLinkBanner link={foreignCross} lead={v.labor} />}
+          {ghCross && <CrossLinkBanner link={ghCross} lead={v.ghLabor} />}
+        </section>
+        <CustomerVoicesPreview businessKey="legal" locale={locale} />
 
         {/* 所属団体（固有名詞＝全ロケール日本語正式名） */}
         <section className="mt-10 rounded-2xl border border-border bg-surface p-4 text-sm">
@@ -304,7 +328,7 @@ export default async function LegalPage() {
             </Link>
           ))}
         </nav>
-      </main>
+      </div>
 
       {/* 既存の言語別問い合わせ導線 */}
       <div className="mx-auto max-w-5xl px-4">
