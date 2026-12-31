@@ -48,6 +48,18 @@ export function localeSwitchBasePath(pathname: string): string {
 
 /** Carry only known article form choices, never user-entered parameters or arbitrary fragments. */
 export function consultationLocaleSuffix(base: string, search: string, hash: string): string {
+  if (base === "/legal/ryokin" && ["#documents", "#bank", "#international", "#planning"].includes(hash)) return hash;
+  if (base === "/legal/services/inheritance" && [
+    "#home", "#planning", "#inheritance-examples", "#taiwan-heirs", "#taiwan-accounts", "#us-heirs",
+    "#us-accounts", "#scope", "#overseas", "#faq", "#remittance",
+  ].includes(hash)) return hash;
+  if (base === "/legal/contact") {
+    const query = new URLSearchParams(search);
+    if (query.getAll("intent").length === 1 && query.get("intent") === "souzoku-legal") {
+      const estimate = query.getAll("request").length === 1 && query.get("request") === "estimate";
+      return "?intent=souzoku-legal" + (estimate ? "&request=estimate" : "") + (hash === "#contact-form" ? hash : "");
+    }
+  }
   if (hash !== "#contact-form") return "";
   const allowed = base === "/legal/contact" ? ["souzoku-legal", "shogai-fukushi"]
     : base === "/contact" ? ["souzoku", "gh-owner", "bukken-gh", "gakku", "sale", "management"] : [];

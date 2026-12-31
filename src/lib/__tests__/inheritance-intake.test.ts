@@ -1,0 +1,47 @@
+import { expect, it } from "vitest";
+import { contactSchema } from "@/lib/inquiries/contact-schema";
+import { consultationLocaleSuffix } from "@/lib/locale";
+import { inheritanceEntry } from "@/lib/legal/inheritance-intake";
+
+it("accepts explicit inheritance entries and never interprets arbitrary query data as a destination", () => {
+  expect(inheritanceEntry({ intent: "souzoku-legal" })).toBe("inquiry");
+  expect(inheritanceEntry({ intent: "souzoku-legal", guide: "legal.inheritance", request: "estimate" })).toBe("estimate");
+  expect(inheritanceEntry({ intent: "souzoku-legal", guide: "legal.opening" })).toBe("conflict");
+  expect(inheritanceEntry({ intent: ["visa", "souzoku-legal"] })).toBe("conflict");
+  for (const intent of [undefined, "visa", "souzoku", "unknown"]) {
+    expect(inheritanceEntry({ intent, request: "estimate" })).toBe("general");
+  }
+});
+it("retains only public inheritance anchors and preset codes across languages", () => {
+  expect(consultationLocaleSuffix("/legal/contact", "?intent=souzoku-legal&request=estimate&name=secret", "")).toBe("?intent=souzoku-legal&request=estimate");
+  expect(consultationLocaleSuffix("/legal/ryokin", "?q=secret", "#international")).toBe("#international");
+  expect(consultationLocaleSuffix("/legal/services/inheritance", "", "#us-heirs")).toBe("#us-heirs");
+  expect(consultationLocaleSuffix("/legal/ryokin", "", "#private")).toBe("");
+});
+it("validates inheritance options only for this office and category", () => {
+  const input = { name: "Test", email: "test@example.invalid", message: "Sample", business: "legal", category: "souzoku-legal" };
+  const inheritance = { replyLocale: "zh-tw", request: "estimate" };
+  expect(contactSchema.parse({ ...input, inheritance })).toMatchObject({ inheritance });
+  expect(contactSchema.parse(input)).not.toHaveProperty("inheritance");
+  for (const change of [{ business: "labor" }, { business: "realestate" }, { category: "visa" },
+    { inheritance: { ...inheritance, request: "other" } }, { inheritance: { ...inheritance, replyLocale: "unknown" } },
+    { inheritance: { ...inheritance, to: "test@example.invalid" } }, { email: "" }]) {
+    expect(contactSchema.safeParse({ ...input, inheritance, ...change }).success).toBe(false);
+  }
+});
+
+it("keeps a draft in memory for only the intended language transition", async () => {
+  const { registerInheritanceDraft, switchInheritanceLanguage, takeInheritanceDraft } = await import("@/lib/legal/inheritance-draft");
+  const draft = { name: "Test", email: "test@example.invalid", phone: "", source: "", message: "Test", request: "estimate" } as const;
+  const stop = registerInheritanceDraft(() => draft);
+  const destination = "/en/legal/contact?intent=souzoku-legal";
+  switchInheritanceLanguage(destination);
+  expect(takeInheritanceDraft("/contact")).toBeUndefined();
+  expect(takeInheritanceDraft(destination)).toBeUndefined();
+  switchInheritanceLanguage(destination);
+  stop();
+  expect(takeInheritanceDraft(destination)).toEqual(draft);
+  expect(takeInheritanceDraft(destination)).toBeUndefined();
+  switchInheritanceLanguage(destination);
+  expect(takeInheritanceDraft(destination)).toBeUndefined();
+});

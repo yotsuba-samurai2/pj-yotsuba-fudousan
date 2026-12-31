@@ -1,3 +1,4 @@
+import { InheritanceFees } from "./InheritanceFees";
 import { FamilyTrustFees } from "@/components/legal/FamilyTrustFees";
 
 // /legal/ryokin（型C・報酬額表）＝原稿_行政書士 #7（全8区分転記済み・公開用列のみ）
@@ -365,6 +366,7 @@ function FeeTable({ s, title, c, locale }: { s: Section; title: string; c: Ryoki
           </>
         )}
       </h2>
+      {s.noteKey === "inheritanceNote" && <InheritanceFees section={s} locale={locale} note={c.inheritanceNote} />}
       {/* PC＝表 */}
       <table className="mt-3 hidden w-full border-collapse text-sm sm:table">
         <thead>
@@ -405,7 +407,7 @@ function FeeTable({ s, title, c, locale }: { s: Section; title: string; c: Ryoki
       </ul>
       {/* 業際の注記（該当セクションのみ。ページ最下部の C7 バナーは SR_LAUNCHED=false の間は出ないため、
           開業前でも線引きが読者に見えるようここに置く） */}
-      {s.noteKey && (
+      {s.noteKey && s.noteKey !== "inheritanceNote" && (
         <blockquote className="mt-3 border-l-4 border-primary bg-primary-tint p-3 text-xs leading-relaxed text-text">
           {c[s.noteKey]}
         </blockquote>

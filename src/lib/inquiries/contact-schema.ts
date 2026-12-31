@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { REQUESTS } from "@/lib/legal/inheritance-intake";
 
 export const businessLabels: Record<string, string> = {
   realestate: "四葉不動産",
@@ -63,8 +64,15 @@ export const contactSchema = z.object({
   // 2026-07-27：流入元は任意（未選択でも送信できる）
   source: z.string().max(40).refine(v => !v || Object.hasOwn(sourceLabels, v), "きっかけを確認してください").optional().default(""),
   message: z.string().trim().min(1, "お問い合わせ内容を入力してください").max(12000),
+  inheritance: z.strictObject({
+    replyLocale: z.enum(["ja", "zh-tw", "en", "zh"]),
+    request: z.enum(REQUESTS),
+  }).optional(),
   business: z.enum(["realestate", "legal", "labor"]).optional().default("realestate"),
 }).superRefine((value, ctx) => {
+  if (value.inheritance && (value.business !== "legal" || value.category !== "souzoku-legal")) {
+    ctx.addIssue({ code: "custom", path: ["category"], message: "ご相談内容を確認してください" });
+  }
   if (value.email.trim()) {
     if (!emailField.safeParse(value.email).success) {
       ctx.addIssue({ code: "custom", path: ["email"], message: EMAIL_MESSAGE });
