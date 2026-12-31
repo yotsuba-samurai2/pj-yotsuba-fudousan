@@ -1,7 +1,7 @@
 import Image from "next/image";
 import type { LangCode } from "@/config/languages";
 
-type Purpose = "seal" | "will" | "members";
+type Purpose = "seal" | "will" | "members" | "guide" | "memo";
 type Destination = {
   href: string;
   logo: string;
@@ -18,7 +18,21 @@ const samurai = {
   logo: "/yotsuba/samurai.svg", width: 1723, height: 434,
   name: "士業.com", operator: "四葉不動産株式会社",
 };
+// These are the published consultation guide and memo tool, separate from
+// the seal certificate article and the dedicated will form.
+const guide = { height: 108, operator: "四葉行政書士事務所" };
+const memo = { height: 108, operator: "浦松丈二" };
 const live: Publications = {
+  guide: {
+    ja: { ...guide, href: "https://japaninheritance.com/", name: "国際相続ドットコム", logo: "/yotsuba/ji-ja.svg", width: 583 },
+    "zh-tw": { ...guide, href: "https://japaninheritance.com/zh-tw/", name: "國際繼承指南", logo: "/yotsuba/ji-zh-tw.svg", width: 445 },
+    zh: { ...guide, href: "https://japaninheritance.com/zh/", name: "国际继承指南", logo: "/yotsuba/ji-zh.svg", width: 445 },
+    en: { ...guide, href: "https://japaninheritance.com/en/", name: "Japan Inheritance", logo: "/yotsuba/ji-en.svg", width: 529 },
+  },
+  memo: {
+    ja: { ...memo, href: "https://japaninheritance.com/taiwan/ja/", name: "台湾日本相続センター", logo: "/yotsuba/tw-ja.svg", width: 616 },
+    "zh-tw": { ...memo, href: "https://japaninheritance.com/taiwan/", name: "台日繼承諮詢", logo: "/yotsuba/tw-zh-tw.svg", width: 428 },
+  },
   members: {
     ja: { ...samurai, href: "https://www.samurai.co.jp/samurai/specialty/souzoku-yuigon" },
     "zh-tw": { ...samurai, href: "https://www.samurai.co.jp/zh-tw" },
@@ -31,22 +45,28 @@ const hrefLang = { ja: "ja", "zh-tw": "zh-TW", zh: "zh-CN", en: "en" };
 const labels: Record<LangCode, { title: string; operator: string } & Partial<Record<Purpose, string>>> = {
   ja: {
     title: "目的別の関連情報", operator: "運営",
+    guide: "海外から日本の相続を相談できる窓口を探す",
+    memo: "日本語と台湾華語の相談メモを作る",
     seal: "印鑑証明を取り直す前に読む",
     will: "生前に遺言の準備事項を整理する",
     members: "相続に対応する専門家を探す",
   },
   "zh-tw": {
     title: "相關資訊", operator: "營運單位",
+    guide: "查看日本遺產繼承諮詢窗口",
+    memo: "製作日文和繁體中文的諮詢備忘錄",
     seal: "重新申請印鑑證明前的確認事項",
     will: "整理立遺囑前的準備事項",
     members: "查找提供繼承服務的專業人士",
   },
   zh: {
     title: "相关信息", operator: "运营单位",
+    guide: "日本遗产继承咨询窗口",
     members: "查找提供继承服务的专业人士",
   },
   en: {
     title: "Related information", operator: "Operated by",
+    guide: "Help with an inheritance in Japan",
     members: "Find an inheritance professional",
   },
 };
@@ -70,7 +90,7 @@ export function InheritanceLinks({ locale, purposes, publications = live }: {
         <small className="text-xs text-text-muted">{page.name} · {copy.operator} {page.operator}</small>
       </a>
     );
-  }).filter(Boolean);
+  }).filter(Boolean).slice(0, 3);
   if (!links.length) return null;
   return (
     <nav aria-label={copy.title} className="mt-4 flex flex-col gap-x-5 md:flex-row">

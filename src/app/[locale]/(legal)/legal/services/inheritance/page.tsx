@@ -124,7 +124,7 @@ export default async function Page() {
             </div>
           </div>
           <ProfessionalInquiry locale={locale} />
-          <InheritanceLinks locale={locale} purposes={["seal", "will", "members"]} />
+          <InheritanceLinks locale={locale} purposes={["members", "guide", "memo"]} />
         </section>
       }
       serviceName={office.title}
