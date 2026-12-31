@@ -2,7 +2,6 @@ import Image from "next/image";
 import type { LangCode } from "@/config/languages";
 
 type Purpose = "seal" | "will" | "members";
-type ApprovedLocale = "ja" | "zh-tw";
 type Destination = {
   href: string;
   logo: string;
@@ -11,22 +10,25 @@ type Destination = {
   name: string;
   operator: string;
 };
-export type Publications = Partial<Record<Purpose, Partial<Record<ApprovedLocale, Destination>>>>;
+export type Publications = Partial<Record<Purpose, Partial<Record<LangCode, Destination>>>>;
 
 // Only reviewed, live destinations belong here. Remove the entry if publication or approval stops.
 // No automatic redirect to a site's home, a general search, or an inquiry form.
+const samurai = {
+  logo: "/yotsuba/samurai.svg", width: 1723, height: 434,
+  name: "士業.com", operator: "四葉不動産株式会社",
+};
 const live: Publications = {
   members: {
-    ja: {
-      href: "https://www.samurai.co.jp/samurai/specialty/souzoku-yuigon",
-      logo: "/yotsuba/samurai.svg", width: 1723, height: 434,
-      name: "士業.com",
-      operator: "四葉不動産株式会社",
-    },
+    ja: { ...samurai, href: "https://www.samurai.co.jp/samurai/specialty/souzoku-yuigon" },
+    "zh-tw": { ...samurai, href: "https://www.samurai.co.jp/zh-tw" },
+    zh: { ...samurai, href: "https://www.samurai.co.jp/zh" },
+    en: { ...samurai, href: "https://www.samurai.co.jp/en" },
   },
 };
+const hrefLang = { ja: "ja", "zh-tw": "zh-TW", zh: "zh-CN", en: "en" };
 
-const labels = {
+const labels: Record<LangCode, { title: string; operator: string } & Partial<Record<Purpose, string>>> = {
   ja: {
     title: "目的別の関連情報", operator: "運営",
     seal: "印鑑証明を取り直す前に読む",
@@ -39,6 +41,14 @@ const labels = {
     will: "整理立遺囑前的準備事項",
     members: "查找提供繼承服務的專業人士",
   },
+  zh: {
+    title: "相关信息", operator: "运营单位",
+    members: "查找提供继承服务的专业人士",
+  },
+  en: {
+    title: "Related information", operator: "Operated by",
+    members: "Find an inheritance professional",
+  },
 };
 
 export function InheritanceLinks({ locale, purposes, publications = live }: {
@@ -46,20 +56,17 @@ export function InheritanceLinks({ locale, purposes, publications = live }: {
   purposes: readonly Purpose[];
   publications?: Publications;
 }) {
-  if (locale !== "ja" && locale !== "zh-tw") return null;
   const copy = labels[locale];
   const links = [...new Set(purposes)].map(purpose => {
-    const options = publications[purpose];
-    // Only the existing Japanese specialty directory is approved for cross-language use.
-    const lang = options?.[locale] ? locale : purpose === "members" ? "ja" : locale;
-    const page = options?.[lang];
-    if (!page?.href.startsWith("https://") || !page.logo) return null;
+    const page = publications[purpose]?.[locale];
+    const label = copy[purpose];
+    if (!label || !page?.href.startsWith("https://") || !page.logo) return null;
     return (
-      <a key={purpose} href={page.href} hrefLang={lang === "ja" ? "ja" : "zh-Hant"} rel="noreferrer"
+      <a key={purpose} href={page.href} hrefLang={hrefLang[locale]} rel="noreferrer"
         className="flex min-w-0 flex-1 flex-col items-start gap-2 border-t border-border py-4 text-sm text-primary-dark hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2">
         <Image src={page.logo} alt="" width={page.width} height={page.height} unoptimized
           className="h-10 w-auto max-w-full object-contain object-left" />
-        <span className="font-semibold underline underline-offset-4">{copy[purpose]}{lang !== locale && "（日文）"}</span>
+        <span className="font-semibold underline underline-offset-4">{label}</span>
         <small className="text-xs text-text-muted">{page.name} · {copy.operator} {page.operator}</small>
       </a>
     );
