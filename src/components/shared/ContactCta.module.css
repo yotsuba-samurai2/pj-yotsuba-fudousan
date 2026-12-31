@@ -238,6 +238,28 @@
 @media (max-width: 389px) {
   .sticky svg { display: none; }
 }
+/* 行政書士トップでは3つの相談入口を覆わないよう、PCでも相談窓口を1行に収める。 */
+@media (min-width: 768px) {
+  .sticky[data-legal-home],
+  :global(body:has([data-guide-in-view])) .sticky[data-legal-home] {
+    inset: auto 0 0 auto;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    width: 550px;
+    padding: 10px 82px 10px 12px;
+    border-radius: 16px 0 0;
+  }
+  .sticky[data-legal-home] > :is(a, button) { min-height: 48px; padding-inline: 6px; }
+  .sticky[data-legal-home][data-contact-cta] ~ .linkaOffset[data-yotsuba-linka-open="false"] {
+    right: 15px;
+    bottom: 11px;
+  }
+  .sticky[data-legal-home] ~ .linkaOffset .linkaAvatar { width: 48px; height: 48px; }
+  .sticky[data-legal-home] ~ .linkaOffset .linkaChip { display: none; }
+}
+@media (max-width: 420px) {
+  .sticky[data-legal-home] svg { display: none; }
+}
+
 @media print {
   :global(footer) .footerEnd { padding: 24px !important; }
   .sticky,
