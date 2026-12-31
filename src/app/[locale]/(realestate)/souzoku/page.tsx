@@ -6,6 +6,7 @@ import { buildPageMetadata } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/getRequestLocale";
 import type { LangCode } from "@/config/languages";
 import SouzokuPageContent from "./SouzokuPageContent";
+import { destinationCopy } from "@/lib/legal/inheritance-intake";
 import { CtaBand } from "@/components/shared/CtaBand";
 
 /**
@@ -63,7 +64,8 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
-export default function SouzokuPage() {
+export default async function SouzokuPage() {
+  const house = destinationCopy(await getRequestLocale(), "realestate");
   return (
     <>
       <SouzokuPageContent />
@@ -72,7 +74,11 @@ export default function SouzokuPage() {
           （SPは MobileStickyBar がレイアウトにあるので出る）。
           利用規約・プライバシー・特商法に無いのは意図的だが、この2ページは性質が違う。 */}
       <div className="mx-auto max-w-3xl px-4">
-        <CtaBand businessKey="realestate" />
+        <CtaBand businessKey="realestate" intent={house.category} sharedLine
+          consultation={{
+            intent: house.category, heading: house.title, details: house.houseIntro,
+            label: house.houseButton + "｜" + house.operator, href: house.href,
+          }} />
       </div>
     </>
   );

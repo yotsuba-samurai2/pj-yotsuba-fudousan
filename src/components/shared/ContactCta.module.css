@@ -267,3 +267,31 @@
   .linkaOffset,
   .inline { display: none !important; }
 }
+
+/* The chat launcher is in the document flow on inheritance pages. */
+:global(body:has([data-guide-in-view])) .sticky[data-inheritance]:has(~ .linkaOffset[data-yotsuba-linka-open="false"]) {
+  padding-right: 12px;
+}
+@media (min-width: 768px) and (max-width: 1359px) {
+  .sticky[data-inheritance],
+  :global(body:has([data-guide-in-view])) .sticky[data-inheritance] {
+    inset: auto 0 0 auto;
+    grid-template-columns: 1fr 1.3fr 0.7fr;
+    width: min(100%, 480px);
+    border-radius: 14px 0 0;
+    padding: 8px;
+  }
+  .sticky[data-inheritance] .topic { display: none; }
+}
+:global(body):has(.sticky[data-inheritance]) .linkaOffset[data-yotsuba-linka-open="false"] {
+  position: static;
+  display: flex;
+  justify-content: center;
+  padding-block: 12px calc(var(--yotsuba-contact-height, 64px) + 12px);
+}
+@media (max-width: 767px) {
+  .sticky[data-inheritance],
+  :global(body:has([data-guide-in-view])) .sticky[data-inheritance] {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 0.75fr);
+  }
+}

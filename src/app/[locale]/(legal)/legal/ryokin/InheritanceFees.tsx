@@ -2,7 +2,7 @@ import Link from "next/link";
 import styles from "./InheritanceFees.module.css";
 import type { ReactNode } from "react";
 import type { LangCode } from "@/config/languages";
-import type { Section } from "@/lib/legal/ryokin-sections";
+import { SECTIONS, type Section } from "@/lib/legal/ryokin-sections";
 import { localizeFeeText } from "@/lib/legal/ryokin-i18n";
 import { addLocalePrefix } from "@/lib/locale";
 import { ESTIMATE_CONTACT, intake } from "@/lib/legal/inheritance-intake";
@@ -67,6 +67,44 @@ const copy = {
     sample: "我已经备好户籍材料。想了解委托办理日本银行的继承手续，费用是多少？",
   },
 };
+
+/** Keep the short service-page examples and the detailed schedule on the same rates and copy. */
+export function InheritanceFeeExamples({ locale, detailLabel }: { locale: LangCode; detailLabel: string }) {
+  const c = copy[locale];
+  const section = SECTIONS.find(s => s.href === "/legal/services/inheritance");
+  const examples = [
+    ["戸籍収集（代行）", c.documents, c.docNote],
+    ["金融機関 解約・名義変更", c.bank, c.bankNote],
+  ].flatMap(([name, label, note]) => {
+    const row = section?.rows.find(r => r.name === name);
+    const price = row && localizeFeeText(row.price, locale);
+    return price ? [{ name, label, note, price }] : [];
+  });
+  return (
+    <section id="fee-examples" className="scroll-mt-28 border-y border-primary/30 py-5">
+      <h2 className="font-serif text-xl font-semibold text-primary-dark">{c.title}</h2>
+      <p className="mt-2 text-sm leading-6">{c.intro}</p>
+      <dl className="mt-4 divide-y divide-border">
+        {examples.map(({ name, label, price, note }) => (
+          <div key={name} className="grid gap-1 py-3 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] sm:gap-4">
+            <dt className="font-semibold">{label}</dt>
+            <dd>
+              <strong className="tabular-nums text-primary-dark">{price}</strong>
+              <p className="text-sm leading-6">{note}</p>
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <p className="mt-3 text-sm leading-6 text-text-muted">{c.extra}</p>
+      <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
+        <Link className="inline-flex min-h-11 items-center rounded-lg bg-primary-dark px-4 py-2 font-semibold text-white"
+          href={addLocalePrefix(ESTIMATE_CONTACT, locale)}>{c.ask}</Link>
+        <Link className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4"
+          href={addLocalePrefix("/legal/ryokin#documents", locale)}>{detailLabel}</Link>
+      </div>
+    </section>
+  );
+}
 
 export function InheritanceFees({ section, locale, note }: { section: Section; locale: LangCode; note: ReactNode }) {
   const c = copy[locale];

@@ -84,6 +84,8 @@ export type LegalServicePageProps = {
   ctaHeading?: string;
   /** CTAリード文の上書き（2026-07-27）。省略時はvariant→テナント既定 */
   ctaSubtext?: string;
+  /** Alternate closing actions for pages with a dedicated intake. */
+  footerContent?: ReactNode;
   children: ReactNode; // H2セクション群（疑問文H2＝表示のみ・FAQPageは/faq専用）
 };
 
@@ -91,7 +93,7 @@ export async function LegalServicePage(p: LegalServicePageProps) {
   const locale = await getRequestLocale();
   const copy = SHELL_COPY[locale];
   const path = `/legal/services/${p.slug}`;
-  const url = SITE + path;
+  const url = SITE + (p.slug === "inheritance" ? addLocalePrefix(path, locale) : path);
   const crossLinks = getCrossLinks(path, SR_LAUNCHED);
 
   // BreadcrumbList は <Breadcrumb> 部品が出力（二重出力を避ける）。FAQPage は /legal/faq 専用
@@ -181,13 +183,13 @@ export async function LegalServicePage(p: LegalServicePageProps) {
       </article>
 
       <div className="mx-auto max-w-3xl px-4">
-        <CtaBand
+        {p.footerContent ?? <CtaBand
           businessKey="legal"
           variant={p.ctaVariant}
           intent={p.ctaIntent}
           heading={p.ctaHeading}
           subtext={p.ctaSubtext}
-        />
+        />}
       </div>
     </>
   );

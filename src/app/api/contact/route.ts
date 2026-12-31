@@ -1,9 +1,9 @@
-import { languageNames } from "@/lib/legal/inheritance-intake";
+import { addLocalePrefix } from "@/lib/locale";
 import { NextRequest, NextResponse } from "next/server";
 import { createHash, randomUUID } from "node:crypto";
 import { z } from "zod";
 import { contactSchema } from "@/lib/inquiries/contact-schema";
-import { contactCategory } from "@/lib/inquiries/contact";
+import { contactNotification } from "@/lib/inquiries/contact";
 import { findContactReceipt } from "@/lib/inquiries/contact-store";
 import { createInquiry, markNotification, purgeExpiredInquiries } from "@/lib/inquiries/store";
 import { sendAutoReply, sendOfficeNotification, type MailInquiry } from "@/lib/inquiries/mail";
@@ -15,7 +15,7 @@ const GENERIC_ERROR = "送信に失敗しました。しばらく経ってから
 const envelopeSchema = z.object({
   idempotencyKey: z.uuid().optional(),
   locale: z.enum(["ja", "en", "zh-tw", "zh"]).default("ja"),
-  sourcePath: z.string().max(500).default("/contact"),
+  sourcePath: z.string().max(500).optional(),
 });
 const fail = (status: number, error = GENERIC_ERROR) => NextResponse.json({ error }, { status, headers: NO_STORE });
 const ok = (receiptNo: string) => NextResponse.json({ ok: true, receiptNo }, { headers: NO_STORE });
@@ -54,23 +54,30 @@ export async function POST(req: NextRequest) {
   const envelope = envelopeSchema.safeParse(body);
   if (!envelope.success) return fail(400);
   const fields = parsed.data;
-  const def = contactCategory(fields.business);
-  // Legacy clients without a key remain accepted; only updated clients have transport-retry deduplication.
-  const key = `contact/v1/${envelope.data.idempotencyKey ?? randomUUID()}`;
-  const sourcePath = cleanPath(envelope.data.sourcePath);
-  const digest = createHash("sha256").update(JSON.stringify({ fields, locale: envelope.data.locale, sourcePath })).digest("hex");
+  const { locale, idempotencyKey } = envelope.data;
+  const expectedPath = addLocalePrefix(fields.business === "legal" ? "/legal/contact" : "/contact", locale);
+  const sourcePath = fields.inheritance
+    ? (envelope.data.sourcePath ?? expectedPath).split(/[?#]/)[0]
+    : cleanPath(envelope.data.sourcePath ?? "/contact");
+  if (fields.inheritance && (!idempotencyKey || sourcePath !== expectedPath)) return fail(400);
+  // Only legacy general contacts can omit the retry key.
+  const key = `contact/v1/${idempotencyKey ?? randomUUID()}`;
+  const digest = createHash("sha256").update(JSON.stringify({ fields, locale, sourcePath })).digest("hex");
   const replay = async () => {
     const existing = await findContactReceipt(key);
     return existing ? existing.digest === digest ? ok(existing.receiptNo) : fail(409, "入力内容が変わりました。内容を確認してもう一度送信してください。") : null;
   };
 
+  let contact: ReturnType<typeof contactNotification>;
   let saved: Awaited<ReturnType<typeof createInquiry>>;
   try {
     const existing = await replay();
     if (existing) return existing;
+    contact = contactNotification(fields, locale);
+    if (!contact) return fail(503);
     saved = await createInquiry({
       idempotencyKey: key, business: fields.business, category: `contact-${fields.business}`,
-      locale: envelope.data.locale, sourcePath, payload: { ...fields, _contactDigest: digest },
+      locale, sourcePath, payload: { ...fields, _contactDigest: digest },
       consentShare: "none", autoReplyStatus: fields.email ? "pending" : "skipped",
     });
     if (saved.duplicate) return await replay() ?? fail(503);
@@ -82,14 +89,9 @@ export async function POST(req: NextRequest) {
 
   // Everything below is post-save: exceptions must not turn an accepted inquiry into a retry request.
   try {
-    const rows = def.rows(fields);
-    if (fields.inheritance) rows.unshift({ label: "表示言語", value: languageNames[envelope.data.locale] });
     const mail: MailInquiry = {
-      receiptNo: saved.inquiry.receiptNo, idempotencyKey: key,
-      businessLabel: def.businessLabel, categoryLabel: def.label,
+      ...contact, receiptNo: saved.inquiry.receiptNo, idempotencyKey: key,
       name: fields.name, email: fields.email, phone: fields.phone,
-      rows,
-      ...(fields.inheritance && { inheritanceLocale: envelope.data.locale }),
     };
     const [notification, reply] = await Promise.allSettled([sendOfficeNotification(mail), sendAutoReply(mail)]);
     const notifyStatus = notification.status === "fulfilled" ? notification.value : "failed";

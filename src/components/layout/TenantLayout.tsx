@@ -1,5 +1,6 @@
 "use client";
 
+import { destinationCopy, inheritanceOfficeForPage } from "@/lib/legal/inheritance-intake";
 import { guideMenuHref, GUIDE_LABEL, enterGuidePage } from "@/lib/shared/consultation-guide";
 import Image from "next/image";
 import { LocaleLink as Link } from "@/components/ui/LocaleLink";
@@ -19,6 +20,7 @@ import { EmailContact } from "@/components/shared/EmailContact";
 import { MobileStickyBar } from "@/components/shared/MobileStickyBar";
 import { LinkaFab } from "@/components/shared/LinkaFab";
 import { footerSrRegistration } from "@/lib/shared/footer-sr-registration";
+import reflow from "./InheritanceReflow.module.css";
 import contactStyles from "@/components/shared/ContactCta.module.css";
 import { SR_LAUNCHED, type BusinessKey } from "@/lib/shared/office";
 import { SR_OFFICE_NAME, SR_OFFICE_NAME_ZH_TW, SR_OFFICE_NAME_ZH } from "@/lib/shared/sr-name"; // 事務所名は実行時結合（法27条ソース漏れ対策）
@@ -547,7 +549,12 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
 
   // B4：contactのhrefはテナントごとに /contact・/legal/contact・/labor/contact と異なるため末尾一致で判定
   const navItems = allNav.filter((n) => !n.href.endsWith("/contact"));
-  const contactItem = allNav.find((n) => n.href.endsWith("/contact"));
+  const office = inheritanceOfficeForPage(pathname);
+  const primary = office && destinationCopy(locale, office);
+  const contactItem = primary ? {
+    href: primary.href,
+    label: office === "legal" ? primary.documentButton : primary.houseButton,
+  } : allNav.find((n) => n.href.endsWith("/contact"));
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 10);
@@ -594,7 +601,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
         }`}
       >
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:h-20 sm:px-6 lg:px-8">
-          <div className="relative z-50 flex shrink-0 items-center gap-2">
+          <div data-site-brand="" className="relative z-50 flex shrink-0 items-center gap-2">
             <div className="hidden md:block">
               <GroupSwitcher businessKey={businessKey} />
             </div>
@@ -643,6 +650,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
             {contactItem && (
               <Link
                 href={contactItem.href}
+                aria-label={primary ? primary.title + "｜" + primary.operator : undefined}
                 className="cta-gradient-outline ml-3 px-5 py-2 text-base font-semibold shadow-sm transition-all duration-200 hover:shadow-md"
               >
                 <span className="cta-gradient-text">{contactItem.label}</span>
@@ -667,6 +675,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
       </header>
 
       <div
+        data-site-menu-shade=""
         className={`fixed inset-0 z-40 bg-black/20 backdrop-blur-sm transition-opacity duration-300 ${businessKey === "labor" ? "xl:hidden" : businessKey === "realestate" ? "lg:hidden" : "md:hidden"} ${
           isOpen ? "opacity-100" : "pointer-events-none opacity-0"
         }`}
@@ -742,6 +751,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
               <li>
                 <a
                   href="https://www.samurai.co.jp/"
+                  aria-label={samuraiNameForPage(businessKey, rawPathname, t("common.footer.samuraiName"))}
                   onClick={() => setIsOpen(false)}
                   className="flex min-h-14 items-center rounded-lg px-4 py-3 text-sm font-medium leading-relaxed text-text hover:bg-surface-dim"
                 >
@@ -759,6 +769,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
           {contactItem && (
             <Link
               href={contactItem.href}
+              aria-label={primary ? primary.title + "｜" + primary.operator : undefined}
               onClick={() => setIsOpen(false)}
               className="cta-gradient-outline flex w-full items-center justify-center px-5 py-3 text-sm font-semibold shadow-sm transition-all duration-200 hover:shadow-md"
             >
@@ -779,6 +790,10 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
   const { locale } = useLanguage();
   const pathname = usePathname();
 
+  const base = stripLocalePrefix(pathname);
+  const office = inheritanceOfficeForPage(base);
+  const scoped = office && destinationCopy(locale, office);
+  const hideBooking = office || ["/legal", "/legal/ryokin"].includes(base);
   const samuraiName = samuraiNameForPage(businessKey, pathname, t("common.footer.samuraiName"));
 
   // いい相続バナーの表示判定（下の「Legal」ブロック末尾で使う）。
@@ -809,20 +824,20 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
         // locales未指定＝全ロケール表示。指定時は現在ロケールが含まれる項目のみ（存在しないページへのリンクを出さない）
         .filter((item) => !item.locales || item.locales.includes(locale))
         .map((item) => ({
-          href: item.href,
+          href: scoped && item.href.endsWith("/contact") ? scoped.href : item.href,
           // labels（コード内4ロケール）を優先し、無ければFirestore t()。ヘッダー（allNav）と同方式。
-          label:
+          label: scoped && item.href.endsWith("/contact") ? scoped.title :
             item.labels?.[locale] ??
             item.labels?.ja ??
             t(`${businessKey}.footerNav.${section.sectionKey}.${item.key}`),
         })),
     }));
-  }, [businessKey, t, locale]);
+  }, [businessKey, t, locale, scoped]);
 
   return (
     <footer className="defer-footer text-text">
       <div className="mx-auto max-w-7xl px-4 pt-12 pb-10 sm:px-6 sm:pt-16 sm:pb-12 lg:px-8">
-        <div className="flex flex-col gap-8 sm:gap-10 lg:flex-row lg:items-start lg:justify-between">
+        <div data-site-links="" className="flex flex-col gap-8 sm:gap-10 lg:flex-row lg:items-start lg:justify-between">
           <div className="shrink-0">
             <Link href={biz.href} className="inline-block">
               <Image
@@ -918,7 +933,7 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
                   <path d="M22.195 2.641c-1.2-.499-4.063-.46-6.309.122-2.274.588-4.208 1.66-4.208 1.66s-.09-.2-.539-.408c-.449-.207-1.382-.525-2.792-.37-1.41.156-3.143.922-4.49 2.34C2.51 7.402 1.744 9.899 1.57 11.562c-.175 1.664-.07 3.463.384 5.105.455 1.643 1.34 3.296 2.782 4.348 1.443 1.053 3.092 1.186 4.544.922 1.452-.264 2.78-.886 3.812-1.584 1.032-.698 1.827-1.335 2.272-1.776l.145-.148c.184.24.414.46.694.64.96.617 2.12.563 2.963.32.843-.243 1.53-.65 2.083-1.095.553-.446.963-.916 1.248-1.29.284-.374.4-.605.4-.605l-1.462-.8s-.085.15-.306.43a5.831 5.831 0 01-.927.891c-.372.284-.817.533-1.322.662-.505.129-1.122.126-1.53-.137-.188-.122-.33-.287-.445-.504l7.395-3.62s.16-.7.108-1.874c-.054-1.175-.302-2.764-1.188-4.186-.887-1.423-2.188-2.18-3.35-2.577-1.163-.397-2.166-.517-2.902-.524-.737-.008-1.21.065-1.21.065s1.17-.713 2.872-1.196c1.702-.483 3.954-.56 5.26-.2l-.194-1.671zm-7.597 7.106c.485.033.937.12 1.312.275.75.308 1.278.828 1.636 1.418.358.59.55 1.247.652 1.835l-6.543 3.202c-.098-.39-.16-.8-.175-1.252-.028-.831.1-1.83.448-2.73.348-.9.876-1.72 1.575-2.254.485-.37 1.095-.494 1.095-.494z" />
                 </svg>
               </a>
-              <a
+              {!hideBooking && <a
                 href="https://www.samurai.co.jp/samurai/reserve/uramatsu-joji"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -927,12 +942,13 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
                 // route group が割り当てる値を読むのでテナント非依存（不動産＝緑系／行政書士＝別色）。
                 className="flex h-9 items-center gap-1.5 rounded-lg border border-border bg-surface px-3 text-primary-dark transition-colors hover:border-primary/40 hover:bg-primary/5"
                 aria-label={samuraiName}
+                data-booking-link=""
               >
                 <CalendarDays size={16} />
                 <span className="text-xs font-medium">
                   {t("common.booking")}
                 </span>
-              </a>
+              </a>}
             </div>
           </div>
 
@@ -978,7 +994,7 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
           <p className="mt-1 text-center text-sm font-bold">
             {t("brand.groupName")}
           </p>
-          <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <div data-group-links="" className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
             {groupBusinesses.map((b) => {
               const isCurrent = b.key === businessKey;
               const inner = (
@@ -1193,11 +1209,15 @@ export function TenantLayoutShell({
     enterGuidePage(pathname, businessKey, new URLSearchParams(window.location.search));
   }, [pathname, businessKey]);
   // 【1ページ1LINKA】不動産トップ（各locale含む）は本文の60秒診断がLINKA＝FABを出さない
+  // General contact pages share the same URL. Only the inheritance form sets the matching marker.
+  const reflowClass = pathname === "/zh-tw/souzoku/taiwan" || pathname === "/zh-tw/legal/services/inheritance"
+    ? reflow.article
+    : pathname === "/zh-tw/contact" || pathname === "/zh-tw/legal/contact" ? reflow.intake : undefined;
   const isRealestateTop =
     businessKey === "realestate" && normalizePath(pathname ?? "/") === "/";
   return (
     // A-2: テナント主色を route group 単位で --color-primary に割当（fixed子要素にも継承）
-    <div style={tenantThemeVars(businessKey)}>
+    <div className={reflowClass} style={tenantThemeVars(businessKey)}>
       <TenantHeader businessKey={businessKey} columnLocales={columnLocales} />
       {/* pb: SPの固定バー（MobileStickyBar）に本文が隠れないための余白 */}
       <main id="main-content" className="relative z-[1] pt-16 pb-[64px] sm:pt-20 md:pb-0">

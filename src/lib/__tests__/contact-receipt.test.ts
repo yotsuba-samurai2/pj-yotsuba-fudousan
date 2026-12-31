@@ -26,7 +26,7 @@ beforeEach(() => {
   h.send.mockResolvedValue({ data: { id: "MAIL-ID" }, error: null });
   h.mark.mockResolvedValue(undefined); h.purge.mockResolvedValue(0);
 });
-afterEach(() => vi.restoreAllMocks());
+afterEach(() => { vi.restoreAllMocks(); vi.unstubAllEnvs(); });
 
 describe("durable contact receipts", () => {
   it("saves before sending; returns only the saved receipt, and strips URL query/hash and unapproved fields", async () => {
@@ -112,7 +112,10 @@ describe("inheritance intake with a separate preferred reply language", () => {
     ["en", "zh", "English", "简体中文", "We’ve received your inquiry."],
     ["zh", "ja", "简体中文", "日本語", "已收到您的咨询"],
   ])("saves one legal receipt, notifies once and acknowledges in %s", async (locale, replyLocale, display, reply, title) => {
-    const inheritance = { request: "estimate", replyLocale };
+    vi.stubEnv("RESEND_API_KEY", "mock-mail-only");
+    vi.stubEnv("INHERITANCE_LEGAL_NOTIFY_TO", "legal@example.invalid");
+    vi.stubEnv("INHERITANCE_REALESTATE_NOTIFY_TO", "house@example.invalid");
+    const inheritance = { request: "estimate", replyLocale, consent: true };
     const path = (locale === "ja" ? "" : "/" + locale) + "/legal/contact";
     const body = { ...sample, locale, business: "legal", category: "souzoku-legal", inheritance, sourcePath: path + "?intent=souzoku-legal" };
     const response = await POST(request(body));
@@ -126,8 +129,8 @@ describe("inheritance intake with a separate preferred reply language", () => {
     expect(h.send).toHaveBeenCalledTimes(2);
     const notice = h.send.mock.calls[0][0];
     expect(notice.from).toContain("四葉行政書士事務所");
-    expect(notice.to).toBe("uramatsujoji@luck428.com");
-    for (const text of ["相続・遺言・信託", "見積りを相談したい", "返信希望言語", reply, "表示言語", display]) {
+    expect(notice.to).toBe("legal@example.invalid");
+    for (const text of ["日本の相続書類と費用", "見積りを相談したい", "返信希望言語", reply, "表示言語", display]) {
       expect(notice.html).toContain(text);
     }
     const ack = h.send.mock.calls[1][0];

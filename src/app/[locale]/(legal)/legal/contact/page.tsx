@@ -1,7 +1,7 @@
-import Link from "next/link";
-import { addLocalePrefix } from "@/lib/locale";
-import { inheritanceEntry, intake, INHERITANCE_CONTACT, type EntryParams } from "@/lib/legal/inheritance-intake";
-import { InheritanceContact } from "./InheritanceContact";
+import { inheritanceEntry, destinationCopy, type EntryParams } from "@/lib/legal/inheritance-intake";
+import { usesSharedInheritanceInbox } from "@/lib/inquiries/contact";
+import { InheritanceContact } from "@/components/shared/InheritanceContact";
+import { InheritanceChoice } from "@/components/shared/InheritanceChoice";
 import { Phone, Printer, MapPin } from "lucide-react";
 import { EmailContact } from "@/components/shared/EmailContact";
 import { TelLink } from "@/components/shared/TelLink";
@@ -21,10 +21,10 @@ export const fetchCache = "force-no-store";
 
 type Props = { searchParams?: Promise<EntryParams> };
 
-export async function generateMetadata({ searchParams }: Props = {}): Promise<Metadata> {
+export async function generateMetadata(props: Props): Promise<Metadata> {
   const locale = await getRequestLocale();
-  const entry = inheritanceEntry(await searchParams ?? {});
-  const c = intake[locale];
+  const entry = inheritanceEntry(await props?.searchParams ?? {});
+  const c = destinationCopy(locale, "legal");
   return buildPageMetadata({
     businessKey: "legal",
     ...((entry === "inquiry" || entry === "estimate") ? { title: c.title, description: c.intro } : CONTACT_METADATA.legal[locale]),
@@ -33,27 +33,17 @@ export async function generateMetadata({ searchParams }: Props = {}): Promise<Me
   });
 }
 
-export default async function LegalContactPage({ searchParams }: Props = {}) {
+export default async function LegalContactPage({ searchParams }: Props) {
   const locale = await getRequestLocale();
   const copy = CONTACT_LABELS[locale];
   const entry = inheritanceEntry(await searchParams ?? {});
-  const c = intake[locale];
-  if (entry === "conflict") {
-    return (
-      <section className="mx-auto max-w-2xl space-y-6 px-5 py-36">
-        <h1 className="font-serif text-2xl">{c.conflict}</h1>
-        <p lang="ja">四葉行政書士事務所</p>
-        <Link className="block text-primary underline" href={addLocalePrefix(INHERITANCE_CONTACT, locale)}>{c.title}</Link>
-        <Link className="block text-primary underline" href={addLocalePrefix("/legal/contact", locale)}>{c.other}</Link>
-      </section>
-    );
-  }
+  if (entry === "conflict") return <InheritanceChoice locale={locale} business="legal" />;
   if (entry !== "general") {
     return <>
       <Breadcrumb items={[
         { name: copy.home, href: "/legal" }, { name: copy.title },
       ]} />
-      <InheritanceContact key={locale + entry} locale={locale} estimate={entry === "estimate"} />
+      <InheritanceContact sharedInbox={usesSharedInheritanceInbox()} business="legal" key={locale + entry} locale={locale} estimate={entry === "estimate"} />
     </>;
   }
   const intro = CONTACT_INTRO.legal[locale];
@@ -128,7 +118,7 @@ export default async function LegalContactPage({ searchParams }: Props = {}) {
             </div>
 
             <div id="contact-form" className="min-w-0 scroll-mt-24">
-              <ContactForm thanksPath="/legal/thanks" business="legal" />
+              <ContactForm sharedInbox={usesSharedInheritanceInbox()} thanksPath="/legal/thanks" business="legal" />
             </div>
           </div>
         </div>

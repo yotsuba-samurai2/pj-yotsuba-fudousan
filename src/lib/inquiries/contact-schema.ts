@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { REQUESTS } from "@/lib/legal/inheritance-intake";
+import { destinationCopy, inheritanceDestinations, type InheritanceOffice, REQUESTS } from "@/lib/legal/inheritance-intake";
 
 export const businessLabels: Record<string, string> = {
   realestate: "四葉不動産",
@@ -17,14 +17,14 @@ export const categoryLabels: Record<string, string> = {
   visa: "ビザ・在留資格",
   labor: "社会保険・労務",
   // 2026-07-27：相談カテゴリの拡充（表示ラベルの正本は src/lib/shared/contact-intake.ts）
-  souzoku: "相続した不動産のこと（貸す・売る・活用する）",
+  souzoku: destinationCopy("ja", "realestate").title,
   akiya: "空き家のこと",
   // 2026-09-23：売りにくい土地・建物の出口相談（/wakeari）。通知メールに生の値が出ないよう表示名を持つ
   wakeari: "売りにくい土地・建物（再建築不可・共有・借地・狭小地）",
   // 2026-09-24：大家募集ページ（/group-home/ooya）の専用フォーム（物件項目は message に整形済み）
   "gh-owner": "グループホーム向けに物件を貸したい（大家・オーナー）",
   "foreign-housing": "外国人のお部屋探し・多言語対応",
-  "souzoku-legal": "相続・遺言・信託",
+  "souzoku-legal": destinationCopy("ja", "legal").title,
   oyanakiato: "親なき後の備え",
   "shogai-fukushi": "障害福祉サービスの許認可（事業者）",
   "gaikokujin-shain": "外国人社員の受け入れ（企業）",
@@ -56,7 +56,14 @@ const emailField = z.string().email(EMAIL_MESSAGE);
  */
 const EMAIL_OPTIONAL_CATEGORY = "gh-owner";
 
-export const contactSchema = z.object({
+/** 受信先を決めるのはこの分類。URL・自由記述・クライアント指定の宛先から推測しない。 */
+export function inheritanceOffice(category: string): InheritanceOffice | undefined {
+  if (category === inheritanceDestinations.legal.category) return "legal";
+  if (category === inheritanceDestinations.realestate.category) return "realestate";
+}
+
+// 既存の受付には同意欄がない。管理画面の読取・再送でも分類と事業者の照合は行う。
+export const savedContactSchema = z.object({
   name: z.string().trim().min(1, "お名前を入力してください").max(200),
   email: z.string().trim().max(320).optional().default(""),
   phone: z.string().trim().max(80).optional().default(""),
@@ -67,10 +74,13 @@ export const contactSchema = z.object({
   inheritance: z.strictObject({
     replyLocale: z.enum(["ja", "zh-tw", "en", "zh"]),
     request: z.enum(REQUESTS),
+    consent: z.literal(true).optional(),
   }).optional(),
-  business: z.enum(["realestate", "legal", "labor"]).optional().default("realestate"),
+  business: z.enum(["realestate", "legal", "labor"]).optional(),
 }).superRefine((value, ctx) => {
-  if (value.inheritance && (value.business !== "legal" || value.category !== "souzoku-legal")) {
+  const office = inheritanceOffice(value.category);
+  if ((office && value.business !== office) || (!office && value.inheritance)
+    || (office === "realestate" && value.inheritance?.request)) {
     ctx.addIssue({ code: "custom", path: ["category"], message: "ご相談内容を確認してください" });
   }
   if (value.email.trim()) {
@@ -88,7 +98,12 @@ export const contactSchema = z.object({
   if (value.category === "rental" && !value.phone.trim()) {
     ctx.addIssue({ code: "custom", path: ["phone"], message: "電話番号を入力してください" });
   }
-});
+}).transform(value => ({ ...value, business: value.business ?? ("realestate" as const) }));
 
+// 受付メールを共用しても、同意は選択した事業者と今回の目的に限る。
+export const contactSchema = savedContactSchema.refine(
+  value => !inheritanceOffice(value.category) || value.inheritance?.consent === true,
+  { path: ["inheritance"], message: "受付方法と担当事業者を確認し、同意してください" },
+);
 
 export type ContactFields = z.infer<typeof contactSchema>;

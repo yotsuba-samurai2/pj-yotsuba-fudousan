@@ -1,5 +1,5 @@
 import type { LangCode } from "@/config/languages";
-import { intake } from "@/lib/legal/inheritance-intake";
+import { destinationCopy, intake } from "@/lib/legal/inheritance-intake";
 import { CONTACT_RECEIPT_COPY } from "@/lib/shared/contact-submission";
 import { Resend } from "resend";
 import { escapeHtml, FROM_EMAIL, NOTIFY_TO } from "@/lib/contact-mail";
@@ -12,7 +12,7 @@ import { INQUIRY_RETENTION_LABEL_JA } from "@/lib/shared/inquiry-intake";
  * 同じ受付の再送で二重に届かないよう、Resend の idempotencyKey を付ける。
  */
 export type MailInquiry = {
-  inheritanceLocale?: LangCode;
+  inheritance?: { business: "legal" | "realestate"; locale: LangCode; recipient: string; sharedInbox: boolean };
   receiptNo: string;
   idempotencyKey: string;
   businessLabel: string;
@@ -64,12 +64,14 @@ export function officeNotificationHtml(i: MailInquiry) {
 
 /** 自動返信。入力内容は繰り返さず、受付番号と今後の流れだけを伝える。 */
 export function autoReplyHtml(i: MailInquiry) {
-  if (i.inheritanceLocale) {
-    const c = intake[i.inheritanceLocale];
-    const receipt = CONTACT_RECEIPT_COPY[i.inheritanceLocale];
-    return layout(c.complete, `<p>${escapeHtml(c.title)}</p>
+  if (i.inheritance) {
+    const { locale, business } = i.inheritance;
+    const c = intake[locale];
+    const destination = destinationCopy(locale, business, i.inheritance.sharedInbox);
+    const receipt = CONTACT_RECEIPT_COPY[locale];
+    return layout(c.complete, `<p>${escapeHtml(destination.title)}</p>
 <table width="100%">${row(receipt.label, i.receiptNo)}</table>
-<p>${escapeHtml(c.next)}</p><p>${escapeHtml(receipt.notice)}</p><p>${escapeHtml(c.ignore)}</p>`, i.businessLabel, i.inheritanceLocale);
+<p>${escapeHtml(destination.reception)}</p><p>${escapeHtml(destination.next)}</p><p>${escapeHtml(receipt.notice)}</p><p>${escapeHtml(c.ignore)}</p>`, i.businessLabel, locale);
   }
   const body = `<p style="margin:0 0 16px;line-height:1.8;">${escapeHtml(i.name)} 様</p>
 <p style="margin:0 0 16px;line-height:1.8;">このたびはご相談をお寄せいただき、ありがとうございます。次の受付番号でお預かりしました。</p>
@@ -80,24 +82,38 @@ export function autoReplyHtml(i: MailInquiry) {
   return layout("ご相談を受け付けました", body, i.businessLabel);
 }
 
-/** attempt は管理画面からの再送の回数（0＝受付時）。回数ごとに idempotencyKey を変えて、再送が届くようにする。 */
+// 同一プロセスで並行した管理再送は1回にまとめる。別プロセスにも同じ配信キーを渡す。
+const resending = new Map<string, Promise<SendResult>>();
+
+/** 受付時は attempt=0。相続の管理再送では受付時とは異なる固定のキーを使う。 */
 export function sendOfficeNotification(i: MailInquiry, attempt = 0): Promise<SendResult> {
-  return send({
+  const key = `inquiry-notify/${i.idempotencyKey}${attempt ? `/${attempt}` : ""}`;
+  const retry = i.inheritance && attempt !== 0;
+  const pending = retry && resending.get(key);
+  if (pending) return pending;
+  const result = send({
     from: `${i.businessLabel} <${FROM_EMAIL}>`,
-    to: NOTIFY_TO,
-    subject: `【受付 ${i.receiptNo}】${i.categoryLabel} - ${i.name}様`,
+    to: i.inheritance ? i.inheritance.recipient : NOTIFY_TO,
+    subject: i.inheritance
+      ? `【相続${i.inheritance.business === "legal" ? "書類" : "物件"}・受付 ${i.receiptNo}】${i.businessLabel}｜${i.categoryLabel}`
+      : `【受付 ${i.receiptNo}】${i.categoryLabel} - ${i.name}様`,
     ...(i.email ? { replyTo: i.email } : {}),
     html: officeNotificationHtml(i),
-  }, `inquiry-notify/${i.idempotencyKey}${attempt ? `/${attempt}` : ""}`);
+  }, key);
+  if (retry) {
+    resending.set(key, result);
+    void result.finally(() => resending.delete(key));
+  }
+  return result;
 }
 
 export async function sendAutoReply(i: MailInquiry): Promise<SendResult | "skipped"> {
-  if (!i.email) return "skipped";
+  if (!i.email || (i.inheritance && i.email.toLowerCase() === i.inheritance.recipient.toLowerCase())) return "skipped";
   return send({
     from: `${i.businessLabel} <${FROM_EMAIL}>`,
     to: i.email,
-    subject: i.inheritanceLocale
-      ? `【${i.businessLabel}】${intake[i.inheritanceLocale].complete} (${i.receiptNo})`
+    subject: i.inheritance
+      ? `【${i.businessLabel}】${destinationCopy(i.inheritance.locale, i.inheritance.business).title}｜${intake[i.inheritance.locale].complete} (${i.receiptNo})`
       : `【${i.businessLabel}】ご相談を受け付けました（受付番号 ${i.receiptNo}）`,
     html: autoReplyHtml(i),
   }, `inquiry-reply/${i.idempotencyKey}`);

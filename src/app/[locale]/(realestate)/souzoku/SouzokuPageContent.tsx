@@ -1,3 +1,4 @@
+import { destinationCopy, HOUSE_CONTACT } from "@/lib/legal/inheritance-intake";
 import { InheritanceExamples } from "@/components/shared/InheritanceExamples";
 import Image from "next/image";
 import { LocaleLink as Link } from "@/components/ui/LocaleLink";
@@ -99,9 +100,6 @@ type SouzokuCopy = {
   repRole: string;
   ctaHeading: string;
   ctaLead: string;
-  ctaLine: string;
-  ctaContact: string;
-  ctaLineNote: string;
 };
 
 // アイコンは構造（不変）＝COPY外でidに紐付け
@@ -267,7 +265,7 @@ const COPY: Record<LangCode, SouzokuCopy> = {
           "相続登記・空き家・売却のタイミングなど、相続不動産にまつわる疑問を記事で解説しています。",
       },
       {
-        href: "/contact",
+        href: HOUSE_CONTACT,
         label: "お問い合わせ",
         description:
           "相続した不動産のご相談・査定のご依頼はこちらから。所在地・営業時間もご案内しています。",
@@ -292,10 +290,6 @@ const COPY: Record<LangCode, SouzokuCopy> = {
     ctaHeading: "まずはお気軽にご相談ください",
     ctaLead:
       "相続した不動産のこと、「これ、どうしたらいい？」の一言からで構いません。文京区小日向の事務所（茗荷谷駅から徒歩約5分・10:00〜18:00・火・水休）でも、オンラインでもご相談いただけます。",
-    ctaLine: "代表のLINEで相談する",
-    ctaContact: "お問い合わせ",
-    ctaLineNote:
-      "LINEは代表・浦松 丈二の個人アカウントに直接つながります。「この物件、どう？」の一言からお気軽にどうぞ。",
   },
   en: {
     articleTitle:
@@ -443,7 +437,7 @@ const COPY: Record<LangCode, SouzokuCopy> = {
           "Articles answering common questions about inherited real estate, such as inheritance registration, vacant houses, and the timing of a sale.",
       },
       {
-        href: "/contact",
+        href: HOUSE_CONTACT,
         label: "Contact",
         description:
           "Consult us about inherited real estate or request an appraisal here. Our address and business hours are also listed.",
@@ -468,10 +462,6 @@ const COPY: Record<LangCode, SouzokuCopy> = {
     ctaHeading: "Feel free to consult us first",
     ctaLead:
       "About your inherited real estate, a single line like 'What should I do with this?' is a perfectly fine place to start. You can consult us at our office in Kohinata, Bunkyo (about a 5-minute walk from Myogadani Station; 10:00–18:00; closed Tuesdays and Wednesdays) or online.",
-    ctaLine: "Consult via the representative's LINE",
-    ctaContact: "Contact",
-    ctaLineNote:
-      "The LINE button connects you directly to the personal account of our representative, Joji Uramatsu. Feel free to start with a single line like 'What do you think of this property?'",
   },
   "zh-tw": {
     articleTitle: "在文京區繼承不動產——管理・活用・出售，3種出口的選法",
@@ -614,7 +604,7 @@ const COPY: Record<LangCode, SouzokuCopy> = {
           "以文章解說繼承登記・空屋・出售時機等，與繼承不動產有關的疑問。",
       },
       {
-        href: "/contact",
+        href: HOUSE_CONTACT,
         label: "聯絡我們",
         description:
           "繼承不動產的諮詢・估價委託請由此。也載有所在地與營業時間的資訊。",
@@ -639,10 +629,6 @@ const COPY: Record<LangCode, SouzokuCopy> = {
     ctaHeading: "歡迎先輕鬆諮詢",
     ctaLead:
       "關於繼承的不動產，從一句「這該怎麼辦？」開始就可以。歡迎至文京區小日向的事務所（距茗荷谷站步行約5分鐘・10:00〜18:00・週二・週三公休）洽詢，也可線上諮詢。",
-    ctaLine: "透過代表的LINE諮詢",
-    ctaContact: "聯絡我們",
-    ctaLineNote:
-      "LINE將直接連到代表・浦松 丈二的個人帳號。從一句「這個物件如何？」開始，歡迎隨時聯繫。",
   },
   zh: {
     articleTitle: "在文京区继承不动产——管理・活用・出售，3种出口的选法",
@@ -784,7 +770,7 @@ const COPY: Record<LangCode, SouzokuCopy> = {
           "以文章解说继承登记・空置房屋・出售时机等，与继承不动产有关的疑问。",
       },
       {
-        href: "/contact",
+        href: HOUSE_CONTACT,
         label: "联系我们",
         description:
           "继承不动产的咨询・估价委托请由此。也载有所在地与营业时间的信息。",
@@ -809,15 +795,12 @@ const COPY: Record<LangCode, SouzokuCopy> = {
     ctaHeading: "欢迎先轻松咨询",
     ctaLead:
       "关于继承的不动产，从一句“这该怎么办？”开始就可以。欢迎到文京区小日向的事务所（距茗荷谷站步行约5分钟・10:00〜18:00・周二・周三休息）咨询，也可在线咨询。",
-    ctaLine: "通过代表的LINE咨询",
-    ctaContact: "联系我们",
-    ctaLineNote:
-      "LINE将直接连接到代表・浦松 丈二的个人账号。从一句“这个物件怎么样？”开始，欢迎随时联系。",
   },
 };
 
 export default async function SouzokuPageContent() {
   const locale = await getRequestLocale();
+  const house = destinationCopy(locale, "realestate");
   const c = COPY[locale] ?? COPY.ja;
 
   // 相続テーマの関連コラム（内部リンク）。該当が無ければ節ごと非表示。
@@ -1104,14 +1087,14 @@ export default async function SouzokuPageContent() {
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-text-muted">
             {c.ctaLead}
           </p>
-          <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:flex-wrap">
             <LineLink
               location="page_cta"
               page="souzoku"
               className="gradient-line inline-flex items-center gap-2 rounded-md px-10 py-4 text-sm font-semibold text-white shadow-lg transition-all duration-200 hover:shadow-xl hover:brightness-110"
             >
               <MessageCircle size={16} />
-              {c.ctaLine}
+              {house.line}
             </LineLink>
             {/* 2026-07-27：?intent=souzoku ＝フォームの相談内容に
                 「相続した不動産のこと（貸す・売る・活用する）」をプリセットする。
@@ -1119,15 +1102,15 @@ export default async function SouzokuPageContent() {
                 着地後に「その他」を選ばせない。LocaleLinkがロケール接頭辞を付与し、
                 クエリはそのまま保持される（addLocalePrefixは前方に付けるだけ）。 */}
             <Link
-              href="/contact?intent=souzoku"
+              href={HOUSE_CONTACT}
               className="cta-gradient-outline inline-flex items-center gap-2 rounded-md px-10 py-4 text-sm font-semibold transition-all duration-200 hover:brightness-110"
             >
-              {c.ctaContact}
+              {house.houseButton}｜{house.operator}
               <ArrowRight size={16} />
             </Link>
           </div>
           <p className="mx-auto mt-5 max-w-xl text-xs leading-relaxed text-text-muted">
-            {c.ctaLineNote}
+            {house.houseIntro}
           </p>
         </div>
       </section>

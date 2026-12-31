@@ -1,7 +1,7 @@
 "use client";
 
 import { registerInheritanceDraft, takeInheritanceDraft } from "@/lib/legal/inheritance-draft";
-import { intake, languageNames, REQUESTS, type InheritanceRequest } from "@/lib/legal/inheritance-intake";
+import { destinationCopy, languageNames, REQUESTS, type InheritanceRequest } from "@/lib/legal/inheritance-intake";
 import { OFFICE } from "@/lib/shared/office-public";
 import { FormSalesNotice } from "@/components/shared/FormSalesNotice";
 import { clearGuideService, guideAttribution, GUIDE_TOPICS, takeGuideService, type GuideVisit } from "@/lib/shared/consultation-guide";
@@ -41,10 +41,11 @@ type Props = {
   inquiry?: ListingInquiry;
   thanksPath?: string;
   business?: string;
+  sharedInbox?: boolean;
   inheritance?: { estimate: boolean; onActiveChange: (active: boolean) => void };
 };
 
-export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", business = "realestate" }: Props) {
+export function ContactForm({ inquiry, inheritance, sharedInbox = true, thanksPath = "/thanks", business = "realestate" }: Props) {
   const router = useRouter();
   const [submitContact] = useState(createContactSubmission);
   const { t, locale } = useTranslation();
@@ -52,16 +53,17 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
-  const inheritanceEntry = business === "legal" && !!inheritance;
-  const [category, setCategory] = useState<string>(inheritanceEntry ? "souzoku-legal" : inquiry?.category ?? "");
-  const inheritanceActive = inheritanceEntry && category === "souzoku-legal";
+  const copy = destinationCopy(locale, business === "legal" ? "legal" : "realestate", sharedInbox);
+  const inheritanceEntry = !!inheritance && business !== "labor";
+  const [category, setCategory] = useState<string>(inheritanceEntry ? copy.category : inquiry?.category ?? "");
+  const inheritanceActive = (business === "legal" || business === "realestate") && category === copy.category;
+  const [consent, setConsent] = useState(false);
   const [preferredReply, setPreferredReply] = useState<LangCode>();
   const replyLocale = preferredReply ?? locale;
   const [request, setRequest] = useState<InheritanceRequest>(inheritance?.estimate ? "estimate" : "");
   const [review, setReview] = useState(false);
   const [receipt, setReceipt] = useState("");
   const sending = useRef(false);
-  const copy = intake[locale];
   // 2026-07-27：流入元（任意）。AI検索→受任の接続を測る唯一の結果指標。
   const [source, setSource] = useState("");
   const [message, setMessage] = useState(inquiry?.message ?? "");
@@ -80,6 +82,7 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
   // ラベルの解決順：bukken（property-intake）→ 新カテゴリ（contact-intake）→ Firestore辞書。
   // Firestore辞書に新キーは増やさない（B1教訓）。
   const categoryLabelOf = (key: string): string => {
+    if (key === copy.category && business !== "labor") return copy.title;
     if (key === "bukken") {
       return BUKKEN_CATEGORY_LABEL[lang] ?? BUKKEN_CATEGORY_LABEL.ja;
     }
@@ -170,7 +173,7 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (inheritanceActive && sending.current) return;
+    if (inheritanceActive && (sending.current || receipt)) return;
     focusError.current = true;
     setErrors({});
     setServerError("");
@@ -182,10 +185,18 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
         }
       }
       if (Object.keys(invalid).length) {
-        setErrors(contactErrors(lang, invalid, { name, email, phone, category, source, message }));
+        setErrors({
+          ...contactErrors(lang, invalid, { name, email, phone, category, source, message }),
+          ...(!consent && { consent: copy.required }),
+        });
       } else {
         setReview(true);
       }
+      return;
+    }
+    if (inheritanceActive && !consent) {
+      setReview(false);
+      setErrors({ consent: copy.required });
       return;
     }
     if (inheritanceActive) sending.current = true;
@@ -193,8 +204,12 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
 
     try {
       const submittedMessage = minpakuActive && message.trim() ? minpakuPurchaseMessage({ regions, budget, purpose }, message) : message;
-      const res = await submitContact({ name, email, phone, category, source, message: submittedMessage, business, locale, sourcePath: window.location.pathname,
-        ...(inheritanceActive && { inheritance: { replyLocale, request } }),
+      // 行政書士テナントの短縮URLでは、表示上の /contact は内部の /legal/contact に対応する。
+      const path = window.location.pathname;
+      const sourcePath = inheritanceActive && business === "legal" && path === addLocalePrefix("/contact", locale)
+        ? addLocalePrefix("/legal/contact", locale) : path;
+      const res = await submitContact({ name, email, phone, category, source, message: submittedMessage, business, locale, sourcePath,
+        ...(inheritanceActive && { inheritance: { replyLocale, request, consent } }),
       });
 
       const data = await res.json();
@@ -230,6 +245,8 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
         category: category || "unset",
         source: source || "unanswered",
         intent: intentParam,
+        ...(inheritanceActive && { language: locale, purpose: business === "legal" ? "document" : "house",
+          action: request === "estimate" ? "estimate_request" : "inquiry" }),
         ...guide,
         ...(inquiry?.propertyId && category === inquiry.category ? { property_id: inquiry.propertyId } : {}),
       });
@@ -255,21 +272,26 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
   if (receipt) {
     return (
       <section role="status" tabIndex={-1} ref={focusPanel} className="scroll-mt-28 rounded-xl bg-primary-tint p-6">
-        <p lang="ja" className="text-sm font-medium">四葉行政書士事務所</p>
+        <p lang="ja" className="text-sm font-medium">{copy.operator}</p>
+        <p className="mt-1 font-semibold">{copy.title}</p>
         <h2 className="mt-2 text-xl font-bold">{copy.complete}</h2>
         <p className="my-4">{CONTACT_RECEIPT_COPY[lang].label} <strong>{receipt}</strong></p>
+        <p className="mb-2 text-sm">{copy.reception}</p>
         <p className="leading-relaxed">{copy.next}</p>
+        <p className="mt-3 text-sm">{CONTACT_RECEIPT_COPY[lang].notice}</p>
       </section>
     );
   }
 
   return (
-    <div className="gradient-border overflow-hidden rounded-2xl bg-surface p-5 sm:p-8">
-      {inheritanceEntry && <p lang="ja" className="mb-1 text-sm font-semibold text-[#1B4332]">四葉行政書士事務所</p>}
+    <div className="gradient-border overflow-hidden rounded-2xl bg-surface p-5 [overflow-wrap:anywhere] sm:p-8">
+      {inheritanceActive && <p className="mb-2 text-sm font-semibold text-primary-dark">{copy.recipient}　<span lang="ja">{copy.operator}</span></p>}
       <h2 className="text-xl font-bold">{inheritanceActive ? copy.title : t("contact.form.title")}</h2>
       <p className="mt-2 text-sm text-text-muted">
         {inheritanceActive ? copy.caution : t("contact.form.description")}
       </p>
+
+      {inheritanceActive && <p className="mt-2 text-sm">{copy.reception}</p>}
 
       {guide && !inheritanceEntry && (
         <p className="mt-3 rounded-lg bg-primary-tint px-4 py-3 text-sm font-medium text-ink">
@@ -280,7 +302,7 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
       {serverError && (
         <div ref={statusRef} tabIndex={-1} role="alert" className="mt-4 scroll-mt-24 rounded-lg border border-border bg-bg p-3 text-sm text-ink">
           {serverError}
-          {inheritanceActive && <p className="mt-2">{copy.alternative} <a className="underline" href={`mailto:${OFFICE.email}`}>{OFFICE.email}</a></p>}
+          {inheritanceActive && <p className="mt-2">{copy.shared} · {copy.alternative} <a className="underline" href={`mailto:${OFFICE.email}`}>{OFFICE.email}</a></p>}
         </div>
       )}
 
@@ -310,8 +332,9 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
             <h3 className="font-bold">{copy.confirm}</h3>
             <dl className="mt-3 divide-y divide-border text-sm">
               {[
+                [copy.recipient, copy.operator],
                 [t("contact.form.fields.category"), categoryLabelOf(category)],
-                [copy.reply, languageNames[replyLocale]], [copy.request, copy.choices[request]],
+                [copy.reply, languageNames[replyLocale]], [copy.request, business === "legal" ? copy.choices[request] : ""],
                 [t("contact.form.fields.name"), name], [t("contact.form.fields.email"), email],
                 [t("contact.form.fields.phone"), phone],
                 [SOURCE_FIELD_LABEL[lang], SOURCE_OPTIONS.find(o => o.value === source)?.label[lang]],
@@ -320,6 +343,8 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
                 <dt className="text-text-muted">{label}</dt><dd className="whitespace-pre-wrap">{value}</dd>
               </div>)}
             </dl>
+            <p className="mt-4 text-sm">{copy.consent}</p>
+            <p className="mt-2 text-sm">{copy.pending}</p>
             <button type="button" disabled={submitting} className="py-3 text-primary underline" onClick={() => {
               setReview(false);
               requestAnimationFrame(() => formRef.current?.querySelector("input")?.focus());
@@ -408,9 +433,10 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
             onChange={(e) => {
               const v = e.target.value;
               setCategory(v);
-              if (inheritanceEntry) {
-                inheritance.onActiveChange(v === "souzoku-legal");
-                setIntentParam(v === "souzoku-legal" ? "souzoku-legal" : "none");
+              setConsent(false);
+              if (inheritanceEntry || inheritanceActive || v === copy.category) {
+                inheritance?.onActiveChange(v === copy.category);
+                setIntentParam(v === copy.category ? copy.category : "none");
                 setServerError("");
               }
               setMessagePlaceholder(undefined);
@@ -422,7 +448,7 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
                 );
               }
             }}
-            className={inputClass}
+            className={inputClass + " min-w-0 max-w-full"}
           >
             <option value="">{t("contact.form.categoryOptions.placeholder")}</option>
             {/* 2026-07-24 CTA刷新v2／2026-07-27 事業別の出し分け。
@@ -445,13 +471,13 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
               {Object.entries(languageNames).map(([key, label]) => <option value={key} key={key}>{label}</option>)}
             </select>
           </div>
-          <div>
+          {business === "legal" && <div>
             <label htmlFor="request" className="block text-sm font-medium">{copy.request}</label>
             <select id="request" className={inputClass} value={request}
               onChange={e => setRequest(e.target.value as InheritanceRequest)}>
               {REQUESTS.map(key => <option value={key} key={key}>{copy.choices[key]}</option>)}
             </select>
-          </div>
+          </div>}
         </>}
 
         {/* 2026-07-27：流入元（任意）。AI検索の効果を測るため「AIに聞いて」と
@@ -496,10 +522,26 @@ export function ContactForm({ inquiry, inheritance, thanksPath = "/thanks", busi
           {errors.message && <p id="message-error" className={errorClass}>{errors.message}</p>}
         </div>
 
+        {inheritanceActive && (
+          <div className="rounded-xl bg-primary-tint p-4 text-sm leading-relaxed">
+            <p>{copy.separate}</p>
+            <p className="my-2 font-semibold text-primary-dark" lang="ja">{copy.operator}</p>
+            <label htmlFor="consent" className="flex min-h-11 cursor-pointer items-start gap-3 py-2">
+              <input type="checkbox" id="consent" required checked={consent}
+                className="mt-0.5 size-5 shrink-0 accent-primary-dark"
+                onChange={e => setConsent(e.target.checked)}
+                aria-invalid={errors.consent ? true : undefined}
+                aria-describedby={errors.consent ? "consent-error" : undefined} />
+              <span>{copy.consent}</span>
+            </label>
+            {errors.consent && <p id="consent-error" className={errorClass}>{errors.consent}</p>}
+          </div>
+        )}
         <FormSalesNotice locale={lang} />
         </>}
         {inheritanceActive && <p className="text-xs text-text-muted">{CONTACT_RECEIPT_COPY[lang].notice}</p>}
         <button
+          key={review ? "send" : "review"}
           type="submit"
           disabled={submitting}
           className="gradient-line w-full rounded-lg px-6 py-3 text-sm font-semibold text-white shadow-lg transition-all hover:shadow-xl hover:brightness-110 disabled:opacity-50 disabled:cursor-not-allowed"

@@ -1,3 +1,4 @@
+import { inheritanceEntry } from "@/lib/legal/inheritance-intake";
 import type { LangCode } from "@/config/languages";
 
 export const DEFAULT_LOCALE: LangCode = "ja";
@@ -51,19 +52,26 @@ export function consultationLocaleSuffix(base: string, search: string, hash: str
   if (base === "/legal" && ["#services", "#international", "#family-trust", "#will"].includes(hash)) return hash;
   if (base === "/legal/ryokin" && ["#documents", "#bank", "#international", "#planning", "#family-trust"].includes(hash)) return hash;
   if (base === "/legal/services/inheritance" && [
-    "#home", "#planning", "#inheritance-examples", "#taiwan-heirs", "#taiwan-accounts", "#us-heirs",
+    "#home", "#fee-examples", "#planning", "#inheritance-examples", "#taiwan-heirs", "#taiwan-accounts", "#us-heirs",
     "#us-accounts", "#scope", "#overseas", "#faq", "#remittance",
   ].includes(hash)) return hash;
-  if (base === "/legal/contact") {
-    const query = new URLSearchParams(search);
-    if (query.getAll("intent").length === 1 && query.get("intent") === "souzoku-legal") {
-      const estimate = query.getAll("request").length === 1 && query.get("request") === "estimate";
-      return "?intent=souzoku-legal" + (estimate ? "&request=estimate" : "") + (hash === "#contact-form" ? hash : "");
+  const query = new URLSearchParams(search);
+  if (base === "/contact" || base === "/legal/contact") {
+    const fields = Object.fromEntries(["intent", "guide", "via", "request", "listing"].map(key => {
+      const values = query.getAll(key);
+      return [key, values.length > 1 ? values : values[0]];
+    }));
+    const office = base === "/contact" ? "realestate" : "legal";
+    const entry = inheritanceEntry(fields, office);
+    if (entry === "conflict") return "";
+    if (entry !== "general") {
+      return (office === "realestate" ? "?intent=souzoku" : "?intent=souzoku-legal")
+        + (entry === "estimate" ? "&request=estimate" : "") + (hash === "#contact-form" ? hash : "");
     }
   }
   if (hash !== "#contact-form") return "";
-  const allowed = base === "/legal/contact" ? ["souzoku-legal", "shogai-fukushi"]
-    : base === "/contact" ? ["souzoku", "gh-owner", "bukken-gh", "gakku", "sale", "management"] : [];
-  const intents = new URLSearchParams(search).getAll("intent");
+  const allowed = base === "/legal/contact" ? ["shogai-fukushi"]
+    : base === "/contact" ? ["gh-owner", "bukken-gh", "gakku", "sale", "management"] : [];
+  const intents = query.getAll("intent");
   return intents.length === 1 && allowed.includes(intents[0]) ? "?intent=" + intents[0] + hash : "";
 }
