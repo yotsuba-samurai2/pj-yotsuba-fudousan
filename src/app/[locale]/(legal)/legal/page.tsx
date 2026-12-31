@@ -158,6 +158,7 @@ export default async function LegalPage() {
   const foreignCross = crossLinks.find(link => link.id === "C17");
   const ghCross = crossLinks.find(link => link.id === "C18");
   const home = HOME_COPY[locale];
+  const [beforeName, afterName] = home.team.split("士業.com");
   const local = (path: string) => addLocalePrefix(path, locale);
   const faqs = [...home.questions, { q: v.laborQuestion, a: SR_LAUNCHED ? v.labor : v.unavailable }];
   return (
@@ -207,7 +208,7 @@ export default async function LegalPage() {
               </div>
               <div>
                 <p>{home.timing}</p>
-                <p>{home.team}</p>
+                <p>{beforeName}<span className="whitespace-nowrap">士業.com</span>{afterName}</p>
                 <p className={styles.scope}>{home.separate}{locale === "en" ? " " : ""}{home.scope}</p>
               </div>
             </section>

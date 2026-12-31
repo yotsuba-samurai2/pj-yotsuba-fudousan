@@ -18,7 +18,7 @@ type HomeCopy = {
   guide: string;
   teamHeading: string;
   timing: string;
-  team: string;
+  team: `${string}士業.com${string}`;
   separate: string;
   topics: Record<"international" | "family-trust" | "will", Topic>;
   details: string;

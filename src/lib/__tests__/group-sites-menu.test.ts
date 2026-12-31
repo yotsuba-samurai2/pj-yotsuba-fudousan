@@ -58,7 +58,16 @@ describe.each([true, false])("group menu with SR_LAUNCHED=%s", (launched) => {
       expect(html.split(`href="${prefix}${currentPath}#consultation-guide"`).length - 1).toBeGreaterThanOrEqual(3);
       expect(section).not.toMatch(/(?:realestate|legal|labor)\.name/);
       expect(section).toContain('href="https://www.samurai.co.jp/"');
-      expect(section).toMatch(/士[業业]ドットコム/);
+      if (current.key === "legal") {
+        expect(section).toContain("士業.com");
+        expect(html).toContain('aria-label="士業.com"');
+        expect(html).not.toMatch(/士[業业]ドットコム/);
+        state.pathname = `${prefix}/legal/ryokin`;
+        const fees = renderToStaticMarkup(createElement(Provider, providerProps));
+        expect(fees).toMatch(/士[業业]ドットコム/);
+      } else {
+        expect(section).toMatch(/士[業业]ドットコム/);
+      }
       expect(section?.match(/<a /g)).toHaveLength(available.length + 1);
       if (!launched) expect(section).not.toContain("/labor");
     });

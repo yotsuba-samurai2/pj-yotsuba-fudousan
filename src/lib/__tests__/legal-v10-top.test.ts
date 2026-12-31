@@ -42,7 +42,8 @@ for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
         expect(html.indexOf(h.partners)).toBeGreaterThan(html.indexOf("</h1>"));
         expect(html.indexOf(h.partners)).toBeLessThan(html.indexOf('href="#services"'));
         expect(html).toContain(h.timing);
-        expect(html).toContain(h.team);
+        expect(html.replace(/<[^>]+>/g, "")).toContain(h.team);
+        expect(html).toContain('<span class="whitespace-nowrap">士業.com</span>');
         expect(h.team).toContain("士業.com");
         expect(h.team).toContain("四葉不動産");
         if (locale === "ja") expect(h.team).toContain("四葉不動産が運営する「士業.com」");
@@ -51,7 +52,7 @@ for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
         expect(html).toContain(h.separate);
         expect(html).toContain('href="https://www.samurai.co.jp/"');
         expect(html).toContain('>https://www.samurai.co.jp/</span>');
-        expect(html.indexOf(h.team)).toBeLessThan(html.indexOf('id="international"'));
+        expect(html.indexOf(h.timing)).toBeLessThan(html.indexOf('id="international"'));
         const visaLink = html.indexOf(`href="${prefix}/legal/services/visa"`);
         for (const [id, fee] of [["international", "international"], ["family-trust", "family-trust"], ["will", "planning"]]) {
           expect(html).toContain(`href="#${id}"`);
