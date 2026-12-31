@@ -65,6 +65,8 @@ export type LegalServicePageProps = {
    * 専用画像が未制作のページで既存画像を暫定共用するために追加（2026-07-25・既存呼び出し元の出力は不変）。
    */
   heroSrc?: string;
+  /** For pages that introduce the office location and service area beside the primary action. */
+  introFirst?: boolean;
   h1: string;
   lead: ReactNode; // 結論（回答ファースト）
   internalLinks: { href: string; label: string }[];
@@ -105,11 +107,26 @@ export async function LegalServicePage(p: LegalServicePageProps) {
         name: p.serviceName,
         provider: { "@id": SITE + "/legal/#organization" },
         author: { "@id": PERSON_ID },
-        areaServed: "東京都",
+        ...(p.introFirst ? {} : { areaServed: "東京都" }),
         url,
       },
     ],
   };
+
+  const hero = (
+    <Image
+      src={p.heroSrc ?? `/hero/legal-${p.slug}-16x9.webp`}
+      alt={p.heroAlt}
+      width={1600}
+      height={900}
+      className="mt-3 w-full rounded-2xl object-cover"
+      sizes="(min-width: 768px) 736px, calc(100vw - 32px)"
+      quality={60}
+      loading="eager"
+      fetchPriority="high"
+      preload
+    />
+  );
 
   return (
     <>
@@ -124,33 +141,18 @@ export async function LegalServicePage(p: LegalServicePageProps) {
       />
 
       <article className="mx-auto max-w-3xl px-4 pb-16">
-        {/* ヒーロービジュアル（slug で決まる） */}
-        {/* 2026-09-23：素の img で1600pxを配信しLCPが最大5.6秒（モバイル）。next/image で画面幅に合わせて縮小する */}
-        <Image
-          src={p.heroSrc ?? `/hero/legal-${p.slug}-16x9.webp`}
-          alt={p.heroAlt}
-          width={1600}
-          height={900}
-          className="mt-3 w-full rounded-2xl object-cover"
-          sizes="(min-width: 768px) 736px, calc(100vw - 32px)"
-          quality={60}
-          loading="eager"
-          fetchPriority="high"
-          preload
-        />
-
+        {!p.introFirst && hero}
         {/* 結論・回答ファースト */}
         <header className="pt-4">
           <h1 className="font-serif text-2xl font-semibold text-ink sm:text-3xl">{p.h1}</h1>
           <div className="mt-4 leading-relaxed text-text">{p.lead}</div>
         </header>
 
+        {p.introFirst && hero}
         {/* 本文 H2 群 */}
         <section className="mt-8 space-y-8">{p.children}</section>
 
-        <p className="mt-8 text-sm text-text-muted">
-          {copy.area}
-        </p>
+        {!p.introFirst && <p className="mt-8 text-sm text-text-muted">{copy.area}</p>}
 
         {/* 内部リンク束（サイロ内・コンパクト） */}
         <nav aria-label={copy.related} className="mt-8 rounded-xl border border-border bg-surface p-4 text-sm">

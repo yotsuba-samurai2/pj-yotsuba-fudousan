@@ -68,3 +68,17 @@ describe("海外相続の追加報酬：承認された金額・算定単位・�
     });
   }
 });
+
+it.each(["ja", "zh-tw", "en", "zh"] as const)("%s: one set of fee anchors and alternative tax-inclusive subtotals", async locale => {
+  state.locale = locale;
+  const html = renderToStaticMarkup(await Fees());
+  for (const id of ["documents", "bank", "international", "planning"]) {
+    expect(html.split('id="' + id + '"')).toHaveLength(2);
+  }
+  const examples = html.split('id="documents"')[1].split('id="planning"')[0];
+  for (const n of ["33,000", "11,000", "55,000", "55,000 + 88,000", "143,000", "55,000 + 88,000 + 38,500", "181,500"]) {
+    expect(examples).toContain(n);
+  }
+  const prefix = locale === "ja" ? "" : "/" + locale;
+  expect(examples).toContain('href="' + prefix + '/legal/contact?intent=souzoku-legal&amp;request=estimate#contact-form"');
+});

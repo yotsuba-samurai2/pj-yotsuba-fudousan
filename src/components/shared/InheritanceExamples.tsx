@@ -69,7 +69,7 @@ const copy = {
   },
 } as const;
 
-export async function InheritanceExamples({ locale }: { locale: LangCode }) {
+export async function InheritanceExamples({ locale, documentActions }: { locale: LangCode; documentActions?: React.ReactNode }) {
   const c = copy[locale];
   // Only load publication metadata. Suppress an example if its source is unavailable.
   const rows = await prisma.column.findMany({
@@ -90,13 +90,15 @@ export async function InheritanceExamples({ locale }: { locale: LangCode }) {
           <h3 className="font-bold">{title}</h3>
           <p className="mt-2 text-sm leading-7">{text}</p>
           <Link className={link} href={addLocalePrefix("/legal/column/" + slug, lang)} hrefLang={lang} prefetch={false}>{label} →</Link>
+          {slug === taiwan && documentActions}
         </div>
       ))}
       <p className="mt-3 text-sm leading-6 text-text-muted">{c.terms}</p>
-      <div className="mt-2 flex flex-col items-start">
+      {documentActions && !visible(taiwan, "zh-tw") && documentActions}
+      {!documentActions && <div className="mt-2 flex flex-col items-start">
         <Link className={link} href={addLocalePrefix("/legal/contact?intent=souzoku-legal", locale)}>{c.ask} →</Link>
         <Link className={link} href={addLocalePrefix("/contact?intent=souzoku", locale)}>{c.home} →</Link>
-      </div>
+      </div>}
       <div className="mt-3 flex flex-wrap gap-x-5 border-t border-border pt-2">
         <a className={link} href={facebook} hrefLang="ja" rel="noreferrer">{c.meeting} ↗</a>
         <a className={link} href={note} hrefLang="ja" rel="noreferrer">{c.office} ↗</a>

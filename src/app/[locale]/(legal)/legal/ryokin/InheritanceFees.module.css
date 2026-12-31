@@ -1,0 +1,4 @@
+/* The fee page is long enough for a smooth jump to miss the target during reflow. */
+:global(html):has(.examples :target) {
+  scroll-behavior: auto;
+}

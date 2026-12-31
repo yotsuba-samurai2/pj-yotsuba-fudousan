@@ -1,3 +1,6 @@
+import type { LangCode } from "@/config/languages";
+import { intake } from "@/lib/legal/inheritance-intake";
+import { CONTACT_RECEIPT_COPY } from "@/lib/shared/contact-submission";
 import { Resend } from "resend";
 import { escapeHtml, FROM_EMAIL, NOTIFY_TO } from "@/lib/contact-mail";
 import { OFFICE } from "@/lib/shared/office-public";
@@ -9,6 +12,7 @@ import { INQUIRY_RETENTION_LABEL_JA } from "@/lib/shared/inquiry-intake";
  * 同じ受付の再送で二重に届かないよう、Resend の idempotencyKey を付ける。
  */
 export type MailInquiry = {
+  inheritanceLocale?: LangCode;
   receiptNo: string;
   idempotencyKey: string;
   businessLabel: string;
@@ -37,8 +41,8 @@ const row = (label: string, value: string) =>
   `<tr><td style="padding:8px 0;border-bottom:1px solid #e5e7eb;color:#6b7280;width:170px;vertical-align:top;">${escapeHtml(label)}</td>` +
   `<td style="padding:8px 0;border-bottom:1px solid #e5e7eb;line-height:1.7;">${escapeHtml(value)}</td></tr>`;
 
-function layout(title: string, body: string, businessLabel: string) {
-  return `<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width" /></head>
+function layout(title: string, body: string, businessLabel: string, locale?: LangCode) {
+  return `<!DOCTYPE html><html lang="${locale === "zh-tw" ? "zh-Hant" : locale === "zh" ? "zh-Hans" : locale ?? "ja"}"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width" /></head>
 <body style="margin:0;padding:0;background:#f4f6f8;font-family:'Helvetica Neue',Arial,'Hiragino Sans',sans-serif;">
 <table width="100%" cellpadding="0" cellspacing="0" style="background:#f4f6f8;padding:32px 16px;"><tr><td align="center">
 <table width="600" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;overflow:hidden;">
@@ -46,7 +50,7 @@ function layout(title: string, body: string, businessLabel: string) {
 <tr><td style="padding:24px 32px;font-size:14px;color:#1f2937;">${body}</td></tr>
 <tr><td style="padding:20px 32px;background:#f9fafb;border-top:1px solid #e5e7eb;text-align:center;font-size:12px;color:#6b7280;">
 <p style="margin:0 0 4px;font-size:13px;color:#374151;font-weight:600;">${escapeHtml(businessLabel)}</p>
-〒112-0006 東京都文京区小日向４丁目２－５ 小日向安田ビル ２０３<br />TEL: ${OFFICE.tel}</td></tr>
+${locale && locale !== "ja" ? "TEL +81 3-6161-9428" : "〒112-0006 東京都文京区小日向４丁目２－５ 小日向安田ビル ２０３<br />TEL: " + OFFICE.tel}</td></tr>
 </table></td></tr></table></body></html>`;
 }
 
@@ -60,6 +64,13 @@ export function officeNotificationHtml(i: MailInquiry) {
 
 /** 自動返信。入力内容は繰り返さず、受付番号と今後の流れだけを伝える。 */
 export function autoReplyHtml(i: MailInquiry) {
+  if (i.inheritanceLocale) {
+    const c = intake[i.inheritanceLocale];
+    const receipt = CONTACT_RECEIPT_COPY[i.inheritanceLocale];
+    return layout(c.complete, `<p>${escapeHtml(c.title)}</p>
+<table width="100%">${row(receipt.label, i.receiptNo)}</table>
+<p>${escapeHtml(c.next)}</p><p>${escapeHtml(receipt.notice)}</p><p>${escapeHtml(c.ignore)}</p>`, i.businessLabel, i.inheritanceLocale);
+  }
   const body = `<p style="margin:0 0 16px;line-height:1.8;">${escapeHtml(i.name)} 様</p>
 <p style="margin:0 0 16px;line-height:1.8;">このたびはご相談をお寄せいただき、ありがとうございます。次の受付番号でお預かりしました。</p>
 <table width="100%" cellpadding="0" cellspacing="0">${row("受付番号", i.receiptNo)}${row("ご相談の種類", i.categoryLabel)}</table>
@@ -85,7 +96,9 @@ export async function sendAutoReply(i: MailInquiry): Promise<SendResult | "skipp
   return send({
     from: `${i.businessLabel} <${FROM_EMAIL}>`,
     to: i.email,
-    subject: `【${i.businessLabel}】ご相談を受け付けました（受付番号 ${i.receiptNo}）`,
+    subject: i.inheritanceLocale
+      ? `【${i.businessLabel}】${intake[i.inheritanceLocale].complete} (${i.receiptNo})`
+      : `【${i.businessLabel}】ご相談を受け付けました（受付番号 ${i.receiptNo}）`,
     html: autoReplyHtml(i),
   }, `inquiry-reply/${i.idempotencyKey}`);
 }

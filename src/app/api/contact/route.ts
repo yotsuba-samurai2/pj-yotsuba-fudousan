@@ -1,3 +1,4 @@
+import { languageNames } from "@/lib/legal/inheritance-intake";
 import { NextRequest, NextResponse } from "next/server";
 import { createHash, randomUUID } from "node:crypto";
 import { z } from "zod";
@@ -81,10 +82,14 @@ export async function POST(req: NextRequest) {
 
   // Everything below is post-save: exceptions must not turn an accepted inquiry into a retry request.
   try {
+    const rows = def.rows(fields);
+    if (fields.inheritance) rows.unshift({ label: "表示言語", value: languageNames[envelope.data.locale] });
     const mail: MailInquiry = {
       receiptNo: saved.inquiry.receiptNo, idempotencyKey: key,
       businessLabel: def.businessLabel, categoryLabel: def.label,
-      name: fields.name, email: fields.email, phone: fields.phone, rows: def.rows(fields),
+      name: fields.name, email: fields.email, phone: fields.phone,
+      rows,
+      ...(fields.inheritance && { inheritanceLocale: envelope.data.locale }),
     };
     const [notification, reply] = await Promise.allSettled([sendOfficeNotification(mail), sendAutoReply(mail)]);
     const notifyStatus = notification.status === "fulfilled" ? notification.value : "failed";

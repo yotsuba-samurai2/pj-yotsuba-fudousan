@@ -1,3 +1,7 @@
+import Link from "next/link";
+import { addLocalePrefix } from "@/lib/locale";
+import { inheritanceEntry, intake, INHERITANCE_CONTACT, type EntryParams } from "@/lib/legal/inheritance-intake";
+import { InheritanceContact } from "./InheritanceContact";
 import { Phone, Printer, MapPin } from "lucide-react";
 import { EmailContact } from "@/components/shared/EmailContact";
 import { TelLink } from "@/components/shared/TelLink";
@@ -6,22 +10,52 @@ import { ContactForm } from "@/components/ui/ContactForm";
 import { OFFICE } from "@/lib/shared/office-public";
 import { buildPageMetadata } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/getRequestLocale";
+import { Breadcrumb } from "@/components/shared/Breadcrumb";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { CONTACT_INTRO, CONTACT_LABELS, CONTACT_METADATA } from "@/lib/shared/contact-page-copy";
 
-export async function generateMetadata(): Promise<Metadata> {
+// Read the explicit intent on the server so the initial HTML and form always agree.
+export const dynamic = "auto";
+export const revalidate = 0;
+export const fetchCache = "force-no-store";
+
+type Props = { searchParams?: Promise<EntryParams> };
+
+export async function generateMetadata({ searchParams }: Props = {}): Promise<Metadata> {
   const locale = await getRequestLocale();
+  const entry = inheritanceEntry(await searchParams ?? {});
+  const c = intake[locale];
   return buildPageMetadata({
     businessKey: "legal",
-    ...CONTACT_METADATA.legal[locale],
+    ...((entry === "inquiry" || entry === "estimate") ? { title: c.title, description: c.intro } : CONTACT_METADATA.legal[locale]),
     path: "/legal/contact",
     locale,
   });
 }
 
-export default async function LegalContactPage() {
+export default async function LegalContactPage({ searchParams }: Props = {}) {
   const locale = await getRequestLocale();
   const copy = CONTACT_LABELS[locale];
+  const entry = inheritanceEntry(await searchParams ?? {});
+  const c = intake[locale];
+  if (entry === "conflict") {
+    return (
+      <section className="mx-auto max-w-2xl space-y-6 px-5 py-36">
+        <h1 className="font-serif text-2xl">{c.conflict}</h1>
+        <p lang="ja">四葉行政書士事務所</p>
+        <Link className="block text-primary underline" href={addLocalePrefix(INHERITANCE_CONTACT, locale)}>{c.title}</Link>
+        <Link className="block text-primary underline" href={addLocalePrefix("/legal/contact", locale)}>{c.other}</Link>
+      </section>
+    );
+  }
+  if (entry !== "general") {
+    return <>
+      <Breadcrumb items={[
+        { name: copy.home, href: "/legal" }, { name: copy.title },
+      ]} />
+      <InheritanceContact key={locale + entry} locale={locale} estimate={entry === "estimate"} />
+    </>;
+  }
   const intro = CONTACT_INTRO.legal[locale];
   return (
     <div>

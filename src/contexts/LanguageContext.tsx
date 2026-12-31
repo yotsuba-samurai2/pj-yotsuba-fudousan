@@ -2,6 +2,7 @@
 
 import { createContext, useContext, useEffect, useRef } from "react";
 import { usePathname, useRouter } from "next/navigation";
+import { switchInheritanceLanguage } from "@/lib/legal/inheritance-draft";
 import type { LangCode } from "@/config/languages";
 import {
   DEFAULT_LOCALE,
@@ -88,6 +89,10 @@ export function LanguageProvider({
     const basePath = localeSwitchBasePath(currentPath);
     const formSuffix = consultationLocaleSuffix(basePath, window.location.search, window.location.hash);
     const newPath = addLocalePrefix(basePath, newLocale) + formSuffix;
+
+    if (basePath === "/legal/contact" && formSuffix.startsWith("?intent=souzoku-legal")) {
+      switchInheritanceLanguage(newPath.split("#")[0]);
+    }
 
     // Cookie を設定
     document.cookie = `${LOCALE_COOKIE}=${newLocale}; path=/; max-age=${60 * 60 * 24 * 365}; samesite=lax`;

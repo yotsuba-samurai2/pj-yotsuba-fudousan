@@ -104,3 +104,38 @@ describe("durable contact receipts", () => {
     expect(h.create).not.toHaveBeenCalled(); expect(h.send).not.toHaveBeenCalled();
   });
 });
+
+describe("inheritance intake with a separate preferred reply language", () => {
+  it.each([
+    ["ja", "zh-tw", "日本語", "繁體中文", "ご相談を受け付けました"],
+    ["zh-tw", "en", "繁體中文", "English", "已收到您的諮詢"],
+    ["en", "zh", "English", "简体中文", "We’ve received your inquiry."],
+    ["zh", "ja", "简体中文", "日本語", "已收到您的咨询"],
+  ])("saves one legal receipt, notifies once and acknowledges in %s", async (locale, replyLocale, display, reply, title) => {
+    const inheritance = { request: "estimate", replyLocale };
+    const path = (locale === "ja" ? "" : "/" + locale) + "/legal/contact";
+    const body = { ...sample, locale, business: "legal", category: "souzoku-legal", inheritance, sourcePath: path + "?intent=souzoku-legal" };
+    const response = await POST(request(body));
+    expect(response.status).toBe(200);
+    expect(await (await POST(request(body))).json()).toEqual(await response.json());
+    expect(h.create).toHaveBeenCalledTimes(1);
+    expect(h.create).toHaveBeenCalledWith(expect.objectContaining({
+      business: "legal", category: "contact-legal", consentShare: "none", locale, sourcePath: path,
+      payload: expect.objectContaining({ category: "souzoku-legal", inheritance, phone: "", source: "ai" }),
+    }));
+    expect(h.send).toHaveBeenCalledTimes(2);
+    const notice = h.send.mock.calls[0][0];
+    expect(notice.from).toContain("四葉行政書士事務所");
+    expect(notice.to).toBe("uramatsujoji@luck428.com");
+    for (const text of ["相続・遺言・信託", "見積りを相談したい", "返信希望言語", reply, "表示言語", display]) {
+      expect(notice.html).toContain(text);
+    }
+    const ack = h.send.mock.calls[1][0];
+    expect(ack.to).toBe(sample.email);
+    expect(ack.html).toContain(title);
+    expect(ack.subject).toContain(title);
+    expect(ack.html).not.toContain(sample.message);
+    expect(ack.html).not.toContain(sample.name);
+    expect((await POST(request({ ...body, inheritance: { ...inheritance, request: "steps" } }))).status).toBe(409);
+  });
+});
