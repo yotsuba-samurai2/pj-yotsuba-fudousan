@@ -201,7 +201,7 @@ export default async function LegalPage() {
               <div>
                 <h2 className="font-serif" id="team-heading">{home.teamHeading}</h2>
                 <a href={SAMURAI_URL} target="_blank" rel="noopener noreferrer">
-                  <span lang="ja">士業ドットコム</span><ArrowUpRight aria-hidden size={17} />
+                  <span lang="ja">士業.com</span><ArrowUpRight aria-hidden size={17} />
                   <span>{SAMURAI_URL}</span>
                 </a>
               </div>
@@ -264,7 +264,7 @@ export default async function LegalPage() {
                 rel="noreferrer"
                 className="text-primary underline"
               >
-                士業ドットコム
+                士業.com
               </a>
               ／
               <a

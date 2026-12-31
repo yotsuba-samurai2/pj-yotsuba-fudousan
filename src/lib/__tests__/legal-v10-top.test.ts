@@ -43,7 +43,11 @@ for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
         expect(html.indexOf(h.partners)).toBeLessThan(html.indexOf('href="#services"'));
         expect(html).toContain(h.timing);
         expect(html).toContain(h.team);
-        expect(h.team).toContain("士業ドットコム");
+        expect(h.team).toContain("士業.com");
+        expect(h.team).toContain("四葉不動産");
+        if (locale === "ja") expect(h.team).toContain("四葉不動産が運営する「士業.com」");
+        expect(html).not.toContain("士業ドットコム");
+        expect(html.match(/士業\.com/g)?.length).toBeGreaterThanOrEqual(3);
         expect(html).toContain(h.separate);
         expect(html).toContain('href="https://www.samurai.co.jp/"');
         expect(html).toContain('>https://www.samurai.co.jp/</span>');

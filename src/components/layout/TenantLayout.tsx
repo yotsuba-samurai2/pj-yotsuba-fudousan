@@ -517,6 +517,13 @@ function ServicesMobileAccordion({
   );
 }
 
+// 行政書士トップでは、各言語の本文・メニュー・フッターを同じサービス表記にする。
+function samuraiNameForPage(businessKey: string, pathname: string, fallback: string) {
+  return businessKey === "legal" && ["/legal", "/legal/"].includes(normalizePath(pathname))
+    ? "士業.com"
+    : fallback;
+}
+
 function TenantHeader({ businessKey, columnLocales }: { businessKey: string; columnLocales: ColumnLocaleIndex }) {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -738,7 +745,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
                   onClick={() => setIsOpen(false)}
                   className="flex min-h-14 items-center rounded-lg px-4 py-3 text-sm font-medium leading-relaxed text-text hover:bg-surface-dim"
                 >
-                  {t("common.footer.samuraiName")}
+                  {samuraiNameForPage(businessKey, rawPathname, t("common.footer.samuraiName"))}
                 </a>
               </li>
             </ul>
@@ -771,6 +778,8 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
   const { t } = useTranslation();
   const { locale } = useLanguage();
   const pathname = usePathname();
+
+  const samuraiName = samuraiNameForPage(businessKey, pathname, t("common.footer.samuraiName"));
 
   // いい相続バナーの表示判定（下の「Legal」ブロック末尾で使う）。
   // フッターは共通部品のため、条件を付けないと legal テナントの全ページに出る。
@@ -917,7 +926,7 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
                 // 外部SNSのブランド色ではなくテナントの主色（--color-primary）を用いる。
                 // route group が割り当てる値を読むのでテナント非依存（不動産＝緑系／行政書士＝別色）。
                 className="flex h-9 items-center gap-1.5 rounded-lg border border-border bg-surface px-3 text-primary-dark transition-colors hover:border-primary/40 hover:bg-primary/5"
-                aria-label={t("common.footer.samuraiName")}
+                aria-label={samuraiName}
               >
                 <CalendarDays size={16} />
                 <span className="text-xs font-medium">
@@ -1039,7 +1048,7 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
               </div>
               <div>
                 <p className="text-sm font-bold">
-                  {t("common.footer.samuraiName")}
+                  {samuraiName}
                 </p>
                 <p className="mt-0.5 text-[10px] text-text-muted">
                   {t("common.footer.samuraiDescription")}

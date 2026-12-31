@@ -37,7 +37,7 @@ export const HOME_COPY: Record<LangCode, HomeCopy> = {
     guide: "相談内容と費用",
     teamHeading: "国際相続は、期限の確認から。",
     timing: "海外の証明書の取り寄せや翻訳に時間がかかると、相続税の申告や相続登記の期限までに余裕がなくなることがあります。",
-    team: "四葉グループでは、士業ドットコムのメンバーと協力し、手続きがスムーズに進むようお手伝いします。相続税の申告は税理士、相続登記は司法書士、日本で提出する相続関係書類の準備は当事務所の行政書士が担当します。",
+    team: "四葉グループは、四葉不動産が運営する「士業.com」のメンバーと協力し、相続手続きがスムーズに進むようお手伝いします。相続税の申告は税理士、相続登記は司法書士、日本で提出する相続関係書類の準備は当事務所の行政書士が担当します。",
     separate: "各専門家とは個別にご契約いただき、費用もそれぞれにお支払いいただきます。",
     topics: {
       international: {
@@ -78,7 +78,7 @@ export const HOME_COPY: Record<LangCode, HomeCopy> = {
     guide: "服務與費用",
     teamHeading: "跨國繼承，先確認各項期限",
     timing: "向海外申請證明文件及安排翻譯都需要時間，可能壓縮在日本申報遺產稅及辦理不動產繼承登記的時間。",
-    team: "四葉集團與士業ドットコム的專業成員合作，協助您順利辦理各項手續。稅理士負責申報日本遺產稅，司法書士辦理不動產繼承登記，本事務所的行政書士則協助準備在日本提交的繼承文件。",
+    team: "四葉集團與四葉不動産營運的「士業.com」專業成員合作，協助您順利辦理各項手續。稅理士負責申報日本遺產稅，司法書士辦理不動產繼承登記，本事務所的行政書士則協助準備在日本提交的繼承文件。",
     separate: "您與各專業人士分別簽約，並直接向各方支付費用。",
     topics: {
       international: {
@@ -119,7 +119,7 @@ export const HOME_COPY: Record<LangCode, HomeCopy> = {
     guide: "Services and fees",
     teamHeading: "Check deadlines early in a cross-border inheritance",
     timing: "Obtaining and translating records abroad can leave little time to file an inheritance tax return or register inherited real estate in Japan.",
-    team: "Yotsuba Group works with members of 士業ドットコム to keep each step on track. A tax accountant handles Japanese inheritance tax filings, a judicial scrivener handles property registration, and our administrative scrivener helps prepare inheritance documents for use in Japan.",
+    team: "Yotsuba Group works with members of 士業.com to keep each step on track. Yotsuba Real Estate (四葉不動産) operates the platform. A tax accountant handles Japanese inheritance tax filings, a judicial scrivener handles property registration, and our administrative scrivener helps prepare inheritance documents for use in Japan.",
     separate: "You engage and pay each professional separately.",
     topics: {
       international: {
@@ -160,7 +160,7 @@ export const HOME_COPY: Record<LangCode, HomeCopy> = {
     guide: "服务与费用",
     teamHeading: "跨国继承，先确认各项期限",
     timing: "在海外申请证明文件和安排翻译都需要时间，可能压缩在日本申报遗产税和办理不动产继承登记的时间。",
-    team: "四叶集团与士業ドットコム的专业成员合作，协助您顺利办理各项手续。税理士负责申报日本遗产税，司法书士办理不动产继承登记，本事务所的行政书士协助准备在日本提交的继承文件。",
+    team: "四叶集团与四葉不動産运营的「士業.com」专业成员合作，协助您顺利办理各项手续。税理士负责申报日本遗产税，司法书士办理不动产继承登记，本事务所的行政书士协助准备在日本提交的继承文件。",
     separate: "您与各专业人士分别签约，并直接向各方支付费用。",
     topics: {
       international: {
