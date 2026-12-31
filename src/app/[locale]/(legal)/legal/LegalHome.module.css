@@ -209,25 +209,8 @@
   text-wrap: balance;
 }
 .team p + p { margin-top: .65rem; }
-.team a {
-  display: inline-grid;
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  color: var(--leaf);
-  margin-top: 1rem;
-  font-weight: 600;
-}
-.team a span:last-child {
-  grid-column: span 2;
-  font-size: .9rem;
-  font-weight: 500;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-.team a:hover { color: var(--pine); }
 @media (max-width: 767px) {
   .team { grid-template-columns: 1fr; gap: 1rem; padding-block: 2rem; }
-  .team a { margin-top: .6rem; }
 }
 
 .team h2:lang(ja) { word-break: keep-all; }

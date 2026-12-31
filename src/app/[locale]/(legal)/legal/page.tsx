@@ -2,10 +2,11 @@ import { guideHref } from "@/lib/shared/consultation-guide";
 import { ConsultationGuide } from "@/components/shared/ConsultationGuide";
 import { CustomerVoicesPreview } from "@/components/shared/CustomerVoices";
 import Image from "next/image";
-import { ArrowDown, ArrowRight, ArrowUpRight, Earth, House, Feather } from "lucide-react";
+import { ArrowDown, ArrowRight, Earth, House, Feather } from "lucide-react";
 import { ReadingArea } from "@/components/legal/InheritanceTools";
 import { FAMILY_TRUST_PATH } from "@/lib/legal/family-trust-copy";
-import { INHERITANCE_CONTACT } from "@/lib/legal/inheritance-intake";
+import { InheritanceLinks } from "@/components/legal/InheritanceLinks";
+import { destinationCopy, INHERITANCE_CONTACT } from "@/lib/legal/inheritance-intake";
 import { HOME_COPY } from "./home-copy";
 import styles from "./LegalHome.module.css";
 import type { Metadata } from "next";
@@ -127,8 +128,6 @@ const COPY: Record<LangCode, LegalTopCopy> = {
   },
 };
 
-const SAMURAI_URL = "https://www.samurai.co.jp/";
-
 const TOPICS = [
   { id: "international", Icon: Earth, image: "koseki-ichiranzu", fees: "/legal/ryokin#international" },
   { id: "family-trust", Icon: House, image: "ninni-kouken", fees: FAMILY_TRUST_PATH },
@@ -201,10 +200,7 @@ export default async function LegalPage() {
             <section className={styles.team} aria-labelledby="team-heading">
               <div>
                 <h2 className="font-serif" id="team-heading">{home.teamHeading}</h2>
-                <a href={SAMURAI_URL} target="_blank" rel="noopener noreferrer">
-                  <span lang="ja">士業.com</span><ArrowUpRight aria-hidden size={17} />
-                  <span>{SAMURAI_URL}</span>
-                </a>
+                <InheritanceLinks locale={locale} purposes={["members"]} />
               </div>
               <div>
                 <p>{home.timing}</p>
@@ -263,9 +259,10 @@ export default async function LegalPage() {
                 href="https://www.samurai.co.jp/samurai/reserve/uramatsu-joji"
                 target="_blank"
                 rel="noreferrer"
-                className="text-primary underline"
+                className="inline-flex min-h-11 items-center text-primary underline"
+                hrefLang="ja"
               >
-                士業.com
+                {destinationCopy(locale, "legal").profile}
               </a>
               ／
               <a
@@ -332,7 +329,7 @@ export default async function LegalPage() {
 
       {/* 既存の言語別問い合わせ導線 */}
       <div className="mx-auto max-w-5xl px-4">
-        <CtaBand businessKey="legal" />
+        <CtaBand businessKey="legal" sharedLine />
       </div>
       {/* いい相続との相互リンクは TenantLayout のフッター（資格表記の直下）へ移設した
           （浦松指示 2026-08-07）。このページ固有の実装は持たない。 */}

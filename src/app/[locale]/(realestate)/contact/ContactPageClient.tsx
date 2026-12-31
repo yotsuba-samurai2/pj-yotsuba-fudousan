@@ -18,7 +18,7 @@ const FAX_LABEL: Record<string, string> = {
   zh: "传真",
 };
 
-export function ContactPageClient({ inquiry }: { inquiry?: ListingInquiry }) {
+export function ContactPageClient({ inquiry, sharedInbox }: { inquiry?: ListingInquiry; sharedInbox: boolean }) {
   const { t, locale } = useTranslation();
 
   return (
@@ -92,7 +92,7 @@ export function ContactPageClient({ inquiry }: { inquiry?: ListingInquiry }) {
             </div>
 
             <div id="contact-form" className="min-w-0 scroll-mt-24">
-              <ContactForm business="realestate" inquiry={inquiry} />
+              <ContactForm key={inquiry?.propertyId ?? "general"} sharedInbox={sharedInbox} business="realestate" inquiry={inquiry} />
             </div>
           </div>
         </div>

@@ -13,6 +13,11 @@
 // FAQPage JSON-LD＝ja は faqJa（souzoku/foreign新設2問＋既存2問）を参照（文字列コピー禁止）。
 //   zh-tw はロケール済み items を直接渡す（Faq部品の規約＝HTMLとJSON-LDが同一itemsから生成・inLanguage=zh-Hant）。
 // hero＝bunkyo-sakura-16x9.webp（ブランド汎用）を暫定使用（専用画像TODO）。
+import { InheritanceDestinations } from "@/components/legal/InheritanceDestinations";
+import { GROUP_SITE_ORIGIN } from "@/config/group";
+import { intake } from "@/lib/legal/inheritance-intake";
+import { LineLink } from "@/components/shared/LineLink";
+import { TelLink } from "@/components/shared/TelLink";
 import { OwnerComparisonLink } from "@/components/shared/OwnerComparisonLink";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -214,6 +219,7 @@ export default async function Page() {
   const locale = await getRequestLocale();
   const l = pickPageLocale(locale);
   const isTw = l === "zh-tw";
+  const url = GROUP_SITE_ORIGIN + addLocalePrefix("/souzoku/taiwan", l);
   const firstWeekLinks = isTw
     ? (await Promise.all([
       { slug: "taiwan-kika-souzoku-koseki", label: "四葉行政書士事務所的實例：歸化前後的台日戶籍怎麼銜接？" },
@@ -229,7 +235,16 @@ export default async function Page() {
   return (
     <RealestateServicePage
       path="/souzoku/taiwan"
-      answerBlock={isTw ? TW_ANSWER_BLOCK : JA_ANSWER_BLOCK}
+      serviceExtra={{ url, "@id": url + "#service" }}
+      footerContent={
+        <div className="mb-14 flex flex-wrap items-center gap-x-6 gap-y-2">
+          <a href="#inheritance-contacts" className="inline-flex min-h-12 items-center rounded-lg bg-primary-dark px-4 py-3 font-semibold text-white hover:bg-primary">
+            {isTw ? "選擇繼承文件或房屋諮詢窗口" : "相続書類・家の相談先を選ぶ"}
+          </a>
+          <LineLink location="cta_band" page="taiwan" className="inline-flex min-h-11 items-center text-primary underline">{intake[l].line}</LineLink>
+          <TelLink location="cta_band" phone="+81361619428" className="inline-flex min-h-11 items-center text-primary underline">+81 3-6161-9428</TelLink>
+        </div>
+      }
       crumbs={
         isTw
           ? [
@@ -256,15 +271,10 @@ export default async function Page() {
           : "台湾がからむ不動産相続——書類から売却まで、日本語と繁体字で"
       }
       lead={
-        isTw ? (
-          <p>
-            如果您剛得知親人過世，即使還沒查清楚日本有哪些財產，也可以先了解要準備哪些文件、該向誰確認。<strong>不用先決定是否出售房屋。</strong>
-          </p>
-        ) : (
-          <p>
-            「相続人の一人が台湾にいる」「台湾籍の家族が日本の家を相続する」——台湾がからむ相続は、<strong>二か国の書類と言語をまたいで</strong>進みます。幸い台湾は日本と同じ戸籍制度を持つ地域。段取りを正しく組めば着実に進められます。このページでは、通常の相続との違い、書類の集め方、不動産の出口、そして<strong>担当・契約の分担</strong>を解説します。
-          </p>
-        )
+        <>
+          <p>{isTw ? TW_ANSWER_BLOCK : JA_ANSWER_BLOCK}</p>
+          <InheritanceDestinations locale={l} />
+        </>
       }
       internalLinks={
         isTw
@@ -273,7 +283,7 @@ export default async function Page() {
               { href: "/souzoku/akiya", label: "空屋完全指南" },
               { href: "/global/chinese", label: "致中文圈人士（繁體字・簡體字）" },
               { href: "/legal", label: "四葉行政書士事務所" },
-              { href: "/contact", label: "聯絡我們" },
+              { href: "/legal/services/inheritance", label: "繼承文件與費用範例" },
             ]
           : [
               { href: "/souzoku", label: "相続不動産の完全ガイド（管理・活用・売却）" },
@@ -282,7 +292,7 @@ export default async function Page() {
               { href: "/souzoku/chinese", label: "中国語で相談できる不動産相続" },
               { href: "/global/chinese", label: "中国語圏の方へ（繁体字・簡体字）" },
               { href: "/legal", label: "四葉行政書士事務所" },
-              { href: "/contact", label: "お問い合わせ" },
+              { href: "/legal/services/inheritance", label: "相続書類と費用例" },
             ]
       }
       crossLinkLead={
@@ -321,11 +331,9 @@ export default async function Page() {
           )}
           <ul className="mt-3 list-disc space-y-2 pl-5">
             <li><Link href={addLocalePrefix("/legal/column/taiwan-inkan-shomei-isan-bunkatsu", locale)} className="text-primary underline">先了解印鑑證明與簽名證明</Link></li>
-            <li><Link href={addLocalePrefix("/legal/contact?intent=souzoku-legal", locale)} className="text-primary underline">用中文詢問繼承文件｜四葉行政書士事務所</Link></li>
-            <li><Link href={addLocalePrefix("/contact", locale)} className="text-primary underline">詢問房屋管理、出租或出售｜四葉不動産株式会社</Link></li>
           </ul>
           <p className="mt-3 leading-relaxed text-text">
-            兩家事業體分別簽約。是否申報、課稅範圍及稅額，請直接向日本稅理士確認。
+            兩家事業體分別與您簽約、各自開立帳單，請直接向受託單位付款。雙方不收付介紹費。
           </p>
         </div>
       )}
@@ -472,28 +480,37 @@ export default async function Page() {
             ? "不動產・文件・法律判斷・登記・稅務，分別由各自獨立的事業體・專家另行簽約負責。"
             : "不動産・書類・法的判断・登記・税務は、それぞれ独立した事業体・専門家が別契約で担当します。"}
         </p>
-        <table className="mt-4 w-full border-collapse text-sm">
+        <table data-inheritance-roles={isTw ? "" : undefined} className="mt-4 w-full border-collapse text-sm">
           <thead>
             <tr className="bg-primary-tint text-left">
-              <th className="border border-border px-3 py-2">{isTw ? "業務" : "業務"}</th>
-              <th className="border border-border px-3 py-2">{isTw ? "負責" : "担当"}</th>
-              <th className="border border-border px-3 py-2">{isTw ? "許可・登錄" : "免許・登録"}</th>
+              <th scope="col" className="border border-border px-3 py-2">業務</th>
+              <th scope="col" className="border border-border px-3 py-2">{isTw ? "負責" : "担当"}</th>
+              <th scope="col" className="border border-border px-3 py-2">{isTw ? "許可・登錄" : "免許・登録"}</th>
             </tr>
           </thead>
           <tbody className="text-text">
             {(isTw ? TW_ROLES : JA_ROLES).map((r) => (
               <tr key={r.work}>
-                <td className="border border-border px-3 py-2">{r.work}</td>
-                <td className="border border-border px-3 py-2">{r.who}</td>
-                <td className="border border-border px-3 py-2">{r.license}</td>
+                <td className="border border-border px-3 py-2">
+                  {isTw && <span aria-hidden="true" className="hidden text-xs font-semibold text-primary-dark">業務</span>}
+                  {r.work}
+                </td>
+                <td className="border border-border px-3 py-2">
+                  {isTw && <span aria-hidden="true" className="hidden text-xs font-semibold text-primary-dark">負責</span>}
+                  {r.who}
+                </td>
+                <td className="border border-border px-3 py-2">
+                  {isTw && <span aria-hidden="true" className="hidden text-xs font-semibold text-primary-dark">許可・登錄</span>}
+                  {r.license}
+                </td>
               </tr>
             ))}
           </tbody>
         </table>
         <p className="mt-2 text-xs text-text-muted">
           {isTw
-            ? "與各事業體・專家均為分離受任・個別簽約，本公司不會收取介紹費。"
-            : "各事業体・専門家とは分離受任・個別契約であり、当社が紹介料を受け取ることはありません。"}
+            ? "各專業人士分別承接委託。外國法請洽當地合格專業人士，個案的法律判斷請洽律師。"
+            : "各事業者・専門家が個別にお引き受けし、直接契約・請求・入金します。紹介料の授受はありません。外国法は現地資格者、個別の法律判断は弁護士にご確認ください。"}
         </p>
       </div>
 

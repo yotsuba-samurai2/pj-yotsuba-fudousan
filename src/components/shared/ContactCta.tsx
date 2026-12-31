@@ -18,7 +18,7 @@ import {
   type ContactCtaPlacement,
 } from "@/lib/shared/contact-cta";
 import { RENTAL_CAMPAIGN_COPY, rentalLineHref, type RentalCampaignKind } from "@/lib/rental-campaign";
-import { INHERITANCE_CONTACT } from "@/lib/legal/inheritance-intake";
+import { INHERITANCE_CONTACT, destinationCopy, inheritanceOfficeForPage, intake } from "@/lib/legal/inheritance-intake";
 import { getMainlandInheritanceContact } from "@/lib/legal/mainland-inheritance-contact";
 import NextLink from "next/link";
 import { addLocalePrefix } from "@/lib/locale";
@@ -76,6 +76,10 @@ function useContactActions(businessKey: BusinessKey, placement: ContactCtaPlacem
 export function StickyContactCta({ businessKey, propertyIsRental }: { businessKey: BusinessKey; propertyIsRental?: boolean }) {
   const { locale, copy, hrefs, track, pathname, mainlandContact, route, legalHome } = useContactActions(businessKey, "sticky", propertyIsRental);
   const visible = shouldShowContactCta(pathname, businessKey);
+  const base = contactBasePath(pathname);
+  const office = inheritanceOfficeForPage(base ?? "");
+  const scoped = office && destinationCopy(locale, office);
+  const sharedLine = legalHome || base === "/legal/ryokin";
   const emailDialog = useRef<HTMLDialogElement>(null);
   const email = EMAIL_COPY[locale];
   const navRef = useRef<HTMLDivElement>(null);
@@ -107,8 +111,18 @@ export function StickyContactCta({ businessKey, propertyIsRental }: { businessKe
   return (
     <>
       <div className={styles.spacer} aria-hidden="true" />
-      <div ref={navRef} role="navigation" aria-label={copy.nav} className={styles.sticky} data-topic={route?.topic} data-property-cta={propertyIsRental !== undefined ? "" : undefined} data-legal-home={legalHome ? "" : undefined} data-contact-cta="sticky" data-nosnippet="">
-        {mainlandContact ? (
+      <div ref={navRef} role="navigation" aria-label={copy.nav} className={styles.sticky} data-inheritance={office ?? undefined} data-topic={route?.topic} data-property-cta={propertyIsRental !== undefined ? "" : undefined} data-legal-home={legalHome ? "" : undefined} data-contact-cta="sticky" data-nosnippet="">
+        {scoped ? (
+          <>
+            <p className={styles.topic}>{scoped.operator}</p>
+            <Link href={scoped.href} onClick={() => track("contact")} className={styles.primary}
+              aria-label={scoped.title + "｜" + scoped.operator}>
+              {office === "legal" ? scoped.documentButton : scoped.houseButton}
+            </Link>
+            <Link href={hrefs.line} onClick={() => track("line")} className={styles.secondary}>{scoped.line}</Link>
+            <a href={OFFICE.telHref} onClick={() => track("phone")} className={styles.secondary}>{copy.phone}</a>
+          </>
+        ) : mainlandContact ? (
           <>
             <p className={styles.topic}>{mainlandContact.heading}</p>
             <Link href={mainlandContact.href} onClick={() => track("contact")} className={styles.primary}>
@@ -132,7 +146,7 @@ export function StickyContactCta({ businessKey, propertyIsRental }: { businessKe
             )}
             <Link href={hrefs.line} onClick={() => track("line")} className={route ? styles.secondary : styles.primary}>
               <MessageCircle size={20} aria-hidden="true" />
-              <span>{copy.line}</span>
+              <span>{sharedLine ? intake[locale].line : copy.line}</span>
             </Link>
             <button
               type="button"
@@ -156,7 +170,7 @@ export function StickyContactCta({ businessKey, propertyIsRental }: { businessKe
           </>
         )}
       </div>
-      {!mainlandContact && (
+      {!scoped && !mainlandContact && (
         <dialog
           ref={emailDialog}
           aria-label={email.label}

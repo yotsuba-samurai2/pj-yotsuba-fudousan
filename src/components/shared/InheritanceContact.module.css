@@ -1,0 +1,12 @@
+/* There is no fixed action bar on contact pages. Keep the assistant accessible
+   in normal flow so it cannot cover the form while entering an inquiry. */
+
+:global(body):has(.contact) :global([data-yotsuba-linka-open="false"]) {
+  position: static;
+  display: flex;
+  justify-content: center;
+  padding-block: 1rem;
+}
+:global(body):has(.contact) :global([data-booking-link]) {
+  display: none;
+}

@@ -1,0 +1,80 @@
+/* Unlike viewport media queries, rem in a size query follows the user's root
+   text size. The two generic contact routes do not create this container. */
+.article,
+.intake:has([data-inheritance-form]) {
+  container: inheritance-tw / inline-size;
+  overflow-wrap: anywhere;
+}
+
+.article [data-inheritance-roles] {
+  table-layout: fixed;
+}
+
+/* Keep the desktop navigation and the drawer mutually exclusive. */
+@container inheritance-tw (width < 76rem) {
+  :is(.article, .intake) > header > div > nav,
+  :is(.article, .intake) [data-site-brand] > div { display: none; }
+  :is(.article, .intake) > header button[aria-controls="mobile-site-menu"],
+  :is(.article, .intake) > nav[id="mobile-site-menu"] { display: flex; }
+  :is(.article, .intake) > [data-site-menu-shade] { display: block; }
+
+  :is(.article, .intake) [data-site-brand] {
+    min-width: 0;
+    max-width: calc(100% - 2.75rem);
+  }
+  :is(.article, .intake) [data-site-brand] > a { min-width: 0; }
+  :is(.article, .intake) [data-site-brand] img {
+    min-width: 0;
+    object-fit: contain;
+    object-position: left;
+  }
+  :is(.article, .intake) > nav[id="mobile-site-menu"] > div:last-child > div > div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@container inheritance-tw (width < 68rem) {
+  :is(.article, .intake) [data-site-links] {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+  }
+  :is(.article, .intake) [data-site-links] > div { min-width: 0; }
+  :is(.article, .intake) [data-site-links] > div:last-child {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+    gap: 1.5rem;
+  }
+  :is(.article, .intake) [data-group-links] {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  }
+  :is(.article, .intake) [data-group-links] p {
+    white-space: normal;
+    overflow: visible;
+  }
+}
+
+/* Keep one copy of each role and license. At narrow reading widths show
+   the column label next to its value while retaining the column headers. */
+@container inheritance-tw (width < 32rem) {
+  .article [data-inheritance-roles],
+  .article [data-inheritance-roles] :is(tbody, tr, td) { display: block; }
+  .article [data-inheritance-roles] thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+  }
+  .article [data-inheritance-roles] tbody tr + tr { margin-top: 1rem; }
+  .article [data-inheritance-roles] td + td { border-top: 0; }
+  .article [data-inheritance-roles] td > span { display: block; }
+  .article > main article > aside { flex-wrap: wrap; }
+  .intake [data-inheritance-form] :is(input, textarea, select) { min-width: 0; max-width: 100%; }
+}
+
+@container inheritance-tw (width < 22rem) {
+  :is(.article, .intake) [data-site-links] img { max-width: 100%; object-fit: contain; }
+  :is(.article, .intake) [data-site-links] > div:first-child > div:last-child { flex-wrap: wrap; }
+  .intake [data-inheritance-form] > div[id="contact-form"] > div { padding-inline: .625rem; }
+  .intake [data-inheritance-form] form :is(select, textarea, input:not([type="checkbox"])) { padding-inline: .375rem; }
+}

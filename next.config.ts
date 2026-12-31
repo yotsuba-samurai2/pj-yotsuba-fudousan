@@ -43,7 +43,14 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     const nonIndex = [{key:"X-Robots-Tag",value:INVESTOR_ROBOTS}];
+    const inheritancePreview = process.env.VERCEL_ENV === "preview" || process.env.NODE_ENV === "development"
+      || (!process.env.VERCEL_ENV && process.env.INHERITANCE_LOCAL_PREVIEW === "1");
     return [
+      ...(inheritancePreview ? ["/legal", "/legal/services/inheritance", "/legal/ryokin",
+        "/legal/contact", "/souzoku/taiwan", "/souzoku", "/contact"].map(path => ({
+        source: "/:locale(ja|en|zh|zh-tw)?" + path,
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      })) : []),
       {
         source: "/(.*)",
         headers: securityHeaders,

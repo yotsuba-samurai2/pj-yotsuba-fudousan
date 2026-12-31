@@ -16,6 +16,7 @@
 //   - 信頼マイクロコピー（代表直通・24時間受付）を全バリアント共通で表示（group-homeピラーの
 //     ctaLineNote確定文言と同趣旨。en/zh=監修前ドラフト）。
 //   - ボタン・コピー操作は CtaBandActions（client）に分離＝GA4クリック計測。office.tsはserver側のまま。
+import { intake } from "@/lib/legal/inheritance-intake";
 import {
   OFFICE,
   TENANT,
@@ -88,6 +89,8 @@ type Props = {
   subtext?: string;
   /** LINEボタンの表示文言のみ上書き。リンク先は維持する。 */
   lineLabel?: string;
+  /** Distinguish the shared group LINE from the selected recipient of the form. */
+  sharedLine?: boolean;
   /** CTA帯バリアント（2026-07-24）。省略時は従来のテナント既定 */
   variant?: CtaBandVariant;
   /**
@@ -111,6 +114,7 @@ export async function CtaBand({
   consultation,
   subtext,
   lineLabel,
+  sharedLine,
   variant,
   intent: intentProp,
   contactHref: contactHrefProp,
@@ -189,7 +193,7 @@ export async function CtaBand({
           ブロック対策）。内部リンク＝ここで1回だけ接頭辞付与（contactHrefと同じ規約） */}
       <CtaBandActions
         lineHref={addLocalePrefix("/line", locale)}
-        lineLabel={lineLabel ?? vLineLabel ?? l.line}
+        lineLabel={sharedLine ? intake[locale].line : lineLabel ?? vLineLabel ?? l.line}
         contactHref={contactHref}
         contactLabel={consultation?.label ?? l.contact}
         alternative={consultation?.alternative && {
@@ -200,7 +204,7 @@ export async function CtaBand({
         template={consultation?.intent === "gakku" ? SCHOOL_TEMPLATE[locale] : template}
         copyLabel={variant === "company" ? COMPANY_CTA[locale].copy : copyLabels.copy}
         copiedLabel={copyLabels.copied}
-        trustNote={TRUST_I18N[locale] ?? TRUST_I18N.ja}
+        trustNote={sharedLine ? undefined : TRUST_I18N[locale] ?? TRUST_I18N.ja}
       />
       <EmailContact locale={locale} location="cta_band" />
       <p className="mt-3 text-xs text-text-muted">

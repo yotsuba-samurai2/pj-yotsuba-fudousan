@@ -7,22 +7,34 @@ it("accepts explicit inheritance entries and never interprets arbitrary query da
   expect(inheritanceEntry({ intent: "souzoku-legal" })).toBe("inquiry");
   expect(inheritanceEntry({ intent: "souzoku-legal", guide: "legal.inheritance", request: "estimate" })).toBe("estimate");
   expect(inheritanceEntry({ intent: "souzoku-legal", guide: "legal.opening" })).toBe("conflict");
+  expect(inheritanceEntry({ intent: ["rental", "sale"] }, "realestate")).toBe("general");
   expect(inheritanceEntry({ intent: ["visa", "souzoku-legal"] })).toBe("conflict");
-  for (const intent of [undefined, "visa", "souzoku", "unknown"]) {
+  expect(inheritanceEntry({ intent: "souzoku" }, "realestate")).toBe("inquiry");
+  expect(inheritanceEntry({ intent: "souzoku" })).toBe("conflict");
+  expect(inheritanceEntry({ intent: "souzoku-legal" }, "realestate")).toBe("conflict");
+  expect(inheritanceEntry({ intent: "souzoku", guide: "legal.hiring" }, "realestate")).toBe("conflict");
+  expect(inheritanceEntry({ intent: "souzoku", listing: "abc" }, "realestate")).toBe("conflict");
+  expect(inheritanceEntry({ intent: "souzoku-legal", request: "other" })).toBe("conflict");
+  for (const intent of [undefined, "visa", "unknown"]) {
     expect(inheritanceEntry({ intent, request: "estimate" })).toBe("general");
   }
 });
 it("retains only public inheritance anchors and preset codes across languages", () => {
   expect(consultationLocaleSuffix("/legal/contact", "?intent=souzoku-legal&request=estimate&name=secret", "")).toBe("?intent=souzoku-legal&request=estimate");
+  expect(consultationLocaleSuffix("/contact", "?intent=souzoku&name=secret", "")).toBe("?intent=souzoku");
+  expect(consultationLocaleSuffix("/contact", "?intent=souzoku&guide=legal.hiring", "#contact-form")).toBe("");
+  expect(consultationLocaleSuffix("/legal/contact", "?intent=souzoku-legal&request=unknown", "")).toBe("");
+  expect(consultationLocaleSuffix("/contact", "?intent=souzoku&intent=sale", "")).toBe("");
+  expect(consultationLocaleSuffix("/legal/services/inheritance", "", "#fee-examples")).toBe("#fee-examples");
   expect(consultationLocaleSuffix("/legal/ryokin", "?q=secret", "#international")).toBe("#international");
   expect(consultationLocaleSuffix("/legal/services/inheritance", "", "#us-heirs")).toBe("#us-heirs");
   expect(consultationLocaleSuffix("/legal/ryokin", "", "#private")).toBe("");
 });
 it("validates inheritance options only for this office and category", () => {
   const input = { name: "Test", email: "test@example.invalid", message: "Sample", business: "legal", category: "souzoku-legal" };
-  const inheritance = { replyLocale: "zh-tw", request: "estimate" };
+  const inheritance = { replyLocale: "zh-tw", request: "estimate", consent: true };
   expect(contactSchema.parse({ ...input, inheritance })).toMatchObject({ inheritance });
-  expect(contactSchema.parse(input)).not.toHaveProperty("inheritance");
+  expect(contactSchema.safeParse(input).success).toBe(false);
   for (const change of [{ business: "labor" }, { business: "realestate" }, { category: "visa" },
     { inheritance: { ...inheritance, request: "other" } }, { inheritance: { ...inheritance, replyLocale: "unknown" } },
     { inheritance: { ...inheritance, to: "test@example.invalid" } }, { email: "" }]) {

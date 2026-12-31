@@ -48,10 +48,15 @@ for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
         expect(h.team).toContain("四葉不動産");
         if (locale === "ja") expect(h.team).toContain("四葉不動産が運営する「士業.com」");
         expect(html).not.toContain("士業ドットコム");
-        expect(html.match(/士業\.com/g)?.length).toBeGreaterThanOrEqual(3);
         expect(html).toContain(h.separate);
-        expect(html).toContain('href="https://www.samurai.co.jp/"');
-        expect(html).toContain('>https://www.samurai.co.jp/</span>');
+        const memberUrl = "https://www.samurai.co.jp/samurai/specialty/souzoku-yuigon";
+        expect(html).not.toContain('href="https://www.samurai.co.jp/"');
+        if (locale === "ja" || locale === "zh-tw") {
+          expect(html.split(memberUrl)).toHaveLength(2);
+          expect(html).toContain(locale === "ja" ? "相続に対応する専門家を探す" : "查找提供繼承服務的專業人士（日文）");
+        } else {
+          expect(html).not.toContain(memberUrl);
+        }
         expect(html.indexOf(h.timing)).toBeLessThan(html.indexOf('id="international"'));
         const visaLink = html.indexOf(`href="${prefix}/legal/services/visa"`);
         for (const [id, fee] of [["international", "international"], ["family-trust", "family-trust"], ["will", "planning"]]) {

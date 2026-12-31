@@ -39,8 +39,8 @@ const locales = [
   ["zh", "联系我们", "首页", "面包屑导航"],
 ] as const;
 const sites = [
-  { business: "realestate", base: "", page: () => RealestateContact({}), metadata: realestateMetadata },
-  { business: "legal", base: "/legal", page: LegalContact, metadata: legalMetadata },
+  { business: "realestate", base: "", page: () => RealestateContact({}), metadata: () => realestateMetadata({}) },
+  { business: "legal", base: "/legal", page: () => LegalContact({}), metadata: () => legalMetadata({}) },
   { business: "labor", base: "/labor", page: LaborContact, metadata: laborMetadata },
 ] as const;
 

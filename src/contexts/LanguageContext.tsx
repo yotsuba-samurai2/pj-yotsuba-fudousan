@@ -90,7 +90,9 @@ export function LanguageProvider({
     const formSuffix = consultationLocaleSuffix(basePath, window.location.search, window.location.hash);
     const newPath = addLocalePrefix(basePath, newLocale) + formSuffix;
 
-    if (basePath === "/legal/contact" && formSuffix.startsWith("?intent=souzoku-legal")) {
+    const isInheritance = (basePath === "/legal/contact" && formSuffix.startsWith("?intent=souzoku-legal"))
+      || (basePath === "/contact" && formSuffix.startsWith("?intent=souzoku"));
+    if (isInheritance) {
       switchInheritanceLanguage(newPath.split("#")[0]);
     }
 
@@ -99,7 +101,7 @@ export function LanguageProvider({
 
     // 言語を一巡すると App Router が既訪問の URL に #contact-form を重ね、
     // 次の切替で選択が消える。種別を指定した不動産フォームだけ通常遷移にする。
-    if (basePath === "/contact" && formSuffix) {
+    if (basePath === "/contact" && formSuffix && !isInheritance) {
       window.location.assign(newPath);
       return;
     }
