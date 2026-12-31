@@ -120,14 +120,26 @@ describe("only verified contextual links", () => {
     },
   };
 
-  it("keeps just the reviewed Japanese directory and marks its language", () => {
-    const html = render(<InheritanceLinks locale="zh-tw" purposes={purposes} />);
+  it.each([
+    ["ja", "/samurai/specialty/souzoku-yuigon", "ja", "相続に対応する専門家を探す"],
+    ["zh-tw", "/zh-tw", "zh-TW", "查找提供繼承服務的專業人士"],
+    ["zh", "/zh", "zh-CN", "查找提供继承服务的专业人士"],
+    ["en", "/en", "en", "Find an inheritance professional"],
+  ] as const)("opens the same-language inheritance directory for %s", (locale, path, lang, label) => {
+    const html = render(<InheritanceLinks locale={locale} purposes={purposes} />);
     expect(html.match(/<a /g)).toHaveLength(1);
-    expect(html).toContain("https://www.samurai.co.jp/samurai/specialty/souzoku-yuigon");
-    expect(html).toContain("查找提供繼承服務的專業人士（日文）");
+    expect(html).toContain('href="https://www.samurai.co.jp' + path + '"');
+    expect(html.toLowerCase()).toContain('hreflang="' + lang.toLowerCase() + '"');
+    expect(html).toContain(label);
+    expect(html).not.toContain("（日文）");
     expect(html).toContain("四葉不動産株式会社");
     expect(html).toContain('/yotsuba/samurai.svg');
-    expect(render(<InheritanceLinks locale="ja" purposes={["seal", "will"]} />)).toBe("");
+    expect(render(<InheritanceLinks locale={locale} purposes={["seal", "will"]} />)).toBe("");
+  });
+
+  it("does not substitute Japanese when the requested directory is withdrawn", () => {
+    const publications = { members: { ja: fixtures.members!.ja } };
+    expect(render(<InheritanceLinks locale="zh-tw" purposes={purposes} publications={publications} />)).toBe("");
   });
 
   it("matches language and purpose, and displays the logo and the action in one link", () => {
