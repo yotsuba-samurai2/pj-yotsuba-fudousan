@@ -91,12 +91,13 @@ export function sendOfficeNotification(i: MailInquiry, attempt = 0): Promise<Sen
   const retry = i.inheritance && attempt !== 0;
   const pending = retry && resending.get(key);
   if (pending) return pending;
+  const hint = i.rows.some(r => r.label === "受付の目印") ? " 【営業・提携候補／要確認】" : "";
   const result = send({
     from: `${i.businessLabel} <${FROM_EMAIL}>`,
     to: i.inheritance ? i.inheritance.recipient : NOTIFY_TO,
     subject: i.inheritance
-      ? `【相続${i.inheritance.business === "legal" ? "書類" : "物件"}・受付 ${i.receiptNo}】${i.businessLabel}｜${i.categoryLabel}`
-      : `【受付 ${i.receiptNo}】${i.categoryLabel} - ${i.name}様`,
+      ? `【相続${i.inheritance.business === "legal" ? "書類" : "物件"}・受付 ${i.receiptNo}】${hint}${i.businessLabel}｜${i.categoryLabel}`
+      : `【受付 ${i.receiptNo}】${hint}${i.categoryLabel} - ${i.name}様`,
     ...(i.email ? { replyTo: i.email } : {}),
     html: officeNotificationHtml(i),
   }, key);

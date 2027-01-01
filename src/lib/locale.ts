@@ -1,4 +1,5 @@
 import { inheritanceEntry } from "@/lib/legal/inheritance-intake";
+import { qaEntry } from "@/lib/shared/qa-origin";
 import type { LangCode } from "@/config/languages";
 
 export const DEFAULT_LOCALE: LangCode = "ja";
@@ -65,7 +66,9 @@ export function consultationLocaleSuffix(base: string, search: string, hash: str
     const entry = inheritanceEntry(fields, office);
     if (entry === "conflict") return "";
     if (entry !== "general") {
+      const origin = qaEntry(query, office);
       return (office === "realestate" ? "?intent=souzoku" : "?intent=souzoku-legal")
+        + (origin ? "&qa=" + origin.code : "")
         + (entry === "estimate" ? "&request=estimate" : "") + (hash === "#contact-form" ? hash : "");
     }
   }

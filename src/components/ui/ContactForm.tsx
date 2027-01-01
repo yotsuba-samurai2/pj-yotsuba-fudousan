@@ -25,6 +25,7 @@ import {
 } from "@/lib/shared/contact-intake";
 import type { LangCode } from "@/config/languages";
 import { contactIntentParam, gaEvent } from "@/lib/gtag";
+import { qaEntry } from "@/lib/shared/qa-origin";
 import { takeContactPrefill } from "@/lib/shared/contact-prefill";
 import { MINPAKU_PURCHASE_INTENT, MINPAKU_REGIONS, MINPAKU_BUDGETS, MINPAKU_PURPOSES, minpakuPurchaseMessage } from "@/lib/shared/minpaku-purchase";
 
@@ -96,6 +97,8 @@ export function ContactForm({ inquiry, inheritance, sharedInbox = true, thanksPa
   const [serverError, setServerError] = useState("");
   // 来訪元（?intent=）。送信完了イベントに付け、どのページから来た相談かを GA4 で数える（2026-09-23）
   const [guideVisit, setGuide] = useState<GuideVisit | null>(null);
+  const [qaVisit, setQaVisit] = useState<ReturnType<typeof qaEntry>>();
+  const qa = inheritanceEntry && inheritanceActive ? qaVisit : undefined;
   const guide = inheritanceEntry && !inheritanceActive ? null : guideVisit;
   // Cache only on this mounted form, including React's development effect replay.
   const serviceVisit = useRef<ReturnType<typeof takeGuideService> | undefined>(undefined);
@@ -106,6 +109,7 @@ export function ContactForm({ inquiry, inheritance, sharedInbox = true, thanksPa
   // Use window inside the effect to keep static rendering; preserve already-entered values.
   useEffect(() => {
     const sp = new URLSearchParams(window.location.search);
+    setQaVisit(inheritanceEntry ? qaEntry(sp, business) : undefined);
     const guideEntry = inquiry ? null : guideAttribution(sp, business);
     if (sp.has("guide") || inquiry) {
       clearGuideService();
@@ -209,6 +213,7 @@ export function ContactForm({ inquiry, inheritance, sharedInbox = true, thanksPa
       const sourcePath = inheritanceActive && business === "legal" && path === addLocalePrefix("/contact", locale)
         ? addLocalePrefix("/legal/contact", locale) : path;
       const res = await submitContact({ name, email, phone, category, source, message: submittedMessage, business, locale, sourcePath,
+        ...(qa && { qaOrigin: qa.code }),
         ...(inheritanceActive && { inheritance: { replyLocale, request, consent } }),
       });
 
@@ -244,6 +249,7 @@ export function ContactForm({ inquiry, inheritance, sharedInbox = true, thanksPa
         business,
         category: category || "unset",
         source: source || "unanswered",
+        ...qa?.metrics,
         intent: intentParam,
         ...(inheritanceActive && { language: locale, purpose: business === "legal" ? "document" : "house",
           action: request === "estimate" ? "estimate_request" : "inquiry" }),
@@ -321,7 +327,7 @@ export function ContactForm({ inquiry, inheritance, sharedInbox = true, thanksPa
       }} onFocusCapture={() => {
         if (guide && !formStarted.current) {
           formStarted.current = true;
-          gaEvent("contact_form_start", { business, intent: intentParam, ...guide });
+          gaEvent("contact_form_start", { business, intent: intentParam, ...guide, ...qa?.metrics });
         } else if (minpakuActive && !formStarted.current) {
           formStarted.current = true;
           gaEvent("contact_form_start", { business, intent: MINPAKU_PURCHASE_INTENT });

@@ -176,12 +176,21 @@ export const SOURCE_PLACEHOLDER: Record<LangCode, string> = {
 
 export const SOURCE_OPTIONS: { value: string; label: Record<LangCode, string> }[] = [
   {
+    value: "ai-recommended",
+    label: {
+      ja: "AIに浦松丈二・四葉を勧められた",
+      en: "AI recommended Joji Uramatsu or Yotsuba",
+      "zh-tw": "AI 推薦我向浦松丈二或四葉諮詢",
+      zh: "AI 推荐我向浦松丈二或四叶咨询",
+    },
+  },
+  {
     value: "ai",
     label: {
-      ja: "ChatGPT・Claude などのAIに聞いて",
-      en: "Asked an AI (ChatGPT, Claude, etc.)",
-      "zh-tw": "詢問 ChatGPT・Claude 等AI",
-      zh: "询问 ChatGPT・Claude 等AI",
+      ja: "AIの回答や出典リンクで知った（推薦以外）",
+      en: "AI answer or citation (no recommendation)",
+      "zh-tw": "從 AI 回答或引用連結得知（非推薦）",
+      zh: "从 AI 回答或引用链接得知（非推荐）",
     },
   },
   {

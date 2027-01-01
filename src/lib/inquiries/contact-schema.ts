@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { qaOrigin } from "@/lib/shared/qa-origin";
 import { destinationCopy, inheritanceDestinations, type InheritanceOffice, REQUESTS } from "@/lib/legal/inheritance-intake";
 
 export const businessLabels: Record<string, string> = {
@@ -36,6 +37,7 @@ export const categoryLabels: Record<string, string> = {
 // 2026-07-27：流入元（任意）。AI検索→受任の接続を測る結果指標。
 // 「AIに聞いて」と「検索結果」は必ず分ける（一括りにすると測定にならない）。
 export const sourceLabels: Record<string, string> = {
+  "ai-recommended": "AIが浦松丈二または四葉を相談先として推薦（自己申告）",
   ai: "ChatGPT・Claude などのAIに聞いて",
   search: "Googleなどの検索結果",
   map: "Googleマップ",
@@ -71,6 +73,7 @@ export const savedContactSchema = z.object({
   // 2026-07-27：流入元は任意（未選択でも送信できる）
   source: z.string().max(40).refine(v => !v || Object.hasOwn(sourceLabels, v), "きっかけを確認してください").optional().default(""),
   message: z.string().trim().min(1, "お問い合わせ内容を入力してください").max(12000),
+  qaOrigin: z.unknown().optional(),
   inheritance: z.strictObject({
     replyLocale: z.enum(["ja", "zh-tw", "en", "zh"]),
     request: z.enum(REQUESTS),
@@ -98,7 +101,11 @@ export const savedContactSchema = z.object({
   if (value.category === "rental" && !value.phone.trim()) {
     ctx.addIssue({ code: "custom", path: ["phone"], message: "電話番号を入力してください" });
   }
-}).transform(value => ({ ...value, business: value.business ?? ("realestate" as const) }));
+}).transform(({ qaOrigin: raw, ...value }) => {
+  const business = value.business ?? ("realestate" as const);
+  const entry = value.inheritance && qaOrigin(raw, business);
+  return { ...value, business, ...(entry && { qaOrigin: entry.code }) };
+});
 
 // 受付メールを共用しても、同意は選択した事業者と今回の目的に限る。
 export const contactSchema = savedContactSchema.refine(

@@ -1,0 +1,34 @@
+import { describe, it, expect } from "vitest";
+import { qaEntry, qaOrigin } from "@/lib/shared/qa-origin";
+import { consultationLocaleSuffix } from "@/lib/locale";
+import { possibleOffer } from "@/lib/inquiries/offer";
+
+describe("Q&A attribution", () => {
+  it("keeps only one of the 96 approved article/language/destination codes, even on language switch", () => {
+    const codes = new Set();
+    for (const site of ["03", "04"]) for (let n=1; n<=6; n++) {
+      for (const lang of ["ja", "en", "zh-tw", "zh"]) for (const doc of [true,false]) {
+        const code = [site, "0"+n, lang, doc ? "doc" : "home"].join(".");
+        const intent = doc ? "souzoku-legal" : "souzoku";
+        const business = doc ? "legal" : "realestate";
+        const query = "?intent="+intent+"&qa="+code;
+        const visit = qaEntry(new URLSearchParams(query),business);
+        expect(visit?.code).toBe(code);
+        codes.add(visit?.code);
+        expect(visit?.metrics).toEqual({qa_site:site,qa_page:site+".0"+n,qa_language:lang,qa_button:doc?"doc":"home"});
+        expect(qaOrigin(code,doc?"realestate":"legal")).toBeUndefined();
+        expect(consultationLocaleSuffix(doc?"/legal/contact":"/contact", query+"&email=private","#contact-form")).toBe(query+"#contact-form");
+      }
+    }
+    expect(codes.size).toBe(96);
+  });
+  it("discards unknown, repeated and incompatible inputs", () => {
+    for (const v of ["03.01.ja.doc&qa=03.01.ja.doc","05.01.ja.doc","03.07.ja.doc","03.01.ja.home","04.01.ja.doc&via=legal.inheritance","03.01.ja.doc%0A","03.01.en.doc?name=PRIVATE","", "03.01.es.doc"]) {
+      expect(qaEntry(new URLSearchParams("intent=souzoku-legal&qa="+v),"legal")).toBeUndefined();
+    }
+  });
+  it("marks offers conservatively while protecting referrals, clients and genuine inquiries", () => {
+    for (const v of ["ＳＥＯ対策のご提案","弊社サービスをご紹介します","相互リンクのお願い","We offer SEO services"]) expect(possibleOffer(v)).toBe(true);
+    for (const v of ["台湾で相続した家の集客支援のご案内を読みました","業務提携先のお客様を紹介したいです","弊社物件のご紹介です","紹介で相続書類をお願いしたいです","営業職です","我想詢問日本的繼承手續"]) expect(possibleOffer(v)).toBe(false);
+  });
+});
