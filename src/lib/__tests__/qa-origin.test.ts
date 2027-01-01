@@ -4,9 +4,9 @@ import { consultationLocaleSuffix } from "@/lib/locale";
 import { possibleOffer } from "@/lib/inquiries/offer";
 
 describe("Q&A attribution", () => {
-  it("keeps only one of the 96 approved article/language/destination codes, even on language switch", () => {
+  it("keeps only one of the 112 approved article/language/destination codes, even on language switch", () => {
     const codes = new Set();
-    for (const site of ["03", "04"]) for (let n=1; n<=6; n++) {
+    for (const site of ["03", "04"]) for (const n of [1, 2, 3, 4, 5, 6, site === "03" ? 8 : 7]) {
       for (const lang of ["ja", "en", "zh-tw", "zh"]) for (const doc of [true,false]) {
         const code = [site, "0"+n, lang, doc ? "doc" : "home"].join(".");
         const intent = doc ? "souzoku-legal" : "souzoku";
@@ -20,7 +20,10 @@ describe("Q&A attribution", () => {
         expect(consultationLocaleSuffix(doc?"/legal/contact":"/contact", query+"&email=private","#contact-form")).toBe(query+"#contact-form");
       }
     }
-    expect(codes.size).toBe(96);
+    expect(codes.size).toBe(112);
+    expect(qaOrigin("03.08.en.doc", "legal")?.label).toContain("銀行2行に出す法定相続情報一覧図");
+    expect(qaOrigin("04.07.zh-tw.home", "realestate")?.label).toContain("印鑑証明書の通数と用途");
+    expect(qaOrigin("04.08.ja.home", "realestate")).toBeUndefined();
   });
   it("discards unknown, repeated and incompatible inputs", () => {
     for (const v of ["03.01.ja.doc&qa=03.01.ja.doc","05.01.ja.doc","03.07.ja.doc","03.01.ja.home","04.01.ja.doc&via=legal.inheritance","03.01.ja.doc%0A","03.01.en.doc?name=PRIVATE","", "03.01.es.doc"]) {
