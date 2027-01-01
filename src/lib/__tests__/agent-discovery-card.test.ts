@@ -12,6 +12,23 @@ describe("public business discovery cards", () => {
     expect(readFileSync(`public/.well-known/${name}`, "utf8")).toBe(serializeAgentDiscoveryCard());
   });
 
+  it("retains localized inheritance contacts and all five partner cards on regeneration", () => {
+    const prefixes = { ja: "", en: "/en", "zh-Hant": "/zh-tw", "zh-Hans": "/zh" };
+    expect([...card.contentLanguages].sort()).toEqual(Object.keys(prefixes).sort());
+    for (const [locale, prefix] of Object.entries(prefixes)) {
+      expect(card.contact.byLanguage).toHaveProperty(
+        [locale, "page"], `https://luck428.com${prefix}/legal/services/inheritance`,
+      );
+    }
+    expect(card.relatedCards.map(({ url }) => url).sort()).toEqual([
+      "https://www.samurai.co.jp/.well-known/agent-card.json",
+      "https://taiwan.luck428.com/.well-known/agent-card.json",
+      "https://japaninheritance.com/.well-known/agent-card.json",
+      "https://japaninheritance.com/taiwan/agent-card.json",
+      "https://luck428gyosei.com/.well-known/agent-card.json",
+    ].sort());
+  });
+
   it("links three independent entities with the HTML entity IDs", () => {
     expect(card.entities.person["@id"]).toBe(PERSON_ID);
     expect(card.entities.organizations.map((org) => org["@id"])).toEqual([
