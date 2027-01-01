@@ -1,3 +1,5 @@
+import { overseasContact, references } from "@/lib/legal/overseas-contact";
+import { profile, profilePaths } from "@/lib/uramatsu-inheritance";
 import Image from "next/image";
 import { InheritanceFeeExamples } from "../../ryokin/InheritanceFees";
 import { InheritanceLinks, ProfessionalInquiry } from "@/components/legal/InheritanceLinks";
@@ -98,6 +100,7 @@ export default async function Page() {
   const locale = await getRequestLocale();
   const c = COPY[locale] ?? COPY.ja;
   const g = guide[locale];
+  const contact = overseasContact[locale];
   const t = intake[locale];
   const office = destinationCopy(locale, "legal");
   const local = (path: string) => addLocalePrefix(path, locale);
@@ -201,6 +204,25 @@ export default async function Page() {
             </div>
           </section>
 
+          <article id="tax-administrator" className="scroll-mt-24 rounded-xl border border-border p-5 sm:p-7">
+            <H2>{contact.title}</H2>
+            <p className="mt-3 font-medium">{contact.lead}</p>
+            <h3 className="mt-5">{contact.column}</h3>
+            <p className="mt-2">{contact.example}</p>
+            <h3 className="mt-5">{contact.q1}</h3>
+            <p className="mt-2">{contact.a1}</p>
+            <h3 id="domestic-contact" className="mt-5 scroll-mt-24">{contact.q2}</h3>
+            <p className="mt-2">{contact.a2}</p>
+            <p className="mt-5 border-t border-border pt-4">{contact.next}</p>
+            <Link className={link} href={local(INHERITANCE_CONTACT)}>{g.ask} →</Link>
+            <p className="mt-3 text-sm text-text-muted">{({ ja: "出典確認日", "zh-tw": "資料查閱日期", zh: "资料查阅日期", en: "Sources checked" } as const)[locale]} <time dateTime="2027-01-01">2027-01-01</time></p>
+            <ul className="mt-3 flex flex-wrap gap-x-5">
+              {references.map((url, i) => (
+                <li key={url}><a className={link} href={url} hrefLang="ja" rel="noreferrer">{contact.sources[i]}</a></li>
+              ))}
+            </ul>
+          </article>
+
           <section id="home" className="rounded-xl bg-primary-tint p-5 sm:p-7">
             <H2>{g.home}</H2>
             <dl className="my-4 space-y-3">
@@ -240,8 +262,8 @@ export default async function Page() {
             <p className="mt-2">{g.terms}</p>
             <p className="my-4 text-sm text-text-muted">{g.disclaimer}</p>
             <p><Link className={link} href={guideHref(local("/about/uramatsu"))}>浦松丈二 · 四葉行政書士事務所</Link></p>
-            <a className={link} href="https://www.samurai.co.jp/samurai/reserve/uramatsu-joji" hrefLang="ja" rel="noreferrer">
-              {office.profile}
+            <a className={link} href={profilePaths(locale).samurai} hrefLang={locale === "zh" ? "zh-CN" : locale} rel="noreferrer">
+              {profile[locale].booking}
             </a>
           </section>
         </div>
