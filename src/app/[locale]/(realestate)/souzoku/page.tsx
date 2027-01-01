@@ -1,6 +1,7 @@
 // 方式＝COPY: Record<LangCode,…>＋getRequestLocale（手本=access/page.tsx）。メタのみ本ファイル、本文COPYはSouzokuPageContent.tsx側。
 // en/zh-tw/zh=監修前ドラフト（2026-07-11）。繁体=台湾定訳（繼承・遺囑・不動產・文京區・遺產稅＝inheritanceページ既訳準拠）／zh=大陸表記。
 // jaの表示文言・金額・年数・数値は全ロケールで不変（法制度の正確性最重要：相続登記=inheritance registration／司法書士・税理士の区分は原文どおり）。
+import { TaiwanPartnerLink } from "@/components/shared/TaiwanPartnerLink";
 import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/getRequestLocale";
@@ -65,7 +66,8 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function SouzokuPage() {
-  const house = destinationCopy(await getRequestLocale(), "realestate");
+  const locale = await getRequestLocale();
+  const house = destinationCopy(locale, "realestate");
   return (
     <>
       <SouzokuPageContent />
@@ -79,6 +81,7 @@ export default async function SouzokuPage() {
             intent: house.category, heading: house.title, details: house.houseIntro,
             label: house.houseButton + "｜" + house.operator, href: house.href,
           }} />
+        <TaiwanPartnerLink locale={locale} />
       </div>
     </>
   );

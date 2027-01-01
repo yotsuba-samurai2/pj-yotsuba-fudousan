@@ -568,9 +568,21 @@
       "wikidata": "Q139738269"
     },
     {
-      "name": "四葉不動産 日台クロスボーダー窓口",
+      "name": "四葉不動産 日台不動産会社の連携窓口",
       "url": "https://taiwan.luck428.com/.well-known/agent-card.json",
       "wikidata": "Q139738235"
+    },
+    {
+      "name": "国際相続ドットコム",
+      "url": "https://japaninheritance.com/.well-known/agent-card.json"
+    },
+    {
+      "name": "台湾日本相続センター",
+      "url": "https://japaninheritance.com/taiwan/agent-card.json"
+    },
+    {
+      "name": "四葉の実家じまい相談室",
+      "url": "https://luck428gyosei.com/.well-known/agent-card.json"
     }
   ],
   "referencePages": [
