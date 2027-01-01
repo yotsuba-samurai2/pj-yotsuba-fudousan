@@ -15,6 +15,7 @@ import { consultationCopy } from "@/lib/shared/consultation-copy";
 import { CtaBand } from "@/components/shared/CtaBand";
 import { getColumnIllustrationAlt, resolveColumnIllustration } from "@/lib/column-illustrations";
 import { getColumnConsultWindows } from "@/lib/column-consult-windows";
+import { TaiwanInheritanceQuestions } from "@/components/column/TaiwanInheritanceQuestions";
 import { RelatedConsultWindows } from "@/components/column/RelatedConsultWindows";
 
 import LegalColumnDetailContent from "./LegalColumnDetailContent";
@@ -109,6 +110,7 @@ export default async function LegalColumnDetailPage({ params }: Props) {
         illustration={illustration}
         afterBody={
           <>
+            <TaiwanInheritanceQuestions slug={slug} locale={locale} />
             <InheritanceExternalReading slug={slug} locale={locale} />
             {consultWindows && <RelatedConsultWindows windows={consultWindows} />}
           </>
