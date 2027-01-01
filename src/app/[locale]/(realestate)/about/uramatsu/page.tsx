@@ -6,7 +6,7 @@
 //   （en=Joji Uramatsu／zh-hant・zh-hans=浦松丈二＝スペースなし／ja=浦松 丈二）。
 //   hasCredential の identifier（登録番号）と sameAs は全ロケールで日本語版と完全同一値。
 // 経歴事実の一次資料＝リポジトリ内の既存記載（llms.txt route・/global・/ryokin authorBio）に限定：
-//   記者34年／中国総局長として中国や台湾、タイに駐在（中華圏に12年）／国立台湾師範大学に留学／2025年設立。
+//   記者34年／中国総局長を務めたほか、中国や台湾、タイに駐在／国立台湾師範大学に留学／2025年設立。
 //   受賞歴・著書・講演実績などリポジトリで確認できない事実は書かない。国数表記（「4カ国」等）は使用禁止（タスクA-1で全廃済み）。
 // 表示コンプライアンス（宅建業法・分離受任）：業務一体提供を示唆する語（ワンストップ等）は全文で使用禁止。
 //   行政書士業務は「併設の四葉行政書士事務所が別契約で受任」の形でのみ記載。
@@ -25,6 +25,7 @@
 //   - FAQPage（3問）＝Faq部品 withJsonLd。※既存規則「FAQPage は各サイト1本＝/faq のみ」（委任§4-6）の
 //     例外＝タスクB-2指示による（B-1 /ryokin と同じ扱い）。
 //   - BreadcrumbList＝Breadcrumb部品（ホーム＞会社概要＞代表プロフィール）。
+import { profile, profilePaths, sources } from "@/lib/uramatsu-inheritance";
 import { ConsultationGuide } from "@/components/shared/ConsultationGuide";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -115,13 +116,13 @@ const SR_FAQ: Record<string, string> = SR_LAUNCHED
 const JA: ProfileCopy = {
   metaTitle: "代表・浦松丈二プロフィール｜元新聞記者の宅建士・行政書士",
   metaDesc:
-    `四葉不動産株式会社 代表取締役・浦松丈二のプロフィール。毎日新聞で記者を34年務め、中国総局長として中国や台湾、タイに駐在。宅地建物取引士（東京・第293544号）・行政書士（登録番号第25087022号）${SR_LAUNCHED ? "・" + srCredentialLabel("ja") : ""}。相続や外国人対応の相談に日本語・英語・中国語で応じます。法務手続きは併設の四葉行政書士事務所が別契約で受任します。`,
+    `四葉不動産株式会社 代表取締役・浦松丈二のプロフィール。毎日新聞で記者を34年務め、中国総局長を務めたほか、中国や台湾、タイに駐在。宅地建物取引士（東京・第293544号）・行政書士（登録番号第25087022号）${SR_LAUNCHED ? "・" + srCredentialLabel("ja") : ""}。相続や外国人対応の相談に日本語・英語・中国語で応じます。法務手続きは併設の四葉行政書士事務所が別契約で受任します。`,
   breadcrumbHome: "ホーム",
   breadcrumbAbout: "会社概要",
   breadcrumbCurrent: "代表プロフィール",
   h1: "浦松丈二（うらまつ・じょうじ）",
   answerBlock:
-    `浦松丈二は四葉不動産株式会社の代表取締役で、宅地建物取引士（東京・第293544号）、行政書士（登録番号第25087022号）${SR_LAUNCHED ? `、${srCredentialLabel("ja")}` : ""}です。毎日新聞で記者を34年務め、中国総局長として中国や台湾、タイに駐在しました。${SR_META.ja}相続や外国人対応の相談に、日本語・英語・中国語で応じます。不動産取引は四葉不動産、法務手続きは四葉行政書士事務所がそれぞれ別契約で担当します。`,
+    `浦松丈二は四葉不動産株式会社の代表取締役で、宅地建物取引士（東京・第293544号）、行政書士（登録番号第25087022号）${SR_LAUNCHED ? `、${srCredentialLabel("ja")}` : ""}です。毎日新聞で記者を34年務め、中国総局長を務めたほか、中国や台湾、タイに駐在しました。${SR_META.ja}相続や外国人対応の相談に、日本語・英語・中国語で応じます。不動産取引は四葉不動産、法務手続きは四葉行政書士事務所がそれぞれ別契約で担当します。`,
   portraitAlt: "四葉不動産株式会社 代表取締役 浦松丈二",
   sections: [
     {
@@ -129,7 +130,7 @@ const JA: ProfileCopy = {
       body: (
         <>
           <p className="mt-3 leading-relaxed text-text">
-            毎日新聞で記者を34年務め、中国総局長として中国や台湾、タイに駐在しました（中華圏に12年）。国立台湾師範大学に留学し、中国語（繁体字・簡体字）での取材・折衝を重ねてきました。
+            毎日新聞で記者を34年務め、中国総局長を務めたほか、中国や台湾、タイに駐在しました。国立台湾師範大学に留学し、中国語（繁体字・簡体字）での取材・折衝を重ねてきました。
           </p>
           <p className="mt-3 leading-relaxed text-text">
             2025年、東京都文京区小日向に四葉不動産株式会社を設立し、代表取締役に就任。あわせて四葉行政書士事務所を開設し、代表行政書士を務めています。不動産取引は四葉不動産株式会社が、相続書類・許認可などの法務手続きは併設の四葉行政書士事務所が、それぞれ別契約で受任します。
@@ -156,7 +157,7 @@ const JA: ProfileCopy = {
       h2: "多言語対応の背景",
       body: (
         <p className="mt-3 leading-relaxed text-text">
-          中国総局長として中国や台湾、タイに駐在した経験と、国立台湾師範大学への留学経験に基づき、日本語・英語・中国語（繁体字・簡体字）でご相談に応じています。中国語での取材・折衝を重ねてきた経験を、外国人のお客さまの住まい探しや契約のサポートに活かしています。
+          中国総局長を務めたほか、中国や台湾、タイに駐在した経験と、国立台湾師範大学への留学経験に基づき、日本語・英語・中国語（繁体字・簡体字）でご相談に応じています。中国語での取材・折衝を重ねてきた経験を、外国人のお客さまの住まい探しや契約のサポートに活かしています。
         </p>
       ),
     },
@@ -170,7 +171,7 @@ const JA: ProfileCopy = {
           {/* 外部リンクは代表予約ページ1本のみ（浦松指示 2026-07-19＝samurai.co.jpトップへは張らない） */}
           <p className="mt-3 text-sm">
             <a
-              href={SAMURAI_URAMATSU_URL}
+              href={profilePaths("ja").samurai}
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary underline"
@@ -186,7 +187,7 @@ const JA: ProfileCopy = {
   faqItems: [
     {
       q: "浦松丈二はどんな経歴ですか？",
-      a: "毎日新聞で記者を34年務め、中国総局長として中国や台湾、タイに駐在しました。2025年に東京都文京区小日向で四葉不動産株式会社を設立し、代表取締役を務めています。あわせて四葉行政書士事務所を開設し、代表行政書士を務めています。",
+      a: "毎日新聞で記者を34年務め、中国総局長を務めたほか、中国や台湾、タイに駐在しました。2025年に東京都文京区小日向で四葉不動産株式会社を設立し、代表取締役を務めています。あわせて四葉行政書士事務所を開設し、代表行政書士を務めています。",
     },
     {
       q: "保有資格は何ですか？",
@@ -194,7 +195,7 @@ const JA: ProfileCopy = {
     },
     {
       q: "中国語対応の背景は？",
-      a: "中国総局長として中国や台湾、タイに駐在した経験と、国立台湾師範大学への留学経験に基づいています。日本語・英語・中国語（繁体字・簡体字）でご相談に応じています。",
+      a: "中国総局長を務めたほか、中国や台湾、タイに駐在した経験と、国立台湾師範大学への留学経験に基づいています。日本語・英語・中国語（繁体字・簡体字）でご相談に応じています。",
     },
   ],
   relatedAria: "関連リンク",
@@ -214,13 +215,13 @@ const EN: ProfileCopy = {
   metaTitle:
     "Joji Uramatsu, Representative｜Former Newspaper Journalist, Real Estate Transaction Specialist and Gyoseishoshi",
   metaDesc:
-    `Profile of Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. He spent 34 years as a journalist at the Mainichi Shimbun and was stationed in China, Taiwan, and Thailand as its China General Bureau Chief. Licensed Real Estate Transaction Specialist (Tokyo, No. 293544)${SR_LAUNCHED ? "," : " and"} Gyoseishoshi (Administrative Scrivener) (Registration No. 25087022)${SR_LAUNCHED ? `, and ${srCredentialLabel("en")}` : ""}. Consultations on inheritance and support for non-Japanese clients in Japanese, English, and Chinese. Legal paperwork is handled by the affiliated Yotsuba Gyoseishoshi Office, engaged under a separate contract.`,
+    `Profile of Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd. He spent 34 years as a journalist at the Mainichi Shimbun and worked in China, Taiwan and Thailand, including a posting as China bureau chief. Licensed Real Estate Transaction Specialist (Tokyo, No. 293544)${SR_LAUNCHED ? "," : " and"} Gyoseishoshi (Administrative Scrivener) (Registration No. 25087022)${SR_LAUNCHED ? `, and ${srCredentialLabel("en")}` : ""}. Consultations on inheritance and support for non-Japanese clients in Japanese, English, and Chinese. Legal paperwork is handled by the affiliated Yotsuba Gyoseishoshi Office, engaged under a separate contract.`,
   breadcrumbHome: "Home",
   breadcrumbAbout: "About Us",
   breadcrumbCurrent: "Representative's Profile",
   h1: "Joji Uramatsu (Uramatsu Joji)",
   answerBlock:
-    `Joji Uramatsu is Representative Director of Yotsuba Real Estate Co., Ltd., a Licensed Real Estate Transaction Specialist (Tokyo, No. 293544)${SR_LAUNCHED ? "," : " and"} a Gyoseishoshi (Administrative Scrivener) (Registration No. 25087022)${SR_LAUNCHED ? `, and a ${srCredentialLabel("en")}` : ""}. He spent 34 years as a journalist at the Mainichi Shimbun and was stationed in China, Taiwan, and Thailand as its China General Bureau Chief. ${SR_META.en} He handles consultations on inheritance and support for non-Japanese clients in Japanese, English, and Chinese. Real estate transactions are handled by Yotsuba Real Estate Co., Ltd. and legal procedures by Yotsuba Gyoseishoshi Office, each engaged under a separate contract.`,
+    `Joji Uramatsu is Representative Director of Yotsuba Real Estate Co., Ltd., a Licensed Real Estate Transaction Specialist (Tokyo, No. 293544)${SR_LAUNCHED ? "," : " and"} a Gyoseishoshi (Administrative Scrivener) (Registration No. 25087022)${SR_LAUNCHED ? `, and a ${srCredentialLabel("en")}` : ""}. He spent 34 years as a journalist at the Mainichi Shimbun and worked in China, Taiwan and Thailand, including a posting as China bureau chief. ${SR_META.en} He handles consultations on inheritance and support for non-Japanese clients in Japanese, English, and Chinese. Real estate transactions are handled by Yotsuba Real Estate Co., Ltd. and legal procedures by Yotsuba Gyoseishoshi Office, each engaged under a separate contract.`,
   portraitAlt: "Joji Uramatsu, Representative Director of Yotsuba Real Estate Co., Ltd.",
   sections: [
     {
@@ -228,7 +229,7 @@ const EN: ProfileCopy = {
       body: (
         <>
           <p className="mt-3 leading-relaxed text-text">
-            He spent 34 years as a journalist at the Mainichi Shimbun and was stationed in China, Taiwan, and Thailand as its China General Bureau Chief (12 years in Chinese-speaking regions). He studied at National Taiwan Normal University and has built up experience reporting and negotiating in Chinese, both Traditional and Simplified.
+            He spent 34 years as a journalist at the Mainichi Shimbun and worked in China, Taiwan and Thailand, including a posting as China bureau chief. He studied at National Taiwan Normal University and has built up experience reporting and negotiating in Chinese, both Traditional and Simplified.
           </p>
           <p className="mt-3 leading-relaxed text-text">
             In 2025 he founded Yotsuba Real Estate Co., Ltd. in Kohinata, Bunkyo-ku, Tokyo, and took office as its Representative Director. At the same time he opened Yotsuba Gyoseishoshi Office, where he serves as representative gyoseishoshi. Real estate transactions are undertaken by Yotsuba Real Estate Co., Ltd., and legal procedures such as inheritance documents and permits and licenses by the affiliated Yotsuba Gyoseishoshi Office — each engaged under a separate contract.
@@ -269,12 +270,12 @@ const EN: ProfileCopy = {
           {/* 外部リンクは代表予約ページ1本のみ。リンク先は日本語のみのため (Japanese) を明記 */}
           <p className="mt-3 text-sm">
             <a
-              href={SAMURAI_URAMATSU_URL}
+              href={profilePaths("en").samurai}
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary underline"
             >
-              Profile and booking page for our representative on 士業ドットコム (Shigyo Dot Com) (Japanese)
+              Profile and booking page for our representative on 士業ドットコム (Shigyo Dot Com)
             </a>
           </p>
         </>
@@ -285,7 +286,7 @@ const EN: ProfileCopy = {
   faqItems: [
     {
       q: "What is Joji Uramatsu's background?",
-      a: "He spent 34 years as a journalist at the Mainichi Shimbun and was stationed in China, Taiwan, and Thailand as its China General Bureau Chief. In 2025 he founded Yotsuba Real Estate Co., Ltd. in Kohinata, Bunkyo-ku, Tokyo, where he serves as Representative Director. At the same time he opened Yotsuba Gyoseishoshi Office, where he serves as representative gyoseishoshi.",
+      a: "He spent 34 years as a journalist at the Mainichi Shimbun and worked in China, Taiwan and Thailand, including a posting as China bureau chief. In 2025 he founded Yotsuba Real Estate Co., Ltd. in Kohinata, Bunkyo-ku, Tokyo, where he serves as Representative Director. At the same time he opened Yotsuba Gyoseishoshi Office, where he serves as representative gyoseishoshi.",
     },
     {
       q: "What qualifications does he hold?",
@@ -311,13 +312,13 @@ const EN: ProfileCopy = {
 const ZH_TW: ProfileCopy = {
   metaTitle: "代表・浦松丈二簡介｜前報社記者的宅地建物交易士・行政書士",
   metaDesc:
-    `四葉不動産株式会社 代表取締役・浦松丈二的簡介。在每日新聞擔任記者34年，以中國總局長身分派駐中國、台灣與泰國。宅地建物交易士（日本語：宅地建物取引士／東京・第293544號）・行政書士（登錄號碼第25087022號）${SR_LAUNCHED ? "、" + srCredentialLabel("zh-tw") : ""}。以日語・英語・中文回應繼承與外國人對應的諮詢。法務手續由併設的四葉行政書士事務所另行簽訂契約承辦。`,
+    `四葉不動産株式会社 代表取締役・浦松丈二的簡介。在每日新聞擔任記者34年，曾任中國總局長，並在中國、台灣與泰國工作。宅地建物交易士（日本語：宅地建物取引士／東京・第293544號）・行政書士（登錄號碼第25087022號）${SR_LAUNCHED ? "、" + srCredentialLabel("zh-tw") : ""}。以日語・英語・中文回應繼承與外國人對應的諮詢。法務手續由併設的四葉行政書士事務所另行簽訂契約承辦。`,
   breadcrumbHome: "首頁",
   breadcrumbAbout: "公司概要",
   breadcrumbCurrent: "代表簡介",
   h1: "浦松丈二（Joji Uramatsu）",
   answerBlock:
-    `浦松丈二是四葉不動産株式会社的代表取締役（負責人），並具備宅地建物交易士（日本語：宅地建物取引士／東京・第293544號）、行政書士（登錄號碼第25087022號）${SR_LAUNCHED ? `及${srCredentialLabel("zh-tw")}` : ""}資格。在每日新聞擔任記者34年，以中國總局長身分派駐中國、台灣與泰國。${SR_META["zh-tw"]}以日語・英語・中文回應繼承與外國人對應的諮詢。不動產交易由四葉不動産、法務手續由四葉行政書士事務所各自另行簽訂契約負責。`,
+    `浦松丈二是四葉不動産株式会社的代表取締役（負責人），並具備宅地建物交易士（日本語：宅地建物取引士／東京・第293544號）、行政書士（登錄號碼第25087022號）${SR_LAUNCHED ? `及${srCredentialLabel("zh-tw")}` : ""}資格。在每日新聞擔任記者34年，曾任中國總局長，並在中國、台灣與泰國工作。${SR_META["zh-tw"]}以日語・英語・中文回應繼承與外國人對應的諮詢。不動產交易由四葉不動産、法務手續由四葉行政書士事務所各自另行簽訂契約負責。`,
   portraitAlt: "四葉不動産株式会社 代表取締役 浦松丈二",
   sections: [
     {
@@ -325,7 +326,7 @@ const ZH_TW: ProfileCopy = {
       body: (
         <>
           <p className="mt-3 leading-relaxed text-text">
-            在每日新聞擔任記者34年，以中國總局長身分派駐中國、台灣與泰國（在中文圈12年）。曾留學國立臺灣師範大學，累積以中文（繁體字・簡體字）進行採訪與交涉的經驗。
+            在每日新聞擔任記者34年，曾任中國總局長，並在中國、台灣與泰國工作。曾留學國立臺灣師範大學，累積以中文（繁體字・簡體字）進行採訪與交涉的經驗。
           </p>
           <p className="mt-3 leading-relaxed text-text">
             2025年於東京都文京區小日向設立四葉不動産株式会社，就任代表取締役。同時開設四葉行政書士事務所，擔任代表行政書士。不動產交易由四葉不動産株式会社、繼承文件與許可認可等法務手續由併設的四葉行政書士事務所，各自另行簽訂契約承辦。
@@ -351,7 +352,7 @@ const ZH_TW: ProfileCopy = {
       h2: "多語言對應的背景",
       body: (
         <p className="mt-3 leading-relaxed text-text">
-          基於以中國總局長身分派駐中國、台灣與泰國的經驗，以及留學國立臺灣師範大學的經歷，我們以日語・英語・中文（繁體字・簡體字）提供諮詢。將長年以中文採訪與交涉累積的經驗，運用於協助外國客戶尋找住處與簽訂契約。
+          基於曾任中國總局長，並在中國、台灣與泰國工作的經驗，以及留學國立臺灣師範大學的經歷，我們以日語・英語・中文（繁體字・簡體字）提供諮詢。將長年以中文採訪與交涉累積的經驗，運用於協助外國客戶尋找住處與簽訂契約。
         </p>
       ),
     },
@@ -364,12 +365,12 @@ const ZH_TW: ProfileCopy = {
           </p>
           <p className="mt-3 text-sm">
             <a
-              href={SAMURAI_URAMATSU_URL}
+              href={profilePaths("zh-tw").samurai}
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary underline"
             >
-              士業ドットコム的代表簡介・預約頁面（日文頁面）
+              士業ドットコム的代表簡介・預約頁面
             </a>
           </p>
         </>
@@ -380,7 +381,7 @@ const ZH_TW: ProfileCopy = {
   faqItems: [
     {
       q: "浦松丈二有什麼樣的經歷？",
-      a: "在每日新聞擔任記者34年，以中國總局長身分派駐中國、台灣與泰國。2025年於東京都文京區小日向設立四葉不動産株式会社，擔任代表取締役。同時開設四葉行政書士事務所，擔任代表行政書士。",
+      a: "在每日新聞擔任記者34年，曾任中國總局長，並在中國、台灣與泰國工作。2025年於東京都文京區小日向設立四葉不動産株式会社，擔任代表取締役。同時開設四葉行政書士事務所，擔任代表行政書士。",
     },
     {
       q: "持有哪些資格？",
@@ -388,7 +389,7 @@ const ZH_TW: ProfileCopy = {
     },
     {
       q: "中文對應的背景是什麼？",
-      a: "基於以中國總局長身分派駐中國、台灣與泰國的經驗，以及留學國立臺灣師範大學的經歷。以日語・英語・中文（繁體字・簡體字）提供諮詢。",
+      a: "基於曾任中國總局長，並在中國、台灣與泰國工作的經驗，以及留學國立臺灣師範大學的經歷。以日語・英語・中文（繁體字・簡體字）提供諮詢。",
     },
   ],
   relatedAria: "相關連結",
@@ -406,13 +407,13 @@ const ZH_TW: ProfileCopy = {
 const ZH: ProfileCopy = {
   metaTitle: "代表・浦松丈二简介｜前报社记者的宅地建物交易士・行政书士",
   metaDesc:
-    `四葉不動産株式会社 代表取締役・浦松丈二的简介。在每日新闻担任记者34年，以中国总局长身份派驻中国和泰国。宅地建物交易士（日本語：宅地建物取引士／东京・第293544号）・行政书士（登录号码第25087022号）${SR_LAUNCHED ? "、" + srCredentialLabel("zh") : ""}。以日语・英语・中文回应继承与外国人对应的咨询。法务手续由并设的四葉行政书士事务所另行签订合同承办。`,
+    `四葉不動産株式会社 代表取締役・浦松丈二的简介。在每日新闻担任记者34年，曾任中国总局局长，曾在中国大陆、台湾和泰国工作。宅地建物交易士（日本語：宅地建物取引士／东京・第293544号）・行政书士（登录号码第25087022号）${SR_LAUNCHED ? "、" + srCredentialLabel("zh") : ""}。以日语・英语・中文回应继承与外国人对应的咨询。法务手续由并设的四葉行政书士事务所另行签订合同承办。`,
   breadcrumbHome: "首页",
   breadcrumbAbout: "公司概要",
   breadcrumbCurrent: "代表简介",
   h1: "浦松丈二（Joji Uramatsu）",
   answerBlock:
-    `浦松丈二是四葉不動産株式会社的代表取締役（负责人），并具备宅地建物交易士（日本語：宅地建物取引士／东京・第293544号）、行政书士（登录号码第25087022号）${SR_LAUNCHED ? `及${srCredentialLabel("zh")}` : ""}资格。在每日新闻担任记者34年，以中国总局长身份派驻中国和泰国。${SR_META.zh}以日语・英语・中文回应继承与外国人对应的咨询。不动产交易由四葉不動産、法务手续由四葉行政书士事务所各自另行签订合同负责。`,
+    `浦松丈二是四葉不動産株式会社的代表取締役（负责人），并具备宅地建物交易士（日本語：宅地建物取引士／东京・第293544号）、行政书士（登录号码第25087022号）${SR_LAUNCHED ? `及${srCredentialLabel("zh")}` : ""}资格。在每日新闻担任记者34年，曾任中国总局局长，曾在中国大陆、台湾和泰国工作。${SR_META.zh}以日语・英语・中文回应继承与外国人对应的咨询。不动产交易由四葉不動産、法务手续由四葉行政书士事务所各自另行签订合同负责。`,
   portraitAlt: "四葉不動産株式会社 代表取締役 浦松丈二",
   sections: [
     {
@@ -420,7 +421,7 @@ const ZH: ProfileCopy = {
       body: (
         <>
           <p className="mt-3 leading-relaxed text-text">
-            在每日新闻担任记者34年，以中国总局长身份派驻中国和泰国。曾留学国立台湾师范大学，积累以中文（繁体字・简体字）进行采访与交涉的经验。
+            在每日新闻担任记者34年，曾任中国总局局长，曾在中国大陆、台湾和泰国工作。曾留学国立台湾师范大学，积累以中文（繁体字・简体字）进行采访与交涉的经验。
           </p>
           <p className="mt-3 leading-relaxed text-text">
             2025年于东京都文京区小日向设立四葉不動産株式会社，就任代表取締役。同时开设四葉行政书士事务所，担任代表行政书士。不动产交易由四葉不動産株式会社、继承文件与许可认可等法务手续由并设的四葉行政书士事务所，各自另行签订合同承办。
@@ -446,7 +447,7 @@ const ZH: ProfileCopy = {
       h2: "多语言对应的背景",
       body: (
         <p className="mt-3 leading-relaxed text-text">
-          基于以中国总局长身份派驻中国和泰国的经验，以及留学国立台湾师范大学的经历，我们以日语・英语・中文（繁体字・简体字）提供咨询。将长年以中文采访与交涉积累的经验，运用于协助外国客户寻找住处与签订合同。
+          基于在中国大陆、台湾和泰国工作的经验，以及留学国立台湾师范大学的经历，我们以日语・英语・中文（繁体字・简体字）提供咨询。将长年以中文采访与交涉积累的经验，运用于协助外国客户寻找住处与签订合同。
         </p>
       ),
     },
@@ -459,12 +460,12 @@ const ZH: ProfileCopy = {
           </p>
           <p className="mt-3 text-sm">
             <a
-              href={SAMURAI_URAMATSU_URL}
+              href={profilePaths("zh").samurai}
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary underline"
             >
-              士業ドットコム的代表简介・预约页面（日文页面）
+              士業ドットコム的代表简介・预约页面
             </a>
           </p>
         </>
@@ -475,7 +476,7 @@ const ZH: ProfileCopy = {
   faqItems: [
     {
       q: "浦松丈二有什么样的经历？",
-      a: "在每日新闻担任记者34年，以中国总局长身份派驻中国和泰国。2025年于东京都文京区小日向设立四葉不動産株式会社，担任代表取締役。同时开设四葉行政书士事务所，担任代表行政书士。",
+      a: "在每日新闻担任记者34年，曾任中国总局局长，曾在中国大陆、台湾和泰国工作。2025年于东京都文京区小日向设立四葉不動産株式会社，担任代表取締役。同时开设四葉行政书士事务所，担任代表行政书士。",
     },
     {
       q: "持有哪些资格？",
@@ -483,7 +484,7 @@ const ZH: ProfileCopy = {
     },
     {
       q: "中文对应的背景是什么？",
-      a: "基于以中国总局长身份派驻中国和泰国的经验，以及留学国立台湾师范大学的经历。以日语・英语・中文（繁体字・简体字）提供咨询。",
+      a: "基于在中国大陆、台湾和泰国工作的经验，以及留学国立台湾师范大学的经历。以日语・英语・中文（繁体字・简体字）提供咨询。",
     },
   ],
   relatedAria: "相关链接",
@@ -578,18 +579,26 @@ function buildProfilePageJsonLd(locale: LangCode) {
     "@type": "ProfilePage",
     "@id": `${url}#profilepage`,
     url,
-    name: l.pageName,
+    name: profile[locale].title,
     inLanguage: BCP47_BY_LOCALE[locale],
     mainEntity: {
       "@type": "Person",
       "@id": PERSON_ID,
       name: l.personName,
+      url,
+      image: SITE_URL + "/uramatsu.png",
+      description: profile[locale].intro,
+      knowsAbout: [profile[locale].subject],
       jobTitle: l.jobTitle,
-      worksFor: {
+      worksFor: [{
         "@type": "Organization",
         "@id": "https://luck428.com/#organization",
         name: l.orgName,
-      },
+      }, {
+        "@type": "LegalService",
+        "@id": "https://luck428.com/legal/#organization",
+        name: profile[locale].office,
+      }],
       knowsLanguage: ["ja", "en", "zh-Hant", "zh-Hans"],
       hasCredential: [
         {
@@ -632,6 +641,7 @@ function buildProfilePageJsonLd(locale: LangCode) {
         "https://www.wikidata.org/wiki/Q139738129",
         "https://orcid.org/0009-0007-0460-3473",
         SAMURAI_URAMATSU_URL,
+        "https://note.com/luck428",
       ],
     },
   } as const;
@@ -639,12 +649,11 @@ function buildProfilePageJsonLd(locale: LangCode) {
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getRequestLocale();
-  const c = COPY[locale] ?? JA;
   return buildPageMetadata({
     businessKey: "realestate",
     // 社名はレイアウトのtitleテンプレート（%s | 四葉不動産）が付与＝ここでは書かない（重複防止）
-    title: c.metaTitle,
-    description: c.metaDesc,
+    title: profile[locale].title,
+    description: profile[locale].intro,
     path: "/about/uramatsu",
     keywords: [
       "浦松丈二",
@@ -661,6 +670,8 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function Page() {
   const locale = await getRequestLocale();
   const c = COPY[locale] ?? JA;
+  const bio = profile[locale];
+  const paths = profilePaths(locale);
 
   return (
     <>
@@ -676,23 +687,34 @@ export default async function Page() {
       <article className="mx-auto max-w-3xl px-4 pb-16">
         <header className="pt-2">
           <h1 className="font-serif text-2xl font-semibold text-ink sm:text-3xl">{c.h1}</h1>
-          {/* 冒頭の代表プロフィール要約 */}
-          <p className="mt-4 rounded-xl border border-border bg-primary-tint p-4 leading-relaxed text-ink">
-            {c.answerBlock}
-          </p>
-          <div className="mt-6 max-w-[220px] overflow-hidden rounded-xl border border-border">
-            <Image
-              src="/uramatsu.png"
-              alt={c.portraitAlt}
-              width={400}
-              height={533}
-              className="h-auto w-full object-cover"
-            />
+          <div className="mt-5 grid items-center gap-5 rounded-2xl bg-primary-tint p-5 sm:grid-cols-[160px_1fr] sm:p-7">
+            <Image src="/uramatsu.png" alt={c.portraitAlt} width={400} height={533}
+              className="h-auto w-28 rounded-xl sm:w-40" />
+            <div>
+              <h2 className="font-serif text-xl font-semibold leading-relaxed text-primary">{bio.heading}</h2>
+              <p className="mt-3 leading-relaxed text-ink">{bio.intro}</p>
+              <Link className="mt-4 inline-flex min-h-11 items-center rounded-lg bg-primary px-4 py-2 text-white" href={addLocalePrefix("/legal/services/inheritance", locale)}>{bio.service} →</Link>
+            </div>
           </div>
+          <p className="mt-5 leading-relaxed text-ink">{bio.process}</p>
+          <p className="mt-3 text-sm leading-relaxed text-text-muted">{bio.limit}</p>
+          <div className="mt-3 flex flex-wrap gap-x-6 text-primary underline">
+            <a href={paths.qa} className="inline-flex min-h-11 items-center">{bio.qa}</a>
+            <a href={paths.tw} className="inline-flex min-h-11 items-center">{bio.tw}</a>
+          </div>
+          <p className="mt-4 border-t border-border pt-5 leading-relaxed text-ink">{c.answerBlock}</p>
         </header>
 
         <ConsultationGuide source="profile" locale={locale} />
 
+        <section id="international-references" className="mt-8 border-l-2 border-primary pl-5">
+          <h2 className="font-serif text-xl font-semibold text-ink">{bio.evidence}</h2>
+          <p className="mt-3 leading-relaxed">{bio.credit}</p>
+          <ul className="mt-2 list-disc space-y-2 pl-5 text-primary underline">
+            {sources.map((href, index) => <li key={href}><a href={href} hrefLang="zh-Hant">{bio.articles[index]}</a></li>)}
+          </ul>
+          <a className="mt-4 inline-block text-sm text-primary underline" href="https://note.com/luck428" hrefLang="ja">{bio.note}</a>
+        </section>
         {c.sections.map((s) => (
           <section key={s.h2} className="mt-8">
             <h2 className="font-serif text-xl font-semibold text-ink">{s.h2}</h2>

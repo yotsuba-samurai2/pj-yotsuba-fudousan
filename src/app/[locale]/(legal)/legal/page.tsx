@@ -1,3 +1,5 @@
+import { overseasContact } from "@/lib/legal/overseas-contact";
+import { profile, profilePaths } from "@/lib/uramatsu-inheritance";
 import { guideHref } from "@/lib/shared/consultation-guide";
 import { ConsultationGuide } from "@/components/shared/ConsultationGuide";
 import { CustomerVoicesPreview } from "@/components/shared/CustomerVoices";
@@ -6,7 +8,7 @@ import { ArrowDown, ArrowRight, Earth, House, Feather } from "lucide-react";
 import { ReadingArea } from "@/components/legal/InheritanceTools";
 import { FAMILY_TRUST_PATH } from "@/lib/legal/family-trust-copy";
 import { InheritanceLinks } from "@/components/legal/InheritanceLinks";
-import { destinationCopy, INHERITANCE_CONTACT } from "@/lib/legal/inheritance-intake";
+import { INHERITANCE_CONTACT } from "@/lib/legal/inheritance-intake";
 import { HOME_COPY } from "./home-copy";
 import styles from "./LegalHome.module.css";
 import type { Metadata } from "next";
@@ -253,16 +255,24 @@ export default async function LegalPage() {
             <h2 className="font-serif text-lg font-semibold text-ink">{c.repName}</h2>
             <p className="mt-2 leading-relaxed text-text">{v.chinese}</p>
             <p className="mt-2 text-sm leading-relaxed text-text-muted">{c.repBio}</p>
+            <Link className="mt-2 inline-flex min-h-11 items-center text-sm text-primary underline"
+              href={addLocalePrefix("/about/uramatsu", locale) + "#international-references"}>
+              {profile[locale].evidence} →
+            </Link>
+            <Link className="flex min-h-11 items-center text-sm text-primary underline"
+              href={addLocalePrefix("/legal/services/inheritance", locale) + "#tax-administrator"}>
+              {overseasContact[locale].title} →
+            </Link>
             <p className="mt-2 text-xs">
               {c.profileLabel} <Link href={guideHref(addLocalePrefix("/about/uramatsu", locale))} className="text-primary underline">{c.repName}</Link> ／
               <a
-                href="https://www.samurai.co.jp/samurai/reserve/uramatsu-joji"
+                href={profilePaths(locale).samurai}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex min-h-11 items-center text-primary underline"
-                hrefLang="ja"
+                hrefLang={locale === "zh" ? "zh-CN" : locale}
               >
-                {destinationCopy(locale, "legal").profile}
+                {profile[locale].booking}
               </a>
               ／
               <a
