@@ -325,7 +325,7 @@ export function ContactForm({ inquiry, inheritance, sharedInbox = true, thanksPa
         if (control.id === "phone" && category === "gh-owner" && !email.trim()) delete next.email;
         setErrors(next);
       }} onFocusCapture={() => {
-        if (guide && !formStarted.current) {
+        if ((guide || qa) && !formStarted.current) {
           formStarted.current = true;
           gaEvent("contact_form_start", { business, intent: intentParam, ...guide, ...qa?.metrics });
         } else if (minpakuActive && !formStarted.current) {
