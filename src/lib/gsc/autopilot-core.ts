@@ -25,6 +25,7 @@ export type UrlStatus = {
   robotsTxtState?: string;
   lastCrawlTime?: string;
   googleCanonical?: string;
+  userCanonical?: string;
   /** サイトマップの lastmod（YYYY-MM-DD）。公開からの日数の目安に使う */
   lastmod?: string;
   /** この仕組みが初めてこのURLを見た日時 */
@@ -136,6 +137,7 @@ export function toUrlStatus(
     "robotsTxtState",
     "lastCrawlTime",
     "googleCanonical",
+    "userCanonical",
   ] as const) {
     const v = str(key);
     if (v) status[key] = v;
@@ -179,14 +181,24 @@ export type ManualRequestCandidate = {
 
 /**
  * 手でインデックス登録をリクエストする候補：公開（lastmod）から minAgeDays 日以上たっても
- * 登録されていない（PASS でない）URL。確認できなかったURL（ERROR・UNCHECKED）は含めない。古い順。
+ * 未登録を確認できたURLのみ。修復待ち・古い検査・正規URL相違は除く。
  */
 export function manualRequestCandidates(
   status: StatusFile,
   opts: { now: Date; minAgeDays: number },
 ): ManualRequestCandidate[] {
   return Object.entries(status.urls)
-    .filter(([, s]) => s.verdict !== "PASS" && s.verdict !== "ERROR" && s.verdict !== "UNCHECKED")
+    .filter(([url, s]) => {
+      const checked = Date.parse(s.checkedAt ?? "");
+      const age = opts.now.getTime() - checked;
+      return s.verdict === "NEUTRAL" && age >= 0 && age <= 7 * 86_400_000
+        && checked >= Date.parse(s.lastmod ?? "")
+        && /^(検出|クロール済み) - インデックス未登録$|^(Discovered|Crawled) - currently not indexed$/.test(s.coverageState ?? "")
+        && (!s.googleCanonical || s.googleCanonical === url)
+        && (!s.userCanonical || s.userCanonical === url)
+        && s.indexingState === "INDEXING_ALLOWED" && s.robotsTxtState === "ALLOWED"
+        && s.pageFetchState === "SUCCESSFUL";
+    })
     .map(([url, s]) => ({
       url,
       lastmod: s.lastmod,

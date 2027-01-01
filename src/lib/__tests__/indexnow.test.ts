@@ -90,6 +90,7 @@ describe("submitToIndexNow：URL正規化と送信body", () => {
     const fetchMock = mockFetch();
 
     const result = await submitToIndexNow([
+      "/admin/x", "/en/preview/x", "/api/a", "/%61dmin", "/column/foo?a=1",
       "/column/foo", // 相対パス → 絶対化
       "https://luck428.com/column/foo", // 上と同一 → 重複除去
       "https://luck428.com/column/bar#section", // フラグメントは除去
@@ -135,16 +136,16 @@ describe("submitToIndexNow：URL正規化と送信body", () => {
     expect(body.keyLocation).toBe(`https://${INDEXNOW_HOST}/${body.key}.txt`);
   });
 
-  it("10,000件を超えたら分割して送信する", async () => {
+  it("100件を超えたら分割して送信する", async () => {
     const fetchMock = mockFetch();
-    const urls = Array.from({ length: 10_001 }, (_, i) => `/column/p${i}`);
+    const urls = Array.from({ length: 101 }, (_, i) => `/column/p${i}`);
 
     const result = await submitToIndexNow(urls);
 
     expect(fetchMock).toHaveBeenCalledTimes(2);
-    expect(bodyOf(fetchMock, 0).urlList).toHaveLength(10_000);
+    expect(bodyOf(fetchMock, 0).urlList).toHaveLength(100);
     expect(bodyOf(fetchMock, 1).urlList).toHaveLength(1);
-    expect(result.submitted).toBe(10_001);
+    expect(result.submitted).toBe(101);
   });
 });
 
@@ -171,11 +172,11 @@ describe("submitToIndexNow：失敗しても例外を投げない", () => {
     expect(result).toEqual({ ok: false, status: 403, submitted: 0 });
   });
 
-  it("202（キー検証は非同期）は受理として扱う", async () => {
-    mockFetch(() => Promise.resolve(new Response(null, { status: 202 })));
+  it("202は鍵検証待ちとして記録し後続バッチを止める", async () => {
+    const send = mockFetch(() => Promise.resolve(new Response(null, { status: 202 })));
+    const result = await submitToIndexNow(Array.from({length:101}, (_, i) => `/column/t${i}`));
+    expect(send).toHaveBeenCalledTimes(1);
 
-    const result = await submitToIndexNow(["/column/foo"]);
-
-    expect(result).toEqual({ ok: true, status: 202, submitted: 1 });
+    expect(result).toEqual({ ok: false, status: 202, submitted: 0, pendingKey: 100 });
   });
 });

@@ -5,7 +5,7 @@ name: Columns Autopublish
 #   1. POST /api/cron/columns-autopublish（合言葉 COLUMNS_AUTOPUBLISH_SECRET）
 #      DBに無い記事＝公開待ちだけを公開する。保留（下書き）・公開済み・削除済みには触れない
 #   2. 公開した記事が200を返すかを確かめる
-#   3. scripts/gsc-autopilot.ts：サイトマップを Search Console に送り直し、直近のコラムの登録状況を確かめる
+#   3. scripts/gsc-autopilot.ts：Search Console でサイトマップの読取状態を取得し、直近のコラムの登録状況を確かめる
 #   4. 結果を automation/columns-status ブランチに保存する（朝7時の納品タスクが読む）
 #   5. どこかで失敗したら Issue を立て、実行も赤にする
 #
@@ -173,7 +173,7 @@ jobs:
             echo '{}' > .tmp/prev-status.json
           fi
 
-      - name: 4. Search Console（サイトマップの送り直しと登録状況の確認）
+      - name: 4. Search Console（サイトマップの読取状態と登録状況の確認）
         id: gsc
         continue-on-error: true
         env:

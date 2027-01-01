@@ -105,6 +105,10 @@ describe("結果の取り込みと、手で送る候補", () => {
   it("公開から3日以上たって登録されていないものだけを、古い順に出す", () => {
     const s = (verdict: string, lastmod: string): UrlStatus => ({
       verdict,
+      coverageState: "クロール済み - インデックス未登録",
+      indexingState: "INDEXING_ALLOWED",
+      robotsTxtState: "ALLOWED",
+      pageFetchState: "SUCCESSFUL",
       lastmod,
       firstSeenAt: "2026-10-01T00:00:00Z",
       checkedAt: NOW.toISOString(),
@@ -129,7 +133,6 @@ describe("結果の取り込みと、手で送る候補", () => {
     );
     expect(manualRequestCandidates(file, { now: NOW, minAgeDays: 3 }).map((c) => c.url)).toEqual([
       "https://luck428.com/column/old",
-      "https://luck428.com/column/mid",
     ]);
   });
 });
