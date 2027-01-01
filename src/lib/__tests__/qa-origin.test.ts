@@ -28,6 +28,9 @@ describe("Q&A attribution", () => {
     }
   });
   it("marks offers conservatively while protecting referrals, clients and genuine inquiries", () => {
+    for (const v of ["貴社の求人を無料で掲載します","突然のご連絡失礼します。集客に関するオンラインのご面談はいかがですか。"]) expect(possibleOffer(v)).toBe(true);
+    for (const v of ["御社に弊社の従業員の入居希望をオンラインで相談します","法人のご担当者様、オンライン相談は可能ですか",
+      "https://one.example https://two.example","御社担当者様、無料相談できますか"]) expect(possibleOffer(v)).toBe(false);
     for (const v of ["ＳＥＯ対策のご提案","弊社サービスをご紹介します","相互リンクのお願い","We offer SEO services"]) expect(possibleOffer(v)).toBe(true);
     for (const v of ["台湾で相続した家の集客支援のご案内を読みました","業務提携先のお客様を紹介したいです","弊社物件のご紹介です","紹介で相続書類をお願いしたいです","営業職です","我想詢問日本的繼承手續"]) expect(possibleOffer(v)).toBe(false);
   });
