@@ -26,8 +26,8 @@ export const SITEMAP_URL = `${ORIGIN}/sitemap.xml`;
 /** env `INDEXNOW_KEY` 未設定時のフォールバック（`public/<KEY>.txt` と必ず一致させる） */
 const DEFAULT_KEY = "c0df92f43cee44448c33623a32a68d6c";
 
-/** IndexNow 仕様上の1リクエスト最大URL件数 */
-const MAX_URLS_PER_REQUEST = 10_000;
+/** 小分けにし、鍵の検証待ちや障害時には後続の送信を中止する */
+const MAX_URLS_PER_REQUEST = 100;
 
 /** 送信タイムアウト（公開処理を待たせない） */
 const TIMEOUT_MS = 5_000;
@@ -44,6 +44,7 @@ export type IndexNowResult = {
   skipped?: string;
   /** 実際に送信した（受理された）URL件数 */
   submitted?: number;
+  pendingKey?: number;
 };
 
 function resolveKey(): string {
@@ -56,6 +57,7 @@ function resolveKey(): string {
  * VERCEL_ENV が無い環境（自前サーバー等）は NODE_ENV=production を本番とみなす。
  */
 export function isIndexNowEnabled(): boolean {
+  if (process.env.INDEXNOW_DISABLED === "true") return false;
   const vercelEnv = process.env.VERCEL_ENV;
   if (vercelEnv) return vercelEnv === "production";
   return process.env.NODE_ENV === "production";
@@ -83,6 +85,13 @@ export function normalizeUrls(urls: readonly string[]): string[] {
     }
     if (parsed.protocol !== "https:") continue;
     if (parsed.host !== INDEXNOW_HOST) continue;
+    if (parsed.username || parsed.password || parsed.search || /%(?:25|2f|5c|00)/i.test(parsed.pathname)) continue;
+    try {
+      const path = decodeURIComponent(parsed.pathname);
+      if (/\/\/|\/(?:admin|api|draft|preview|private|login|auth|mypage|_next|thanks|customers?|members?)(?:\/|$)/i.test(path)) continue;
+    } catch {
+      continue;
+    }
     parsed.hash = "";
     normalized.add(parsed.toString());
   }
@@ -118,20 +127,24 @@ export async function submitToIndexNow(urls: readonly string[]): Promise<IndexNo
     try {
       const res = await fetch(ENDPOINT, {
         method: "POST",
+        redirect: "error",
         headers: { "Content-Type": "application/json; charset=utf-8" },
         body: JSON.stringify({ host: INDEXNOW_HOST, key, keyLocation, urlList: batch }),
         signal: AbortSignal.timeout(TIMEOUT_MS),
       });
       status = res.status;
-      // 200=受理 / 202=受理（キー検証は非同期）。それ以外は失敗扱い
-      if (res.status !== 200 && res.status !== 202) {
+      if (res.status === 202) {
+        console.warn(`[indexnow] 鍵の検証待ち: count=${batch.length}`);
+        return { ok: false, status, submitted, pendingKey: batch.length };
+      }
+      if (res.status !== 200) {
         console.warn(`[indexnow] 送信失敗: status=${res.status} count=${batch.length}`);
         return { ok: false, status: res.status, submitted };
       }
       submitted += batch.length;
-    } catch (err) {
-      console.warn("[indexnow] 送信できませんでした:", err);
-      return { ok: false, status, submitted };
+    } catch {
+      console.warn("[indexnow] 送信結果が不明です。自動再送を停止します");
+      return { ok: false, submitted };
     }
   }
 

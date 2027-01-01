@@ -3,7 +3,7 @@
  *
  *   npx tsx scripts/gsc-autopilot.ts --prev prev.json --out status.json --summary summary.md [--publish publish.json] [--dry-run]
  *
- * 1. サイトマップを Search Console に送り直す（sitemaps.submit）
+ * 1. Search Console のサイトマップ読取状態を確認する（sitemaps.get）
  * 2. 直近 GSC_WINDOW_DAYS 日の日本語コラムの登録状況を URL検査API で確かめる
  * 3. 結果を status.json（次回の入力・朝の納品タスクが読む）と summary.md（人が読む）に書く
  *
@@ -33,7 +33,7 @@ import {
 
 const SITE = "https://luck428.com";
 const SITEMAP_URL = `${SITE}/sitemap.xml`;
-const SCOPE = "https://www.googleapis.com/auth/webmasters";
+const SCOPE = "https://www.googleapis.com/auth/webmasters.readonly";
 
 type ServiceAccount = { client_email: string; private_key: string; token_uri?: string };
 
@@ -76,18 +76,27 @@ async function getAccessToken(sa: ServiceAccount): Promise<string> {
       assertion: `${header}.${claims}.${signature}`,
     }),
   });
-  if (!res.ok) throw new Error(`アクセストークンを取得できません（${res.status}）：${(await res.text()).slice(0, 300)}`);
+  if (!res.ok) throw new Error(`アクセストークンを取得できません（${res.status}）`);
   const json = (await res.json()) as { access_token?: string };
   if (!json.access_token) throw new Error("アクセストークンが応答に含まれていません");
   return json.access_token;
 }
 
-async function submitSitemap(token: string, siteUrl: string): Promise<void> {
+async function readSitemap(token: string, siteUrl: string): Promise<string> {
   const url =
     `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(siteUrl)}` +
     `/sitemaps/${encodeURIComponent(SITEMAP_URL)}`;
-  const res = await fetch(url, { method: "PUT", headers: { authorization: `Bearer ${token}` } });
-  if (!res.ok) throw new Error(`サイトマップの送信に失敗（${res.status}）：${(await res.text()).slice(0, 300)}`);
+  const res = await fetch(url, { method: "GET", redirect: "error", headers: { authorization: `Bearer ${token}` } });
+  if (!res.ok) throw new Error(`サイトマップ状態の取得に失敗（${res.status}）`);
+  const info = (await res.json()) as {
+    lastDownloaded?: string;
+    warnings?: string;
+    errors?: string;
+    isPending?: boolean;
+  };
+  if (Number(info.errors) > 0) throw new Error(`サイトマップのエラー ${info.errors} 件`);
+  const state = info.isPending ? "処理中" : "読取状況";
+  return `サイトマップ${state}　最終読取 ${info.lastDownloaded ?? "未確認"}、警告 ${info.warnings ?? "未確認"} 件`;
 }
 
 async function inspect(token: string, siteUrl: string, inspectionUrl: string): Promise<Record<string, unknown>> {
@@ -106,7 +115,7 @@ async function inspect(token: string, siteUrl: string, inspectionUrl: string): P
       await new Promise((r) => setTimeout(r, 30_000));
       continue;
     }
-    throw new Error(`URL検査に失敗（${res.status}）：${(await res.text()).slice(0, 200)}`);
+    throw new Error(`URL検査に失敗（${res.status}）`);
   }
 }
 
@@ -135,7 +144,7 @@ function renderSummary(args: {
   );
 
   const manual = manualRequestCandidates(status, { now, minAgeDays });
-  lines.push("", `## 手でリクエストする候補（公開から${minAgeDays}日以上たって未登録）`, "");
+  lines.push("", `## 要照合URL（公開から${minAgeDays}日以上。手動申請の前に検査結果・申請履歴・版を確認）`, "");
   if (manual.length === 0) lines.push("- ありません");
   for (const m of manual) {
     lines.push(`- ${m.url}（${m.lastmod ?? "日付不明"}・${m.days ?? "?"}日・${m.coverageState ?? m.verdict}）`);
@@ -145,6 +154,26 @@ function renderSummary(args: {
 
 async function main() {
   const now = new Date();
+  if (process.argv.includes("--read-check")) {
+    if (process.argv.includes("--dry-run")) throw new Error("実検査とdry-runは併用できません");
+    const key = process.env.GSC_SERVICE_ACCOUNT_JSON;
+    if (!key) throw new Error("Search Consoleの参照設定がありません");
+    const site = process.env.GSC_SITE_URL || "sc-domain:luck428.com";
+    let account: ServiceAccount;
+    try {
+      account = JSON.parse(key) as ServiceAccount;
+    } catch {
+      throw new Error("参照設定の形式を確認してください");
+    }
+    const token = await getAccessToken(account);
+    console.log(await readSitemap(token, site));
+    const url = SITE + "/legal/services/inheritance";
+    const result = await inspect(token, site, url);
+    if (typeof result.verdict !== "string") throw new Error("登録状況を取得できませんでした");
+    console.log(JSON.stringify({ url, verdict: result.verdict, state: result.coverageState,
+      lastCrawl: result.lastCrawlTime, canonicalMatches: result.googleCanonical === url }));
+    return;
+  }
   const outPath = arg("out") ?? "status.json";
   const summaryPath = arg("summary") ?? "summary.md";
   const prev = readJson<StatusFile | Record<string, never>>(arg("prev"), {});
@@ -175,9 +204,9 @@ async function main() {
   const rawKey = process.env.GSC_SERVICE_ACCOUNT_JSON;
   let token: string | undefined;
   if (process.argv.includes("--dry-run")) {
-    gscNote.push("dry-run のため、Search Console への接続・サイトマップ送信・URL検査を行っていません");
+    gscNote.push("dry-run のため、Search Console への接続・サイトマップ状態の取得・URL検査を行っていません");
   } else if (!rawKey) {
-    gscNote.push("GSC_SERVICE_ACCOUNT_JSON が未設定のため、サイトマップの送信と登録状況の確認を飛ばしました");
+    gscNote.push("GSC_SERVICE_ACCOUNT_JSON が未設定のため、サイトマップ状態の取得と登録状況の確認を飛ばしました");
   } else if (candidates) {
     try {
       token = await getAccessToken(JSON.parse(rawKey) as ServiceAccount);
@@ -189,11 +218,10 @@ async function main() {
 
   if (token && candidates) {
     try {
-      await submitSitemap(token, siteUrl);
-      gscNote.push(`サイトマップを送り直しました（${SITEMAP_URL}）`);
+      gscNote.push(await readSitemap(token, siteUrl));
     } catch (err) {
       failed = true;
-      gscNote.push(`サイトマップの送信に失敗：${err instanceof Error ? err.message : String(err)}`);
+      gscNote.push(`サイトマップ状態の取得に失敗：${err instanceof Error ? err.message : String(err)}`);
     }
     const targets = pickUrlsToInspect(candidates, prevUrls, { now, recheckDays, max: maxInspections });
     const lastmodOf = new Map(candidates.map((c) => [c.loc, c.lastmod]));
