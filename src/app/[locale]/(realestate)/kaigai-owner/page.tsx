@@ -28,6 +28,7 @@
 //     付加税の合計は2.1%のまま＝**20.42%は変わらない**（内訳の呼称のみ変わる）。§2-2原稿は
 //     「合計税率が変わる可能性」としていたが、裏取りの結果と異なるため確定事実として記述した。
 import { OwnerComparisonLink } from "@/components/shared/OwnerComparisonLink";
+import { TaiwanPartnerLink } from "@/components/shared/TaiwanPartnerLink";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
@@ -612,6 +613,7 @@ export default async function Page() {
 
       {/* 対応できないこと＝共通コンポーネント（確定文言） */}
       <CannotHandle bare />
+      <TaiwanPartnerLink locale="ja" />
     </RealestateServicePage>
     </>
   );
