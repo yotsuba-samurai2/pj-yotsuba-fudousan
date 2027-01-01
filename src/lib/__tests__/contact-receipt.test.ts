@@ -29,6 +29,16 @@ beforeEach(() => {
 afterEach(() => { vi.restoreAllMocks(); vi.unstubAllEnvs(); });
 
 describe("durable contact receipts", () => {
+  it("marks a commercial offer for staff but still stores, notifies and acknowledges only once", async () => {
+    const body = { ...sample, message: "営業代行サービスのご提案", qaOrigin: "03.01.en.home" };
+    expect((await POST(request(body))).status).toBe(200);
+    expect((await POST(request(body))).status).toBe(200);
+    expect(h.create).toHaveBeenCalledTimes(1);
+    expect(h.create.mock.calls[0][0].payload).not.toHaveProperty("qaOrigin");
+    expect(h.send).toHaveBeenCalledTimes(2);
+    expect(h.send.mock.calls[0][0].subject).toContain("営業・提携候補");
+    expect(JSON.stringify(h.send.mock.calls[1][0])).not.toContain("営業");
+  });
   it("saves before sending; returns only the saved receipt, and strips URL query/hash and unapproved fields", async () => {
     const response = await POST(request({ ...sample, consentShare: "granted", secretExtra: "excluded" }));
     expect(response.status).toBe(200);
@@ -106,6 +116,27 @@ describe("durable contact receipts", () => {
 });
 
 describe("inheritance intake with a separate preferred reply language", () => {
+  it.each(["04.05.zh-tw.doc", "03.01.en.home", "secret@example.invalid", { bad: "secret" }])("keeps attribution separate from self-report and routing", async raw => {
+    vi.stubEnv("RESEND_API_KEY", "mock-mail-only");
+    vi.stubEnv("INHERITANCE_LEGAL_NOTIFY_TO", "legal@example.invalid");
+    vi.stubEnv("INHERITANCE_REALESTATE_NOTIFY_TO", "house@example.invalid");
+    const body = { ...sample, business: "legal", category: "souzoku-legal", sourcePath: "/en/legal/contact",
+      source: "ai-recommended", qaOrigin: raw, inheritance: { request: "", replyLocale: "ja", consent: true } };
+    expect((await POST(request(body))).status).toBe(200);
+    const payload = h.create.mock.calls[0][0].payload;
+    const office = h.send.mock.calls[0][0];
+    expect(office.to).toBe("legal@example.invalid");
+    expect(office.html).toContain("自己申告");
+    if (raw === "04.05.zh-tw.doc") {
+      expect(payload.qaOrigin).toBe(raw);
+      expect(office.html).toContain("台湾日本相続センター");
+      expect(office.html).toContain(raw);
+    } else {
+      expect(payload).not.toHaveProperty("qaOrigin");
+      expect(office.html).not.toContain("経由したQ&A");
+    }
+    expect(JSON.stringify(h.send.mock.calls[1][0])).not.toMatch(/経由した|04\.05|自己申告/);
+  });
   it.each([
     ["ja", "zh-tw", "日本語", "繁體中文", "ご相談を受け付けました"],
     ["zh-tw", "en", "繁體中文", "English", "已收到您的諮詢"],

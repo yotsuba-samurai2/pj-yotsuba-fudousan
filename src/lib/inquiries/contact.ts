@@ -1,4 +1,6 @@
 import "server-only";
+import { qaOrigin } from "@/lib/shared/qa-origin";
+import { possibleOffer } from "./offer";
 import { z } from "zod";
 import { NOTIFY_TO } from "@/lib/contact-mail";
 import { OFFICE } from "@/lib/shared/office-public";
@@ -16,7 +18,10 @@ export function contactCategory(business: ContactFields["business"]): InquiryCat
     schema: savedContactSchema.refine(f => f.business === business),
     rows: f => {
       const fields = f as ContactFields;
+      const entry = fields.inheritance && qaOrigin(fields.qaOrigin, business);
       return [
+        ...(possibleOffer(fields.message) ? [{ label: "受付の目印", value: "営業・提携の可能性あり（自動判定・要確認）" }] : []),
+        ...(entry ? [{ label: "経由したQ&A", value: entry.label }] : []),
         { label: "ご相談内容", value: categoryLabels[fields.category] },
         ...(fields.inheritance ? [
           { label: "返信希望言語", value: languageNames[fields.inheritance.replyLocale] },
