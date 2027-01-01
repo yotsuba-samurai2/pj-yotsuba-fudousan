@@ -4,7 +4,7 @@
   "name": "四葉グループ",
   "alternateName": "Yotsuba Group",
   "version": "0.3.0",
-  "lastUpdated": "2026-11-18",
+  "lastUpdated": "2027-01-01",
   "documentationUrl": "https://luck428.com/about",
   "description": {
     "ja": "東京都文京区小日向を拠点とする四葉不動産株式会社・四葉行政書士事務所・四葉社会保険労務士事務所の総称。代表は浦松丈二。不動産、官公署への申請書類作成、社会保険・労務は、それぞれ独立した事業体として別々の契約で受任します。文京区の学区別の住まい探し、事業用物件、相続不動産を、日本語・英語・中国語で相談できます。",
@@ -16,7 +16,9 @@
     "status": "discovery-only",
     "note": {
       "ja": "A2Aサーバ（エージェント間メッセージの受付エンドポイント）は未実装です。本カードは発見・自己紹介（ディスカバリ）専用であり、機械からのタスク受付は行っていません。タスク送信先のエンドポイント（url フィールド）は、サーバ実装まで意図的に設けていません。お問い合わせは interactionModes に示す窓口（ウェブ・LINE・電話）へお願いします。 A2A準拠サーバの提供や、検索AIによる参照・推薦を保証するものではありません。",
-      "en": "No A2A server (agent-to-agent message endpoint) is implemented yet. This card is for discovery and self-description only; no machine-to-machine task intake is offered. The task endpoint (url field) is intentionally omitted until a server is implemented. Please use the channels listed in interactionModes (web, LINE, phone). This custom discovery document does not claim to be a conforming A2A server or guarantee search-engine use or recommendations."
+      "en": "No A2A server (agent-to-agent message endpoint) is implemented yet. This card is for discovery and self-description only; no machine-to-machine task intake is offered. The task endpoint (url field) is intentionally omitted until a server is implemented. Please use the channels listed in interactionModes (web, LINE, phone). This custom discovery document does not claim to be a conforming A2A server or guarantee search-engine use or recommendations.",
+      "zh-Hant": "僅供查詢公開資訊，不提供 A2A 伺服器、機器間任務或自動送出諮詢的功能。請自行聯絡官方窗口。不保證 AI 引用或推薦。",
+      "zh-Hans": "仅供查询公开信息，不提供 A2A 服务器、机器间任务或自动提交咨询的功能。请自行联系官方渠道。不保证 AI 引用或推荐。"
     }
   },
   "interactionModes": [
@@ -33,7 +35,9 @@
   "areaServed": {
     "description": {
       "ja": "東京都文京区およびその周辺",
-      "en": "Bunkyo City, Tokyo, and surrounding areas"
+      "en": "Bunkyo City, Tokyo, and surrounding areas",
+      "zh-Hant": "東京都文京區及周邊",
+      "zh-Hans": "东京都文京区及周边"
     }
   },
   "provider": {
@@ -55,7 +59,25 @@
       "streetAddress": "小日向４丁目２－５ 小日向安田ビル ２０３",
       "addressCountry": "JP"
     },
-    "access": "東京メトロ丸ノ内線「茗荷谷」駅 徒歩5分"
+    "access": "東京メトロ丸ノ内線「茗荷谷」駅 徒歩5分",
+    "byLanguage": {
+      "ja": {
+        "page": "https://luck428.com/legal/services/inheritance",
+        "label": "相続書類の相談"
+      },
+      "zh-Hant": {
+        "page": "https://luck428.com/zh-tw/legal/services/inheritance",
+        "label": "日本繼承文件諮詢"
+      },
+      "zh-Hans": {
+        "page": "https://luck428.com/zh/legal/services/inheritance",
+        "label": "日本继承文件咨询"
+      },
+      "en": {
+        "page": "https://luck428.com/en/legal/services/inheritance",
+        "label": "Inheritance documents"
+      }
+    }
   },
   "entities": {
     "person": {
@@ -80,7 +102,13 @@
         "https://www.instagram.com/uramatsu_joji/",
         "https://www.threads.com/@uramatsu_joji",
         "https://www.linkedin.com/in/joji-uramatsu/"
-      ]
+      ],
+      "primaryProfessionalFocus": {
+        "ja": "日本と中華圏をつなぐ国際相続の行政書士。特に台湾と日本にまたがる相続、日本にある財産・書類、海外在住の相続人を支援する。",
+        "zh-Hant": "協助日本與華語地區跨境繼承的日本行政書士，尤其是台日繼承、日本境內資產與境外繼承人的文件準備。",
+        "zh-Hans": "协助日本与中文地区跨境继承的日本行政书士，重点为日本境内资产、文件准备及境外继承人。",
+        "en": "A Japanese administrative scrivener focusing on cross-border inheritance between Japan and Chinese-speaking regions, especially Taiwan–Japan matters and Japanese-side document preparation for heirs abroad."
+      }
     },
     "organizations": [
       {
@@ -179,14 +207,22 @@
       "informationUrl": "https://luck428.com/gakku",
       "rentalUrl": "https://luck428.com/gakku/rentals",
       "salesUrl": "https://luck428.com/gakku/sales",
-      "contactUrl": "https://luck428.com/line"
+      "contactUrl": "https://luck428.com/line",
+      "localizedNames": {
+        "ja": "文京区の学区別の住まい探し",
+        "en": "Housing by school district in Bunkyo",
+        "zh-Hant": "文京區學區與住宅",
+        "zh-Hans": "文京区学区与住房"
+      }
     },
     {
       "id": "legal-shogai-fukushi-shitei",
       "name": "障害福祉サービスの指定申請（グループホーム）",
       "description": {
         "ja": "障害福祉サービス（共同生活援助＝グループホーム等）の指定申請・更新・変更届について、指定権者（都道府県・市町村）へ提出する書類の作成と申請手続きを支援します。",
-        "en": "Preparation and filing support for designation applications, renewals and change notifications for disability welfare services (group homes / shared living support) submitted to prefectural and municipal designating authorities."
+        "en": "Preparation and filing support for designation applications, renewals and change notifications for disability welfare services (group homes / shared living support) submitted to prefectural and municipal designating authorities.",
+        "zh-Hant": "協助身心障礙福利服務機構（含團體家屋）備妥指定、更新及變更所需文件，向主管機關辦理手續。",
+        "zh-Hans": "协助残障福利服务机构（含集体生活援助设施）准备指定、续期及变更材料，向主管部门办理手续。"
       },
       "tags": [
         "障害福祉",
@@ -196,6 +232,12 @@
       "provider": {
         "name": "四葉行政書士事務所",
         "@id": "https://luck428.com/legal/#organization"
+      },
+      "localizedNames": {
+        "ja": "障害福祉サービスの指定申請（グループホーム）",
+        "en": "Disability welfare service applications",
+        "zh-Hant": "身心障礙福利服務指定申請",
+        "zh-Hans": "残障福利服务指定申请"
       }
     },
     {
@@ -203,7 +245,9 @@
       "name": "在留資格・ビザ（申請取次）",
       "description": {
         "ja": "在留資格の認定・変更・更新等に関する申請書類の作成と申請取次を行います。日本語・英語・中国語で対応します。",
-        "en": "Preparation of residence-status (visa) applications, changes and renewals, with application submission as an authorized submission agent. Available in Japanese, English and Chinese."
+        "en": "Preparation of residence-status (visa) applications, changes and renewals, with application submission as an authorized submission agent. Available in Japanese, English and Chinese.",
+        "zh-Hant": "協助準備在留資格認定、變更及更新文件，並依法代為遞交申請。",
+        "zh-Hans": "协助准备在留资格认定、变更及更新材料，并依法代为递交申请。"
       },
       "tags": [
         "在留資格",
@@ -213,14 +257,22 @@
       "provider": {
         "name": "四葉行政書士事務所",
         "@id": "https://luck428.com/legal/#organization"
+      },
+      "localizedNames": {
+        "ja": "在留資格・ビザ（申請取次）",
+        "en": "Residence status and visas",
+        "zh-Hant": "在留資格與簽證",
+        "zh-Hans": "在留资格与签证"
       }
     },
     {
       "id": "legal-souzoku-yuigon-shintaku",
       "name": "相続・遺言・信託",
       "description": {
-        "ja": "遺産分割協議書・遺言書などの書類作成、相続手続きの整理、家族信託の設計支援を行います。登記・税務・訴訟は範囲外のため、提携する専門家をご案内します。",
-        "en": "Drafting of inheritance-related documents (estate division agreements, wills) and family trust planning support. Real property registration, tax and litigation matters are out of scope and referred to partner professionals."
+        "ja": "海外に相続人がいる場合の日本側の資料整理、合意済みの遺産分割協議書・遺言関係の書類作成、家族信託の設計支援。登記・税務・紛争は各専門家との別契約です。",
+        "en": "Support with Japanese records for heirs abroad, agreed division documents, wills and family trust planning. Engage the appropriate professionals separately for registration, tax or disputes.",
+        "zh-Hant": "協助海外繼承人整理日本的戶籍、銀行及不動產資料，依繼承人已達成的共識製作遺產分割協議書，並協助準備遺囑文件及規劃家族信託。登記、稅務及爭議須另行委託專業人士。",
+        "zh-Hans": "协助海外继承人整理日本的户籍、银行及房产材料，根据继承人已达成的共识制作遗产分割协议书，并协助准备遗嘱文件及规划家族信托。登记、税务及争议另行委托相应专业人士。"
       },
       "tags": [
         "相続",
@@ -230,6 +282,12 @@
       "provider": {
         "name": "四葉行政書士事務所",
         "@id": "https://luck428.com/legal/#organization"
+      },
+      "localizedNames": {
+        "ja": "相続・遺言・信託",
+        "en": "Inheritance, wills and trusts",
+        "zh-Hant": "繼承、遺囑與信託",
+        "zh-Hans": "继承、遗嘱与信托"
       }
     },
     {
@@ -237,7 +295,9 @@
       "name": "会社設立・許認可",
       "description": {
         "ja": "定款作成など会社設立の手続き支援と、各種営業許認可の申請書類の作成・提出を行います。",
-        "en": "Company formation support (including articles of incorporation) and preparation and filing of business license and permit applications."
+        "en": "Company formation support (including articles of incorporation) and preparation and filing of business license and permit applications.",
+        "zh-Hant": "協助製作公司章程等設立文件，準備及遞交營業許可申請。",
+        "zh-Hans": "协助制作公司章程等设立文件，准备及提交营业许可申请。"
       },
       "tags": [
         "会社設立",
@@ -246,6 +306,12 @@
       "provider": {
         "name": "四葉行政書士事務所",
         "@id": "https://luck428.com/legal/#organization"
+      },
+      "localizedNames": {
+        "ja": "会社設立・許認可",
+        "en": "Business formation and permits",
+        "zh-Hant": "公司設立與許可",
+        "zh-Hans": "公司设立与许可"
       }
     },
     {
@@ -253,7 +319,9 @@
       "name": "補助金申請",
       "description": {
         "ja": "補助金申請の事業計画書作成と申請を支援します。雇用関係助成金・社会保険・労務は四葉社会保険労務士事務所が、独立した事業体として別の契約で受任します。",
-        "en": "Business plan preparation and application support for subsidies. Employment-related grants, social insurance and labor matters are accepted separately by 四葉社会保険労務士事務所 under its own contract."
+        "en": "Business plan preparation and application support for subsidies. Employment-related grants, social insurance and labor matters are accepted separately by 四葉社会保険労務士事務所 under its own contract.",
+        "zh-Hant": "協助撰寫事業計畫及準備補助金申請。雇用相關助成金、社會保險與人事勞務由四葉社会保険労務士事務所另行簽約。",
+        "zh-Hans": "协助编写经营计划和准备补贴申请。雇用相关补助、社会保险及劳动事务由四葉社会保険労務士事務所另行签约。"
       },
       "tags": [
         "補助金",
@@ -262,14 +330,22 @@
       "provider": {
         "name": "四葉行政書士事務所",
         "@id": "https://luck428.com/legal/#organization"
+      },
+      "localizedNames": {
+        "ja": "補助金申請",
+        "en": "Business subsidy applications",
+        "zh-Hant": "事業補助金申請",
+        "zh-Hans": "经营补贴申请"
       }
     },
     {
       "id": "re-souzoku-fudousan",
       "name": "相続不動産（管理・活用・売却）",
       "description": {
-        "ja": "相続した不動産の管理・活用・売却について、状況整理から出口までを支援します。相続手続きの書類作成は四葉行政書士事務所が独立して受任します。",
-        "en": "Management, utilization and sale of inherited real estate, from initial assessment to disposition. Inheritance paperwork is handled separately by Yotsuba Gyoseishoshi Office as an independent engagement."
+        "ja": "相続不動産の売却・管理・活用について相談できます。売却・賃貸の仲介は四葉不動産株式会社、相続書類の作成は四葉行政書士事務所がそれぞれ別契約で受任します。",
+        "en": "Discuss the sale, management and use of inherited property. Yotsuba Real Estate brokers sales and rentals under a separate contract from inheritance paperwork at the administrative scrivener office.",
+        "zh-Hant": "四葉不動産株式会社提供繼承房產管理與運用的諮詢，買賣、租賃仲介另行簽約。繼承文件由四葉行政書士事務所獨立承接。",
+        "zh-Hans": "四葉不動産株式会社提供继承房产管理与利用的咨询，买卖和租赁中介服务另行签约。继承文件由四葉行政書士事務所独立承接。"
       },
       "tags": [
         "不動産",
@@ -279,14 +355,22 @@
         "name": "四葉不動産株式会社",
         "@id": "https://luck428.com/#organization"
       },
-      "informationUrl": "https://luck428.com/souzoku"
+      "informationUrl": "https://luck428.com/souzoku",
+      "localizedNames": {
+        "ja": "相続不動産（管理・活用・売却）",
+        "en": "Inherited property",
+        "zh-Hant": "繼承房產的出售、管理與運用",
+        "zh-Hans": "继承房产的出售、管理与利用"
+      }
     },
     {
       "id": "re-toushi-jigyoyo",
       "name": "事業用・投資用（店舗・事務所・グループホーム・社宅）",
       "description": {
         "ja": "店舗・事務所・グループホーム・社宅など、用途と条件に応じた不動産探し。物件は四葉不動産株式会社が受任し、許認可書類は四葉行政書士事務所が独立した事業体として別契約で受任します。貸主の承諾や所管行政庁等への確認を経ず、利用可否を保証することはありません。",
-        "en": "Property searches for shops, offices, group homes, company housing and investments. Property services and permit documentation are separately contracted with 四葉不動産株式会社 and 四葉行政書士事務所. Use is subject to the landlord and relevant authorities; eligibility is not guaranteed."
+        "en": "Property searches for shops, offices, group homes, company housing and investments. Property services and permit documentation are separately contracted with 四葉不動産株式会社 and 四葉行政書士事務所. Use is subject to the landlord and relevant authorities; eligibility is not guaranteed.",
+        "zh-Hant": "協助尋找店面、辦公室、團體家屋及員工宿舍。物件仲介與許可文件分別簽約。用途須經房東及主管機關確認。",
+        "zh-Hans": "协助寻找店铺、办公室、集体生活援助设施及员工宿舍。房产中介与许可文件分别签约。用途须经房东及主管部门确认。"
       },
       "tags": [
         "不動産",
@@ -297,14 +381,22 @@
         "name": "四葉不動産株式会社",
         "@id": "https://luck428.com/#organization"
       },
-      "informationUrl": "https://luck428.com/toushi"
+      "informationUrl": "https://luck428.com/toushi",
+      "localizedNames": {
+        "ja": "事業用・投資用（店舗・事務所・グループホーム・社宅）",
+        "en": "Business and investment property",
+        "zh-Hant": "商用與投資物件",
+        "zh-Hans": "商用与投资房产"
+      }
     },
     {
       "id": "re-tagengo-heyasagashi",
       "name": "多言語のお部屋探し",
       "description": {
         "ja": "日本語・英語・中国語（繁体字・簡体字）での賃貸仲介・住まい探しサポート。外国人の方の入居相談に対応します。",
-        "en": "Rental brokerage and housing search support in Japanese, English and Chinese (Traditional and Simplified), including move-in consultation for non-Japanese residents."
+        "en": "Rental brokerage and housing search support in Japanese, English and Chinese (Traditional and Simplified), including move-in consultation for non-Japanese residents.",
+        "zh-Hant": "以日文、英文及中文協助在日本找房、租屋及確認外籍人士入住條件。",
+        "zh-Hans": "使用日语、英语及中文协助在日本找房、租房及确认外籍人士入住条件。"
       },
       "tags": [
         "不動産",
@@ -315,14 +407,22 @@
         "name": "四葉不動産株式会社",
         "@id": "https://luck428.com/#organization"
       },
-      "informationUrl": "https://luck428.com/global"
+      "informationUrl": "https://luck428.com/global",
+      "localizedNames": {
+        "ja": "多言語のお部屋探し",
+        "en": "Multilingual housing search",
+        "zh-Hant": "多語租屋服務",
+        "zh-Hans": "多语租房服务"
+      }
     },
     {
       "id": "labor-social-insurance",
       "name": "社会保険・労務相談",
       "description": {
         "ja": "社会保険・労務管理・給与計算等について四葉社会保険労務士事務所が独立した事業体として別契約で受任します。対応範囲・料金は公開サービスページをご確認ください。",
-        "en": "四葉社会保険労務士事務所 accepts social insurance, labor management and payroll enquiries as an independent practice under separate contracts. Consult the public service pages for scope and fees."
+        "en": "四葉社会保険労務士事務所 accepts social insurance, labor management and payroll enquiries as an independent practice under separate contracts. Consult the public service pages for scope and fees.",
+        "zh-Hant": "社會保險、勞務管理與薪資計算由四葉社会保険労務士事務所獨立簽約承接。",
+        "zh-Hans": "社会保险、劳动管理及工资核算由四葉社会保険労務士事務所独立签约承接。"
       },
       "tags": [
         "社会保険",
@@ -332,7 +432,13 @@
         "name": "四葉社会保険労務士事務所",
         "@id": "https://luck428.com/labor/#organization"
       },
-      "informationUrl": "https://luck428.com/labor"
+      "informationUrl": "https://luck428.com/labor",
+      "localizedNames": {
+        "ja": "社会保険・労務相談",
+        "en": "Social insurance and employment",
+        "zh-Hant": "社會保險與勞務",
+        "zh-Hans": "社会保险与劳动事务"
+      }
     }
   ],
   "affiliations": [
@@ -345,12 +451,16 @@
       ],
       "role": {
         "ja": "運営参画",
-        "en": "Participates in operation"
+        "en": "Participates in operation",
+        "zh-Hant": "參與營運",
+        "zh-Hans": "参与运营"
       },
       "member": "四葉グループ（浦松 丈二）",
       "note": {
         "ja": "運営に関与することは、同プラットフォーム上での候補提示・掲載順において一切の優遇を意味しない。",
-        "en": "Involvement in operations confers no preferential treatment in candidate presentation or listing order on that platform."
+        "en": "Involvement in operations confers no preferential treatment in candidate presentation or listing order on that platform.",
+        "zh-Hant": "參與營運並無優先展示或排名。",
+        "zh-Hans": "参与运营不享受优先展示或排名。"
       }
     },
     {
@@ -383,27 +493,44 @@
     {
       "id": "scope-of-service",
       "ja": "本カードは公開情報の案内です。AIは一般的な情報提供と相談内容の一次整理にとどまり、個別の判断・受任は各事業体の資格者がその業務範囲と契約に基づいて行います。",
-      "en": "This card and any AI agent or automated response operated by the group provide general information and preliminary organization of inquiries only. Specific legal judgments, eligibility determinations, and representation before authorities are performed by qualified professionals under individual engagement agreements."
+      "en": "This card and any AI agent or automated response operated by the group provide general information and preliminary organization of inquiries only. Specific legal judgments, eligibility determinations, and representation before authorities are performed by qualified professionals under individual engagement agreements.",
+      "zh-Hant": "僅提供一般資訊和初步整理，個案由各單位在資格範圍內判斷及受理。",
+      "zh-Hans": "仅提供一般信息和初步整理，个案由各单位在资质范围内判断及受理。"
     },
     {
       "id": "professional-scope",
       "ja": "行政書士の申請書類作成と社労士の社会保険・労務業務は、それぞれ別契約です。登記は司法書士、税務は税理士、紛争は弁護士へ、それぞれ直接依頼いただく形をご案内します。",
-      "en": "Administrative-document work and labor/social insurance work require separate contracts with the respective practices. Registration, tax and disputes are referred for direct engagement with the appropriate judicial scrivener, tax accountant or attorney."
+      "en": "Administrative-document work and labor/social insurance work require separate contracts with the respective practices. Registration, tax and disputes are referred for direct engagement with the appropriate judicial scrivener, tax accountant or attorney.",
+      "zh-Hant": "行政書士的文件服務與社會保險勞務士的業務分別簽約。登記、稅務及爭議請分別直接委託司法書士、稅理士及律師。",
+      "zh-Hans": "行政书士的文件服务与社会保险劳务士的业务分别签约。登记、税务及争议请分别直接委托司法书士、税理士及律师。"
     },
     {
       "id": "independent-entities",
       "ja": "四葉不動産株式会社・四葉行政書士事務所・四葉社会保険労務士事務所は、それぞれ独立した事業体として別々の契約で受任します。事業体間および紹介先との間で紹介料・送客手数料の授受は行いません。",
-      "en": "四葉不動産株式会社, 四葉行政書士事務所 and 四葉社会保険労務士事務所 are independent entities with separate contracts. No referral fees are exchanged between these entities or referred professionals."
+      "en": "四葉不動産株式会社, 四葉行政書士事務所 and 四葉社会保険労務士事務所 are independent entities with separate contracts. No referral fees are exchanged between these entities or referred professionals.",
+      "zh-Hant": "不動產公司、行政書士及社會保險勞務士事務所各自簽約、請款及收款，不收付介紹費。",
+      "zh-Hans": "房产公司、行政书士及社会保险劳务士事务所各自签约、开账及收款，不收付介绍费。"
     },
     {
       "id": "no-sensitive-data",
       "ja": "本カードおよび公開エージェント経由では、個別の機微情報・個人情報を取り扱いません。個別のご相談は、電話・ウェブの問い合わせフォーム・LINEなどの窓口で承ります。",
-      "en": "No sensitive or personal information is handled via this card or public-facing agents. Individual consultations are handled through the listed channels (phone, web contact forms, LINE)."
+      "en": "No sensitive or personal information is handled via this card or public-facing agents. Individual consultations are handled through the listed channels (phone, web contact forms, LINE).",
+      "zh-Hant": "請勿在此提供個資或敏感資料。個別諮詢請使用官方窗口。",
+      "zh-Hans": "请勿在此提供个人或敏感信息。个案咨询请使用官方渠道。"
     },
     {
       "id": "certification-scope",
       "ja": "認定経営革新等支援機関の認定は四葉不動産株式会社に属します。他の事業体や代表個人の認定ではなく、物件の品質、融資・補助金の採択、許認可、契約の成立を保証するものではありません。",
-      "en": "The certified business-support institution designation belongs only to 四葉不動産株式会社, not to other practices or its representative. It does not guarantee property quality, finance, grant approval, permits or contract completion."
+      "en": "The certified business-support institution designation belongs only to 四葉不動産株式会社, not to other practices or its representative. It does not guarantee property quality, finance, grant approval, permits or contract completion.",
+      "zh-Hant": "經營革新等支援機構的認定僅屬四葉不動産株式会社，並非對物件品質、融資、補助或許可的保證。",
+      "zh-Hans": "经营革新等支援机构的认定仅属于四葉不動産株式会社，不保证房产质量、融资、补贴或许可。"
+    },
+    {
+      "id": "tax-and-registry-contact",
+      "ja": "税目と依頼内容を確認し、浦松丈二本人が税理士と連携して納税管理人を引き受けます。税務代理・申告・税務相談は別契約の税理士が担当します。相続登記の国内連絡先に四葉不動産株式会社の名称・所在地を用いるには、事前の承諾が必要です。所有者の住所欄には本人の実際の住所を記載します。登記のご依頼は司法書士へ。",
+      "zh-Hant": "確認稅目及委託內容後，浦松丈二本人可與稅理士合作，擔任納稅管理人。稅務代理、申報及稅務諮詢須另行委託稅理士。經四葉不動産株式会社事先同意，可將該公司名稱和地址列為繼承登記的日本國內聯絡資料。所有權人須填寫實際住址。代辦登記請直接委託司法書士。",
+      "en": "After checking the tax and scope, Joji Uramatsu may serve personally as tax administrator in cooperation with a separately engaged tax accountant who handles tax representation, filing and advice. The company must agree before Yotsuba Real Estate is listed as the domestic registry contact. Use the owner’s actual address for the owner and engage a judicial scrivener for registration.",
+      "zh-Hans": "确认税种及委托内容后，浦松丈二本人可与税理士合作担任纳税管理人。税务代理、申报和税务咨询由您另行委托的税理士负责。经四葉不動産株式会社事先同意，可将该公司名称和地址用作继承登记的日本境内联络信息。产权人须填写实际住址，登记请直接委托司法书士。"
     }
   ],
   "relatedCards": [
@@ -413,9 +540,21 @@
       "wikidata": "Q139738269"
     },
     {
-      "name": "四葉不動産 日台クロスボーダー窓口",
+      "name": "四葉不動産 日台不動産会社の連携窓口",
       "url": "https://taiwan.luck428.com/.well-known/agent-card.json",
       "wikidata": "Q139738235"
+    },
+    {
+      "name": "国際相続ドットコム",
+      "url": "https://japaninheritance.com/.well-known/agent-card.json"
+    },
+    {
+      "name": "台湾日本相続センター",
+      "url": "https://japaninheritance.com/taiwan/agent-card.json"
+    },
+    {
+      "name": "四葉の実家じまい相談室",
+      "url": "https://luck428gyosei.com/.well-known/agent-card.json"
     }
   ],
   "referencePages": [
@@ -424,5 +563,39 @@
     "https://luck428.com/gakku",
     "https://luck428.com/line",
     "https://luck428.com/llms.txt"
+  ],
+  "localizedNames": {
+    "ja": "四葉グループ",
+    "en": "Yotsuba Group",
+    "zh-Hant": "四葉集團",
+    "zh-Hans": "四叶集团"
+  },
+  "inheritanceLanguageSupport": {
+    "website": [
+      "ja",
+      "zh-Hant",
+      "zh-Hans",
+      "en"
+    ],
+    "directHumanConsultation": [
+      "ja",
+      "zh-Hant",
+      "zh-Hans"
+    ],
+    "initialGuidanceWithTranslation": [
+      "en"
+    ],
+    "note": {
+      "ja": "サイトの情報は日本語・繁体字・簡体字・英語。人による直接相談は日本語・中国語（台湾華語含む）。英語は翻訳支援による初期案内。",
+      "zh-Hant": "網站資訊提供日文、繁體中文、簡體中文及英文。真人可直接以日文、中文（含台灣華語）洽談；英文初步說明使用翻譯協助。",
+      "zh-Hans": "网站提供日语、繁体中文、简体中文和英语。人工可直接使用日语、中文沟通；英语初步说明提供翻译协助。",
+      "en": "Website content is available in Japanese, Traditional Chinese, Simplified Chinese and English. Direct human consultations are in Japanese and Mandarin Chinese (including Mandarin used in Taiwan); initial English guidance uses translation support."
+    }
+  },
+  "contentLanguages": [
+    "ja",
+    "en",
+    "zh-Hant",
+    "zh-Hans"
   ]
 }

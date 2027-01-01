@@ -7,7 +7,7 @@ import { CtaBand } from "@/components/shared/CtaBand";
 import { InheritanceFeeExamples } from "@/app/[locale]/(legal)/legal/ryokin/InheritanceFees";
 import { guide } from "@/app/[locale]/(legal)/legal/services/inheritance/guide";
 import { addLocalePrefix, consultationLocaleSuffix } from "@/lib/locale";
-import { HOUSE_CONTACT, INHERITANCE_CONTACT } from "@/lib/legal/inheritance-intake";
+import { HOUSE_CONTACT, INHERITANCE_CONTACT, intake } from "@/lib/legal/inheritance-intake";
 
 const state = vi.hoisted(() => ({ locale: "zh-tw" as LangCode }));
 vi.mock("@/contexts/LanguageContext", () => ({ useLanguage: () => ({ locale: state.locale }) }));
@@ -19,6 +19,12 @@ function findSection(node: ReactNode, id: string): ReactNode {
   if (Array.isArray(node)) return node.map(child => findSection(child, id)).find(Boolean);
   if (!isValidElement<{ id?: string; children?: ReactNode }>(node)) return null;
   return node.props.id === id ? node : findSection(node.props.children, id);
+}
+
+function findCtaBands(node: ReactNode): Parameters<typeof CtaBand>[0][] {
+  if (Array.isArray(node)) return node.flatMap(findCtaBands);
+  if (isValidElement<Parameters<typeof CtaBand>[0]>(node) && node.type === CtaBand) return [node.props];
+  return isValidElement<{ children?: ReactNode }>(node) ? findCtaBands(node.props.children) : [];
 }
 
 describe("Taiwan inheritance entries", () => {
@@ -71,12 +77,14 @@ describe("Taiwan inheritance entries", () => {
     state.locale = locale;
     const estatePage = await import("@/app/[locale]/(realestate)/souzoku/page");
     const page = await estatePage.default();
-    const footer = page.props.children.at(-1).props.children;
-    expect(footer.type).toBe(CtaBand);
-    const html = render(await CtaBand(footer.props));
+    const bands = findCtaBands(page);
+    expect(bands).toHaveLength(1);
+    expect(bands[0]).toMatchObject({ businessKey: "realestate", sharedLine: true });
+    const html = render(await CtaBand(bands[0]));
     expect(html).toContain('href="' + addLocalePrefix(HOUSE_CONTACT, locale) + '"');
     expect(html).toContain("四葉不動産株式会社");
     expect(html).toContain('href="' + addLocalePrefix("/line", locale) + '"');
+    expect(html).toContain(intake[locale].line);
     expect(html).not.toMatch(/直接連到|直接连到|つながります|directly to our representative/);
   });
 
