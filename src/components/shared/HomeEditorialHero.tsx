@@ -29,7 +29,7 @@ export function HomeEditorialHero({locale,heroAlt}:{locale:LangCode;heroAlt:stri
    <Image src="/images/yotsuba/school-route-pair.webp" alt={heroAlt} width={1706} height={922}
      quality={75} sizes="(min-width: 1280px) 560px, (min-width: 781px) 46vw, 100vw" loading="eager" fetchPriority="high" />
    <SceneLight scene="hill" />
-   <PhotoTouch controls reveal="night" />
+   <PhotoTouch controls autoReveal reveal="night" />
    <figcaption>{{ja:"通学路のイメージ",en:"Illustration of a school route","zh-tw":"上學路線示意圖",zh:"上学路线示意图"}[locale]}</figcaption>
  </figure>
  </section><nav className={styles.rail} aria-label={home.directions}><div className={styles.railInner}>{targets.map((id,i)=><a key={id} href={id}><i aria-hidden="true">0{i+1}</i><span>{c.rail[i]}</span><b aria-hidden="true">↓</b></a>)}</div></nav></>;

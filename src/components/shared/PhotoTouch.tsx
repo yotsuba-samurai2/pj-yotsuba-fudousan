@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { revealSceneOnce } from "./scene-playback";
 
 /** Decorative response only. Native scrolling and links keep their events. */
 function connectPhotoTouch(light: HTMLElement) {
@@ -164,12 +165,25 @@ function connectMemory(frame: HTMLElement, signal: AbortSignal) {
       image.src = source;
       pending = image.decode().then(() => {
         if (!signal.aborted) layer!.style.backgroundImage = "url(" + JSON.stringify(source) + ")";
+      }).catch(error => {
+        pending = undefined;
+        throw error;
       });
     }
     return pending;
   }
 
+  const stopAuto = layer.hasAttribute("data-auto-reveal")
+    ? revealSceneOnce(frame, signal, load, () => {
+        requested = true;
+        frame.setAttribute("data-scene-fade", "");
+        display(true);
+      })
+    : undefined;
+
   async function change(x: number, y: number) {
+    stopAuto?.();
+    frame.removeAttribute("data-scene-fade");
     requested = !requested;
     if (!requested) {
       display(false);
@@ -183,7 +197,6 @@ function connectMemory(frame: HTMLElement, signal: AbortSignal) {
       await load();
       if (requested && !signal.aborted) display(true);
     } catch {
-      pending = undefined;
       requested = false;
       if (!signal.aborted) display(false);
     }
@@ -217,6 +230,7 @@ function connectMemory(frame: HTMLElement, signal: AbortSignal) {
   }, options);
   toggle.addEventListener("keydown", e => {
     if (e.key === "Escape" && requested) {
+      frame.removeAttribute("data-scene-fade");
       requested = false;
       display(false);
     }
@@ -225,12 +239,14 @@ function connectMemory(frame: HTMLElement, signal: AbortSignal) {
     requested = false;
     display(false);
     toggle.removeAttribute("aria-busy");
+    frame.removeAttribute("data-scene-fade");
     toggle.hidden = true;
   }, { once: true });
 }
 
-export function PhotoTouch({ controls = false, reveal }: {
+export function PhotoTouch({ controls = false, autoReveal = false, reveal }: {
   controls?: boolean;
+  autoReveal?: boolean;
   reveal: string;
 }) {
   const ref = useRef<HTMLSpanElement>(null);
@@ -242,12 +258,13 @@ export function PhotoTouch({ controls = false, reveal }: {
       removeLight();
       removePress?.();
     };
-  }, [controls, reveal]);
+  }, [controls, autoReveal, reveal]);
   return (
     <>
       <span
         aria-hidden="true"
         data-memory={reveal}
+        data-auto-reveal={autoReveal ? "" : undefined}
         data-memory-src={"/images/yotsuba/" + (reveal === "night" ? "school-route-empty" : reveal) + ".webp"}
       />
       <span ref={ref} data-touch-light="" aria-hidden="true" />

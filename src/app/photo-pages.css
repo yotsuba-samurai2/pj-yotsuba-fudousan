@@ -254,3 +254,16 @@ main [data-photo-touch] > img { display:block; object-fit:cover; object-position
     bottom: auto;
   }
 }
+
+/* The home scenes dissolve across the full frame. Keep the touch reveal
+   and its shorter response on manual changes. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  [data-photo-touch][data-scene-fade] { --scene-fade: 4.5s; }
+  [data-photo-touch][data-scene-fade] > [data-memory][data-memory-src] {
+    mask-image: none;
+    transition: opacity var(--scene-fade) ease-in-out, scale .6s ease-out, translate .5s ease-out;
+  }
+  [data-photo-touch][data-scene-fade]:has(> [data-memory="night"]) > img {
+    transition: scale .6s ease-out, translate .5s ease-out, filter var(--scene-fade) ease-in-out;
+  }
+}
