@@ -186,7 +186,7 @@ export default async function LegalPage() {
                 <Image src="/images/yotsuba/window.webp" alt="" fill fetchPriority="high" loading="eager"
                   sizes="(min-width: 1472px) 722px, (min-width: 768px) 49vw, 100vw" />
                 <SceneLight scene="window" />
-                <PhotoTouch controls reveal="album" />
+                <PhotoTouch controls autoReveal reveal="album" />
               </figure>
             </div>
           </section>

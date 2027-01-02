@@ -11,6 +11,7 @@ describe("first photograph without JavaScript", () => {
       <HomeEditorialHero locale={code} heroAlt="黒と赤のランドセルを背負った二人の帰り道" />,
     );
     expect(html).toContain("school-route-pair.webp");
+    expect(html).toContain('data-auto-reveal=""');
     expect(html).toContain('data-memory-src="/images/yotsuba/school-route-empty.webp"');
     expect(html.match(/<img\b[^>]*school-route-empty/g)).toBeNull();
     expect(html).toMatch(/<button[^>]*hidden[^>]*data-memory-toggle/);
@@ -33,6 +34,7 @@ describe("first photograph without JavaScript", () => {
     expect(html.match(/<h1\b/g)).toHaveLength(1);
     expect(html).toContain(">" + title + "</h1>");
     expect(html).toContain("18.webp");
+    expect(html).not.toContain("data-auto-reveal");
     expect(html).toContain('data-memory-src="/images/yotsuba/B.webp"');
   });
 });

@@ -37,7 +37,7 @@ export function LaborTopHero({ locale }: { locale: LangCode }) {
         <Image src="/images/yotsuba/work.webp" alt="" width={1536} height={1024}
           sizes="(min-width: 1024px) 48vw, 100vw" loading="eager" fetchPriority="high" className={styles.portraitImage} />
         <SceneLight scene="work" />
-        <PhotoTouch controls reveal="room" />
+        <PhotoTouch controls autoReveal reveal="room" />
       </figure>
     </div>
   </section>;
