@@ -1,3 +1,4 @@
+import { photoForColumn } from "@/lib/column-photos";
 import { notFound } from "next/navigation";
 import {
   getLaborColumnBySlug,
@@ -68,6 +69,7 @@ export default async function LaborColumnDetailPage({ params }: Props) {
   const resolvedIllustration = resolveColumnIllustration(base);
   const illustration = {
     ...resolvedIllustration,
+    photo: photoForColumn(base.business, slug),
     alt: getColumnIllustrationAlt(resolvedIllustration, locale, col.title),
   };
 

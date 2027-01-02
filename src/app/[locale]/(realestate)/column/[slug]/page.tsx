@@ -1,3 +1,4 @@
+import { photoForColumn } from "@/lib/column-photos";
 import { OwnerComparisonLink } from "@/components/shared/OwnerComparisonLink";
 import Link from "next/link";
 import { addLocalePrefix } from "@/lib/locale";
@@ -75,6 +76,7 @@ export default async function ColumnDetailPage({ params }: Props) {
   const resolvedIllustration = resolveColumnIllustration(base);
   const illustration = {
     ...resolvedIllustration,
+    photo: photoForColumn(base.business, slug),
     alt: getColumnIllustrationAlt(resolvedIllustration, locale, col.title),
   };
 

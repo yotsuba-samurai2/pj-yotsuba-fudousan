@@ -1,3 +1,5 @@
+import { PhotoTouch } from "@/components/shared/PhotoTouch";
+import { SceneLight } from "@/components/shared/SceneLight";
 import Image from "next/image";
 import { addLocalePrefix } from "@/lib/locale";
 import type { LangCode } from "@/config/languages";
@@ -15,14 +17,20 @@ const copy = {
 const targets=["#home-school","#home-business","#home-inheritance"] as const;
 export function HomeEditorialHero({locale,heroAlt}:{locale:LangCode;heroAlt:string}){
  const c=copy[locale], home=HOME_ENTRIES[locale];
- return <><section className={styles.hero} aria-labelledby="realestate-home-title"><div className={styles.heroCopy}>
+ return <><section data-photo-page="estate" className={styles.hero} aria-labelledby="realestate-home-title"><div className={styles.heroCopy}>
  <p className={styles.place}>{c.place}</p>
  <h1 className={styles.h1} id="realestate-home-title"><span className="sr-only">四葉不動産｜</span><span>{c.title[0]}</span><span>{c.title[1]}</span></h1>
  <p className={styles.lead}>{c.example}<br/>{c.lead}</p><div className={styles.offer}><HomeOffMarketNote locale={locale}/></div>
- <div className={styles.actions}><HomeLineLink href={homeLineHref("family",locale)} topic="family" placement="home_hero" locale={locale} className={styles.line}><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M20.5 11.4a8.5 7.2 0 0 1-8.5 7.2H9l-4 2 .8-4.4a6.8 6.8 0 0 1-2.3-4.8 8.5 7.2 0 0 1 17 0Z"/></svg>{home.main}</HomeLineLink>
+ <div data-photo-press="" className={styles.actions}><HomeLineLink href={homeLineHref("family",locale)} topic="family" placement="home_hero" locale={locale} className={styles.line}><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M20.5 11.4a8.5 7.2 0 0 1-8.5 7.2H9l-4 2 .8-4.4a6.8 6.8 0 0 1-2.3-4.8 8.5 7.2 0 0 1 17 0Z"/></svg>{home.main}</HomeLineLink>
  <a className={styles.sub} href="#home-school">{c.secondary}<span aria-hidden="true">→</span></a>
  <a className={styles.sub} href={addLocalePrefix("/bukken", locale)}>{{ja:"賃貸・売買物件を探す", en:"Browse rentals and homes for sale", "zh-tw":"搜尋出租及出售物件", zh:"查找出租及出售房源"}[locale]}</a>
  </div><p className={styles.reply}>{home.reply}</p></div>
- <figure className={styles.image}><picture><source type="image/avif" srcSet={[420,750,828,1200,1600].map(w=>`/hero/bunkyo-sakura-${w}.avif ${w}w`).join(", ")} sizes="(min-width:781px) 46vw,100vw"/><Image src="/hero/bunkyo-sakura-16x9.webp" alt={heroAlt} width={1600} height={900} quality={60} sizes="(min-width:781px) 46vw,100vw" loading="eager" fetchPriority="high"/></picture><figcaption>{heroAlt}</figcaption></figure>
+ <figure className={styles.image} data-photo-touch="">
+   <Image src="/images/yotsuba/school-route-pair.webp" alt={heroAlt} width={1706} height={922}
+     quality={75} sizes="(min-width: 1280px) 560px, (min-width: 781px) 46vw, 100vw" loading="eager" fetchPriority="high" />
+   <SceneLight scene="hill" />
+   <PhotoTouch controls reveal="night" />
+   <figcaption>{{ja:"通学路のイメージ",en:"Illustration of a school route","zh-tw":"上學路線示意圖",zh:"上学路线示意图"}[locale]}</figcaption>
+ </figure>
  </section><nav className={styles.rail} aria-label={home.directions}><div className={styles.railInner}>{targets.map((id,i)=><a key={id} href={id}><i aria-hidden="true">0{i+1}</i><span>{c.rail[i]}</span><b aria-hidden="true">↓</b></a>)}</div></nav></>;
 }

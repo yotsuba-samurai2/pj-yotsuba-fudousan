@@ -1,6 +1,11 @@
+import { PhotoTouch } from "@/components/shared/PhotoTouch";
 import Image from "next/image";
 
+import type { PhotoPlate } from "@/lib/column-photos";
+import styles from "./PhotoEssay.module.css";
+
 export type ColumnArticleHeroIllustration = {
+  photo?: PhotoPlate;
   src: string;
   alt: string;
   source: string;
@@ -15,6 +20,33 @@ type Props = {
 };
 
 export function ColumnArticleHero({ date, category, title, illustration }: Props) {
+  const plate = illustration.photo;
+  if (plate) {
+    return (
+      <section data-photo-page="article" data-layout={plate.layout} className={styles.opening}>
+        <div className={styles.heading}>
+          <div className={styles.byline}>
+            <time dateTime={date}>{date.replace(/-/g, ".")}</time>
+            <span>{category}</span>
+          </div>
+          <h1 className="article-headline">{title}</h1>
+        </div>
+        <figure
+          className={styles.frame}
+          data-photo-touch=""
+          data-light={plate.light}
+          data-column-illustration="true"
+          data-illustration-source="photo"
+          data-illustration-theme={illustration.theme}
+        >
+          <Image src={"/images/yotsuba/" + plate.id + ".webp"} alt="" fill preload quality={75}
+            sizes={plate.layout === "wide" ? "(min-width: 1350px) 1220px, 92vw" : "(min-width: 800px) 43vw, 92vw"} />
+          <PhotoTouch controls reveal={plate.reveal} />
+        </figure>
+      </section>
+    );
+  }
+
   const isLocalImage = illustration.src.startsWith("/");
 
   return (

@@ -1,0 +1,103 @@
+.journal,.opening {
+  display:grid;
+  width:min(1220px,90%);
+  margin:0 auto;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  align-items:center;
+  column-gap:6%;
+  padding:clamp(32px,5vw,84px) 0;
+  border-bottom:1px solid #d8d3c8;
+  color:#302b24;
+}
+.journal h1,.heading h1,.articles h2,.opening + section :global(.prose) :is(h2,h3) {
+  font-family:var(--font-serif,"Hiragino Mincho ProN","Yu Mincho",serif);
+  font-weight:500;line-height:1.62;
+  letter-spacing:.035em;
+  text-wrap:balance;
+  overflow-wrap:anywhere;
+}
+.journal h1 {font-size:clamp(2.5rem,4.6vw,4.8rem)}
+.journal p {margin:1.45em 0 0;max-width:34em;line-height:2;font-size:clamp(.89rem,1.1vw,1rem)}
+.journal figure,.frame {position:relative;overflow:clip;margin:0;aspect-ratio:1.58}
+.journal img,.frame img {object-fit:cover}
+.byline {display:flex;align-items:baseline;gap:10px 22px;font-size:.82rem;color:#69523b;letter-spacing:.05em;flex-wrap:wrap;margin-bottom:1.45rem}
+.byline time{font-family:Georgia,serif;font-size:1rem;color:#6d675e}
+.heading h1 {font-size:clamp(1.75rem,2.43vw,2.6rem);color:inherit}
+.opening[data-layout=side] .frame {aspect-ratio:1.3}
+.opening[data-layout=portrait] {grid-template-columns:36% 1fr;justify-items:start;max-width:1110px}
+.opening[data-layout=portrait] .frame {grid-area:1/1;width:100%;aspect-ratio:4/5}
+.opening[data-layout=wide] {display:block;padding-bottom:0;border:0}
+.opening[data-layout=wide] .heading{margin:0 auto clamp(1.6rem,3vw,3.25rem) 0;max-width:1000px}
+.opening[data-layout=wide] h1{font-size:clamp(1.9rem,2.9vw,3.2rem);line-height:1.55;letter-spacing:.035em}
+.opening[data-layout=wide] figure{aspect-ratio:2.7}
+.opening+section{padding-top:clamp(32px,4vw,70px)}
+.opening+section>div:first-child {max-width:50rem}
+.opening+section :global(.prose) {color:#3b3932;font-size:clamp(1rem,1.2vw,1.075rem);line-height:2;letter-spacing:.016em;overflow-wrap:anywhere}
+.opening+section :global(.prose) :is(p,li){color:#45423b}
+.opening+section :global(.prose) h2{font-size:1.5em;margin:2.4em 0 .8em;padding-top:1.45em;border-top:1px solid #cfc9b9}
+.articles>a {display:block;margin:0;padding:clamp(26px,3.2vw,48px) 0;background:transparent;border:0;border-radius:0;border-bottom:1px solid #ccc6b9;box-shadow:none;transition:color .32s}
+.articles>a:first-child{border-top:1px solid #ccc6b9}
+.articles>a:hover{box-shadow:none;border-color:#75604e}
+.articles>a>div:first-child{flex-wrap:wrap}
+.articles>a>div:first-child span:last-child {font-weight:400;background:none;color:#6e4e30;font-size:.8rem;padding:0}
+.articles h2{font-size:clamp(1.15rem,1.75vw,1.52rem);transition:color .35s}
+/* A fixed camera. Nothing moves as the reader pauses on the text. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    :is(.frame, .journal figure)[data-light]::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      animation: passing linear both;
+      animation-timeline: view();
+      animation-range: entry 0% exit 100%;
+    }
+    :is(.frame, .journal figure)[data-light="sun"]::after {
+      background: linear-gradient(115deg, transparent 18%, #ffd58091 50%, transparent 72%);
+      mix-blend-mode: soft-light;
+    }
+    .frame[data-light="shade"]::after {
+      background: linear-gradient(74deg, transparent 26%, #15272754 47%, transparent 66%);
+      animation-direction: reverse;
+    }
+    .frame[data-light="reflection"]::after {
+      background: linear-gradient(99deg, transparent 21%, #aecec525 39%, #ffd19b36 42%, transparent 48%);
+      mask-image: linear-gradient(transparent, black 36%, black 80%, transparent);
+    }
+    :is(.frame, .journal figure)[data-light="twilight"]::after {
+      background: linear-gradient(165deg, #002d4363, #0e223112 80%);
+      animation-name: evening;
+    }
+    :is(.frame, .journal figure)[data-light="morning"]::after {
+      background: linear-gradient(110deg, #513a2447, #3627180d);
+      animation-name: evening;
+      animation-direction: reverse;
+    }
+  }
+}
+@keyframes passing {
+  from { transform: translateX(-52%); opacity: 0; }
+  44%, 56% { opacity: 1; }
+  to { transform: translateX(54%); opacity: 0; }
+}
+@keyframes evening {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@media(max-width:790px){
+ .journal,.opening,.opening[data-layout=portrait] {display:block;width:90%;padding-top:32px}
+ .heading h1,.opening[data-layout=wide] h1{font-size:clamp(1.46rem,5.4vw,2rem);line-height:1.62;letter-spacing:.02em}
+ .byline{font-size:.73rem;gap:6px 12px;margin-bottom:1.12rem}
+ .journal figure,.opening .frame,.opening[data-layout=wide] .frame,.opening[data-layout=side] .frame{margin-top:1.55rem;aspect-ratio:1.68}
+ .opening[data-layout=portrait] .frame{width:76%;aspect-ratio:1.03;margin-left:auto}
+ .journal p{margin-top:.8em}
+ .opening+section :global(.prose) h2{font-size:1.28em}
+}
+
+.journal .kicker { font: 500 .72rem/1.5 system-ui, sans-serif; color: #735a3e; letter-spacing: .18em; margin: 0 0 .85rem; }
+
+/* Keep the photo control clear of the floating consultation panel. */
+:is(.journal figure, .frame)[data-photo-touch] > button[data-memory-toggle]:not([hidden]) {
+  inset: 12px auto auto 12px;
+}

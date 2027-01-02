@@ -1,0 +1,165 @@
+/*
+ * The plate has the exact dimensions of the covered image, including the
+ * cropped area. Its origin follows the image's object-position on mobile.
+ * Light remains attached to the panes and the lamp at any aspect ratio.
+ */
+.light {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  container-type: size;
+  pointer-events: none;
+  user-select: none;
+  --ratio: calc(1706 / 922);
+}
+.plate, .street {
+  position: absolute;
+  width: max(100cqw, 100cqh * var(--ratio));
+  max-width: none;
+  height: auto;
+  aspect-ratio: var(--ratio);
+  top: var(--scene-y, 50%);
+  left: var(--scene-x, 50%);
+  translate: calc(-1 * var(--scene-x, 50%)) calc(-1 * var(--scene-y, 50%));
+}
+.light::before, .plate::before, .plate::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.light[data-scene="work"] { --ratio: 1.5; }
+
+/* 通学路。雲が坂を横切ったあと、枝越しにひと部屋だけ明かりが残る。 */
+.light[data-scene="hill"]::before {
+  background: linear-gradient(169deg, #0c3b5161, #0c28302b 46%, #1a18191a 73%, #15181c47);
+  mix-blend-mode: multiply;
+}
+.light[data-scene="hill"] .plate::before {
+  background: radial-gradient(ellipse 8% 11% at 60.6% 62.5%, #ffb65d36, #ffc88c0c 54%, transparent 80%);
+}
+.light[data-scene="hill"] .plate::after {
+  /* Two panes separated by the actual window frame. */
+  inset: 60.6% 37.5% 35.9% 58.5%;
+  clip-path: polygon(0 33%, 21% 5%, 37% 10%, 48% 0, 48% 98%, 54% 98%, 54% 4%, 80% 2%, 89% 24%, 100% 56%, 100% 96%, 0 100%);
+  background: linear-gradient(105deg, #ffbb6080, #ffe3a6b8 32%, #e98b3c6b 76%, #ffce843b);
+  filter: blur(.055cqw);
+}
+
+/* In a tall crop the tree is behind the headline. Use the distant window. */
+@container (aspect-ratio < 4/3) {
+  .light[data-scene="hill"] .plate::before {
+    background: radial-gradient(ellipse 4.6% 8% at 66.83% 33.3%, #ffac4d70, #ffb86214 43%, transparent 82%);
+  }
+  .light[data-scene="hill"] .plate::after {
+    inset: 32.65% 32.68% 66.1% 66.32%;
+    clip-path: polygon(0 0, 48% 0, 48% 100%, 55% 100%, 55% 0, 100% 0, 100% 100%, 0 100%);
+    background: linear-gradient(95deg, #ffcb7cda, #ffe7bba6 45%, #fbb46baa 100%);
+  }
+}
+
+/* 台北。街の映り込みは青いまま、室内だけに白熱灯の色を戻す。 */
+.light[data-scene="window"]::before {
+  background: linear-gradient(148deg, #0037474a, transparent 52%, #2816052e);
+}
+.light[data-scene="window"] .plate {
+  background: radial-gradient(ellipse 41% 61% at 55% 71%, #ffb1391c, transparent 83%);
+}
+.light[data-scene="window"] .plate::before {
+  background:
+    radial-gradient(ellipse 5.5% 1.6% at 51.8% 26.4%, #ffe4b2b8, transparent 106%),
+    radial-gradient(ellipse 13% 15% at 51.8% 27%, #ffad484d, transparent 85%);
+}
+.light[data-scene="window"] .plate::after {
+  background: radial-gradient(ellipse 31% 24% at 55% 64%, #14323b26, transparent),
+    linear-gradient(104deg, transparent 21%, #29546a0a 33%, #ffdcaa24 40%, #acc6c311 43%, transparent 44% 47%, #b1d2d11c 49%, transparent 58%);
+  opacity: 0;
+}
+
+/* 作業場。針板に残る光、誰かが通り過ぎる短い陰。 */
+.light[data-scene="work"]::before {
+  background: linear-gradient(125deg, #102c2f3d, transparent 60%, #58260521);
+}
+.light[data-scene="work"] .plate::before {
+  background:
+    radial-gradient(ellipse 12% 28% at 74% 66%, #ffc97c2a, transparent 85%),
+    radial-gradient(ellipse 2% 12% at 73% 77%, #ffe1ab35, transparent 65%);
+}
+.light[data-scene="work"] .plate::after {
+  background: linear-gradient(102deg, transparent 5%, #10161454 32%, #0c171682 45%, #15141136 57%, transparent 66%);
+  mask-image: linear-gradient(10deg, #000, #000 43%, transparent 78%);
+  opacity: 0;
+}
+/* Run once, for less than five seconds. No timers, listeners or autoplay. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .light[data-scene="hill"]::before {
+    animation: dusk 4.8s ease-in-out both;
+  }
+  .light[data-scene="hill"] .plate {
+    animation: comeHome 4.6s ease-out both;
+  }
+  .light[data-scene="window"] .plate::before {
+    animation: tungsten 4.5s ease-out both;
+  }
+  .light[data-scene="window"] .plate::after {
+    animation: onGlass 3.3s .95s ease-in-out both;
+  }
+  .light[data-scene="work"] .plate::after {
+    animation: outOfFrame 3.6s .45s cubic-bezier(.35,.05,.23,1) both;
+  }
+  .light[data-scene="work"] .plate::before {
+    animation: needle 4.4s ease-in-out both;
+  }
+}
+@keyframes dusk {
+  0%, 19% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes comeHome {
+  0%, 65% { opacity: 0; }
+  68% { opacity: .72; }
+  79%, 100% { opacity: 1; }
+}
+@keyframes tungsten {
+  0%, 18% { opacity: 0; }
+  24% { opacity: .82; }
+  40%, 100% { opacity: 1; }
+}
+@keyframes onGlass {
+  0% { transform: translateX(-64%); opacity: 0; }
+  23%, 57% { opacity: 1; }
+  100% { transform: translateX(69%); opacity: 0; }
+}
+@keyframes outOfFrame {
+  0% { transform: translateX(83%); opacity: 0; }
+  20%, 52% { opacity: .87; }
+  100% { transform: translateX(-62%); opacity: 0; }
+}
+@keyframes needle {
+  0%, 32% { opacity: .26; }
+  64% { opacity: 1; }
+}
+@media print, (forced-colors: active) { .light { display: none; } }
+@supports not (width: 1cqw) { .light { display: none; } }
+
+/* A few households turn their lights on in succession. */
+.street { z-index: 1; color: #ffdc93; }
+.street g {
+  opacity: 0;
+  filter: blur(.6px) drop-shadow(0 0 3px #ffb23e) drop-shadow(0 0 9px #ff933a);
+  transition: opacity .48s ease-out;
+}
+:global([data-memory-open]) .street g { opacity: .84; transition-delay: .32s; }
+:global([data-memory-open]) .street g:nth-child(2) { opacity: .96; color: #ffe6af; transition-delay: .76s; }
+:global([data-memory-open]) .street g:nth-child(3) { opacity: .59; color: #ffcd89; transition-delay: 1.24s; }
+.light[data-scene="hill"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(176deg, #072d5873, #14264810 43%, #11153147);
+  opacity: 0;
+  transition: opacity 1.5s;
+}
+:global([data-memory-open]) .light::after { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .street g, .light::after { transition: none !important; }
+}
