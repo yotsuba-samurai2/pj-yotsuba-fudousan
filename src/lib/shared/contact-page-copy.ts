@@ -76,19 +76,19 @@ export const CONTACT_METADATA: Record<BusinessKey, Record<LangCode, ContactMetad
   legal: {
     ja: {
       title: "お問い合わせ",
-      description: "補助金の申請書作成、ビザ・在留資格、会社設立、各種許認可のご相談はこちら。相談無料、電話・メール・お問い合わせフォームで受付。文京区の四葉行政書士事務所が迅速・丁寧にお答えします。お気軽にどうぞ。",
+      description: "相続・国際相続・遺言・家族信託のご相談はこちら。書類がそろう前でも、LINEやフォームでご相談いただけます。その他の行政書士業務もお問い合わせください。",
     },
     en: {
       title: "Contact",
-      description: "Contact Yotsuba Gyoseishoshi Office in Bunkyo, Tokyo about preparing subsidy applications, visas and residence status, company formation, licences and permits. Free consultations by phone, email or contact form, with prompt and attentive support.",
+      description: "Ask about inheritance in Japan, cross-border estates, wills or family trusts by form or LINE, even before you have all the documents. Other inquiries are also welcome.",
     },
     "zh-tw": {
       title: "聯絡我們",
-      description: "如需製作補助金申請文件，或諮詢簽證、在留資格、公司設立及各類許可，歡迎聯絡文京區的四葉行政書士事務所。可透過電話、電子郵件或表單免費諮詢，我們將迅速、細心地回覆。",
+      description: "日本繼承、跨境繼承、遺囑與家族信託的諮詢窗口。文件尚未備齊也可透過 LINE 或表單聯絡我們，亦受理其他行政書士業務。",
     },
     zh: {
       title: "联系我们",
-      description: "如需制作补助金申请文件，或咨询签证、在留资格、公司设立及各类许可，欢迎联系文京区的四葉行政書士事務所。可通过电话、电子邮件或表单免费咨询，我们将及时、细致地回复。",
+      description: "欢迎咨询日本继承、跨境继承、遗嘱和家族信托。材料尚未备齐，也可以通过表单、电子邮件或 LINE 咨询。其他行政书士业务也可在此联系。",
     },
   },
   labor: {
@@ -113,10 +113,10 @@ export const CONTACT_METADATA: Record<BusinessKey, Record<LangCode, ContactMetad
 
 export const CONTACT_INTRO: Record<"legal" | "labor", Record<LangCode, [string, string]>> = {
   legal: {
-    ja: ["補助金、ビザ申請、会社設立など、どんなご相談でもお気軽にどうぞ。", "お電話・メール・フォームからお問い合わせいただけます。"],
-    en: ["Please contact us about subsidies, visa applications, company formation or other inquiries.", "You can reach us by phone, by email or through the contact form."],
-    "zh-tw": ["補助金、簽證申請、公司設立等各類問題，歡迎隨時諮詢。", "您可以透過電話、電子郵件或表單聯絡我們。"],
-    zh: ["补助金、签证申请、公司设立等各类问题，欢迎随时咨询。", "您可以通过电话、电子邮件或表单联系我们。"],
+    ja: ["ご相談の内容を簡単にお聞かせください。", "お電話・メール・フォームからお問い合わせいただけます。"],
+    en: ["Please tell us briefly what you need help with.", "You can reach us by phone, by email or through the contact form."],
+    "zh-tw": ["請簡單說明您想諮詢的事項。", "您可以透過電話、電子郵件或表單聯絡我們。"],
+    zh: ["请简要说明您想咨询的事项。", "您可以通过电话、电子邮件或表单联系我们。"],
   },
   labor: {
     ja: ["社会保険・労務管理・助成金申請など、どんなご相談でもお気軽にどうぞ。", CONTACT_METHODS_WITH_BOOKING.ja],

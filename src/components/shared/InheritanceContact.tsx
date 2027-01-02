@@ -13,6 +13,8 @@ import { CONTACT_LABELS } from "@/lib/shared/contact-page-copy";
 export function InheritanceContact({ locale, estimate, business, sharedInbox }: { sharedInbox: boolean; business: InheritanceOffice; locale: LangCode; estimate: boolean }) {
   const [active, setActive] = useState(true);
   const copy = destinationCopy(locale, business, sharedInbox);
+  const emailFirst = business === "legal" && locale === "zh";
+  const emailLink = <a href="#office-email" className="py-3 text-primary underline">{copy.alternative}（{copy.shared}）</a>;
   useEffect(() => {
     // The App Router can append the same fragment twice on a cached locale visit.
     // Keep the soft navigation so the draft never has to leave browser memory.
@@ -32,8 +34,9 @@ export function InheritanceContact({ locale, estimate, business, sharedInbox }: 
       </header>
       <div className="my-5 flex flex-wrap items-center gap-x-5 gap-y-1 text-sm font-semibold">
         <a href="#contact-form" className="rounded-lg bg-primary-dark px-5 py-3 text-white">{copy.jump}</a>
+        {emailFirst && emailLink}
         <a href={LINE_URL} rel="noreferrer" className="py-3 text-primary underline">{copy.line}</a>
-        <a href="#office-email" className="py-3 text-primary underline">{copy.alternative}（{copy.shared}）</a>
+        {!emailFirst && emailLink}
       </div>
       <div id="contact-form" className="scroll-mt-24 [overflow-wrap:anywhere] [&_form_:is(input,select,textarea,button)]:scroll-mb-32 [&_form_:focus-visible]:outline-2 [&_form_:focus-visible]:outline-offset-2 [&_form_:focus-visible]:outline-primary">
         <ContactForm sharedInbox={sharedInbox} business={business} thanksPath={business === "legal" ? "/legal/thanks" : "/thanks"} inheritance={{ estimate, onActiveChange: setActive }} />

@@ -1,3 +1,4 @@
+import { OFFICE_COPY } from "@/lib/legal/office-copy";
 import { InheritanceFees } from "./InheritanceFees";
 import { FamilyTrustFees } from "@/components/legal/FamilyTrustFees";
 
@@ -14,7 +15,7 @@ import { getRequestLocale } from "@/lib/getRequestLocale";
 import { addLocalePrefix } from "@/lib/locale";
 import Link from "next/link";
 import { Breadcrumb } from "@/components/shared/Breadcrumb";
-import { CtaBand } from "@/components/shared/CtaBand";
+import { InheritanceBand } from "@/components/legal/InheritanceBand";
 import { CrossLinkBanner } from "@/components/shared/CrossLinkBanner";
 import { getCrossLinks } from "@/lib/cross-links";
 import { SR_LAUNCHED } from "@/lib/shared/office";
@@ -61,7 +62,7 @@ const COPY: Record<LangCode, RyokinCopy> = {
   ja: {
     metaTitle: "報酬額表｜四葉行政書士事務所",
     metaDesc:
-      "四葉行政書士事務所の報酬額を業務ごとに掲載します。障害福祉サービス指定申請、在留資格・ビザ、相続、会社設立・許認可、補助金申請サポートの料金の目安。事案により変動する場合は個別にお見積りし、ご契約前に書面で明示します。",
+      "戸籍収集や相続書類の作成、遺言・家族信託にかかる費用例と実費をご案内します。ご依頼の範囲に合わせてお見積りします。",
     crumbHome: "ホーム",
     crumbCurrent: "報酬額表",
     h1: "報酬額表",
@@ -124,7 +125,7 @@ const COPY: Record<LangCode, RyokinCopy> = {
   en: {
     metaTitle: "Fee Schedule｜四葉行政書士事務所",
     metaDesc:
-      "Fee schedule of Yotsuba Gyoseishoshi Office by service area: disability-welfare service designation, residence status and visas, inheritance, company formation and licensing, and subsidy application support. Where fees vary by case, we provide a written estimate before you sign.",
+      "See example fees and expenses for family records, inheritance documents, wills and family trusts. Ask for an estimate based on the work you need.",
     crumbHome: "Home",
     crumbCurrent: "Fee Schedule",
     h1: "Fee Schedule",
@@ -191,7 +192,7 @@ const COPY: Record<LangCode, RyokinCopy> = {
   "zh-tw": {
     metaTitle: "報酬額表｜四葉行政書士事務所",
     metaDesc:
-      "四葉行政書士事務所依業務類別刊載報酬額：障礙福祉服務指定申請、在留資格（簽證）、繼承、公司設立・許認可、補助金申請支援的費用參考。若因案件內容而變動，將於簽約前以書面提出個別估價。",
+      "日本戶籍蒐集、繼承文件製作、遺囑與家族信託的收費範例及實支費用。依委託範圍提供報價。",
     crumbHome: "首頁",
     crumbCurrent: "報酬額表",
     h1: "報酬額表",
@@ -254,7 +255,7 @@ const COPY: Record<LangCode, RyokinCopy> = {
   zh: {
     metaTitle: "报酬额表｜四葉行政書士事務所",
     metaDesc:
-      "四葉行政書士事務所按业务类别刊载报酬额：残障福祉服务指定申请、在留资格（签证）、继承、公司设立・许认可、补助金申请支援的费用参考。若因案件内容而变动，将于签约前以书面提出个别估价。",
+      "日本户籍收集、继承文件制作、遗嘱和家族信托的收费示例及实际支出。根据委托范围提供报价。",
     crumbHome: "首页",
     crumbCurrent: "报酬额表",
     h1: "报酬额表",
@@ -454,6 +455,9 @@ export default async function Page() {
   // The published table contains the existing K.K. fee; preserve LLC and all other services.
   const sections = SECTIONS.map(s => s.href === "/legal/services/company"
     ? { ...s, rows: s.rows.filter(r => r.name !== "会社設立（定款作成等）") } : s);
+  // Bind translated headings while indices still match the fee source.
+  const groups = sections.map((s, i) => ({ s, title: c.sectionTitles[i] ?? s.title, id: "fee-group-" + i }))
+    .sort((a, b) => Number(b.s.noteKey === "inheritanceNote") - Number(a.s.noteKey === "inheritanceNote"));
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd()) }} />
@@ -465,10 +469,13 @@ export default async function Page() {
           <p className="mt-3 leading-relaxed text-text">{c.lead}</p>
         </header>
 
+        <nav aria-label={OFFICE_COPY[locale].feesNav} className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm">
+          {groups.map(({ id, title }) => <a className="text-primary underline" key={id} href={`#${id}`}>{title}</a>)}
+        </nav>
         <div className="mt-6 space-y-8">
-          {sections.map((s, i) => (
-            <div key={s.title}>
-              <FeeTable s={s} title={c.sectionTitles[i] ?? s.title} c={c} locale={locale} />
+          {groups.map(({ s, title, id }) => (
+            <div id={id} className="scroll-mt-28" key={id}>
+              <FeeTable s={s} title={title} c={c} locale={locale} />
               {s.href === "/legal/services/inheritance" && <FamilyTrustFees locale={locale} />}
               {s.href === "/legal/services/company" && <>
                 <NonresidentFeeTable copy={services} />
@@ -512,7 +519,7 @@ export default async function Page() {
       </main>
 
       <div className="mx-auto max-w-3xl px-4">
-        <CtaBand businessKey="legal" sharedLine />
+        <InheritanceBand locale={locale} />
       </div>
     </>
   );

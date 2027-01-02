@@ -1,3 +1,4 @@
+import { LEGAL_NAV, OFFICE_COPY } from "@/lib/legal/office-copy";
 import type { LangCode } from "@/config/languages";
 import ja from "@/lib/data/layout-translations/ja.json";
 import en from "@/lib/data/layout-translations/en.json";
@@ -32,5 +33,26 @@ export function withLayoutTranslations(locale: LangCode, source: Dictionary): Di
     }
     return result;
   }
-  return fill(layouts[locale], source);
+  const result = fill(layouts[locale], source);
+  // Only these editorial fields are code-owned. Do not mutate cached dictionaries
+  // or replace the office details array (registration, hours, addresses, etc.).
+  const copy = OFFICE_COPY[locale];
+  const legal = isDictionary(result.legal) ? result.legal : {};
+  const about = isDictionary(legal.aboutPage) ? legal.aboutPage : {};
+  const columns = isDictionary(legal.columnPage) ? legal.columnPage : {};
+  const officeInfo = Array.isArray(about.officeInfo) ? about.officeInfo.map(row =>
+    isDictionary(row) && ["事業内容", "Business Activities", "業務內容", "业务内容"].includes(String(row.label))
+      ? { ...row, value: copy.business } : row
+  ) : about.officeInfo;
+  result.legal = {
+    ...legal,
+    description: copy.short,
+    tagline: copy.tagline,
+    footerDescription1: copy.body,
+    footerDescription2: "",
+    aboutPage: { ...about, title: LEGAL_NAV[4].labels[locale], officeInfo, heroDescription1: copy.officeLead,
+      heroDescription2: copy.intro, ctaDescription: copy.consult },
+    columnPage: { ...columns, title: LEGAL_NAV[5].labels[locale], heroDescription1: copy.column, heroDescription2: "" },
+  };
+  return result;
 }

@@ -1,3 +1,7 @@
+import { InheritanceBand } from "@/components/legal/InheritanceBand";
+import { OFFICE_COPY } from "@/lib/legal/office-copy";
+import { intake } from "@/lib/legal/inheritance-intake";
+import { EXTRA_CATEGORY_LABELS } from "@/lib/shared/contact-intake";
 import { inheritanceEntry, destinationCopy, type EntryParams } from "@/lib/legal/inheritance-intake";
 import { usesSharedInheritanceInbox } from "@/lib/inquiries/contact";
 import { InheritanceContact } from "@/components/shared/InheritanceContact";
@@ -46,27 +50,40 @@ export default async function LegalContactPage({ searchParams }: Props) {
       <InheritanceContact sharedInbox={usesSharedInheritanceInbox()} business="legal" key={locale + entry} locale={locale} estimate={entry === "estimate"} />
     </>;
   }
+  const { intent } = (await searchParams) ?? {};
+  const office = OFFICE_COPY[locale];
   const intro = CONTACT_INTRO.legal[locale];
+  const category = intent === "visa"
+    ? { ja: "在留資格・ビザ", en: "Residence status and visas", "zh-tw": "在留資格與簽證", zh: "在留资格与签证" }[locale]
+    : intent === "kyoninka" || intent === "shogai-fukushi" ? EXTRA_CATEGORY_LABELS[intent][locale] : null;
   return (
     <div>
       <BreadcrumbJsonLd businessKey="legal" locale={locale} items={[
         { name: copy.home, href: "/legal" },
         { name: copy.title, href: "/legal/contact" },
       ]} />
-      <section className="relative grid min-h-[40vh] place-content-center overflow-hidden border-b border-border pt-24 pb-16 sm:pt-32 sm:pb-32 md:pt-40 md:pb-40">
+      <section className="relative grid place-content-center overflow-hidden border-b border-border pt-24 pb-8 sm:pt-32 sm:pb-12">
         <div className="pointer-events-none absolute inset-0 bg-green-gradient" aria-hidden="true" />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
             <p className="cta-gradient-text text-sm font-medium tracking-[0.2em]">CONTACT</p>
-            <h1 className="mt-3 text-3xl font-bold sm:text-4xl md:text-5xl">{copy.title}</h1>
+            <h1 className="mt-3 text-3xl font-bold sm:text-4xl md:text-5xl">{category ?? copy.title}</h1>
             <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-text-muted">
-              {intro[0]}
+              {intent ? intro[0] : office.intro}
               <br />
               {intro[1]}
             </p>
         </div>
       </section>
 
-      <section className="py-14 sm:py-20 md:py-28">
+      {!intent && (
+        <div className="mx-auto max-w-3xl px-4">
+          <InheritanceBand locale={locale} />
+          <p className="text-sm leading-relaxed">{office.example}</p>
+          <p className="mt-2 text-sm leading-relaxed">{intake[locale].caution}</p>
+          <h2 className="mt-10 font-serif text-xl font-semibold">{office.other}</h2>
+        </div>
+      )}
+      <section className="py-10 sm:py-14">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 md:grid-cols-2 md:gap-12">
             {/* Contact info */}

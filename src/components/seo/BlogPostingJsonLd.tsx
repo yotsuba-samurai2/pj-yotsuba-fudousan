@@ -1,3 +1,4 @@
+import { legalSocial } from "@/lib/seo";
 import { JsonLd } from "./JsonLd";
 import { canonicalUrl, BUSINESS_SEO, PERSON_ID, SHARED_ORG_INFO, SITE_URL } from "@/lib/seo";
 import type { Column } from "@/lib/columns";
@@ -25,7 +26,7 @@ export function BlogPostingJsonLd({
   // 静的アセットはルート配信のため SITE_URL に結合する（SEO監査2026-08-24 P0-3）。
   // 旧実装の biz.url 結合は legal で https://luck428.com/legal + パス という実在しないURLを生んでいた
   // （さらに legal は ogImage:"" だったため image が /legal そのものになっていた）。
-  const imagePath = image || column.ogImage || biz.ogImage;
+  const imagePath = image || column.ogImage || (businessKey === "legal" ? legalSocial(locale).image : biz.ogImage);
   const imageUrl = imagePath
     ? imagePath.startsWith("/")
       ? `${SITE_URL}${imagePath}`

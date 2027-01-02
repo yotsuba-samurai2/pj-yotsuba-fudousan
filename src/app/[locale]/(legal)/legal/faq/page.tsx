@@ -1,3 +1,4 @@
+import { INHERITANCE_QUESTIONS } from "@/lib/legal/inheritance-questions";
 import { familyTrustFaq } from "@/lib/legal/family-trust-copy";
 import { BCP47_BY_LOCALE } from "@/lib/seo";
 
@@ -12,7 +13,7 @@ import { buildPageMetadata } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/getRequestLocale";
 import { Breadcrumb } from "@/components/shared/Breadcrumb";
 import { Faq, type FaqItem } from "@/components/shared/Faq";
-import { CtaBand } from "@/components/shared/CtaBand";
+import { InheritanceBand } from "@/components/legal/InheritanceBand";
 import { SR_OFFICE_NAME } from "@/lib/shared/sr-name";
 import type { LangCode } from "@/config/languages";
 import { SR_BIO } from "@/lib/shared/sr-label";
@@ -270,7 +271,7 @@ export default async function Page() {
     <>
       <Breadcrumb items={[{ name: c.breadcrumbHome, href: "/legal" }, { name: c.breadcrumbCurrent }]} />
       {/* FAQPage JSON-LD はこの専用ページのみ出力（委任§4-6） */}
-      <Faq items={[...c.items, ...familyTrustFaq(locale)]} heading={c.heading} headingLevel="h1" withJsonLd inLanguage={BCP47_BY_LOCALE[locale]} />
+      <Faq items={[...INHERITANCE_QUESTIONS[locale], ...c.items, ...familyTrustFaq(locale)]} heading={c.heading} headingLevel="h1" withJsonLd inLanguage={BCP47_BY_LOCALE[locale]} />
       <div className="mx-auto max-w-3xl px-4 pb-8">
         {/* 署名（E-E-A-T・原稿サイト共通）＝ja固定のまま残置。社労士資格の記載を含むためCOPY化（翻訳）は委任者判断待ち（CtaBand同様フェーズI残課題） */}
         <aside className="mt-2 flex items-start gap-3 rounded-xl border border-border bg-surface p-4">
@@ -285,7 +286,7 @@ export default async function Page() {
             <strong>この記事の著者</strong> 浦松 丈二｜四葉行政書士事務所 代表行政書士（登録番号 第25087022号）・宅地建物取引士。元毎日新聞中国総局長（記者歴34年）。{SR_BIO.ja}。
           </p>
         </aside>
-        <CtaBand businessKey="legal" />
+        <InheritanceBand locale={locale} />
       </div>
     </>
   );

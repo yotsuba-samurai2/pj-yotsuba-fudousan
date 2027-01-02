@@ -55,7 +55,7 @@ export function CustomerVoicesPreview({ businessKey, locale }: { businessKey: Vo
       <p className="mt-3 text-sm leading-7 text-text">{copy.intro}</p>
       <p className="mt-3 text-sm leading-7 text-text-muted">{copy.disclaimer[businessKey]}</p>
       {locale !== "ja" && <p className="mt-2 text-sm leading-7 text-text-muted">{copy.translatedNote}</p>}
-      <div className="mt-6 grid items-start gap-4 lg:grid-cols-3">
+      <div className={`mt-6 grid items-start gap-4 ${business.featured.length > 1 ? "lg:grid-cols-3" : ""}`}>
         {business.featured.map(index => <CustomerVoiceCard key={index} voice={CUSTOMER_VOICES[businessKey][index]} locale={locale} />)}
       </div>
       <div className="mt-5 text-right">

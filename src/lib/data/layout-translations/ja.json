@@ -33,7 +33,33 @@
   },
   "legal": {
     "name": "四葉行政書士事務所",
-    "description": "相続・遺言・信託・補助金申請、在留資格・ビザ、法務手続き"
+    "description": "相続・国際相続・遺言・家族信託",
+    "aboutPage": {
+      "representativeTitle": "代表行政書士 浦松 丈二",
+      "officeInfoTitle": "事務所情報",
+      "accessTitle": "アクセス",
+      "mapTitle": "四葉行政書士事務所 所在地",
+      "highlights": {
+        "languages": {
+          "label": "対応言語",
+          "value": "日・英・中(繁体/簡体)"
+        },
+        "qualifications": {
+          "label": "資格",
+          "value": "行政書士・宅地建物取引士"
+        },
+        "overseas": {
+          "label": "海外経験"
+        },
+        "previousJob": {
+          "value": "新聞記者",
+          "label": "前職"
+        }
+      }
+    },
+    "nav": {
+      "contact": "お問い合わせ"
+    }
   },
   "realestate": {
     "name": "四葉不動産",
@@ -75,6 +101,8 @@
     "groupNameEn": "YOTSUBA GROUP"
   },
   "representative": {
-    "srExamNote": ""
+    "srExamNote": "",
+    "name": "浦松 丈二",
+    "nameEn": "Joji Uramatsu"
   }
 }

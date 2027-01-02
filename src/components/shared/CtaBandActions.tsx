@@ -9,6 +9,7 @@ import { gaEvent } from "@/lib/gtag";
 
 type Props = {
   /** /line（LINE中継ページ）へのロケール接頭辞付与済みhref（2026-09-01 WebView対策で直リンクから変更） */
+  formFirst?: boolean;
   lineHref: string;
   lineLabel: string;
   /** ロケール接頭辞・intentクエリ付与済みのhrefを受け取る（ここでは変換しない） */
@@ -26,6 +27,15 @@ type Props = {
 };
 
 export function CtaBandActions(p: Props) {
+  const lineButton = (
+    <Link
+      href={p.lineHref}
+      onClick={() => gaEvent("cta_line_click", { location: "cta_band" })}
+      className="inline-flex min-h-[44px] items-center rounded-lg bg-primary-dark px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-primary-dark focus:outline-none focus:ring-2 focus:ring-focus"
+    >
+      {p.lineLabel}
+    </Link>
+  );
   const [copied, setCopied] = useState(false);
 
   const copyTemplate = async () => {
@@ -58,13 +68,7 @@ export function CtaBandActions(p: Props) {
         {/* 主CTA＝LINE（塗り・主色）＝内部 /line 経由（2026-09-01 WebViewのLINE起動ブロック対策）。
             cta_line_click(location=cta_band)は「/lineへの入口タップ」、実際のLINE起動は
             /line側の location=line_bridge で計測する */}
-        <Link
-          href={p.lineHref}
-          onClick={() => gaEvent("cta_line_click", { location: "cta_band" })}
-          className="inline-flex min-h-[44px] items-center rounded-lg bg-primary-dark px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-primary-dark focus:outline-none focus:ring-2 focus:ring-focus"
-        >
-          {p.lineLabel}
-        </Link>
+        {!p.formFirst && lineButton}
         {/* 補助＝お問い合わせ（アウトライン中立） */}
         <Link
           href={p.contactHref}
@@ -73,6 +77,7 @@ export function CtaBandActions(p: Props) {
         >
           {p.contactLabel}
         </Link>
+        {p.formFirst && lineButton}
         {p.alternative && (
           <Link href={p.alternative.href} onClick={() => gaEvent("cta_contact_click", { location: "cta_band" })}
             className="inline-flex min-h-[44px] items-center rounded-lg border border-border px-5 py-3 text-sm font-medium text-text-muted hover:border-primary">

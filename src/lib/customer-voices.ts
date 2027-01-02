@@ -16,7 +16,7 @@ export type CustomerVoice = {
 export const CUSTOMER_VOICES: Record<VoiceBusiness, CustomerVoice[]> = voices;
 export const VOICE_BUSINESSES = {
   realestate: { name: "四葉不動産", home: "/", path: "/voices", featured: [0, 3, 5] },
-  legal: { name: "四葉行政書士事務所", home: "/legal", path: "/legal/voices", featured: [0, 2, 3] },
+  legal: { name: "四葉行政書士事務所", home: "/legal", path: "/legal/voices", featured: [0] },
   labor: { name: SR_OFFICE_NAME, home: "/labor", path: "/labor/voices", featured: [0, 1, 3] },
 } as const;
 

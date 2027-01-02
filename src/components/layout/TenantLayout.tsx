@@ -4,6 +4,7 @@ import { destinationCopy, inheritanceOfficeForPage } from "@/lib/legal/inheritan
 import { guideMenuHref, GUIDE_LABEL, enterGuidePage } from "@/lib/shared/consultation-guide";
 import Image from "next/image";
 import { LocaleLink as Link } from "@/components/ui/LocaleLink";
+import { LEGAL_NAV, OFFICE_COPY } from "@/lib/legal/office-copy";
 import { useState, useEffect, useCallback, useMemo, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { addLocalePrefix, stripLocalePrefix } from "@/lib/locale";
@@ -53,17 +54,7 @@ const NAV_HREFS: Record<string, { href: string; key: string; labels?: Record<str
     { href: "/access", key: "access", labels: { ja: "アクセス", en: "Access", "zh-tw": "交通位置", zh: "交通位置" } },
     { href: "/contact", key: "contact" },
   ],
-  legal: [
-    // TODO: 社労士開業（2026年9月）後に復活
-    // { href: "/legal", key: "home" },
-    // 2026-07-10浦松指示：①1番目=障害福祉（主力業務への直行） ②2番目=報酬額表（ラベルはFirestore legal.nav.services）
-    { href: "/legal/services/shogai-fukushi", key: "shogaiFukushi", labels: { ja: "障害福祉", en: "Disability Welfare", "zh-tw": "障礙福祉", zh: "残障福祉" } },
-    { href: "/legal/ryokin", key: "services" },
-    { href: "/legal/about", key: "about" },
-    { href: "/legal/column", key: "column" },
-    // B4（2026-07-10浦松承認）：/legal内の問い合わせ導線はテナント内 /legal/contact へ
-    { href: "/legal/contact", key: "contact" },
-  ],
+  legal: [...LEGAL_NAV, { href: "/legal/contact", key: "contact" }],
   // 社労士：ページ自体が SR_LAUNCHED=false の間は404（(labor)/layout.tsx）＝ここは labor ページ表示時のみ使われる
   labor: [
     { href: "/labor/services", key: "services" },
@@ -172,40 +163,16 @@ const FOOTER_NAV_HREFS: Record<
     },
   ],
   legal: [
-    {
-      sectionKey: "services",
-      items: [
-        // 2026-07-11修正：全4項目が /legal（トップ）向きで個別ページに繋がっていなかったため実ページへ張り替え。
-        // あわせて主力（障害福祉・相続）をフッターに追加（浦松承認）。ラベルはコード内4ロケール直書き。
-        {
-          href: "/legal/services/shogai-fukushi",
-          key: "shogaiFukushi",
-          labels: { ja: "障害福祉", en: "Disability Welfare", "zh-tw": "障礙福祉", zh: "残障福祉" },
-        },
-        {
-          href: "/legal/services/inheritance",
-          key: "inheritance",
-          labels: { ja: "相続・遺言", en: "Inheritance & Wills", "zh-tw": "繼承・遺囑", zh: "继承・遗嘱" },
-        },
-        { href: "/legal/services/subsidy", key: "subsidy" },
-        { href: "/legal/services/visa", key: "visa" },
-        { href: "/legal/services/company", key: "incorporation" },
-        // 許認可の専用ページは無く、会社設立ページが「会社設立・許認可」を包含（浦松承認）
-        { href: "/legal/services/company", key: "permits" },
-      ],
-    },
+    { sectionKey: "services", titleLabels: { ja: "業務とご案内", en: "Services and information", "zh-tw": "服務與資訊", zh: "服务与信息" }, items: [...LEGAL_NAV] },
     {
       sectionKey: "office",
+      titleLabels: { ja: "ご相談の前に", en: "Before you contact us", "zh-tw": "諮詢前須知", zh: "咨询前须知" },
       items: [
-        { href: "/legal/about", key: "about" },
+        { href: "/legal/faq", key: "faq", labels: { ja: "よくあるご質問", en: "FAQ", "zh-tw": "常見問題", zh: "常见问题" } },
+        { href: "/legal/nagare", key: "nagare", labels: { ja: "受任の流れ", en: "How it works", "zh-tw": "委託流程", zh: "委托流程" } },
         { href: "/legal/voices", key: "voices", labels: { ja: "お客様の声", en: "Client testimonials", "zh-tw": "客戶心聲", zh: "客户心声" } },
-        { href: "/legal/column", key: "column" },
+        { href: "/legal/contact", key: "contact", labels: { ja: "お問い合わせ", en: "Contact", "zh-tw": "聯絡我們", zh: "联系我们" } },
       ],
-    },
-    {
-      sectionKey: "other",
-      // B4：legalテナント内の問い合わせは /legal/contact（実在ページ）へ
-      items: [{ href: "/legal/contact", key: "contact" }],
     },
   ],
   // 社労士：ページ自体が SR_LAUNCHED=false の間は404＝laborページ表示時のみ使われる
@@ -573,6 +540,17 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
   }
 
   useEffect(() => {
+    function closeOnEscape(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setIsOpen(false);
+        document.querySelector<HTMLButtonElement>('button[aria-controls="mobile-site-menu"]')?.focus();
+      }
+    }
+    if (isOpen) document.addEventListener("keydown", closeOnEscape);
+    return () => document.removeEventListener("keydown", closeOnEscape);
+  }, [isOpen]);
+
+  useEffect(() => {
     document.body.style.overflow = isOpen ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
@@ -619,7 +597,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
           </div>
 
           <nav
-            className={`hidden items-center gap-1 ${businessKey === "labor" ? "xl:flex" : businessKey === "realestate" ? "lg:flex" : "md:flex"}`}
+            className={`hidden items-center gap-1 ${businessKey === "labor" ? "xl:flex" : businessKey === "realestate" ? "lg:flex" : "xl:flex min-w-0 [&>a]:text-sm [&>a]:px-2"}`}
             aria-label={t("common.navigation.mainNav")}
           >
             {navItems.map(({ href, label }) =>
@@ -629,7 +607,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
                 <Link
                   key={href}
                   href={href}
-                  className={`header-nav-link relative px-4 py-2 text-base font-medium transition-colors duration-200 ${
+                  className={`header-nav-link relative ${businessKey === "legal" ? "px-2 text-center leading-tight" : "px-4"} py-2 text-base font-medium transition-colors duration-200 ${
                     isActive(href) ? "header-nav-active" : "text-text-muted"
                   }`}
                 >
@@ -662,7 +640,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
             onClick={() => setIsOpen(!isOpen)}
             aria-expanded={isOpen}
             aria-controls="mobile-site-menu"
-            className={`relative z-50 flex h-10 w-10 items-center justify-center rounded-lg text-text transition-colors hover:bg-surface-dim ${businessKey === "labor" ? "xl:hidden" : businessKey === "realestate" ? "lg:hidden" : "md:hidden"}`}
+            className={`relative z-50 flex h-10 w-10 items-center justify-center rounded-lg text-text transition-colors hover:bg-surface-dim ${businessKey === "realestate" ? "lg:hidden" : "xl:hidden"}`}
             aria-label={
               isOpen
                 ? t("common.navigation.closeMenu")
@@ -676,7 +654,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
 
       <div
         data-site-menu-shade=""
-        className={`fixed inset-0 z-40 bg-black/20 backdrop-blur-sm transition-opacity duration-300 ${businessKey === "labor" ? "xl:hidden" : businessKey === "realestate" ? "lg:hidden" : "md:hidden"} ${
+        className={`fixed inset-0 z-40 bg-black/20 backdrop-blur-sm transition-opacity duration-300 ${businessKey === "realestate" ? "lg:hidden" : "xl:hidden"} ${
           isOpen ? "opacity-100" : "pointer-events-none opacity-0"
         }`}
         onClick={() => setIsOpen(false)}
@@ -686,7 +664,7 @@ function TenantHeader({ businessKey, columnLocales }: { businessKey: string; col
         id="mobile-site-menu"
         inert={!isOpen}
         aria-label={t("common.navigation.mobileMenu")}
-        className={`fixed right-0 top-0 z-40 flex h-full w-[min(18rem,85vw)] flex-col bg-surface pt-16 shadow-2xl transition-transform duration-300 ease-out sm:pt-20 ${businessKey === "labor" ? "xl:hidden" : businessKey === "realestate" ? "lg:hidden" : "md:hidden"} ${
+        className={`fixed right-0 top-0 z-40 flex h-full w-[min(18rem,85vw)] flex-col bg-surface pt-16 shadow-2xl transition-transform duration-300 ease-out sm:pt-20 ${businessKey === "realestate" ? "lg:hidden" : "xl:hidden"} ${
           isOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >
@@ -839,7 +817,7 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
     <footer className="defer-footer text-text">
       <div className="mx-auto max-w-7xl px-4 pt-12 pb-10 sm:px-6 sm:pt-16 sm:pb-12 lg:px-8">
         <div data-site-links="" className="flex flex-col gap-8 sm:gap-10 lg:flex-row lg:items-start lg:justify-between">
-          <div className={englishEstate ? "min-w-0 shrink-0 lg:max-w-[36%] [overflow-wrap:anywhere]" : "shrink-0"}>
+          <div className={englishEstate || businessKey === "legal" ? "min-w-0 shrink-0 lg:max-w-[36%] [overflow-wrap:anywhere]" : "shrink-0"}>
             <Link href={biz.href} className="inline-block">
               <Image
                 src={biz.logo.square}
@@ -855,9 +833,13 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
             </p>
             <p className="mt-4 text-sm leading-relaxed text-text-muted">
               {t(`${businessKey}.footerDescription1`)}
-              <br />
-              {t(`${businessKey}.footerDescription2`)}
+              {businessKey !== "legal" && <><br />{t(`${businessKey}.footerDescription2`)}</>}
             </p>
+            {businessKey === "legal" && (
+              <Link className="mt-3 inline-block text-sm text-primary underline" href="/legal/about#roles">
+                {OFFICE_COPY[locale].roleLink}
+              </Link>
+            )}
             <address className="mt-4 text-xs not-italic leading-relaxed text-text-muted">
               {t("address.postalCode")}
               <br />
@@ -955,7 +937,7 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
 
           {/* realestate＝4カラム（設計書§設計②）／legal・labor＝既存3カラムのまま（回帰なし） */}
           <div
-            className={`grid grid-cols-2 gap-8 ${englishEstate ? "min-w-0 lg:flex-1 [overflow-wrap:anywhere]" : ""} ${
+            className={`grid grid-cols-2 gap-8 ${englishEstate || businessKey === "legal" ? "min-w-0 lg:flex-1 [overflow-wrap:anywhere]" : ""} ${
               footerSections.length >= 4 ? "sm:grid-cols-4 sm:gap-8" : "sm:grid-cols-3 sm:gap-12"
             }`}
           >
@@ -1218,7 +1200,8 @@ export function TenantLayoutShell({
     businessKey === "realestate" && normalizePath(pathname ?? "/") === "/";
   return (
     // A-2: テナント主色を route group 単位で --color-primary に割当（fixed子要素にも継承）
-    <div className={reflowClass} style={tenantThemeVars(businessKey)}>
+    <div className={reflowClass} style={tenantThemeVars(businessKey)}
+      data-legal-contact={businessKey === "legal" && stripLocalePrefix(pathname) === "/legal/contact" ? "" : undefined}>
       <TenantHeader businessKey={businessKey} columnLocales={columnLocales} />
       {/* pb: SPの固定バー（MobileStickyBar）に本文が隠れないための余白 */}
       <main id="main-content" className="relative z-[1] pt-16 pb-[64px] sm:pt-20 md:pb-0">

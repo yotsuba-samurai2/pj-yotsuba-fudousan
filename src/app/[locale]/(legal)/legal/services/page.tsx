@@ -1,3 +1,4 @@
+import { LEGAL_NAV } from "@/lib/legal/office-copy";
 // ★参考ページ（型E・ハブ）＝ /legal/services　※原稿_行政書士 #6
 // 配置＝src/app/(legal)/legal/services/page.tsx。JSON-LD＝CollectionPage＋BreadcrumbList。
 // 2026-09-24：en/zh-tw/zh が日本語のまま配信され、hreflang だけ4言語を宣言していた（全ページ点検 2026-09-24 #1）。
@@ -11,7 +12,7 @@ import { getRequestLocale } from "@/lib/getRequestLocale";
 import { addLocalePrefix } from "@/lib/locale";
 import Link from "next/link";
 import { Breadcrumb } from "@/components/shared/Breadcrumb";
-import { CtaBand } from "@/components/shared/CtaBand";
+import { InheritanceBand } from "@/components/legal/InheritanceBand";
 import type { LangCode } from "@/config/languages";
 
 type Copy = {
@@ -34,7 +35,7 @@ const COPY: Record<LangCode, Copy> = {
   ja: {
     metaTitle: "業務案内｜四葉行政書士事務所",
     metaDesc:
-      "四葉行政書士事務所（文京区小日向）の取扱業務の一覧です。障害福祉サービスの指定申請、在留資格・ビザ、相続・遺言、会社設立・許認可、補助金申請サポート。各業務の内容・報酬・受任の流れをご案内します。",
+      "国内相続・国際相続、遺言・家族信託に関する書類作成をご案内します。在留資格、会社設立、許認可などのご相談もこちらから。",
     crumbHome: "ホーム",
     h1: "業務案内",
     lead: (
@@ -54,7 +55,7 @@ const COPY: Record<LangCode, Copy> = {
   en: {
     metaTitle: "Services｜四葉行政書士事務所",
     metaDesc:
-      "Services of Yotsuba Gyoseishoshi Office (Kohinata, Bunkyo, Tokyo): disability-welfare service designation, residence status and visas, inheritance and wills, company formation and licensing, and subsidy application support. Each page explains the scope, fees and how engagement works.",
+      "Inheritance in Japan, cross-border estates, wills and family trusts. Other services include visas, company formation, permits, disability welfare and subsidy applications.",
     crumbHome: "Home",
     h1: "Services",
     lead: (
@@ -74,7 +75,7 @@ const COPY: Record<LangCode, Copy> = {
   "zh-tw": {
     metaTitle: "業務介紹｜四葉行政書士事務所",
     metaDesc:
-      "四葉行政書士事務所（東京都文京區小日向）的承辦業務一覽：障礙福祉服務指定申請、在留資格（簽證）、繼承・遺囑、公司設立・各類許可、補助金申請支援。各頁說明業務內容、報酬與受任流程。",
+      "日本繼承、跨境繼承、遺囑與家族信託。另提供在留資格、簽證、公司設立、各類許可、身心障礙福利及補助金申請服務。",
     crumbHome: "首頁",
     h1: "業務介紹",
     lead: (
@@ -94,7 +95,7 @@ const COPY: Record<LangCode, Copy> = {
   zh: {
     metaTitle: "业务介绍｜四葉行政書士事務所",
     metaDesc:
-      "四葉行政書士事務所（东京都文京区小日向）的承办业务一览：残障福祉服务指定申请、在留资格（签证）、继承・遗嘱、公司设立・各类许可、补助金申请支援。各页说明业务内容、报酬与受任流程。",
+      "日本继承、跨境继承、遗嘱与家族信托。另提供在留资格、签证、公司设立、各类许可、残障福利及补助金申请服务。",
     crumbHome: "首页",
     h1: "业务介绍",
     lead: (
@@ -122,6 +123,16 @@ type Service = {
 };
 
 const SERVICES: Service[] = [
+  {
+    href: "/legal/services/inheritance",
+    name: { ja: "相続・遺言・信託", en: "Inheritance, Wills & Trusts", "zh-tw": "繼承・遺囑・信託", zh: "继承・遗嘱・信托" },
+    who: {
+      ja: "遺産分割協議書・遺言書を整えたい方",
+      en: "Anyone who wants to put an estate division agreement or a will in order",
+      "zh-tw": "希望備妥遺產分割協議書或遺囑的人",
+      zh: "希望备妥遗产分割协议书或遗嘱的人",
+    },
+  },
   {
     href: "/legal/services/shogai-fukushi",
     name: { ja: "障害福祉サービスの指定申請", en: "Disability-Welfare Service Designation", "zh-tw": "障礙福祉服務指定申請", zh: "残障福祉服务指定申请" },
@@ -166,17 +177,6 @@ const SERVICES: Service[] = [
       zh: "考虑取得监理支援机构许可的事业者（面向2027年4月施行的外部监查体制）",
     },
   },
-  {
-    href: "/legal/services/inheritance",
-    name: { ja: "相続・遺言・信託", en: "Inheritance, Wills & Trusts", "zh-tw": "繼承・遺囑・信託", zh: "继承・遗嘱・信托" },
-    who: {
-      ja: "遺産分割協議書・遺言書を整えたい方",
-      en: "Anyone who wants to put an estate division agreement or a will in order",
-      "zh-tw": "希望備妥遺產分割協議書或遺囑的人",
-      zh: "希望备妥遗产分割协议书或遗嘱的人",
-    },
-  },
-  // 2026-07-25追加＝家族向け（B2C）。上の shogai-fukushi は事業者向けで読者が異なる
   {
     href: "/legal/services/oyanakiato",
     jaOnly: true,
@@ -252,6 +252,7 @@ function jsonLd(locale: LangCode) {
 export default async function Page() {
   const locale = await getRequestLocale();
   const c = COPY[locale] ?? COPY.ja;
+  const related = SERVICES.find(item => item.href === "/legal/services/oyanakiato");
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(locale)) }} />
@@ -264,9 +265,9 @@ export default async function Page() {
         </header>
 
         <div className="mt-6 grid gap-3 sm:grid-cols-2">
-          {SERVICES.map((s) => (
+          {SERVICES.map((s, i) => (
+            <div key={s.href} className={i === 0 ? "sm:col-span-2" : ""}>
             <Link
-              key={s.href}
               href={addLocalePrefix(s.href, linkLocale(s, locale))}
               hrefLang={s.jaOnly && locale !== "ja" ? "ja" : undefined}
               className="block rounded-2xl border border-border bg-surface p-4 transition-shadow hover:shadow-sm"
@@ -285,6 +286,21 @@ export default async function Page() {
               </div>
               <div className="mt-2 text-sm font-medium text-primary underline">{c.more}</div>
             </Link>
+            {i === 0 && <>
+              <div className="mt-4 flex flex-wrap gap-4">
+                {LEGAL_NAV.slice(0, 3).map(({ key, href, labels }) => (
+                  <Link key={key} href={addLocalePrefix(href, locale)} className="text-primary underline">{labels[locale]}</Link>
+                ))}
+              </div>
+              {related && <p className="mt-4 text-sm">
+                {({ ja: "家族信託に関連するご相談：", en: "Related to family trusts: ", "zh-tw": "家族信託相關諮詢：", zh: "家族信托相关咨询：" })[locale]}
+                <Link className="underline" href={addLocalePrefix(related.href, linkLocale(related, locale))} hrefLang={related.jaOnly ? "ja" : undefined}>
+                  {related.name[locale]} {related.jaOnly && c.jaOnly}
+                </Link>
+              </p>}
+              <h2 id="other-services" className="mt-10 scroll-mt-28 font-serif text-xl font-semibold">{LEGAL_NAV[6].labels[locale]}</h2>
+            </>}
+            </div>
           ))}
         </div>
 
@@ -298,7 +314,7 @@ export default async function Page() {
       </main>
 
       <div className="mx-auto max-w-3xl px-4">
-        <CtaBand businessKey="legal" />
+        <InheritanceBand locale={locale} />
       </div>
     </>
   );

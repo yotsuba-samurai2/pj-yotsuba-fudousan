@@ -430,6 +430,33 @@ export type BusinessSEOConfig = {
   foundingDate?: string;
 };
 
+export function legalSocial(locale: string) {
+  const lang = isValidLocale(locale) ? locale : "ja";
+  const [headline, subheading, description] = {
+    "ja": [
+      "日本と海外をつなぐ国際相続",
+      "相続書類・遺言・家族信託",
+      "東京・文京区で国内相続・国際相続、遺言・家族信託の書類作成を支援します。海外在住のご家族がいる場合も、日本で準備する書類と費用をご案内します。"
+    ],
+    "en": [
+      "Cross-border inheritance in Japan",
+      "Inheritance documents, wills & family trusts",
+      "Based in Bunkyo, Tokyo, we help prepare documents for inheritance in Japan, cross-border estates, wills and family trusts. We explain Japanese paperwork and costs for families abroad."
+    ],
+    "zh-tw": [
+      "日本與海外的跨境繼承",
+      "繼承文件・遺囑・家族信託",
+      "東京文京區四葉行政書士事務所協助製作日本國內及跨境繼承、遺囑與家族信託文件。即使家人住在海外，也能了解在日本應備的文件及相關費用。"
+    ],
+    "zh": [
+      "日本与海外的跨境继承",
+      "继承文件・遗嘱・家族信托",
+      "东京文京区四叶行政书士事务所协助制作日本国内及跨境继承、遗嘱和家族信托文件。即使家人住在海外，也可以了解在日本需要准备的材料及费用。"
+    ]
+  }[lang];
+  return { description, image: `/yotsuba/legal-inheritance-${lang}.png`, alt: headline + " — " + subheading };
+}
+
 export const BUSINESS_SEO: Record<string, BusinessSEOConfig> = {
   realestate: {
     url: "https://luck428.com",
@@ -465,14 +492,12 @@ export const BUSINESS_SEO: Record<string, BusinessSEOConfig> = {
     url: "https://luck428.com/legal",
     name: "四葉行政書士事務所",
     legalName: "四葉行政書士事務所",
-    // 原稿_行政書士サイト_v1.0 #10 の確定meta description（業際：雇用関係助成金＝社労士領域のため「助成金」を出さない）
-    description:
-      "東京都文京区小日向・茗荷谷駅徒歩5分の四葉行政書士事務所。障害福祉サービスの指定申請、在留資格・ビザ、相続、会社設立、補助金申請に対応。元毎日新聞中国総局長の行政書士が、中国語・英語も交え、書類作成から申請までお手伝いします。",
+    description: legalSocial("ja").description,
     schemaType: "LegalService",
     // 行政書士サイト既定のOG画像（SEO監査2026-08-24 P1-4で新設・1200×630）。
     // 旧実装は "" ＝ legal 全ページで og:image / twitter:image が出ず、
     // BlogPosting の image が /legal そのもの（非画像URL）になっていた。
-    ogImage: "/yotsuba/legal-og.png",
+    ogImage: legalSocial("ja").image,
     ogImageWidth: 1200,
     ogImageHeight: 630,
     squareLogo: "/yotsuba/legal-square.png",
@@ -673,11 +698,12 @@ export function buildPageMetadata({
   const url = canonicalUrl(businessKey, path, locale);
   // ルート相対は正規ホストの絶対URLに解決する（legal配下は layout の metadataBase が
   // luck428gyosei.com のため、相対のままだと og:image が非正規ホストで出力される）
-  const rawImage = image ?? biz?.ogImage ?? "";
+  const social = businessKey === "legal" && !image ? legalSocial(locale) : undefined;
+  const rawImage = image ?? social?.image ?? biz?.ogImage ?? "";
   const ogImage = rawImage.startsWith("/") ? `${SITE_URL}${rawImage}` : rawImage;
   const hasImage = Boolean(ogImage);
   // 寸法は「事業既定のogImageを使うとき」だけ主張する（ページ個別画像は実寸不明のため出さない）
-  const isDefaultImage = hasImage && rawImage === biz?.ogImage;
+  const isDefaultImage = hasImage && (social !== undefined || rawImage === biz?.ogImage);
   const imageDims =
     isDefaultImage && biz?.ogImageWidth && biz?.ogImageHeight
       ? { width: biz.ogImageWidth, height: biz.ogImageHeight }
@@ -700,7 +726,7 @@ export function buildPageMetadata({
             {
               url: ogImage,
               ...imageDims,
-              alt: title,
+              alt: social?.alt ?? title,
             },
           ],
         }
@@ -730,7 +756,7 @@ export function buildPageMetadata({
       card: hasImage ? "summary_large_image" : "summary",
       title,
       description,
-      ...(hasImage ? { images: [ogImage] } : {}),
+      ...(hasImage ? { images: social ? [{ url: ogImage, alt: social.alt }] : [ogImage] } : {}),
     },
     ...(noindex ? { robots: { index: false, follow: false } } : {}),
   };

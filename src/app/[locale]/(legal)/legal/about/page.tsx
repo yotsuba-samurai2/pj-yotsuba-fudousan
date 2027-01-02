@@ -8,7 +8,7 @@ import { getRequestLocale } from "@/lib/getRequestLocale";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import LegalAboutPageContent from "./LegalAboutPageContent";
 import type { LangCode } from "@/config/languages";
-import { CtaBand } from "@/components/shared/CtaBand";
+import { InheritanceBand } from "@/components/legal/InheritanceBand";
 
 // metaTitle：Bing Webmaster Tools「タイトルが短すぎる」対応（2026-07-25）＝地域（文京区小日向・
 // 茗荷谷駅徒歩5分）＋士業（行政書士）を足して最終表示30〜40字に。社名はレイアウトのtitleテンプレート
@@ -21,25 +21,25 @@ const COPY: Record<
   ja: {
     title: "事務所概要",
     metaTitle: "事務所概要｜文京区小日向・茗荷谷駅徒歩5分の行政書士",
-    desc: "中国や台湾、タイで暮らした元新聞記者が、取材で培った情報収集力と文章力を活かして行政書士に。補助金申請、ビザ、会社設立、許認可に対応。文京区の四葉行政書士事務所の理念とバックグラウンドをご紹介します。",
+    desc: "東京・文京区の四葉行政書士事務所。代表の浦松丈二が、台湾や米国など海外にご家族がいる相続、日本の戸籍収集や遺産分割協議書の作成についてご相談を承ります。",
     home: "ホーム",
   },
   en: {
     title: "About the Office",
     metaTitle: "About the Office | Administrative Scrivener in Bunkyo, Tokyo",
-    desc: "A former newspaper journalist who was stationed in China, Taiwan, and Thailand, now a gyoseishoshi (administrative scrivener) putting 34 years of reporting and writing to work. Support for subsidy applications, visas, company formation, and licensing. Learn about the philosophy and background of Yotsuba Gyoseishoshi Office in Bunkyo, Tokyo.",
+    desc: "Joji Uramatsu of Yotsuba Gyoseishoshi Office in Bunkyo, Tokyo helps families with heirs in Taiwan, the US and elsewhere gather Japanese family records and prepare estate division agreements.",
     home: "Home",
   },
   "zh-tw": {
     title: "事務所簡介",
     metaTitle: "事務所簡介｜文京區小日向・茗荷谷站步行5分鐘的行政書士",
-    desc: "曾派駐中國、台灣、泰國的前新聞記者，將採訪培養的資訊蒐集力與文字力投入行政書士工作。補助金申請、簽證、公司設立、許認可均可對應。為您介紹東京文京區・四葉行政書士事務所的理念與背景。",
+    desc: "東京文京區四葉行政書士事務所代表浦松丈二，為家人住在台灣、美國等海外地區的您，提供日本戶籍蒐集及遺產分割協議書製作的諮詢。",
     home: "首頁",
   },
   zh: {
     title: "事务所简介",
     metaTitle: "事务所简介｜文京区小日向・茗荷谷站步行5分钟的行政书士",
-    desc: "曾派驻中国、台湾、泰国的前新闻记者，将采访培养的信息收集力与文字力投入行政书士工作。补助金申请、签证、公司设立、许认可均可对应。为您介绍东京文京区・四葉行政書士事務所的理念与背景。",
+    desc: "东京文京区四叶行政书士事务所代表浦松丈二，为家人住在台湾、美国等海外地区的您，提供日本户籍收集和遗产分割协议书制作方面的咨询。",
     home: "首页",
   },
 };
@@ -70,7 +70,7 @@ export default async function LegalAboutPage() {
           3レーンとも column/[slug]・column・about だけ CtaBand が無く、
           PCでLINEへの導線が出ていなかった。contact / thanks には入れない。 */}
       <div className="mx-auto max-w-3xl px-4">
-        <CtaBand businessKey="legal" />
+        <InheritanceBand locale={locale} />
       </div>
     </div>
   );

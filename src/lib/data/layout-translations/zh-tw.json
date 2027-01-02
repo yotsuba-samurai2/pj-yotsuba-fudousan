@@ -33,7 +33,33 @@
   },
   "legal": {
     "name": "四葉行政書士事務所",
-    "description": "補助金申請、在留資格・簽證、法務手續"
+    "description": "日本繼承・跨境繼承・遺囑・家族信託",
+    "aboutPage": {
+      "representativeTitle": "代表行政書士 浦松 丈二",
+      "officeInfoTitle": "事務所資訊",
+      "accessTitle": "交通指南",
+      "mapTitle": "四葉行政書士事務所 所在地",
+      "highlights": {
+        "previousJob": {
+          "label": "前職業",
+          "value": "新聞記者"
+        },
+        "overseas": {
+          "label": "海外經驗"
+        },
+        "languages": {
+          "label": "對應語言",
+          "value": "日・英・中(繁體/簡體)"
+        },
+        "qualifications": {
+          "label": "資質",
+          "value": "行政書士・不動產交易士"
+        }
+      }
+    },
+    "nav": {
+      "contact": "聯絡我們"
+    }
   },
   "realestate": {
     "name": "四葉不動産",
@@ -75,6 +101,8 @@
     "groupNameEn": "YOTSUBA GROUP"
   },
   "representative": {
-    "srExamNote": ""
+    "srExamNote": "",
+    "name": "浦松 丈二",
+    "nameEn": "Joji Uramatsu"
   }
 }
