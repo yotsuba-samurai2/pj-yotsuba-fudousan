@@ -14,6 +14,7 @@ export type Publications = Partial<Record<Purpose, Partial<Record<LangCode, Dest
 
 // Only reviewed, live destinations belong here. Remove the entry if publication or approval stops.
 // No automatic redirect to a site's home, a general search, or an inquiry form.
+// Official artwork: samurai-app/public/svg/logo03_beige.svg (182 × 47 in the site header).
 const samurai = {
   logo: "/yotsuba/samurai.svg", width: 182, height: 47,
   name: "士業.com", operator: "四葉不動産株式会社",
