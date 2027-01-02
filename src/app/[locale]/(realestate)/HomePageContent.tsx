@@ -290,7 +290,7 @@ export default async function HomePageContent() {
       <div className={styles.wrap}>
         <PropertyNewsTicker key={locale} locale={locale} />
         <div className={styles.grid}>
-          <div id="home-school"><HomeSchoolFinder locale={locale}/></div>
+          <div id="home-school" className="scroll-mt-28"><HomeSchoolFinder locale={locale}/></div>
           <div id="home-calendar"><SchoolEventsTeaser locale={locale}/></div>
         </div>
         <div className={styles.rest}>

@@ -417,7 +417,7 @@ const COPY: Record<LangCode, SouzokuCopy> = {
     ],
     internalHeading: "Pages you may also want to see",
     internalLinks: [
-      { href: "/en/souzoku/akiya", label: "Vacant homes in Bunkyo: renting before renovations", description: "Compare renting, selling and managing before deciding what to clear or repair." },
+      { href: "/souzoku/akiya", label: "Vacant homes in Bunkyo: renting before renovations", description: "Compare renting, selling and managing before deciding what to clear or repair." },
       {
         href: "/services",
         label: "Our Services",
@@ -584,7 +584,7 @@ const COPY: Record<LangCode, SouzokuCopy> = {
     ],
     internalHeading: "建議一併閱覽的頁面",
     internalLinks: [
-      { href: "/zh-tw/souzoku/akiya", label: "文京區空屋：清理前的出租諮詢", description: "在決定清理或整修之前，先比較出租、出售與管理。" },
+      { href: "/souzoku/akiya", label: "文京區空屋：清理前的出租諮詢", description: "在決定清理或整修之前，先比較出租、出售與管理。" },
       {
         href: "/services",
         label: "服務一覽",
@@ -750,7 +750,7 @@ const COPY: Record<LangCode, SouzokuCopy> = {
     ],
     internalHeading: "建议一并浏览的页面",
     internalLinks: [
-      { href: "/zh/souzoku/akiya", label: "文京区空置房屋：清理前的出租咨询", description: "在决定清理或翻修之前，先比较出租、出售和管理。" },
+      { href: "/souzoku/akiya", label: "文京区空置房屋：清理前的出租咨询", description: "在决定清理或翻修之前，先比较出租、出售和管理。" },
       {
         href: "/services",
         label: "服务一览",

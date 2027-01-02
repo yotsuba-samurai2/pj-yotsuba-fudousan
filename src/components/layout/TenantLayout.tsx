@@ -793,6 +793,7 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
   const base = stripLocalePrefix(pathname);
   const office = inheritanceOfficeForPage(base);
   const scoped = office && destinationCopy(locale, office);
+  const englishEstate = businessKey === "realestate" && locale === "en";
   const hideBooking = office || ["/legal", "/legal/ryokin"].includes(base);
   const samuraiName = samuraiNameForPage(businessKey, pathname, t("common.footer.samuraiName"));
 
@@ -838,7 +839,7 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
     <footer className="defer-footer text-text">
       <div className="mx-auto max-w-7xl px-4 pt-12 pb-10 sm:px-6 sm:pt-16 sm:pb-12 lg:px-8">
         <div data-site-links="" className="flex flex-col gap-8 sm:gap-10 lg:flex-row lg:items-start lg:justify-between">
-          <div className="shrink-0">
+          <div className={englishEstate ? "min-w-0 shrink-0 lg:max-w-[36%] [overflow-wrap:anywhere]" : "shrink-0"}>
             <Link href={biz.href} className="inline-block">
               <Image
                 src={biz.logo.square}
@@ -954,7 +955,7 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
 
           {/* realestate＝4カラム（設計書§設計②）／legal・labor＝既存3カラムのまま（回帰なし） */}
           <div
-            className={`grid grid-cols-2 gap-8 ${
+            className={`grid grid-cols-2 gap-8 ${englishEstate ? "min-w-0 lg:flex-1 [overflow-wrap:anywhere]" : ""} ${
               footerSections.length >= 4 ? "sm:grid-cols-4 sm:gap-8" : "sm:grid-cols-3 sm:gap-12"
             }`}
           >

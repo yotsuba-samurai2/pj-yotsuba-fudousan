@@ -18,6 +18,18 @@ it.each(["en", "zh-tw", "zh"])("links %s readers to the existing Japanese articl
   expect(html).toContain('Related article (日本語)');
   expect(html).not.toContain(`href="${href}"`);
 });
+it.each(["en", "zh-tw", "zh"])("labels only missing translations in %s real estate copy", async locale => {
+  const base = "https://luck428.com";
+  const fallback = `${base}/${locale}/column/ja-only`;
+  const translated = `${base}/${locale}/column/all-four`;
+  const content = `[Guide](${fallback}) [More](${translated})`;
+  const linkOverrides = await getColumnLinkOverrides(content);
+  const html = renderToStaticMarkup(createElement(ColumnBody, { content, linkOverrides }));
+  expect(html).toContain(`href="${base}/column/ja-only">Guide (日本語)</a>`);
+  expect(html).toContain(`href="${translated}">More</a>`);
+  expect(html).not.toContain(fallback);
+});
+
 it("preserves absolute links, query strings and fragments on a fallback", () => {
   expect(resolveColumnLink("https://luck428.com/en/legal/column/ja-only?source=related#fees", {"ja-only":["ja"]}))
     .toEqual({href:"https://luck428.com/legal/column/ja-only?source=related#fees",language:"日本語"});
