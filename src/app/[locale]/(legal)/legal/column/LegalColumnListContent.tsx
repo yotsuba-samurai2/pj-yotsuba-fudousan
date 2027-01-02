@@ -1,5 +1,9 @@
 "use client";
 
+import { PhotoTouch } from "@/components/shared/PhotoTouch";
+import Image from "next/image";
+import essay from "@/components/column/PhotoEssay.module.css";
+
 import { LocaleLink as Link } from "@/components/ui/LocaleLink";
 import { ArrowRight } from "lucide-react";
 import { ColumnPagination } from "@/components/column/ColumnPagination";
@@ -19,13 +23,13 @@ export default function LegalColumnListContent({ columns, page, total, totalPage
 
   return (
     <>
-      <section className="relative grid min-h-[40vh] place-content-center overflow-hidden border-b border-border pt-24 pb-16 sm:pt-32 sm:pb-32 md:pt-40 md:pb-40">
-        <div className="pointer-events-none absolute inset-0 bg-green-gradient" aria-hidden="true" />
-        <div className="relative mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-            <p className="cta-gradient-text text-sm font-medium tracking-[0.2em]">COLUMN</p>
-            <h1 className="mt-3 text-3xl font-bold sm:text-4xl md:text-5xl">{t("legal.columnPage.title")}</h1>
-            <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-text-muted sm:text-base">{t("legal.columnPage.heroDescription1")}<br />{t("legal.columnPage.heroDescription2")}</p>
+      <section data-photo-page="journal" className={essay.journal}>
+        <div>
+          <p className={essay.kicker}>COLUMN</p>
+          <h1>{t("legal.columnPage.title")}</h1>
+          <p>{t("legal.columnPage.heroDescription1")}<br />{t("legal.columnPage.heroDescription2")}</p>
         </div>
+        <figure data-photo-touch="" data-light="morning"><Image src="/images/yotsuba/cliff.webp" alt="" fill sizes="(max-width: 760px) 100vw, 52vw" loading="eager" fetchPriority="high" /><PhotoTouch controls reveal="album" /></figure>
       </section>
 
       <section className="py-14 sm:py-20 md:py-28">
@@ -40,7 +44,7 @@ export default function LegalColumnListContent({ columns, page, total, totalPage
             </div>
           ) : (
             <>
-              <div className="space-y-4 sm:space-y-6">
+              <div className={essay.articles}>
                 {columns.map((col) => (
                   <Link key={col.slug} href={`/legal/column/${col.slug}`} className="group block overflow-hidden rounded-xl border border-border bg-surface p-4 transition-all duration-300 hover:border-primary/30 hover:shadow-lg sm:p-6 md:p-8">
                     <div className="flex items-center gap-3">

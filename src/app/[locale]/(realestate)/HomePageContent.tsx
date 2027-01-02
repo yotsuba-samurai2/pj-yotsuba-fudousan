@@ -53,7 +53,7 @@ const QA_HREFS_INTL = [...QA_HREFS, "/leaving-japan"];
 
 const COPY: Record<LangCode, TopCopy> = {
   ja: {
-    heroAlt: "文京区・播磨坂の桜並木のイメージ",
+    heroAlt: "夕暮れの坂道で、黒いランドセルの男の子の後ろを赤いランドセルの子が歩く様子",
     diagnosisH2: "相談の前に、希望条件を整理する（LINKA）",
     diagnosisChips: [
       { href: "/souzoku", label: "相続の相談" },
@@ -104,7 +104,7 @@ const COPY: Record<LangCode, TopCopy> = {
     ],
   },
   en: {
-    heroAlt: "Cherry blossoms along Harimazaka in Bunkyo, Tokyo",
+    heroAlt: "Two children walking home at dusk, a boy with a black schoolbag ahead of a child with a red one",
     diagnosisH2: "Organize your preferences before getting in touch (LINKA)",
     diagnosisChips: [
       { href: "/souzoku", label: "Inheritance" },
@@ -156,7 +156,7 @@ const COPY: Record<LangCode, TopCopy> = {
     ],
   },
   "zh-tw": {
-    heroAlt: "東京文京區・播磨坂的櫻花並木",
+    heroAlt: "黃昏的坡道上，背著黑色書包的男孩走在前面，背著紅色書包的孩子跟在後面",
     diagnosisH2: "諮詢前先整理需求（LINKA）",
     diagnosisChips: [
       { href: "/souzoku", label: "繼承諮詢" },
@@ -207,7 +207,7 @@ const COPY: Record<LangCode, TopCopy> = {
     ],
   },
   zh: {
-    heroAlt: "东京文京区・播磨坂的樱花街道",
+    heroAlt: "黄昏的坡道上，背着黑色书包的男孩走在前面，背着红色书包的孩子跟在后面",
     diagnosisH2: "咨询前先整理需求（LINKA）",
     diagnosisChips: [
       { href: "/souzoku", label: "继承咨询" },

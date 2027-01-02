@@ -1,3 +1,5 @@
+import { PhotoTouch } from "@/components/shared/PhotoTouch";
+import { SceneLight } from "@/components/shared/SceneLight";
 import { overseasContact } from "@/lib/legal/overseas-contact";
 import { profile, profilePaths } from "@/lib/uramatsu-inheritance";
 import { guideHref } from "@/lib/shared/consultation-guide";
@@ -166,22 +168,26 @@ export default async function LegalPage() {
     <>
       <ReadingArea>
         <div className={styles.home} lang={BCP47_BY_LOCALE[locale]}>
-          <section className={styles.hero}>
+          <section data-photo-page="legal" className={styles.hero}>
             <div className={styles.spread}>
               <div className={styles.intro}>
                 <p className={styles.office} lang="ja">四葉行政書士事務所</p>
                 <h1 className="font-serif">{home.headline}</h1>
                 <p className={styles.partners}>{home.partners}</p>
                 <p className={styles.lead}>{home.lead}</p>
-                <div className={styles.actions}>
+                <div data-photo-press="" className={styles.actions}>
                   <Link className={styles.primary} href={local(INHERITANCE_CONTACT)}>
                     {home.ask}<ArrowRight size={18} aria-hidden />
                   </Link>
                   <a className={styles.more} href="#services">{home.guide}<ArrowDown size={16} aria-hidden /></a>
                 </div>
               </div>
-              <Image className={styles.cover} src="/hero/legal-inheritance-16x9.webp" alt=""
-                width={1600} height={900} preload sizes="(min-width: 1280px) 750px, (min-width: 768px) 55vw, 100vw" />
+              <figure data-photo-touch="" className={styles.cover}>
+                <Image src="/images/yotsuba/window.webp" alt="" fill fetchPriority="high" loading="eager"
+                  sizes="(min-width: 1472px) 722px, (min-width: 768px) 49vw, 100vw" />
+                <SceneLight scene="window" />
+                <PhotoTouch controls reveal="album" />
+              </figure>
             </div>
           </section>
           <nav className={styles.index} aria-label={home.guide} id="services">

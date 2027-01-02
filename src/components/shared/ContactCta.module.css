@@ -295,3 +295,31 @@
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 0.75fr);
   }
 }
+
+/* Preserve the open dialog. Keep the closed avatar clear of the photo control. */
+:global(body:has([data-photo-page="labor"])) .linkaAvatar { width:54px; height:54px; flex-basis:54px; }
+:global(body:has([data-photo-page="labor"])) .linkaChip { padding:6px 10px; font-size:13px; }
+@media (min-width:1024px) {
+  :global(body:has([data-photo-page="labor"])) .linkaOffset[data-yotsuba-linka-open="false"] { bottom:calc(var(--yotsuba-contact-height, 202px) + 32px); }
+}
+@media (max-width:767px) {
+  :global(body:has([data-photo-page="labor"])) .linkaAvatar { width:44px; height:44px; flex-basis:44px; }
+  :global(body:has([data-photo-page="labor"])) .linkaChip { display:none; }
+  :global(body:has([data-photo-page="labor"])) .linkaOffset[data-yotsuba-linka-open="false"] {
+    bottom:calc(var(--yotsuba-contact-height, 64px) + 14px);
+    right:9px;
+  }
+  :global(body:has([data-photo-page])) .linkaTrigger { position:relative; }
+  :global(body:has([data-photo-page])) .linkaTrigger::after {
+    content:"AI";
+    font:600 10px/14px system-ui,sans-serif;
+    position:absolute;
+    right:-3px;
+    bottom:-2px;
+    color:white;
+    background:#173f37;
+    border:1px solid #fff;
+    border-radius:4px;
+    padding:0 4px;
+  }
+}

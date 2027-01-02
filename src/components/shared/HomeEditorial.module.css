@@ -16,3 +16,33 @@
 @media(max-width:780px){.hero{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0 0 18px}.heroCopy{order:1;padding-top:14px}.image{order:0;min-height:0;height:clamp(105px,24vw,180px);border-radius:0;margin-inline:calc(-1 * max(17px,4vw))}.image figcaption{bottom:6px;left:16px;font-size:.63rem}.h1{font-size:clamp(1.95rem,7.7vw,2.9rem);line-height:1.27;margin:.15em 0}.lead{font-size:.88rem;line-height:1.65}.offer>p{font-size:.92rem;margin-top:8px}.actions{margin-top:8px;gap:0 12px}.line,.sub{min-height:44px}.line{font-size:.86rem;padding:.7em .9em}.sub{font-size:.76rem}.reply{margin-top:1px;font-size:.69rem}.railInner{width:100%;}.rail a{justify-content:center;text-align:center;min-height:45px;font-size:.8rem;padding:8px 4px;}.rail i{display:none;}.rail span{flex:initial;}.grid{grid-template-columns:1fr;gap:22px;}.grid>div,.rest section[id]{scroll-margin-top:7rem;}}
 @media(max-width:370px){.h1{font-size:1.83rem;}.place{font-size:.66rem}.lead{font-size:.81rem}.rail a{font-size:.72rem}.heroCopy{padding-top:8px;}}
 @media(prefers-reduced-motion:reduce){.page{scroll-behavior:auto;}}
+
+.page {
+  --local-forest: #173f37;
+  --local-sub: #554e43;
+  --local-sage: #e8e8db;
+  background: #f8f5ee;
+}
+.hero .image {
+  --scene-x: 73%;
+  --scene-y: 76%;
+  border-radius: 1px;
+}
+.image::after { inset: 72% 0 0; z-index: 2; background: linear-gradient(0deg, #160e09a8, transparent); }
+.image figcaption { z-index: 3; letter-spacing: .09em; color: #f7f3e8; pointer-events: none; }
+.rail a { font-family: var(--film-serif); font-weight: 500; letter-spacing: .055em; }
+.rail a i { color: #dac7a4; }
+.page [aria-labelledby="property-news-heading"] {
+  border: 0;
+  border-radius: 0;
+  border-block: 1px solid #d4cdbc;
+  background: transparent;
+}
+.page [aria-labelledby="property-news-heading"] > div:first-child { background: #eeebe1; color: var(--local-forest); }
+.page [id="property-news-heading"] { font-size: 1.12rem; }
+@media (max-width: 780px) {
+  .hero .image { height: clamp(125px,40vw,202px); --scene-y: 87%; }
+  .railInner { grid-template-columns: 1.28fr 1fr 1fr; }
+  .rail a { gap: 3px; padding-inline: 2px; font-size: clamp(.68rem,3.2vw,.84rem); letter-spacing: 0; }
+  .rail span { text-wrap: balance; overflow-wrap: anywhere; }
+}

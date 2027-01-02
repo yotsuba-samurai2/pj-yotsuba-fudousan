@@ -1,3 +1,4 @@
+import { photoForColumn } from "@/lib/column-photos";
 import { InheritanceExternalReading } from "@/components/legal/InheritanceExternalReading";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -74,6 +75,7 @@ export default async function LegalColumnDetailPage({ params }: Props) {
   const resolvedIllustration = resolveColumnIllustration(base);
   const illustration = {
     ...resolvedIllustration,
+    photo: photoForColumn(base.business, slug),
     alt: getColumnIllustrationAlt(resolvedIllustration, locale, col.title),
   };
 

@@ -1,0 +1,256 @@
+/* Photographic pages only. The light never takes pointer events or focus. */
+[data-photo-touch] {
+  overflow: clip;
+  isolation: isolate;
+  --light-tone: 255 206 137;
+}
+[data-photo-page="legal"] [data-photo-touch] { --light-tone: 255 221 170; }
+[data-photo-page="labor"] [data-photo-touch] { --light-tone: 255 209 145; }
+@media (max-width: 780px) {
+  [data-photo-touch] { --light-spread: 55% 48%; }
+}
+[data-touch-light] {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+@media screen and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  [data-touch-light] {
+    background: radial-gradient(ellipse var(--light-spread, 34% 53%) at var(--light-x, 50%) var(--light-y, 50%),
+      rgb(var(--light-tone) / .34), rgb(var(--light-tone) / .16) 35%, transparent 87%);
+    mix-blend-mode: screen;
+    transition: opacity 750ms ease-out;
+  }
+  [data-photo-touch][data-light-state] > [data-touch-light] {
+    opacity: .62;
+    transition-duration: 260ms;
+  }
+  [data-photo-touch][data-light-state="touch"] > [data-touch-light] {
+    opacity: 1;
+    transition-duration: 100ms;
+  }
+  /* Keep the animated windows and reflections registered with the photograph. */
+  [data-photo-touch] > :is(img, [data-scene]) {
+    transition: scale 850ms cubic-bezier(.2,.7,.25,1), translate 700ms ease-out;
+  }
+  [data-photo-touch][data-light-state] > :is(img, [data-scene], [data-memory="night"]) {
+    scale: 1.018;
+    translate: var(--drift-x) var(--drift-y);
+    transition-duration: 550ms, 450ms;
+  }
+  [data-photo-touch][data-light-state="touch"] > :is(img, [data-scene], [data-memory="night"]) {
+    scale: 1.034;
+    transition-duration: 240ms;
+  }
+}
+
+/* These controls retain their native click, focus and keyboard behavior. */
+body:has([data-photo-page]) :is(
+  [data-photo-press] > :is(a,button),
+  [data-contact-cta="sticky"] > :is(a,button),
+  header [aria-controls="mobile-site-menu"],
+  header .cta-gradient-outline
+) {
+  @media (prefers-reduced-motion: no-preference) {
+    transition: translate .32s ease-out, scale .32s ease-out, box-shadow .3s,
+      background-color .25s, color .25s, filter .26s;
+    @media (hover: hover) and (pointer: fine) {
+      &:hover { translate: 0 -2px; filter: brightness(1.08); }
+    }
+    &:focus-visible { translate: 0 -2px; }
+    &:is(:active,[data-pressing]) {
+      translate: 0 1px;
+      scale: .965;
+      filter: brightness(.92);
+      transition-duration: 65ms;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+    &:is(:active,[data-pressing]) { filter: brightness(.91); }
+  }
+}
+
+/* A second scene, revealed from the point where the photograph was touched. */
+@property --memory-radius {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: -48%;
+}
+[data-memory] {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity .72s ease-out;
+}
+[data-memory-open] > [data-memory] { opacity: 1; }
+[data-memory="night"] { transition-duration: 1.55s; }
+[data-photo-touch]:has(> [data-memory="night"]) > [data-scene] { z-index: 1; }
+[data-photo-touch]:has(> [data-memory="night"]) > img {
+  transition-property: scale, translate, filter;
+  transition-duration: .6s, .5s, 1.55s;
+}
+[data-memory-open]:has(> [data-memory="night"]) > img {
+  filter: brightness(.83) saturate(.70) contrast(1.09);
+}
+[data-photo-touch] > [data-memory-src] { z-index: 1; }
+[data-photo-touch] > [data-touch-light] { z-index: 2; }
+[data-memory-open] > [data-touch-light] { opacity: 0 !important; }
+[data-memory="room"] { background-position: 78% 60%; transition-duration: 1.3s; }
+[data-memory="album"] { background-position: 39% 42%; }
+[data-photo-page="legal"] [data-memory="album"] {
+  box-shadow: inset 0 0 90px #24180d44;
+}
+[data-photo-page="legal"] [data-memory-open] > [data-memory="album"] { opacity: .94; }
+@media (prefers-reduced-motion:no-preference) {
+  [data-memory="album"], [data-light="reflection"] > [data-memory-src] {
+    mask-image: radial-gradient(ellipse farthest-corner at var(--memory-x,50%) var(--memory-y,50%),
+      black var(--memory-radius), transparent calc(var(--memory-radius) + 47%));
+    transition: --memory-radius 1.45s cubic-bezier(.26,.56,.36,1), opacity 1.1s ease;
+  }
+  [data-memory-open] > [data-memory] { --memory-radius: 101%; }
+}
+
+/* The same two overlapping circles mark all the places to discover. */
+[data-photo-touch]:has(> [data-memory-toggle]:not([hidden])) { cursor: pointer; }
+[data-photo-touch] > button[data-memory-toggle] {
+  position: absolute;
+  inset: auto clamp(8px,1.32vw,22px) clamp(8px,1.32vw,22px) auto;
+  z-index: 4;
+  width: 46px;
+  height: 46px;
+  border: 0;
+  border-radius: 50%;
+  background: #161b19a6;
+  color: #fff8e6;
+  padding: 0;
+  cursor: pointer;
+  line-height: 1;
+  outline-offset: 3px;
+  box-shadow: inset 0 0 0 1px #fff7da66;
+  transition: color .32s, background-color .32s, scale .26s;
+}
+[data-memory-toggle]:not([hidden]) { display: grid; place-items: center; }
+[data-memory-toggle] svg { transition: rotate .8s cubic-bezier(.23,.72,.24,1); }
+[data-memory-toggle]:is(:focus-visible,:hover) { background: #222420ed !important; color:#fff8e6 !important; }
+[data-photo-touch] > [data-memory-toggle][aria-pressed="true"] {
+  background: #fff6e6e8;
+  color: #342417;
+}
+[data-memory-open] > [data-memory-toggle] svg { rotate: 90deg; }
+[data-photo-touch] > [data-memory-toggle]:focus-visible {
+  outline: 2px solid white;
+  box-shadow: 0 0 0 5px #352c22;
+}
+@media (prefers-reduced-motion:no-preference) {
+  [data-memory-toggle][aria-busy="true"] svg { rotate: 45deg; }
+  [data-memory-toggle]:active { scale: .91; }
+}
+@media (prefers-reduced-motion:reduce), print {
+  [data-photo-touch] > :is(img, [data-memory], [data-memory-toggle]), [data-memory-toggle] svg {
+    transition: none !important;
+  }
+}
+@media print {
+  [data-memory-toggle], [data-memory] { display: none !important; }
+}
+
+/* Keep the global brand palette and unrelated routes untouched. */
+body:has([data-photo-page]) {
+  --film-serif: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", var(--font-serif, serif);
+  --film-deep: #173f37;
+  --film-paper: #f8f5ee;
+}
+body:has([data-photo-page]) main { background: var(--film-paper); color: #292a23; }
+body:has([data-photo-page]) header:has([data-site-brand]) { background:#f9f7f1fa; border-bottom:1px solid #292d2419; }
+body:has([data-photo-page]) header:has([data-site-brand]) > div { max-width:1500px; padding-inline:clamp(16px,3.6vw,70px); }
+body:has([data-photo-page]) header > div > nav :is(.header-nav-link,.cta-gradient-outline) {
+  padding-inline:clamp(6px,.86vw,16px); font-size:clamp(.79rem,.94vw,.94rem);
+  font-weight:500; letter-spacing:.02em; white-space:nowrap;
+}
+body:has([data-photo-page]) header > div > nav > div:not(:has(.header-nav-link)) { white-space:nowrap; }
+body:has([data-photo-page]) header > div > nav .cta-gradient-outline { border-radius:1px; }
+body:has([data-photo-page]) [data-contact-cta="sticky"] { border-radius:3px; background:#faf8f3f7; box-shadow:0 3px 20px #19292019; }
+body:has([data-photo-page]) [data-contact-cta="sticky"] > :is(a,button) { border-radius:1px; }
+body:has([data-photo-page]) [data-contact-cta="sticky"] > a:first-of-type { background:var(--film-deep); color:#fffdf6; }
+
+main:has(:is([data-photo-page="estate"],[data-photo-page="legal"],[data-photo-page="labor"])) :is(h1,h2) {
+  font-family:var(--film-serif); font-weight:500; text-wrap:pretty;
+}
+main:has([data-photo-page="estate"]) h2 { letter-spacing:.035em; }
+main:has([data-photo-page="estate"]) :is(article,section.border,div.rounded-2xl) { border-radius:2px; border-color:#d4cdbc; box-shadow:none; }
+main:has([data-photo-page="estate"]) article h3 { font-family:var(--film-serif); font-weight:500; }
+[data-photo-page] [data-photo-press] > a { border-radius:1px; font-weight:500; letter-spacing:.025em; }
+[data-photo-page]:not([data-photo-page="legal"]) [data-photo-press] > a:first-child {
+  color:#fffaf3; background:var(--film-deep); border-color:var(--film-deep);
+}
+main [data-photo-page="estate"] h1 { color:var(--film-deep); letter-spacing:.045em; }
+main [data-photo-page="legal"] h1 { color:#30271f; letter-spacing:.006em; }
+main [data-photo-page="labor"] h1 { color:var(--film-deep); letter-spacing:.085em; }
+main [data-photo-touch] > img { display:block; object-fit:cover; object-position:var(--scene-x,50%) var(--scene-y,50%); }
+@media (max-width:1100px) {
+  body:has([data-photo-page]) header > div > nav :is(.header-nav-link,.cta-gradient-outline) { font-size:.76rem; padding-inline:6px; }
+}
+@media (min-width:768px) and (max-width:1023px) {
+  body:has([data-photo-page]) header:has([data-site-brand]) > div { padding-inline:12px; }
+  body:has([data-photo-page]) header [data-site-brand] > a > img { height:clamp(30px,3.94vw,40px); width:auto; }
+  body:has([data-photo-page]) header > div > nav { column-gap:2px; }
+  body:has([data-photo-page]) header > div > nav :is(.header-nav-link,.cta-gradient-outline) { padding-inline:4px; font-size:.75rem; }
+  body:has([data-photo-page]) header > div > nav :is(.cta-gradient-outline,.border-l) { margin-left:4px; }
+}
+@media (max-width:767px) {
+  main :is([data-photo-page="estate"],[data-photo-page="labor"],[data-photo-page="legal"]) h1 { letter-spacing:.02em; }
+  [data-photo-touch] > button[data-memory-toggle]:not([hidden]) { bottom:6px; right:6px; width:44px; height:44px; }
+}
+
+/* Both frames use the same crop so the road and the lit windows stay aligned. */
+[data-photo-touch] > [data-memory="night"][data-memory-src] {
+  background-color:#292d39;
+  background-size:cover;
+  background-position:var(--scene-x,50%) var(--scene-y,50%);
+  filter:brightness(.84) saturate(.75) contrast(1.06);
+  z-index:0;
+}
+[data-memory="night"]::after {
+  content:""; position:absolute; inset:0; background:linear-gradient(171deg,#2c5082,#55526b 32%,#384357 63%,#3b4150);
+  mix-blend-mode:multiply; opacity:.77;
+}
+[data-photo-touch][data-memory-open] > [data-memory="night"] { opacity:1; }
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-photo-touch] > [data-memory="night"][data-memory-src] { transition: opacity 1.55s ease-out, scale .6s ease-out, translate .5s ease-out; }
+}
+
+@media (min-width:768px) and (max-width:1279px) {
+  html:lang(en) body:has([data-photo-page]) header:has([data-site-brand]) > div > nav { display:none; }
+  html:lang(en) body:has([data-photo-page]) :is(header button[aria-controls=mobile-site-menu],#mobile-site-menu) { display:flex; }
+  html:lang(en) body:has([data-photo-page]) [data-site-menu-shade] { display:block; }
+}
+@media (min-width:1280px) {
+  html:lang(en) body:has([data-photo-page]) header > div > nav .header-nav-link { padding-inline:.42vw; font-size:13px; }
+}
+
+/* Long English headlines and short laptop screens can bring the bottom
+   corner of the picture behind the fixed consultation panel. */
+@media (min-width: 781px) {
+  html:lang(en) main [data-photo-page="estate"] h1 {
+    font-size: clamp(1.68rem, 3.04vw, 2.69rem);
+    letter-spacing: .015em;
+  }
+  html:lang(en) [data-photo-page="estate"] [data-photo-touch] > button[data-memory-toggle] {
+    top: 14px;
+    bottom: auto;
+  }
+}
+@media (min-width: 781px) and (max-height: 870px) {
+  [data-photo-page]:is([data-photo-page="estate"], [data-photo-page="legal"])
+    [data-photo-touch] > button[data-memory-toggle] {
+    top: 14px;
+    bottom: auto;
+  }
+}
