@@ -1,17 +1,15 @@
 import type { PublicProperty } from "./property-shared";
-import { isDiscountedBrokerFee } from "./broker-fee";
 import { rentalSchoolDistrict } from "./rental-school-district";
 import { rentalSubtotal } from "./property-search-facts";
 import { accessStations, stationFilterKey } from "./property-stations";
 export { stationFilterKey };
 
-export type PropertyFilters = { maxMonthly?: number; fee?: string; school?: string; layout?: string; station?: string; pets?: string };
+export type PropertyFilters = { maxMonthly?: number; school?: string; layout?: string; station?: string; pets?: string };
 
 export function filterProperties(properties: PublicProperty[], f: PropertyFilters) {
   const station = stationFilterKey(f.station ?? "");
   return properties.filter(p => {
     if (f.maxMonthly && (rentalSubtotal(p) ?? Infinity) > f.maxMonthly) return false;
-    if (f.fee === "discount" && !isDiscountedBrokerFee(p)) return false;
     if (f.school) { const d = rentalSchoolDistrict(p); if (d?.status !== "determined" || d.school.slug !== f.school) return false; }
     if (f.layout && (p.spec.dealType !== "rental" || p.spec.layout !== f.layout)) return false;
     if (station && !rentalStations(p).includes(station)) return false;

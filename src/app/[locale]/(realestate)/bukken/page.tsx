@@ -23,7 +23,6 @@ import { PropertyCard } from "@/components/bukken/PropertyCard";
 import { SCHOOL_RENTAL_COPY, SCHOOL_RENTAL_INDEX_PATH } from "@/lib/rental-school-district";
 import { DistrictSourceNote } from "@/components/gakku/RentalSchoolDistrict";
 import type { LangCode } from "@/config/languages";
-import { brokerFeeCopy, isDiscountedBrokerFee } from "@/lib/broker-fee";
 
 /**
  * 物件紹介の一覧（/bukken）。公開（published）物件のみを表示し、
@@ -97,13 +96,11 @@ export default async function BukkenListPage({ searchParams }: { searchParams?: 
   const locale = await getRequestLocale();
   const c = COPY[locale] ?? COPY.ja;
   const ui = propertyUi(locale);
-  const fee = brokerFeeCopy(locale);
   const query = await searchParams ?? {};
   const value = (key: string) => typeof query[key] === "string" ? query[key] as string : "";
-  const feeFilter = value("fee") === "discount";
   const budgets = MONTHLY_BUDGETS;
   const maxMonthly = budgets.find(n => String(n) === value("maxMonthly"));
-  const filters = { maxMonthly, fee: feeFilter ? "discount" : "", school: value("school"), layout: value("layout"), station: value("station"), pets: value("pets") };
+  const filters = { maxMonthly, school: value("school"), layout: value("layout"), station: value("station"), pets: value("pets") };
   const published = await getPublishedProperties(locale);
   const school = listSchools().find(s => s.slug === filters.school);
   const searchCopy = {
@@ -112,11 +109,15 @@ export default async function BukkenListPage({ searchParams }: { searchParams?: 
     "zh-tw": { limit:"租屋每月預算上限", note:"設定上限時，僅顯示可確認租金及管理費、共益費合計的物件。其他月費請另行確認。", reset:"清除條件", count:"符合條件的物件", ask:"洽詢找房條件" },
     zh: { limit:"租房每月预算上限", note:"设置上限时，仅显示可确认租金及管理费、共益费合计的房源。其他月费请另行确认。", reset:"清除条件", count:"符合条件的房源", ask:"咨询找房需求" },
   }[locale];
-  const discountCount = published.filter(isDiscountedBrokerFee).length;
   const visible = filterProperties(published, filters);
   const layouts = [...new Set(published.flatMap(p => p.spec.dealType === "rental" ? [p.spec.layout] : []))].sort();
   const stations = [...new Set(published.flatMap(rentalStations))].sort();
-  const labels = { ja: ["物件を絞り込む", "指定なし", "仲介手数料", "小学校区", "間取り", "駅", "ペット", "相談可・飼育可", "複数飼育可・相談", "絞り込む"], en: ["Filter listings", "Any", "Brokerage fee", "School district", "Layout", "Station", "Pets", "Allowed / negotiable", "Multiple pets / negotiable", "Apply filters"], "zh-tw": ["篩選物件", "不限", "仲介費", "小學學區", "格局", "車站", "寵物", "可飼養／可商量", "多隻／可商量", "篩選"], zh: ["筛选房源", "不限", "中介费", "小学学区", "户型", "车站", "宠物", "可饲养／可商量", "多只／可商量", "筛选"] }[locale];
+  const labels = {
+    ja: { legend: "物件を絞り込む", any: "指定なし", school: "小学校区", layout: "間取り", station: "駅", pets: "ペット", allowed: "相談可・飼育可", multiple: "複数飼育可・相談", apply: "絞り込む" },
+    en: { legend: "Filter listings", any: "Any", school: "School district", layout: "Layout", station: "Station", pets: "Pets", allowed: "Allowed / negotiable", multiple: "Multiple pets / negotiable", apply: "Apply filters" },
+    "zh-tw": { legend: "篩選物件", any: "不限", school: "小學學區", layout: "格局", station: "車站", pets: "寵物", allowed: "可飼養／可商量", multiple: "多隻／可商量", apply: "篩選" },
+    zh: { legend: "筛选房源", any: "不限", school: "小学学区", layout: "户型", station: "车站", pets: "宠物", allowed: "可饲养／可商量", multiple: "多只／可商量", apply: "筛选" },
+  }[locale];
   // 画面の並び（カテゴリ順→取得順）をそのまま ItemList の position に使う＝可視リストと一致させる
   const properties = LISTING_GROUP_ORDER.flatMap((group) =>
     visible.filter((p) => listingGroup(p.dealType) === group),
@@ -143,32 +144,23 @@ export default async function BukkenListPage({ searchParams }: { searchParams?: 
         <Link href={addLocalePrefix(SCHOOL_RENTAL_INDEX_PATH, locale)} className="mt-6 block rounded-xl border border-primary/25 bg-primary-tint p-4 font-semibold text-primary">{SCHOOL_RENTAL_COPY[locale].indexTitle} →</Link>
 
         <form action={addLocalePrefix("/bukken", locale)} className="mt-5 rounded-xl border border-border p-4">
-          <fieldset><legend className="font-semibold">{labels[0]}</legend><div className="mt-3 grid gap-3 sm:grid-cols-2">
-            <label className="text-sm">{labels[2]}<select name="fee" defaultValue={filters.fee} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option><option value="discount">{fee.filter}</option></select></label>
-            <label className="text-sm">{labels[3]}<select name="school" defaultValue={filters.school} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option>{listSchools().map(s => <option key={s.slug} value={s.slug}>{s.formalName}</option>)}</select></label>
-            <label className="text-sm">{labels[4]}<select name="layout" defaultValue={filters.layout} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option>{layouts.map(v => <option key={v}>{v}</option>)}</select></label>
-            <label className="text-sm">{labels[5]}<select name="station" defaultValue={stationFilterKey(filters.station)} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option>{stations.map(v => <option key={v} value={v}>{v}</option>)}</select></label>
-            <label className="text-sm">{searchCopy.limit}（{SUBTOTAL_LABEL[locale]}）
+          <fieldset><legend className="font-semibold">{labels.legend}</legend><div className="mt-3 grid gap-3 sm:grid-cols-2">
+            <label className="text-sm">{labels.school}<select name="school" defaultValue={filters.school} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels.any}</option>{listSchools().map(s => <option key={s.slug} value={s.slug}>{s.formalName}</option>)}</select></label>
+            <label className="text-sm">{labels.layout}<select name="layout" defaultValue={filters.layout} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels.any}</option>{layouts.map(v => <option key={v}>{v}</option>)}</select></label>
+            <label className="text-sm">{labels.station}<select name="station" defaultValue={stationFilterKey(filters.station)} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels.any}</option>{stations.map(v => <option key={v} value={v}>{v}</option>)}</select></label>
+            <label className="text-sm">{labels.pets}<select name="pets" defaultValue={filters.pets} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels.any}</option><option value="allowed">{labels.allowed}</option><option value="multiple">{labels.multiple}</option></select></label>
+            <label className="text-sm sm:col-span-2">{searchCopy.limit}（{SUBTOTAL_LABEL[locale]}）
               <select name="maxMonthly" aria-describedby="monthly-limit" defaultValue={maxMonthly ?? ""} className="mt-1 block w-full rounded border border-border p-2">
-                <option value="">{labels[1]}</option>
+                <option value="">{labels.any}</option>
                 {budgets.map(n => <option key={n} value={n}>{locale === "ja" ? n / 10000 + "万円" : "JPY " + n.toLocaleString("en-US")}</option>)}
               </select>
             </label>
-            <label className="text-sm">{labels[6]}<select name="pets" defaultValue={filters.pets} className="mt-1 block w-full rounded border border-border p-2"><option value="">{labels[1]}</option><option value="allowed">{labels[7]}</option><option value="multiple">{labels[8]}</option></select></label>
           </div>
           <p id="monthly-limit" className="mt-3 text-xs leading-5 text-text-muted">{searchCopy.note}</p>
-          <button type="submit" className="mt-4 min-h-11 rounded-lg bg-primary px-5 py-2 text-sm font-semibold text-white">{labels[9]}</button>
+          <button type="submit" className="mt-4 min-h-11 rounded-lg bg-primary px-5 py-2 text-sm font-semibold text-white">{labels.apply}</button>
           <Link href={addLocalePrefix("/bukken", locale)} className="ml-4 text-sm text-primary underline">{searchCopy.reset}</Link>
           </fieldset>
         </form>
-
-        {(discountCount > 0 || feeFilter) && (
-          <nav aria-label={fee.filter} className="mt-4 flex flex-wrap gap-2 text-sm">
-            <Link href={addLocalePrefix("/bukken", locale)} aria-current={!feeFilter ? "page" : undefined} className={`rounded-full border px-3 py-1 ${!feeFilter ? "border-primary bg-primary text-white" : "border-border bg-surface text-text"}`}>{fee.all}</Link>
-            <Link href={`${addLocalePrefix("/bukken", locale)}?fee=discount`} aria-current={feeFilter ? "page" : undefined} className={`rounded-full border px-3 py-1 ${feeFilter ? "border-primary bg-primary text-white" : "border-border bg-surface text-text"}`}>{fee.filter}（{discountCount}）</Link>
-          </nav>
-        )}
-        {feeFilter && <p className="mt-3 text-sm text-text-muted">{fee.filterLead}</p>}
 
         <ListingSearchEvents count={properties.length} filtered={Object.values(filters).some(Boolean)} />
         <p className="mt-6 font-semibold text-ink" role="status">{searchCopy.count}　{properties.length}</p>

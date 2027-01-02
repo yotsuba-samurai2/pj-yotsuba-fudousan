@@ -1,6 +1,7 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
 import type { PropertyAccess, PublicProperty } from "../property-shared";
+import { getRequestLocale } from "../getRequestLocale";
 import { filterProperties, rentalStations } from "../property-filters";
 import BukkenListPage from "@/app/[locale]/(realestate)/bukken/page";
 
@@ -9,7 +10,7 @@ vi.mock("@/lib/properties", () => ({
   getPublishedProperties: readListings,
   getLocalizedProperty: (p: PublicProperty) => ({ title: p.title }),
 }));
-vi.mock("@/lib/getRequestLocale", () => ({ getRequestLocale: async () => "ja" }));
+vi.mock("@/lib/getRequestLocale", () => ({ getRequestLocale: vi.fn(async () => "ja") }));
 vi.mock("@/components/bukken/PropertyCard", () => ({
   PropertyCard: ({ p }: { p: PublicProperty }) => <div data-listing={p.slug}>{p.title}</div>,
 }));
@@ -112,4 +113,28 @@ it("一致なしのとき条件を保持する案内のみ表示し、任意の�
   expect(html).toContain("layout=2LDK");
   expect(html).toContain("maxMonthly=200000");
   expect(html).not.toContain("free-text");
+});
+
+describe("物件一覧の仲介手数料フィルター廃止", () => {
+  it.each(["ja", "en", "zh-tw", "zh"] as const)("%s で割引導線を出さず、旧URLでも他の条件だけを適用する", async (locale) => {
+    const discounted = rental("free-listing", other.access);
+    if (discounted.spec.dealType === "rental") discounted.spec.brokerFee = "free";
+    async function render(query: Record<string, string>) {
+      vi.mocked(getRequestLocale).mockResolvedValueOnce(locale);
+      readListings.mockResolvedValueOnce([legacy, discounted]);
+      return renderToStaticMarkup(await BukkenListPage({ searchParams: Promise.resolve(query) }));
+    }
+    const html = await render({});
+    expect(html).not.toMatch(/name="fee"|fee=discount|value="discount"/);
+    expect(html).toContain('data-listing="free-listing"');
+    expect(html).toContain('data-listing="legacy-shape"');
+    for (const name of ["school", "layout", "station", "pets", "maxMonthly"]) {
+      expect(html).toContain('name="' + name + '"');
+    }
+    for (const fee of ["discount", "p033"]) expect(await render({ fee })).toBe(html);
+    const withStation = await render({ fee: "discount", station: "後楽園" });
+    expect(withStation).toBe(await render({ station: "後楽園" }));
+    expect(withStation).toContain('data-listing="legacy-shape"');
+    expect(withStation).not.toContain('data-listing="free-listing"');
+  });
 });

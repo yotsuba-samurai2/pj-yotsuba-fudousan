@@ -11,7 +11,6 @@ import { buildRealEstateListingJsonLd } from "../property-jsonld";
 import { PropertyQa } from "@/components/bukken/PropertyQa";
 import { RentalDiscoveryStats } from "@/components/gakku/RentalDiscoveryStats";
 import { compilePrivateSchoolCounts } from "../rental-discovery";
-import { filterProperties } from "../property-filters";
 import type { PublicProperty, RentalSpec } from "../property-shared";
 import type { RentalFeed } from "../school-rental-feed";
 
@@ -74,12 +73,6 @@ describe("料金の全出力が物件の正本に一致する", () => {
     expect(rentalCostYen("1か月", 260000)).toBe(260000);
     expect(rentalCostYen("不要", 260000)).toBe(0);
     for (const v of ["", "未確認", "1ヶ月＋税", "賃料等の50%", "1ヶ月（償却あり）"]) expect(rentalCostYen(v, 260000)).toBeNull();
-  });
-  it("旧リンクは割引対象を誤認させず、他の検索条件を保つ", () => {
-    const all = [p, fee("full"), fee("free")];
-    expect(filterProperties(all, { fee: "p033" })).toEqual(all);
-    expect(filterProperties(all, { fee: "discount" })).toEqual([fee("free")]);
-    expect(filterProperties(all, { fee: "p033", pets: "allowed" })).toHaveLength(0);
   });
   it("広告不可物件を集計したHTMLに名称・部屋・住所・賃料等が漏れない", () => {
     const secret = "PRIVATE-SECRET-BUILDING";
