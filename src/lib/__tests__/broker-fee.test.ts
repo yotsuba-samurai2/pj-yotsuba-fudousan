@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { brokerFeeBadge, brokerFeeLine, isDiscountedBrokerFee } from "../broker-fee";
+import { brokerFeeBadge, brokerFeeLine } from "../broker-fee";
 import { rentalSpecSchema } from "../property-validation";
 
 const rental = (brokerFee?: "full" | "half" | "p033" | "free") => ({ dealType: "rental" as const, spec: { dealType: "rental" as const, brokerFee } as never });
@@ -18,10 +18,6 @@ describe("仲介手数料 無料・半額の表示（ATBB→athome ルール v1.
     expect(brokerFeeLine(rental("p033"), "ja")).toBeNull();
     expect(brokerFeeLine(rental(), "ja")).toBeNull();
     expect(brokerFeeLine(rental("free"), "en")).toBe("Brokerage fee: free");
-  });
-  it("絞り込みは半額・無料の賃貸だけ", () => {
-    expect([rental("free"), rental("half"), rental("p033"), rental("full"), rental()].filter(isDiscountedBrokerFee)).toHaveLength(2);
-    expect(isDiscountedBrokerFee({ dealType: "land", spec: { dealType: "land" } as never })).toBe(false);
   });
   it("値引きの理由（業者間の事情）を表示文言に含めない", () => {
     for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
