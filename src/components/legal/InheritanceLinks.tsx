@@ -15,7 +15,7 @@ export type Publications = Partial<Record<Purpose, Partial<Record<LangCode, Dest
 // Only reviewed, live destinations belong here. Remove the entry if publication or approval stops.
 // No automatic redirect to a site's home, a general search, or an inquiry form.
 const samurai = {
-  logo: "/yotsuba/samurai.svg", width: 1723, height: 434,
+  logo: "/yotsuba/samurai.svg", width: 182, height: 47,
   name: "士業.com", operator: "四葉不動産株式会社",
 };
 // These are the published consultation guide and memo tool, separate from
