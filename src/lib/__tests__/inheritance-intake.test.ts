@@ -57,3 +57,11 @@ it("keeps a draft in memory for only the intended language transition", async ()
   switchInheritanceLanguage(destination);
   expect(takeInheritanceDraft(destination)).toBeUndefined();
 });
+
+it("preserves only intended legal destinations, never free-form text", () => {
+  expect(consultationLocaleSuffix("/legal/contact", "?intent=visa&name=omit", "")).toBe("?intent=visa");
+  expect(consultationLocaleSuffix("/legal/contact", "?intent=kyoninka&guide=realestate.opening", "#contact-form")).toBe("?intent=kyoninka#contact-form");
+  expect(consultationLocaleSuffix("/legal/services", "", "#other-services")).toBe("#other-services");
+  expect(consultationLocaleSuffix("/legal/services/inheritance", "", "#tax-administrator")).toBe("#tax-administrator");
+  expect(consultationLocaleSuffix("/legal/services", "?intent=visa", "#untrusted")).toBe("");
+});

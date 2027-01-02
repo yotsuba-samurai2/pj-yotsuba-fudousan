@@ -1,3 +1,4 @@
+import { OFFICE_COPY } from "@/lib/legal/office-copy";
 // ★参考ページ（型D・受任フロー/HowTo）＝ /legal/nagare　※原稿_行政書士 #8
 // 配置＝src/app/(legal)/legal/nagare/page.tsx。JSON-LD＝HowTo＋BreadcrumbList。フロー図が主役（ヒーロー画像なし）。
 // フェーズI多言語化（2026-07-10）：COPY: Record<LangCode,…>＋getRequestLocale方式（手本=/legal トップ）。
@@ -8,7 +9,7 @@ import { getRequestLocale } from "@/lib/getRequestLocale";
 import { addLocalePrefix } from "@/lib/locale";
 import Link from "next/link";
 import { Breadcrumb } from "@/components/shared/Breadcrumb";
-import { CtaBand } from "@/components/shared/CtaBand";
+import { InheritanceBand } from "@/components/legal/InheritanceBand";
 import type { LangCode } from "@/config/languages";
 
 const SITE = "https://luck428.com";
@@ -36,7 +37,7 @@ const COPY: Record<LangCode, NagareCopy> = {
   ja: {
     metaTitle: "ご相談から完了までの流れ｜四葉行政書士事務所",
     metaDesc:
-      "四葉行政書士事務所にご依頼いただく流れを、相談・見積り・受任・着手・申請・完了の6段階でご説明します。オンライン相談にも対応。費用が発生するタイミングと、ご準備いただく書類の目安もあわせてご案内します。",
+      "相続のご相談から必要書類・見積り、契約、書類の収集・作成、お渡しまでの流れ。許認可・指定申請の手順もご案内します。",
     breadcrumbHome: "ホーム",
     breadcrumbCurrent: "受任の流れ",
     h1: "ご相談から完了までの流れ",
@@ -69,7 +70,7 @@ const COPY: Record<LangCode, NagareCopy> = {
   en: {
     metaTitle: "How Engagement Works: From Consultation to Completion｜四葉行政書士事務所",
     metaDesc:
-      "How an engagement with Yotsuba Gyoseishoshi (administrative scrivener) Office proceeds, explained in six stages: consultation, quotation, engagement, document preparation, filing, and completion. Online consultations available. We also outline when fees arise and roughly which documents you will need to prepare.",
+      "From an inheritance inquiry and estimate to delivery of documents. A separate guide covers permits and designation applications.",
     breadcrumbHome: "Home",
     breadcrumbCurrent: "How Engagement Works",
     h1: "From Consultation to Completion: How Engagement Works",
@@ -102,7 +103,7 @@ const COPY: Record<LangCode, NagareCopy> = {
   "zh-tw": {
     metaTitle: "從諮詢到完成的流程｜四葉行政書士事務所",
     metaDesc:
-      "為您說明委託四葉行政書士事務所的流程，分為諮詢、報價、受任、著手、申請、完成六個階段。亦提供線上諮詢。同時說明費用產生的時點，以及需準備文件的大致內容。",
+      "從繼承諮詢、報價、簽約到文件交付的流程，另附許可與指定申請步驟。",
     breadcrumbHome: "首頁",
     breadcrumbCurrent: "受任流程",
     h1: "從諮詢到完成的流程",
@@ -135,7 +136,7 @@ const COPY: Record<LangCode, NagareCopy> = {
   zh: {
     metaTitle: "从咨询到完成的流程｜四葉行政書士事務所",
     metaDesc:
-      "为您介绍委托四葉行政書士事務所办理业务的流程，分为咨询、报价、受任、着手、申请、完成六个阶段。支持在线咨询。同时说明费用产生的时点，以及需准备资料的大致内容。",
+      "从继承咨询、报价、签约到文件交付的流程，另附许可和指定申请步骤。",
     breadcrumbHome: "首页",
     breadcrumbCurrent: "受任流程",
     h1: "从咨询到完成的流程",
@@ -182,13 +183,53 @@ export async function generateMetadata(): Promise<Metadata> {
 
 // HowTo は確定文言のみ（【要確認】の括弧内は構造化データに含めない）＝各ロケールの steps[].howto を使用
 // 画面表示と同一のロケール済み steps 配列から生成（HTMLと構造化データの一致を維持）。@id・型・構造は従来どおり
-function jsonLd(c: NagareCopy) {
+const STEPS = {
+  "ja": [
+    "状況の確認",
+    "必要書類・見積りのご案内",
+    "契約",
+    "書類の収集・作成",
+    "内容の確認・お渡し",
+    "次の手続きのご案内"
+  ],
+  "en": [
+    "Tell us about your situation",
+    "Review the documents needed and our estimate",
+    "Sign the agreement",
+    "We collect and prepare the documents",
+    "Review and receive your documents",
+    "Discuss the next steps"
+  ],
+  "zh-tw": [
+    "了解您的情況",
+    "說明所需文件並提供報價",
+    "簽訂委託契約",
+    "蒐集與製作文件",
+    "確認內容並交付文件",
+    "說明後續手續"
+  ],
+  "zh": [
+    "了解您的情况",
+    "说明所需材料并提供报价",
+    "签订委托合同",
+    "收集和制作文件",
+    "确认内容并交付文件",
+    "说明后续手续"
+  ]
+} as const;
+
+function jsonLd(c: NagareCopy, locale: keyof typeof STEPS) {
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "HowTo",
-        name: c.howtoName,
+        name: OFFICE_COPY[locale].flow,
+        step: STEPS[locale].map((name, i) => ({ "@type": "HowToStep", position: i + 1, name })),
+      },
+      {
+        "@type": "HowTo",
+        name: OFFICE_COPY[locale].permits,
         step: c.steps.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: s.name, text: s.howto })),
       },
       // BreadcrumbList は <Breadcrumb> 部品が出力（二重を避ける）
@@ -201,16 +242,26 @@ export default async function Page() {
   const c = COPY[locale] ?? COPY.ja;
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(c)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(c, locale)) }} />
       <Breadcrumb items={[{ name: c.breadcrumbHome, href: "/legal" }, { name: c.breadcrumbCurrent }]} />
 
       <main className="mx-auto max-w-3xl px-4 pb-16">
         <header className="pt-2">
           <h1 className="font-serif text-2xl font-semibold text-ink sm:text-3xl">{c.h1}</h1>
-          <p className="mt-3 leading-relaxed text-text">
-            {c.lead}
-          </p>
         </header>
+        <h2 className="mt-8 font-serif text-xl font-semibold">{OFFICE_COPY[locale].flow}</h2>
+        <p className="mt-3 leading-relaxed">{OFFICE_COPY[locale].intro}</p>
+        <ol className="mt-6 space-y-4">
+          {STEPS[locale].map((name, i) => (
+            <li key={name} className="flex items-center gap-4">
+              <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-primary text-white">{i + 1}</span>
+              <span>{name}</span>
+            </li>
+          ))}
+        </ol>
+        <details className="mt-10 border-t border-border pt-5">
+          <summary className="cursor-pointer font-serif text-lg font-semibold">{OFFICE_COPY[locale].permits}</summary>
+          <p className="mt-3 leading-relaxed text-text">{c.lead}</p>
 
         {/* フロー図（6ステップ・縦ステッパー＝型Dの主役） */}
         <ol className="mt-6 space-y-4">
@@ -231,10 +282,11 @@ export default async function Page() {
         <blockquote className="mt-6 border-l-4 border-primary bg-primary-tint p-3 text-sm leading-relaxed text-text">
           {c.note(locale)}
         </blockquote>
+        </details>
       </main>
 
       <div className="mx-auto max-w-3xl px-4">
-        <CtaBand businessKey="legal" />
+        <InheritanceBand locale={locale} />
       </div>
     </>
   );

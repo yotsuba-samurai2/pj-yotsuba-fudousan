@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { TenantLayoutShell } from "@/components/layout/TenantLayout";
 import { OrganizationJsonLd } from "@/components/seo/OrganizationJsonLd";
 import { fetchTranslations } from "@/lib/getTranslationData";
-import { getNestedValue, BUSINESS_SEO, BUSINESS_URLS, SITE_URL } from "@/lib/seo";
+import { OFFICE_COPY } from "@/lib/legal/office-copy";
+import { legalSocial, getNestedValue, BUSINESS_SEO, BUSINESS_URLS, SITE_URL } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/getRequestLocale";
 import type { LangCode } from "@/config/languages";
 import { getColumnLanguageIndex } from "@/lib/column-language-index";
@@ -13,9 +14,9 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale: LangCode = await getRequestLocale();
   const t = await fetchTranslations(locale);
 
-  const title = getNestedValue(t, "legal.meta.title") || "四葉行政書士事務所";
+  const title = OFFICE_COPY[locale].short + " | 四葉行政書士事務所";
   const template = getNestedValue(t, "legal.meta.titleTemplate") || "%s | 四葉行政書士事務所";
-  const description = getNestedValue(t, "legal.meta.description") || BUSINESS_SEO.legal.description;
+  const { description, image, alt } = legalSocial(locale);
   const biz = BUSINESS_SEO.legal;
   const url = BUSINESS_URLS.legal;
 
@@ -35,14 +36,14 @@ export async function generateMetadata(): Promise<Metadata> {
       // 相対パスだと本layoutの metadataBase（luck428gyosei.com）で解決されるため、
       // 正規ホスト（luck428.com）の絶対URLで出力する
       images: [
-        { url: `${SITE_URL}${biz.ogImage}`, width: 1200, height: 630, alt: title },
+        { url: `${SITE_URL}${image}`, width: 1200, height: 630, alt },
       ],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [`${SITE_URL}${biz.ogImage}`],
+      images: [{ url: `${SITE_URL}${image}`, alt }],
     },
   };
 }
@@ -55,7 +56,7 @@ export default async function LegalLayout({
   const columnLocales = await getColumnLanguageIndex("legal");
   return (
     <TenantLayoutShell businessKey="legal" columnLocales={columnLocales}>
-      <OrganizationJsonLd businessKey="legal" />
+      <OrganizationJsonLd businessKey="legal" locale={await getRequestLocale()} />
       {/* WebSiteノードは出力しない（SEO監査2026-08-24 P1-1）：Googleのサイト名はホスト単位のため、
           サブディレクトリ /legal に別サイト名を主張しない。サイト名＝「四葉グループ」は
           (realestate)/layout.tsx の WebSiteJsonLd が1箇所で出力する。事業体は LegalService（Organization）で表現 */}

@@ -1,5 +1,6 @@
 "use client";
 
+import { OFFICE_COPY } from "@/lib/legal/office-copy";
 import { PhotoTouch } from "@/components/shared/PhotoTouch";
 import Image from "next/image";
 import essay from "@/components/column/PhotoEssay.module.css";
@@ -19,7 +20,13 @@ type Props = {
 };
 
 export default function LegalColumnListContent({ columns, page, total, totalPages }: Props) {
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
+  // Only use articles already published in this locale on this page.
+  const topics = [
+    { match: /国際相続|跨境[繼继]承|國際繼承|国际继承|cross.border|international inheritance/i, anchor: "overseas" },
+    { match: /相続不動産|実家の相続|相続預金|預金の相続|(?:繼承|继承).*(?:房|存款)|inherit.*(?:home|property|savings)/i, anchor: "home" },
+    { match: /遺言|遺囑|遗嘱|家族信[託托]|\bwills?\b|family trusts?/i, anchor: "planning" },
+  ];
 
   return (
     <>
@@ -27,11 +34,20 @@ export default function LegalColumnListContent({ columns, page, total, totalPage
         <div>
           <p className={essay.kicker}>COLUMN</p>
           <h1>{t("legal.columnPage.title")}</h1>
-          <p>{t("legal.columnPage.heroDescription1")}<br />{t("legal.columnPage.heroDescription2")}</p>
+          <p>{t("legal.columnPage.heroDescription1")}</p>
         </div>
         <figure data-photo-touch="" data-light="morning"><Image src="/images/yotsuba/cliff.webp" alt="" fill sizes="(max-width: 760px) 100vw, 52vw" loading="eager" fetchPriority="high" /><PhotoTouch controls reveal="album" /></figure>
       </section>
 
+      <nav className="mx-auto mt-8 flex max-w-4xl flex-wrap gap-4 px-4" aria-label={t("legal.columnPage.title")}>
+        {topics.map(({ match, anchor }, index) => {
+          const article = columns.find(col => match.test(col.title));
+          return <Link key={anchor} className="rounded-xl border border-border px-4 py-3 text-primary underline"
+            href={article ? `/legal/column/${article.slug}` : `/legal/services/inheritance#${anchor}`}>
+            {OFFICE_COPY[locale].topics[index]}
+          </Link>;
+        })}
+      </nav>
       <section className="py-14 sm:py-20 md:py-28">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           {columns.length === 0 ? (

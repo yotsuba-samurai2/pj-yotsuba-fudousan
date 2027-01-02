@@ -1,8 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { LocaleLink as Link } from "@/components/ui/LocaleLink";
-import { ArrowRight, MapPin } from "lucide-react";
+import { OFFICE_COPY } from "@/lib/legal/office-copy";
+import { MapPin } from "lucide-react";
 import { useTranslation } from "@/hooks/useTranslation";
 import { getAboutBrandContent } from "@/lib/about-brand-content";
 import { SR_LAUNCHED } from "@/lib/shared/office";
@@ -17,7 +17,7 @@ export default function LegalAboutPageContent() {
   const qualificationValue = t(qualificationKey);
   const highlights = [
     { label: t("legal.aboutPage.highlights.previousJob.label"), value: t("legal.aboutPage.highlights.previousJob.value") },
-    { label: t("legal.aboutPage.highlights.overseas.label"), value: t("legal.aboutPage.highlights.overseas.value") },
+    { label: t("legal.aboutPage.highlights.overseas.label"), value: ({ ja: "中国・台湾など", en: "China, Taiwan and other locations", "zh-tw": "中國、台灣等地", zh: "中国大陆、台湾等地" })[locale] },
     SR_LAUNCHED && qualificationValue === qualificationKey
       ? srProfileQualificationHighlight(locale)
       : { label: t("legal.aboutPage.highlights.qualifications.label"), value: withSrProfileRegistration(qualificationValue, locale) },
@@ -69,6 +69,11 @@ export default function LegalAboutPageContent() {
         </div>
       </section>
 
+      <section id="roles" className="mx-auto max-w-3xl scroll-mt-28 px-5 pb-14">
+        <h2 className="font-serif text-2xl font-bold">{OFFICE_COPY[locale].roleLink}</h2>
+        <p className="mt-4 leading-loose">{OFFICE_COPY[locale].roles}</p>
+      </section>
+
       <section className="border-t border-border bg-surface-dim py-14 sm:py-20 md:py-28">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
@@ -110,17 +115,6 @@ export default function LegalAboutPageContent() {
         </div>
       </section>
 
-      <section className="border-t border-border bg-green-gradient py-14 sm:py-20 md:py-28">
-        <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-          <h2 className="text-xl font-bold sm:text-2xl md:text-3xl">{t("common.cta.feelFreeToContact")}</h2>
-          <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-text-muted">{t("legal.aboutPage.ctaDescription")}</p>
-          <div className="mt-10">
-            <Link href="/legal/contact" className="gradient-line inline-flex items-center gap-2 rounded-md px-10 py-4 text-sm font-semibold text-white shadow-lg transition-all duration-200 hover:shadow-xl hover:brightness-110">
-              {t("common.cta.contactUs")}<ArrowRight size={16} />
-            </Link>
-          </div>
-        </div>
-      </section>
     </>
   );
 }

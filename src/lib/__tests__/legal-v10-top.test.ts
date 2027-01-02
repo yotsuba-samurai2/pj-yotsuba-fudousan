@@ -1,3 +1,4 @@
+import { INHERITANCE_QUESTIONS } from "@/lib/legal/inheritance-questions";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, it, expect, vi, afterEach } from "vitest";
@@ -74,22 +75,13 @@ for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
         expect(intake[locale].title.toLowerCase()).toContain(h.topics.will.name.toLowerCase());
         expect(intake[locale].title.toLowerCase()).toContain(h.topics["family-trust"].name.toLowerCase());
       });
-      it("gates labor claims, links and FAQ answers with the launch state", async () => {
+      it("keeps the international FAQ focused on inheritance in both launch states", async () => {
         const mod = await page();
         const html = renderToStaticMarkup(await mod.default());
         const c = LEGAL_TOP_V10_COPY[locale];
-        const prefix = locale === "ja" ? "" : `/${locale}`;
-        if (launched) {
-          expect(html).toContain(c.dual);
-          expect(html).toContain(`href="${prefix}/labor"`);
-          expect(html).toContain(`href="${prefix}/labor/services/kaigo-roumu"`);
-          expect(html).not.toContain(c.unavailable);
-        } else {
-          expect(html).not.toMatch(/href="(?:\/en|\/zh-tw|\/zh)?\/labor(?:\/|")/);
-          expect(html).not.toContain(c.dual);
-          expect(html).not.toContain(c.ghLabor);
-          expect(html).toContain(c.unavailable);
-        }
+        expect(html).not.toContain(c.laborQuestion);
+        expect(html).not.toContain(c.dual);
+        expect(html).not.toContain(c.ghLabor);
         const scripts = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(x => JSON.parse(x[1]));
         const faq = scripts.find(x => x["@type"] === "FAQPage");
         expect(faq.mainEntity).toHaveLength(5);
@@ -97,7 +89,10 @@ for (const locale of ["ja", "en", "zh-tw", "zh"] as const) {
           expect(faq.mainEntity[i].name).toBe(q);
           expect(faq.mainEntity[i].acceptedAnswer.text).toBe(a);
         });
-        expect(faq.mainEntity[4].acceptedAnswer.text).toBe(launched ? c.labor : c.unavailable);
+        const bank = INHERITANCE_QUESTIONS[locale][2];
+        expect(faq.mainEntity[4].name).toBe(bank.q);
+        expect(faq.mainEntity[4].acceptedAnswer.text).toBe(bank.a);
+        expect(html).toContain(bank.q);
       });
       it("keeps legal SEO metadata and localized canonical/alternates", async () => {
         const mod = await page();

@@ -323,3 +323,15 @@
     padding:0 4px;
   }
 }
+
+/* On legal intake screens keep the closed chat launcher out of the form,
+   including the first-contact buttons on the general inquiry page. */
+:global([data-legal-contact]) > .linkaOffset[data-yotsuba-linka-open="false"] {
+  position: static;
+  display: flex;
+  justify-content: center;
+  padding: 12px 16px calc(16px + env(safe-area-inset-bottom, 0px));
+}
+:global([data-legal-contact]) > :global(footer) .footerEnd {
+  padding: 24px;
+}

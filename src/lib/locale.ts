@@ -51,10 +51,13 @@ export function localeSwitchBasePath(pathname: string): string {
 /** Carry only known article form choices, never user-entered parameters or arbitrary fragments. */
 export function consultationLocaleSuffix(base: string, search: string, hash: string): string {
   if (base === "/legal" && ["#services", "#international", "#family-trust", "#will"].includes(hash)) return hash;
+  if (base === "/legal/ryokin" && /^#fee-group-[0-6]$/.test(hash)) return hash;
   if (base === "/legal/ryokin" && ["#documents", "#bank", "#international", "#planning", "#family-trust"].includes(hash)) return hash;
+  if (base === "/legal/services" && hash === "#other-services") return hash;
+  if (base === "/legal/about" && hash === "#roles") return hash;
   if (base === "/legal/services/inheritance" && [
     "#home", "#fee-examples", "#planning", "#inheritance-examples", "#taiwan-heirs", "#taiwan-accounts", "#us-heirs",
-    "#us-accounts", "#scope", "#overseas", "#faq", "#remittance",
+    "#us-accounts", "#tax-administrator", "#scope", "#overseas", "#faq", "#remittance",
   ].includes(hash)) return hash;
   const query = new URLSearchParams(search);
   if (base === "/contact" || base === "/legal/contact") {
@@ -65,6 +68,10 @@ export function consultationLocaleSuffix(base: string, search: string, hash: str
     const office = base === "/contact" ? "realestate" : "legal";
     const entry = inheritanceEntry(fields, office);
     if (entry === "conflict") return "";
+    if (office === "legal" && typeof fields.intent === "string" &&
+        ["visa", "kyoninka", "shogai-fukushi"].includes(fields.intent)) {
+      return "?intent=" + fields.intent + (hash === "#contact-form" ? hash : "");
+    }
     if (entry !== "general") {
       const origin = qaEntry(query, office);
       return (office === "realestate" ? "?intent=souzoku" : "?intent=souzoku-legal")

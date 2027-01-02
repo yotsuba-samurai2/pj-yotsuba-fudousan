@@ -179,6 +179,7 @@ export async function CtaBand({
   if (variant === "sale" && intent === "management") vLineLabel = undefined;
 
   const copyLabels = TEMPLATE_COPY_LABELS[locale] ?? TEMPLATE_COPY_LABELS.ja;
+  const formFirst = businessKey === "legal" && consultation?.intent === "souzoku-legal" && locale === "zh";
   const lead = subtext ?? consultation?.details ?? vLead ?? c.ctaLead;
   // 内部リンク＝ここで1回だけ接頭辞付与（二重適用禁止）。intent時はフォームのプリセット用クエリを付与
   const contactHref =
@@ -191,9 +192,11 @@ export async function CtaBand({
       {lead && <p className="mx-auto mt-2 max-w-xl text-sm text-text-muted">{lead}</p>}
       {/* 2026-09-01 LINE中継ページ化：LINE直リンクをやめ内部 /line を経由（WebViewのLINE起動
           ブロック対策）。内部リンク＝ここで1回だけ接頭辞付与（contactHrefと同じ規約） */}
+      {formFirst && <EmailContact locale={locale} location="cta_band" />}
       <CtaBandActions
+        formFirst={formFirst}
         lineHref={addLocalePrefix("/line", locale)}
-        lineLabel={sharedLine ? intake[locale].line : lineLabel ?? vLineLabel ?? l.line}
+        lineLabel={sharedLine ? (lineLabel ? `${lineLabel} (${intake[locale].line})` : intake[locale].line) : lineLabel ?? vLineLabel ?? l.line}
         contactHref={contactHref}
         contactLabel={consultation?.label ?? l.contact}
         alternative={consultation?.alternative && {
@@ -206,7 +209,7 @@ export async function CtaBand({
         copiedLabel={copyLabels.copied}
         trustNote={sharedLine ? undefined : TRUST_I18N[locale] ?? TRUST_I18N.ja}
       />
-      <EmailContact locale={locale} location="cta_band" />
+      {!formFirst && <EmailContact locale={locale} location="cta_band" />}
       <p className="mt-3 text-xs text-text-muted">
         {ACCESS_I18N[locale] ?? ACCESS_I18N.ja}
         {c.hours ? `｜${c.hours}` : ""}

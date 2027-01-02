@@ -115,12 +115,28 @@ export function StickyContactCta({ businessKey, propertyIsRental }: { businessKe
         {scoped ? (
           <>
             <p className={styles.topic}>{scoped.operator}</p>
-            <Link href={scoped.href} onClick={() => track("contact")} className={styles.primary}
+            {office === "legal" && locale === "ja" && (
+              <Link href={hrefs.line} onClick={() => track("line")} className={styles.primary}>{scoped.line}</Link>
+            )}
+            <Link href={scoped.href} onClick={() => track("contact")} className={office === "legal" && locale === "ja" ? styles.secondary : styles.primary}
               aria-label={scoped.title + "｜" + scoped.operator}>
               {office === "legal" ? scoped.documentButton : scoped.houseButton}
             </Link>
-            <Link href={hrefs.line} onClick={() => track("line")} className={styles.secondary}>{scoped.line}</Link>
+            {!(office === "legal" && locale === "ja") && (
+              <Link href={hrefs.line} onClick={() => track("line")} className={styles.secondary}>{scoped.line}</Link>
+            )}
             <a href={OFFICE.telHref} onClick={() => track("phone")} className={styles.secondary}>{copy.phone}</a>
+          </>
+        ) : legalHome ? (
+          <>
+            {locale !== "zh" && <Link href={hrefs.line} onClick={() => track("line")} className={styles.primary}>{intake[locale].line}</Link>}
+            <Link href={hrefs.contact} onClick={() => track("contact")} className={locale === "zh" ? styles.primary : styles.secondary}>
+              {intake[locale].jump}
+            </Link>
+            <button type="button" className={styles.secondary} aria-haspopup="dialog" onClick={() => emailDialog.current?.showModal()}>
+              {email.label}
+            </button>
+            {locale === "zh" && <Link href={hrefs.line} onClick={() => track("line")} className={styles.secondary}>{intake[locale].line}</Link>}
           </>
         ) : mainlandContact ? (
           <>
@@ -132,7 +148,7 @@ export function StickyContactCta({ businessKey, propertyIsRental }: { businessKe
           </>
         ) : (
           <>
-            {!legalHome && <p className={styles.topic}>{route?.title ?? copy.topic[businessKey]}</p>}
+            <p className={styles.topic}>{route?.title ?? copy.topic[businessKey]}</p>
             {route && (
               <Link href={hrefs.contact} onClick={() => track("contact")} className={styles.primary}>
                 <FileText size={18} aria-hidden="true" />

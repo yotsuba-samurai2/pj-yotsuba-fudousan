@@ -108,6 +108,7 @@ export default async function Page() {
   const link = "inline-flex min-h-11 items-center py-2 text-sm font-semibold text-primary underline underline-offset-4";
   const primary = "inline-flex min-h-12 items-center justify-center rounded-lg bg-primary-dark px-5 py-3 text-center font-semibold text-white hover:bg-primary";
   const ask = <Link className={primary} href={local(INHERITANCE_CONTACT)}>{g.ask}</Link>;
+  const line = <LineLink className={link} location="page_cta" page="inheritance">{t.line}</LineLink>;
   const directions = ["taiwan-heirs", "taiwan-accounts", "us-heirs", "us-accounts"];
   return (
     <LegalServicePage
@@ -121,8 +122,9 @@ export default async function Page() {
             <h2 className="mt-4 font-serif text-xl font-semibold">{t.title}</h2>
             <p className="mt-2 text-sm leading-6">{t.caution}</p>
             <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2">
+              {locale === "ja" && line}
               {ask}
-              <LineLink className={link} location="page_cta" page="inheritance">{t.line}</LineLink>
+              {locale !== "ja" && line}
               <TelLink className={link} location="cta_band" phone="+81361619428">+81 3-6161-9428</TelLink>
             </div>
           </div>
@@ -138,14 +140,16 @@ export default async function Page() {
         <ReadingArea>
           <p>{g.lead}</p>
           <div className="mt-5 grid gap-2 sm:flex sm:flex-wrap">
+            {locale === "ja" && line}
             {ask}
             <Link className="inline-flex min-h-12 items-center justify-center rounded-lg border border-primary px-5 py-2 font-semibold text-primary" href="#fee-examples">
               {g.fees}
             </Link>
           </div>
           <div className="flex flex-wrap gap-x-5">
-            <LineLink className={link} location="page_cta" page="inheritance">{t.line}</LineLink>
+            {locale !== "zh" && locale !== "ja" && line}
             <a className={link + " max-w-full [overflow-wrap:anywhere]"} href={`mailto:${OFFICE.email}`}>{OFFICE.email}（{office.shared}）</a>
+            {locale === "zh" && line}
           </div>
           <p className="text-sm leading-6 text-text-muted">{t.caution}</p>
           <SampleMessage locale={locale} text={g.sample} />
@@ -183,7 +187,7 @@ export default async function Page() {
 
           <InheritanceFeeExamples locale={locale} detailLabel={g.detail} />
 
-          <section id="overseas">
+          <section id="overseas" className="scroll-mt-28">
             <H2>{g.international}</H2>
             {(locale === "en" ? [2, 3, 0, 1] : [0, 1, 2, 3]).map(index => {
               const id = directions[index];
@@ -249,10 +253,13 @@ export default async function Page() {
             <p className="mt-3 text-sm leading-6 text-text-muted">{c.registrationNote}</p>
           </section>
 
-          <section id="planning">
+          <section id="planning" className="scroll-mt-28">
             <H2>{g.plans}</H2>
             <p className="mt-2">{g.planText}</p>
             <Link className={link} href={fees("planning")}>{g.detail}</Link>
+            <p><Link className={link} href={fees("family-trust")}>
+              {{ ja: "家族信託の料金", en: "Family trust fees", "zh-tw": "家族信託收費", zh: "家族信托费用" }[locale]}
+            </Link></p>
           </section>
           <section id="faq">
             <H2>{g.faq}</H2>

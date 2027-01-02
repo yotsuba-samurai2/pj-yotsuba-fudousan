@@ -30,7 +30,7 @@ const copy: Record<"ja" | "en" | "zh-tw" | "zh", AboutCopy> = {
     ],
     legalBio: [
       "京都大学農学部を卒業後、毎日新聞社で記者を務めました。アジアで取材するなかで、同じ言葉でも、国や制度によって前提が違うことを何度も経験しました。",
-      "日本で事業を始める方や、国をまたいで相続などの手続きを進める方に、まず状況を伺い、必要な書類と確認事項を順にお伝えします。日本語・英語・中国語でご相談いただけます。",
+      "中国・台湾などでの取材経験を生かし、日本語・中国語で直接お話を伺います。海外にご家族がいる場合や海外口座が見つかった場合に、日本で必要な戸籍や相続書類を一緒に整理します。英語のご相談にも対応します。",
       "税務、登記、紛争に関するご相談は、内容に応じ、税理士・司法書士・弁護士へそれぞれ直接ご依頼いただく形をご案内します。",
     ],
     laborBio: [
@@ -61,7 +61,7 @@ const copy: Record<"ja" | "en" | "zh-tw" | "zh", AboutCopy> = {
     ],
     legalBio: [
       "After graduating from Kyoto University’s Faculty of Agriculture, I worked as a reporter at the Mainichi Shimbun. Reporting across Asia taught me how easily the same words can carry different assumptions from one country or system to another.",
-      "If you are starting a business in Japan or preparing cross-border inheritance documents, we first listen to your circumstances, then set out what to prepare and what needs checking. Consultations are available in Japanese, English and Chinese.",
+      "Drawing on my experience reporting in China and Taiwan, I speak with clients directly in Japanese or Chinese. If an heir or a bank account is overseas, we work out which family records and other documents you need in Japan. Inquiries in English are welcome too.",
       "For tax, registration or disputes, we explain when to consult a tax accountant, judicial scrivener or attorney directly.",
     ],
     laborBio: [
@@ -92,7 +92,7 @@ const copy: Record<"ja" | "en" | "zh-tw" | "zh", AboutCopy> = {
     ],
     legalBio: [
       "我自京都大學農學部畢業後，在每日新聞社擔任記者。在亞洲各地採訪時，我多次遇到同一句話在不同國家或制度下有不同的前提。",
-      "無論您計畫在日本創業，還是要處理跨境繼承等手續，我們會先了解您的情況，再依順序說明所需的文件及待確認事項。可使用日文、英文及中文諮詢。",
+      "憑藉在中國與台灣採訪的經驗，我可直接以日文或中文聽您說明情況。若有繼承人住在海外，或發現海外帳戶，我們會一起整理在日本需要的戶籍及繼承文件。也歡迎使用英文諮詢。",
       "如涉及稅務、登記或爭議，我們會依內容說明如何直接委託稅務、登記或法律專業人士。",
     ],
     laborBio: [
@@ -123,7 +123,7 @@ const copy: Record<"ja" | "en" | "zh-tw" | "zh", AboutCopy> = {
     ],
     legalBio: [
       "我从京都大学农学部毕业后，在每日新闻社担任记者。采访亚洲各地时，我多次发现同样的说法在不同国家或制度下有不同的前提。",
-      "无论是准备在日本创业，还是办理跨境继承等手续，我们会先了解您的情况，再按顺序说明所需文件和需要核实的事项。可使用日语、英语和中文咨询。",
+      "凭借在中国大陆和台湾的采访经验，我可以直接用日语或中文了解您的情况。如果继承人住在海外，或发现海外账户，我们会一起梳理在日本需要的户籍及继承文件。也欢迎用英语咨询。",
       "涉及税务、登记或争议时，我们会视情况说明如何直接委托相应的专业人士。",
     ],
     laborBio: [

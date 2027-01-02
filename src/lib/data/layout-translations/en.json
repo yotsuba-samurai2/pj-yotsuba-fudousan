@@ -33,7 +33,33 @@
   },
   "legal": {
     "name": "四葉行政書士事務所",
-    "description": "Subsidies & grants, residence status & visas, legal procedures"
+    "description": "Inheritance in Japan, cross-border estates, wills & family trusts",
+    "aboutPage": {
+      "representativeTitle": "Chief Administrative Scrivener 浦松 丈二",
+      "officeInfoTitle": "Office Information",
+      "accessTitle": "Access",
+      "mapTitle": "四葉行政書士事務所 Location",
+      "highlights": {
+        "qualifications": {
+          "value": "Administrative Scrivener (Gyoseishoshi), Licensed Real Estate Transaction Specialist",
+          "label": "Qualifications"
+        },
+        "languages": {
+          "label": "Languages",
+          "value": "Japanese, English, Chinese (Traditional/Simplified)"
+        },
+        "previousJob": {
+          "value": "Newspaper journalist",
+          "label": "Previous Career"
+        },
+        "overseas": {
+          "label": "Overseas Experience"
+        }
+      }
+    },
+    "nav": {
+      "contact": "Contact"
+    }
   },
   "realestate": {
     "name": "四葉不動産",
@@ -75,6 +101,8 @@
     "groupNameEn": "YOTSUBA GROUP"
   },
   "representative": {
-    "srExamNote": ""
+    "srExamNote": "",
+    "name": "浦松 丈二",
+    "nameEn": "Joji Uramatsu"
   }
 }

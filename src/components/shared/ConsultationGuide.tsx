@@ -95,7 +95,7 @@ const copy: Record<LangCode, Copy> = {
 const icons = { inheritance: House, hiring: UsersRound, welfare: HandHeart, opening: Building2 };
 const order: Record<GuideOrigin, GuideTopic[]> = {
   realestate: ["inheritance", "opening", "welfare", "hiring"],
-  legal: ["opening", "inheritance", "hiring", "welfare"],
+  legal: ["inheritance", "opening", "hiring", "welfare"],
   labor: ["hiring", "welfare", "opening", "inheritance"],
   profile: ["inheritance", "opening", "welfare", "hiring"],
 };

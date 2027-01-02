@@ -38,7 +38,7 @@ export const groupBusinesses = [
     key: "legal",
     name: "四葉行政書士事務所",
     nameEn: "Administrative Scrivener",
-    description: "補助金・助成金申請、在留資格・ビザ、法務手続き",
+    description: "相続・国際相続・遺言・家族信託",
     href: "/legal",
     pathPrefix: "/legal",
     domains: ["luck428gyosei.com", "www.luck428gyosei.com"],

@@ -1,3 +1,4 @@
+import { INHERITANCE_QUESTIONS } from "@/lib/legal/inheritance-questions";
 import { PhotoTouch } from "@/components/shared/PhotoTouch";
 import { SceneLight } from "@/components/shared/SceneLight";
 import { overseasContact } from "@/lib/legal/overseas-contact";
@@ -18,14 +19,12 @@ import { BCP47_BY_LOCALE, buildPageMetadata } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/getRequestLocale";
 import { addLocalePrefix } from "@/lib/locale";
 import Link from "next/link";
-import { CtaBand } from "@/components/shared/CtaBand";
+import { InheritanceBand } from "@/components/legal/InheritanceBand";
 import type { LangCode } from "@/config/languages";
 import { SR_BIO } from "@/lib/shared/sr-label";
 import { srCredentialLabel } from "@/lib/shared/sr-registration";
 import { SR_LAUNCHED } from "@/lib/shared/office";
 import { LEGAL_TOP_V10_COPY } from "@/lib/legal/top-copy";
-import { getCrossLinks } from "@/lib/cross-links";
-import { CrossLinkBanner } from "@/components/shared/CrossLinkBanner";
 import { Faq } from "@/components/shared/Faq";
 
 type LegalTopCopy = {
@@ -157,13 +156,10 @@ export default async function LegalPage() {
   const locale = await getRequestLocale();
   const c = COPY[locale] ?? COPY.ja;
   const v = LEGAL_TOP_V10_COPY[locale];
-  const crossLinks = getCrossLinks("/legal", SR_LAUNCHED);
-  const foreignCross = crossLinks.find(link => link.id === "C17");
-  const ghCross = crossLinks.find(link => link.id === "C18");
   const home = HOME_COPY[locale];
   const [beforeName, afterName] = home.team.split("士業.com");
   const local = (path: string) => addLocalePrefix(path, locale);
-  const faqs = [...home.questions, { q: v.laborQuestion, a: SR_LAUNCHED ? v.labor : v.unavailable }];
+  const faqs = [...home.questions, INHERITANCE_QUESTIONS[locale][2]];
   return (
     <>
       <ReadingArea>
@@ -298,8 +294,8 @@ export default async function LegalPage() {
         <div className="mt-10"><Faq bare items={faqs} heading={v.faqTitle} ariaLabel={v.faqTitle} withJsonLd inLanguage={BCP47_BY_LOCALE[locale]} /></div>
         <p className="mt-4 text-sm leading-relaxed text-text-muted">{v.disclaimer}</p>
 
-        <section className="mt-12">
-          <h2 className="font-serif text-2xl font-semibold text-ink">{v.otherTitle}</h2>
+        <details className="mt-12">
+          <summary className="cursor-pointer font-serif text-xl font-semibold text-ink">{v.otherTitle}</summary>
           <div className="mt-4 grid gap-x-8 sm:grid-cols-2">
             {c.services.map(service => (
               <Link key={service.href} href={local(service.href)}
@@ -313,10 +309,7 @@ export default async function LegalPage() {
             ))}
           </div>
           <Link href={local("/legal/contact")} className="mt-5 inline-block text-primary underline">{v.contactCta}</Link>
-          {SR_LAUNCHED && <p className="mt-6 text-sm leading-relaxed text-text">{v.dual}</p>}
-          {foreignCross && <CrossLinkBanner link={foreignCross} lead={v.labor} />}
-          {ghCross && <CrossLinkBanner link={ghCross} lead={v.ghLabor} />}
-        </section>
+        </details>
         <CustomerVoicesPreview businessKey="legal" locale={locale} />
 
         {/* 所属団体（固有名詞＝全ロケール日本語正式名） */}
@@ -345,7 +338,7 @@ export default async function LegalPage() {
 
       {/* 既存の言語別問い合わせ導線 */}
       <div className="mx-auto max-w-5xl px-4">
-        <CtaBand businessKey="legal" sharedLine />
+        <InheritanceBand locale={locale} />
       </div>
       {/* いい相続との相互リンクは TenantLayout のフッター（資格表記の直下）へ移設した
           （浦松指示 2026-08-07）。このページ固有の実装は持たない。 */}

@@ -1,5 +1,6 @@
 import { JsonLd } from "./JsonLd";
 import {
+  legalSocial,
   BUSINESS_HOURS,
   BUSINESS_SEO,
   LABOR_MEMBER_OF,
@@ -46,10 +47,11 @@ const MEMBER_OF_BY_BUSINESS: Record<string, readonly OrgRef[]> = {
   labor: LABOR_MEMBER_OF,
 };
 
-export function OrganizationJsonLd({ businessKey }: { businessKey: string }) {
+export function OrganizationJsonLd({ businessKey, locale = "ja" }: { businessKey: string; locale?: string }) {
   const biz = BUSINESS_SEO[businessKey];
   if (!biz) return null;
 
+  const social = businessKey === "legal" ? legalSocial(locale) : undefined;
   const isRealEstate = businessKey === "realestate";
   const sameAs = SAME_AS_BY_BUSINESS[businessKey] ?? [];
   const memberOf = MEMBER_OF_BY_BUSINESS[businessKey] ?? [];
@@ -91,8 +93,8 @@ export function OrganizationJsonLd({ businessKey }: { businessKey: string }) {
         // アセットはルート配信のみ（実測2026-07-11：/legal/yotsuba/*.png=404、/yotsuba/*.png=200）
         // ＝結合ベースはbiz.urlでなくSITE_URL（realestateは出力同一）。logo=正方形ロゴ／image=OG優先で分離（P2仕様）
         logo: `${SITE_URL}${biz.squareLogo ?? biz.ogImage}`,
-        image: `${SITE_URL}${biz.ogImage || biz.squareLogo || ""}`,
-        description: biz.description,
+        image: `${SITE_URL}${social?.image || biz.ogImage || biz.squareLogo || ""}`,
+        description: social?.description ?? biz.description,
         telephone: SHARED_ORG_INFO.telephone,
         faxNumber: SHARED_ORG_INFO.faxNumber,
         priceRange: "¥¥",

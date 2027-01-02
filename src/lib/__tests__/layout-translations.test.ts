@@ -1,3 +1,4 @@
+import { OFFICE_COPY } from "@/lib/legal/office-copy";
 import { afterAll, describe, expect, it, vi } from "vitest";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -80,5 +81,32 @@ describe("labor layout when DB translations are unavailable", () => {
   it.each(locales)("keeps the unpublished labor dictionary out of the %s payload", async (locale) => {
     const data = await prepareClientTranslations(locale, async () => ({}), false);
     for (const dictionary of Object.values(data)) expect(dictionary).not.toHaveProperty("labor");
+  });
+});
+
+describe("legal office copy", () => {
+  it.each(locales)("preserves the registration and unrelated content in %s", locale => {
+    const registration = { label: "Registration", value: "unchanged" };
+    const source = { legal: { tagline: "old", aboutPage: {
+      officeInfo: [registration, { label: "事業内容", value: "old" }],
+    } }, untouched: "" };
+    const result = withLayoutTranslations(locale, source);
+    expect(result).toMatchObject({
+      legal: { tagline: OFFICE_COPY[locale].tagline, aboutPage: {
+        officeInfo: [registration, { label: "事業内容", value: OFFICE_COPY[locale].business }],
+      } }, untouched: "",
+    });
+    expect(source.legal.aboutPage.officeInfo[1].value).toEqual("old");
+  });
+
+  it.each(locales)("renders the legal menu and footer without DB data in %s", async locale => {
+    state.locale = locale;
+    const initialData = await prepareClientTranslations(locale, async () => ({}), true);
+    const layoutProps = { businessKey: "legal" as const, columnLocales: {}, children: null };
+    const providerProps = { initialData, children: createElement(TenantLayoutShell, layoutProps) };
+    const html = renderToStaticMarkup(createElement(TranslationProvider, providerProps));
+    expect(html).not.toMatch(/legal\.(?:footer|nav|description|tagline)/);
+    expect(html).toContain(OFFICE_COPY[locale].tagline);
+    expect(html).toContain("/legal/services#other-services");
   });
 });
