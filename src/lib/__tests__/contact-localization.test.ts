@@ -1,6 +1,6 @@
 import { afterAll, describe, expect, it, vi } from "vitest";
 import { createElement } from "react";
-import { renderToStaticMarkup } from "react-dom/server";
+import { renderToReadableStream } from "react-dom/server";
 import type { LangCode } from "@/config/languages";
 
 const state = vi.hoisted(() => {
@@ -44,6 +44,14 @@ const sites = [
   { business: "labor", base: "/labor", page: LaborContact, metadata: laborMetadata },
 ] as const;
 
+// The legal contact page includes an async server component. Wait for all
+// content so assertions cover the final links as well as the initial shell.
+async function renderContact(site: typeof sites[number]) {
+  const stream = await renderToReadableStream(await site.page());
+  await stream.allReady;
+  return new Response(stream).text();
+}
+
 describe.each(sites)("$business contact localization", (site) => {
   it.each(locales)("serves matching metadata and breadcrumb URLs in %s", async (locale, title, home, navLabel) => {
     state.locale = locale;
@@ -64,7 +72,7 @@ describe.each(sites)("$business contact localization", (site) => {
       "zh-Hant": "https://luck428.com/zh-tw" + path,
       "zh-Hans": "https://luck428.com/zh" + path,
     });
-    const html = renderToStaticMarkup(await site.page());
+    const html = await renderContact(site);
     expect(html).toContain('aria-label="' + navLabel + '"');
     expect(html).toContain('data-email-contact="contact_page"');
     expect(html).toContain('href="mailto:uramatsujoji@luck428.com"');
@@ -85,7 +93,7 @@ describe.each(sites)("$business contact localization", (site) => {
 describe.each(sites.filter((site) => site.business !== "realestate"))("$business contact content", (site) => {
   it.each(locales)("translates visible details in %s and preserves contact destinations", async (locale, title) => {
     state.locale = locale;
-    const html = renderToStaticMarkup(await site.page());
+    const html = await renderContact(site);
     expect(html).toMatch(new RegExp("<h1[^>]*>" + title + "</h1>"));
     expect(html).toContain('href="tel:03-6161-9428"');
     expect(html).toContain("03-6161-2576");
@@ -95,9 +103,15 @@ describe.each(sites.filter((site) => site.business !== "realestate"))("$business
     if (locale !== "ja") {
       expect(html).not.toMatch(/お問い合わせ|所在地|営業時間|お気軽に|いただけます/);
     }
+    if (site.business === "legal") {
+      const prefix = locale === "ja" ? "" : "/" + locale;
+      expect(html).toContain('href="' + prefix + '/legal/contact?intent=souzoku-legal"');
+      expect(html).toContain('href="' + prefix + '/line"');
+      expect(html).not.toContain("Support for subsidies, visas, and company formation.");
+    }
     if (locale === "en") {
       expect(html).toContain("4-2-5 Kohinata, Bunkyo-ku, Tokyo");
-      expect(html).toContain(site.business === "labor" ? "social insurance" : "visa applications");
+      expect(html).toContain(site.business === "labor" ? "social insurance" : "cross-border estates");
     }
     if (site.business === "labor") {
       expect(html).toContain('href="https://www.samurai.co.jp/samurai/reserve/uramatsu-joji"');
