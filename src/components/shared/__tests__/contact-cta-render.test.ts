@@ -238,7 +238,7 @@ describe("topic-specific article paths", () => {
       for (const slug of ["kodate-akiya-group-home-ni-kasu", "taiwan-souzoku-japan-fudosan", "another-article"]) {
         state.pathname = addLocalePrefix("/column/" + slug, locale);
         const html = renderToStaticMarkup(createElement(ColumnDetailContent, {
-          col: { ...seed, slug }, prev: null, next: null, related: [],
+          col: { ...seed, slug }, linkOverrides: {}, prev: null, next: null, related: [],
           illustration: { src: "/illustration.png", alt: "", source: "test", theme: "test" },
         }));
         const generic = 'href="' + addLocalePrefix("/contact", locale) + '"';

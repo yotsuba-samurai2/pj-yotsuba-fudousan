@@ -15,10 +15,12 @@ import {
 import { RelatedColumnsSection } from "@/components/column/RelatedColumnsSection";
 import { WakeariColumnHubLink } from "@/components/wakeari/WakeariColumnHubLink";
 import type { ReactNode } from "react";
+import type { ColumnLinkOverrides } from "@/lib/column-language-links";
 import type { Column, ColumnSummary } from "@/lib/column-shared";
 
 type Props = {
   col: Column;
+  linkOverrides: ColumnLinkOverrides;
   prev: ColumnSummary | null;
   next: ColumnSummary | null;
   related: ColumnSummary[];
@@ -36,7 +38,7 @@ const RELATED_HEADING: Record<string, string> = {
   zh: "相关文章",
 };
 
-export default function ColumnDetailContent({ col, prev, next, related, illustration, wakeariHubSlug, afterBody }: Props) {
+export default function ColumnDetailContent({ col, linkOverrides, prev, next, related, illustration, wakeariHubSlug, afterBody }: Props) {
   const { t, locale } = useTranslation();
   // 翻訳原稿の絶対URLもローカル確認時は同一オリジンで開く。
   const comparisonPath = addLocalePrefix(OWNER_COMPARISON_PATH, locale);
@@ -90,7 +92,7 @@ export default function ColumnDetailContent({ col, prev, next, related, illustra
           <p className="article-summary sr-only">{col.excerpt}</p>
 
           {/* Content */}
-          <ColumnBody content={content} />
+          <ColumnBody content={content} linkOverrides={linkOverrides} />
 
           {afterBody}
 

@@ -1,3 +1,4 @@
+import { getColumnLinkOverrides } from "@/lib/column-link-overrides";
 import { photoForColumn } from "@/lib/column-photos";
 import { OwnerComparisonLink } from "@/components/shared/OwnerComparisonLink";
 import Link from "next/link";
@@ -84,7 +85,10 @@ export default async function ColumnDetailPage({ params }: Props) {
   // この原稿の案内先は本文中の相談ページに限定し、更新で変わる前後・関連記事は表示しない。
   const isRentReview = slug === RENT_REVIEW_SLUG;
   const labelLocale = isRentReview ? locale : "ja";
-  const allColumns = isRentReview ? [] : await getColumns(locale);
+  const [allColumns, linkOverrides] = await Promise.all([
+    isRentReview ? [] : getColumns(locale),
+    getColumnLinkOverrides(col.content),
+  ]);
   const sorted = [...allColumns].sort((a, b) => b.date.localeCompare(a.date));
   const idx = sorted.findIndex((c) => c.slug === slug);
   const prev = idx < sorted.length - 1 ? sorted[idx + 1] : null;
@@ -127,6 +131,7 @@ export default async function ColumnDetailPage({ params }: Props) {
       <SpeakableJsonLd businessKey="realestate" locale={labelLocale} path={`/column/${col.slug}`} headline={col.title} summary={col.excerpt} />
       <ColumnDetailContent
         col={col}
+        linkOverrides={linkOverrides}
         prev={prev}
         next={next}
         related={related}
