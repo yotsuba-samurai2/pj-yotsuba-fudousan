@@ -1058,19 +1058,19 @@ function TenantFooter({ businessKey }: { businessKey: string }) {
               href="https://www.samurai.co.jp/"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-4 rounded-xl border border-border bg-surface p-4 transition-all hover:border-primary/30 hover:shadow-md"
+              className="flex flex-col items-center gap-2 rounded-xl border border-border bg-surface p-4 text-center transition-all hover:border-primary/30 hover:shadow-md"
             >
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-text/5 text-lg font-bold text-text/60">
-                S
-              </div>
-              <div>
-                <p className="text-sm font-bold">
-                  {samuraiName}
-                </p>
-                <p className="mt-0.5 text-[10px] text-text-muted">
-                  {t("common.footer.samuraiDescription")}
-                </p>
-              </div>
+              <Image
+                src="/yotsuba/samurai.svg"
+                alt={samuraiName}
+                width={182}
+                height={47}
+                unoptimized
+                className="h-auto w-[182px] max-w-full"
+              />
+              <p className="text-xs text-text-muted">
+                {t("common.footer.samuraiDescription")}
+              </p>
             </a>
           </div>
         </div>
